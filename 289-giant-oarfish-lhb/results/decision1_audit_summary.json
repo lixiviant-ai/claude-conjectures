@@ -1,0 +1,1005 @@
+{
+  "q20_predicate_table": [
+    {
+      "rule": "15bp_exact",
+      "flank_bp": 15,
+      "max_mm_per_flank": 0,
+      "unique_spots": 22,
+      "spanning_mates": 23,
+      "all_D_AA_spots": 22,
+      "middle_counts": {
+        "AA": 23
+      },
+      "at_least_one_spanning_mate_Q20": 12,
+      "every_spanning_mate_Q20": 11,
+      "both_mates_span_42bp_or_window": 1,
+      "both_mates_span_and_both_Q20": 0,
+      "best_mate_strand_all": {
+        "-": 11,
+        "+": 11
+      },
+      "best_mate_strand_any_Q20": {
+        "-": 6,
+        "+": 6
+      },
+      "best_mate_strand_every_Q20": {
+        "-": 5,
+        "+": 6
+      },
+      "single_read_geom_r": 0.991597,
+      "p_all_D_given_balanced_het_geom_r": 2.6155892178235253e-07
+    },
+    {
+      "rule": "20bp_exact",
+      "flank_bp": 20,
+      "max_mm_per_flank": 0,
+      "unique_spots": 18,
+      "spanning_mates": 19,
+      "all_D_AA_spots": 18,
+      "middle_counts": {
+        "AA": 19
+      },
+      "at_least_one_spanning_mate_Q20": 9,
+      "every_spanning_mate_Q20": 8,
+      "both_mates_span_42bp_or_window": 1,
+      "both_mates_span_and_both_Q20": 0,
+      "best_mate_strand_all": {
+        "+": 10,
+        "-": 8
+      },
+      "best_mate_strand_any_Q20": {
+        "-": 3,
+        "+": 6
+      },
+      "best_mate_strand_every_Q20": {
+        "-": 2,
+        "+": 6
+      },
+      "single_read_geom_r": 0.990826,
+      "p_all_D_given_balanced_het_geom_r": 4.1438283151642434e-06
+    },
+    {
+      "rule": "25bp_exact",
+      "flank_bp": 25,
+      "max_mm_per_flank": 0,
+      "unique_spots": 16,
+      "spanning_mates": 17,
+      "all_D_AA_spots": 16,
+      "middle_counts": {
+        "AA": 17
+      },
+      "at_least_one_spanning_mate_Q20": 8,
+      "every_spanning_mate_Q20": 7,
+      "both_mates_span_42bp_or_window": 1,
+      "both_mates_span_and_both_Q20": 0,
+      "best_mate_strand_all": {
+        "-": 8,
+        "+": 8
+      },
+      "best_mate_strand_any_Q20": {
+        "-": 3,
+        "+": 5
+      },
+      "best_mate_strand_every_Q20": {
+        "-": 2,
+        "+": 5
+      },
+      "single_read_geom_r": 0.989899,
+      "p_all_D_given_balanced_het_geom_r": 1.6546399086753225e-05
+    },
+    {
+      "rule": "20bp_le2mm_sensitive",
+      "flank_bp": 20,
+      "max_mm_per_flank": 2,
+      "unique_spots": 21,
+      "spanning_mates": 22,
+      "all_D_AA_spots": 21,
+      "middle_counts": {
+        "AA": 22
+      },
+      "at_least_one_spanning_mate_Q20": 9,
+      "every_spanning_mate_Q20": 8,
+      "both_mates_span_42bp_or_window": 1,
+      "both_mates_span_and_both_Q20": 0,
+      "best_mate_strand_all": {
+        "-": 10,
+        "+": 11
+      },
+      "best_mate_strand_any_Q20": {
+        "-": 3,
+        "+": 6
+      },
+      "best_mate_strand_every_Q20": {
+        "-": 2,
+        "+": 6
+      },
+      "single_read_geom_r": 0.990826,
+      "p_all_D_given_balanced_het_geom_r": 5.251725836895811e-07
+    }
+  ],
+  "overlapping_pair_64355988": {
+    "spot_id": "ERR1473891.64355988",
+    "note": "Sole template where BOTH mates span the full 42-bp Exon 3 window; R1 minQ=19 (+ strand), R2 minQ=31 (- strand). Thus at-least-one-spanning-mate Q20 = 9, every-spanning-mate Q20 = 8, and both-mates-span-and-both-Q20 = 0.",
+    "hits_20bp_exact": [
+      {
+        "mate": 1,
+        "strand": "+",
+        "middle": "AA",
+        "minQ_span": 19,
+        "minQ_site": 19,
+        "start0_oriented": 78,
+        "left_mm": 0,
+        "right_mm": 0
+      },
+      {
+        "mate": 2,
+        "strand": "-",
+        "middle": "AA",
+        "minQ_span": 31,
+        "minQ_site": 34,
+        "start0_oriented": 36,
+        "left_mm": 0,
+        "right_mm": 0
+      }
+    ]
+  },
+  "five_spot_delta_15bp_vs_20bp_sensitive": {
+    "primary_count_20bp_le2mm": 21,
+    "literal_15bp_exact_count": 22,
+    "union_unique_spots": 24,
+    "shared_spots_count": 19,
+    "only_15bp_exact_3_spots": [
+      "ERR1473891.21407319",
+      "ERR1473891.55175268",
+      "ERR1473891.58683736"
+    ],
+    "only_20bp_sensitive_2_spots": [
+      "ERR1473891.23538554",
+      "ERR1473891.89487674"
+    ],
+    "note": "Primary count stays 21 (20-bp <=2mm); the 5 differences reflect distinct inclusion probabilities (short-flank near-edge reads vs <=2mm noisy reads) and are listed without post hoc switching to 24."
+  },
+  "local_full_scaffold_placements_24_spots": {
+    "ERR1473891.11042992": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": false,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "+",
+          "start0": 287,
+          "end0": 437
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 9,
+          "strand": "-",
+          "start0": 484,
+          "end0": 633
+        }
+      ],
+      "local_inward_start0": 287,
+      "local_inward_end0": 633,
+      "local_inward_outer_span_bp": 346
+    },
+    "ERR1473891.13023914": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "+",
+          "start0": 238,
+          "end0": 388
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 1,
+          "strand": "-",
+          "start0": 355,
+          "end0": 505
+        }
+      ],
+      "local_inward_start0": 238,
+      "local_inward_end0": 505,
+      "local_inward_outer_span_bp": 267
+    },
+    "ERR1473891.15852112": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 2,
+          "strand": "-",
+          "start0": 593,
+          "end0": 743
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 14,
+          "strand": "+",
+          "start0": 379,
+          "end0": 528
+        },
+        {
+          "cost": 14,
+          "strand": "+",
+          "start0": 379,
+          "end0": 529
+        }
+      ],
+      "local_inward_start0": 379,
+      "local_inward_end0": 743,
+      "local_inward_outer_span_bp": 364
+    },
+    "ERR1473891.18481627": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": false,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "+",
+          "start0": 289,
+          "end0": 439
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 8,
+          "strand": "-",
+          "start0": 511,
+          "end0": 661
+        },
+        {
+          "cost": 8,
+          "strand": "-",
+          "start0": 512,
+          "end0": 661
+        }
+      ],
+      "local_inward_start0": 289,
+      "local_inward_end0": 661,
+      "local_inward_outer_span_bp": 372
+    },
+    "ERR1473891.21407319": {
+      "in_primary_21": false,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": false,
+      "in_25bp_exact_16": false,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "+",
+          "start0": 282,
+          "end0": 432
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 8,
+          "strand": "-",
+          "start0": 496,
+          "end0": 646
+        }
+      ],
+      "local_inward_start0": 282,
+      "local_inward_end0": 646,
+      "local_inward_outer_span_bp": 364
+    },
+    "ERR1473891.22262135": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 1,
+          "strand": "+",
+          "start0": 319,
+          "end0": 468
+        },
+        {
+          "cost": 1,
+          "strand": "+",
+          "start0": 319,
+          "end0": 469
+        },
+        {
+          "cost": 1,
+          "strand": "+",
+          "start0": 319,
+          "end0": 470
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 2,
+          "strand": "-",
+          "start0": 405,
+          "end0": 555
+        }
+      ],
+      "local_inward_start0": 319,
+      "local_inward_end0": 555,
+      "local_inward_outer_span_bp": 236
+    },
+    "ERR1473891.23538554": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": false,
+      "in_20bp_exact_18": false,
+      "in_25bp_exact_16": false,
+      "r1_placements": [
+        {
+          "cost": 8,
+          "strand": "-",
+          "start0": 380,
+          "end0": 530
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 10,
+          "strand": "+",
+          "start0": 252,
+          "end0": 400
+        }
+      ],
+      "local_inward_start0": 252,
+      "local_inward_end0": 530,
+      "local_inward_outer_span_bp": 278
+    },
+    "ERR1473891.25752100": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "-",
+          "start0": 627,
+          "end0": 777
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 6,
+          "strand": "+",
+          "start0": 341,
+          "end0": 491
+        }
+      ],
+      "local_inward_start0": 341,
+      "local_inward_end0": 777,
+      "local_inward_outer_span_bp": 436
+    },
+    "ERR1473891.31838979": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 1,
+          "strand": "-",
+          "start0": 462,
+          "end0": 613
+        },
+        {
+          "cost": 1,
+          "strand": "-",
+          "start0": 463,
+          "end0": 613
+        },
+        {
+          "cost": 1,
+          "strand": "-",
+          "start0": 464,
+          "end0": 613
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 9,
+          "strand": "+",
+          "start0": 377,
+          "end0": 527
+        }
+      ],
+      "local_inward_start0": 377,
+      "local_inward_end0": 613,
+      "local_inward_outer_span_bp": 236
+    },
+    "ERR1473891.35273048": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "-",
+          "start0": 379,
+          "end0": 529
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 0,
+          "strand": "+",
+          "start0": 111,
+          "end0": 261
+        }
+      ],
+      "local_inward_start0": 111,
+      "local_inward_end0": 529,
+      "local_inward_outer_span_bp": 418
+    },
+    "ERR1473891.42742299": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 1,
+          "strand": "-",
+          "start0": 311,
+          "end0": 461
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 10,
+          "strand": "+",
+          "start0": 45,
+          "end0": 192
+        },
+        {
+          "cost": 10,
+          "strand": "+",
+          "start0": 45,
+          "end0": 195
+        }
+      ],
+      "local_inward_start0": 45,
+      "local_inward_end0": 461,
+      "local_inward_outer_span_bp": 416
+    },
+    "ERR1473891.45999694": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "+",
+          "start0": 384,
+          "end0": 534
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 0,
+          "strand": "-",
+          "start0": 669,
+          "end0": 819
+        }
+      ],
+      "local_inward_start0": 384,
+      "local_inward_end0": 819,
+      "local_inward_outer_span_bp": 435
+    },
+    "ERR1473891.46878074": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 1,
+          "strand": "+",
+          "start0": 164,
+          "end0": 313
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 0,
+          "strand": "-",
+          "start0": 354,
+          "end0": 504
+        }
+      ],
+      "local_inward_start0": 164,
+      "local_inward_end0": 504,
+      "local_inward_outer_span_bp": 340
+    },
+    "ERR1473891.55175268": {
+      "in_primary_21": false,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": false,
+      "in_25bp_exact_16": false,
+      "r1_placements": [
+        {
+          "cost": 1,
+          "strand": "-",
+          "start0": 397,
+          "end0": 547
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 0,
+          "strand": "+",
+          "start0": 274,
+          "end0": 424
+        }
+      ],
+      "local_inward_start0": 274,
+      "local_inward_end0": 547,
+      "local_inward_outer_span_bp": 273
+    },
+    "ERR1473891.58683736": {
+      "in_primary_21": false,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": false,
+      "in_25bp_exact_16": false,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "-",
+          "start0": 281,
+          "end0": 431
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 3,
+          "strand": "+",
+          "start0": 113,
+          "end0": 262
+        }
+      ],
+      "local_inward_start0": 113,
+      "local_inward_end0": 431,
+      "local_inward_outer_span_bp": 318
+    },
+    "ERR1473891.58849936": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 1,
+          "strand": "+",
+          "start0": 192,
+          "end0": 341
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 6,
+          "strand": "-",
+          "start0": 365,
+          "end0": 515
+        }
+      ],
+      "local_inward_start0": 192,
+      "local_inward_end0": 515,
+      "local_inward_outer_span_bp": 323
+    },
+    "ERR1473891.64355988": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "+",
+          "start0": 315,
+          "end0": 465
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 0,
+          "strand": "-",
+          "start0": 357,
+          "end0": 507
+        }
+      ],
+      "local_inward_start0": 315,
+      "local_inward_end0": 507,
+      "local_inward_outer_span_bp": 192
+    },
+    "ERR1473891.6446938": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": false,
+      "in_25bp_exact_16": false,
+      "r1_placements": [
+        {
+          "cost": 1,
+          "strand": "-",
+          "start0": 388,
+          "end0": 538
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 2,
+          "strand": "+",
+          "start0": 220,
+          "end0": 368
+        },
+        {
+          "cost": 2,
+          "strand": "+",
+          "start0": 220,
+          "end0": 369
+        },
+        {
+          "cost": 2,
+          "strand": "+",
+          "start0": 220,
+          "end0": 370
+        }
+      ],
+      "local_inward_start0": 220,
+      "local_inward_end0": 538,
+      "local_inward_outer_span_bp": 318
+    },
+    "ERR1473891.65496355": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 1,
+          "strand": "-",
+          "start0": 361,
+          "end0": 511
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 1,
+          "strand": "+",
+          "start0": 178,
+          "end0": 328
+        }
+      ],
+      "local_inward_start0": 178,
+      "local_inward_end0": 511,
+      "local_inward_outer_span_bp": 333
+    },
+    "ERR1473891.69782186": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "-",
+          "start0": 555,
+          "end0": 705
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 1,
+          "strand": "+",
+          "start0": 369,
+          "end0": 519
+        }
+      ],
+      "local_inward_start0": 369,
+      "local_inward_end0": 705,
+      "local_inward_outer_span_bp": 336
+    },
+    "ERR1473891.70299300": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 2,
+          "strand": "+",
+          "start0": 152,
+          "end0": 301
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 4,
+          "strand": "-",
+          "start0": 329,
+          "end0": 479
+        }
+      ],
+      "local_inward_start0": 152,
+      "local_inward_end0": 479,
+      "local_inward_outer_span_bp": 327
+    },
+    "ERR1473891.70789301": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "-",
+          "start0": 600,
+          "end0": 750
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 2,
+          "strand": "+",
+          "start0": 354,
+          "end0": 504
+        }
+      ],
+      "local_inward_start0": 354,
+      "local_inward_end0": 750,
+      "local_inward_outer_span_bp": 396
+    },
+    "ERR1473891.73406071": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": true,
+      "in_20bp_exact_18": true,
+      "in_25bp_exact_16": true,
+      "r1_placements": [
+        {
+          "cost": 0,
+          "strand": "-",
+          "start0": 593,
+          "end0": 743
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 8,
+          "strand": "+",
+          "start0": 302,
+          "end0": 452
+        }
+      ],
+      "local_inward_start0": 302,
+      "local_inward_end0": 743,
+      "local_inward_outer_span_bp": 441
+    },
+    "ERR1473891.89487674": {
+      "in_primary_21": true,
+      "in_15bp_exact_22": false,
+      "in_20bp_exact_18": false,
+      "in_25bp_exact_16": false,
+      "r1_placements": [
+        {
+          "cost": 2,
+          "strand": "-",
+          "start0": 504,
+          "end0": 654
+        }
+      ],
+      "r2_placements": [
+        {
+          "cost": 17,
+          "strand": "+",
+          "start0": 355,
+          "end0": 504
+        }
+      ],
+      "local_inward_start0": 355,
+      "local_inward_end0": 654,
+      "local_inward_outer_span_bp": 299
+    }
+  },
+  "upstream_insert_neg1_diagnosis": {
+    "n_upstream_neg1": 3,
+    "distinct_local_inward_outer_spans_in_primary_21": 21,
+    "causes": {
+      "ERR1473891.42742299": "R2 maps to OMLC01070958.1 [45,192)/(195) (+, cost 10), extending 55 bp upstream of the 700-bp upstream window [100,800), causing inflated window ed_D > 15.",
+      "ERR1473891.45999694": "R1 [384,534) (+, cost 0) and R2 [669,819) (-, cost 0) are exact 0-edit matches (outer span 435 bp), but R2 extends 19 bp past the 700-bp upstream window end at pos 800, inflating window ed_D to 19 (>15).",
+      "ERR1473891.89487674": "R1 [504,654) (-, cost 2) and R2 [355,504) (+, cost 17) form an inward pair (outer span 299 bp), but R2 full-read edit distance 17 exceeded the upstream pair-concordance threshold ed_D <= 15."
+    },
+    "scope_caveat": "Distinct outer endpoints on OMLC01070958.1 alone are local to that 6,825-bp scaffold under an inward-facing unit-edit grouping rule; they do not prove zero PCR duplicates or replace whole-genome BWA-MEM concordance."
+  },
+  "locus_vs_allele_separation": {
+    "locus_origin_vs_5_paralogs_unit_edit": {
+      "baseline_D_cost_21_reps": 80,
+      "sorted_21_margins": [
+        48,
+        48,
+        54,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        60,
+        60,
+        61,
+        61,
+        61,
+        61,
+        62,
+        62,
+        62,
+        64,
+        64
+      ],
+      "switch_1_cost": 48,
+      "switch_2_cost": 96,
+      "switch_18_cost": 1037,
+      "switch_19_drop_below_3_cost": 1099,
+      "switch_all_21_cost": 1227
+    },
+    "allele_D_vs_I_unit_edit": {
+      "per_template_extra_cost": 1,
+      "switch_19_drop_below_3_cost": 19,
+      "switch_all_21_cost": 21,
+      "note": "Algebraic sensitivity comparison separating locus origin (against 5 paralogs, margin >=+48/template) from D vs I allele separation (1 edit/template)."
+    },
+    "anchored_allele_affine_model_9_Q20_templates": {
+      "scoring": {
+        "mismatch": 3,
+        "gap_open": 3,
+        "gap_extend": 1
+      },
+      "slack_0_to_2": "9/9 required_unique for del AA; 9/9 excluded for intact AAA",
+      "first_ambiguity_slack": 3,
+      "slack_3": "9/9 ambiguous for del AA (exact cost of 1 substitution = +3 to shift gap outside AAA)"
+    }
+  },
+  "heterozygote_sampling_r_calibration": {
+    "formula": "P(all D | balanced heterozygote, n independent draws) = (1 + r)^(-n)",
+    "interpretation": "Conditional directional sampling probability under independence and negligible cross-calling; NOT P(heterozygote | reads), does not establish homozygosity, and NOT a species allele frequency.",
+    "tipping_r_for_5pct_n21": 0.153331,
+    "tipping_r_for_5pct_n9": 0.394951,
+    "single_read_geom_r_by_flank": {
+      "15bp": "118/119",
+      "20bp": "108/109",
+      "25bp": "98/99"
+    },
+    "table": [
+      {
+        "assumption": "single_read_20bp_geom_108_over_109",
+        "r_I_over_D": 0.99082569,
+        "p_all_D_n21": 5.251725836895811e-07,
+        "p_all_D_n18": 4.1438283151642434e-06,
+        "p_all_D_n9_anyQ20": 0.0020356395346829564,
+        "p_all_D_n8_everyQ20": 0.004052603477304601
+      },
+      {
+        "assumption": "moderate_dropout_0.50",
+        "r_I_over_D": 0.5,
+        "p_all_D_n21": 0.00020048577321447834,
+        "p_all_D_n18": 0.0006766394845988643,
+        "p_all_D_n9_anyQ20": 0.02601229487374892,
+        "p_all_D_n8_everyQ20": 0.03901844231062338
+      },
+      {
+        "assumption": "severe_dropout_0.25",
+        "r_I_over_D": 0.25,
+        "p_all_D_n21": 0.009223372036854775,
+        "p_all_D_n18": 0.018014398509481985,
+        "p_all_D_n9_anyQ20": 0.134217728,
+        "p_all_D_n8_everyQ20": 0.16777216
+      },
+      {
+        "assumption": "extreme_dropout_0.10",
+        "r_I_over_D": 0.1,
+        "p_all_D_n21": 0.13513057093103947,
+        "p_all_D_n18": 0.1798587899092136,
+        "p_all_D_n9_anyQ20": 0.4240976183724846,
+        "p_all_D_n8_everyQ20": 0.4665073802097331
+      }
+    ]
+  },
+  "oarfish_locked_block_and_stop_loss": {
+    "glesne_D_vs_russelii_unit_edit_distance": 20,
+    "optimal_global_unit_edit_paths": 6,
+    "locked_intervening_block_D_1based": [
+      169,
+      196
+    ],
+    "locked_intervening_block_russelii_1based": [
+      170,
+      197
+    ],
+    "locked_block_length_bp": 28,
+    "mismatches_within_locked_28bp_block": 6,
+    "exact_matches_within_locked_28bp_block": 22,
+    "stop_loss_status": "Candidate ancestral stop loss (TAG->TGG at reconstructed Exon 3 codon 78, visible only in reconstructed reading frames; native frames terminate at codon 70 in R. glesne D with codon 78 = GGT, and codon 67 in R. russelii with codon 78 = CTG; no evidence of ribosomal readthrough; transcript ends unmeasured).",
+    "inexpensive_followup": "R. russelii adult brain RNA-seq SRR29199358 (BioSample SAMN41560642, distinct from genome BioSample SAMN41562722; a positive could reveal another haplotype, while absence in brain is weak evidence for a pituitary transcript).",
+    "followup_priority_note": "Independent genomic DNA reads spanning both R. russelii lesions (Cys-6 C->R and +1 T) take priority over a negative adult brain RNA-seq search (SRR29199358, SAMN41560642), since absence in brain is weak evidence for a pituitary transcript."
+  },
+  "post_hoc_stress_test_assigning_nonstable_to_I": {
+    "formula": "P(X <= e | balanced het, relative I/D recovery r) = sum_{k=0..e} C(n, k) r^k / (1 + r)^n",
+    "interpretation": "Post hoc sensitivity calculation assigning all 6 non-stable/edge spots in the 37-spot BWA union (15928008, 31310877, 55908705, 79867186, 89464032, 91339116) to I, illustrating sensitivity to strong allele dropout. Neither a posterior genotype probability nor an independent replication; shared errors and absent haplotypes escape this model.",
+    "scenarios": [
+      {
+        "scenario": "exact_20bp_every_Q20_n8_0I",
+        "n_spots": 8,
+        "max_I_assigned": 0,
+        "critical_r_at_5pct": 0.4542154,
+        "p_at_r_1_00": 0.00390625,
+        "p_at_r_0_50": 0.03901844231062338,
+        "p_at_r_0_25": 0.16777216
+      },
+      {
+        "scenario": "exact_20bp_any_Q20_n9_0I",
+        "n_spots": 9,
+        "max_I_assigned": 0,
+        "critical_r_at_5pct": 0.3949508,
+        "p_at_r_1_00": 0.001953125,
+        "p_at_r_0_50": 0.02601229487374892,
+        "p_at_r_0_25": 0.134217728
+      },
+      {
+        "scenario": "primary_slice_n21_0I",
+        "n_spots": 21,
+        "max_I_assigned": 0,
+        "critical_r_at_5pct": 0.1533306,
+        "p_at_r_1_00": 4.76837158203125e-07,
+        "p_at_r_0_50": 0.00020048577321447834,
+        "p_at_r_0_25": 0.009223372036854775
+      },
+      {
+        "scenario": "index_I_union_n35_assign_4_nonclean_to_I",
+        "n_spots": 35,
+        "max_I_assigned": 4,
+        "critical_r_at_5pct": 0.3205191,
+        "p_at_r_1_00": 1.7327256500720978e-06,
+        "p_at_r_0_50": 0.0029241445714730287,
+        "p_at_r_0_25": 0.14349170969283442
+      },
+      {
+        "scenario": "index_DI_union_n37_assign_6_nonstable_to_I",
+        "n_spots": 37,
+        "max_I_assigned": 6,
+        "critical_r_at_5pct": 0.418799,
+        "p_at_r_1_00": 2.062879502773285e-05,
+        "p_at_r_0_50": 0.01685819178584687,
+        "p_at_r_0_25": 0.3698276820021443
+      }
+    ]
+  },
+  "denominator_separation_82slice_vs_full_archive": {
+    "frozen_82_pair_slice": {
+      "w20_mm2_spots": 21,
+      "w20_mm2_spanning_reads": 22,
+      "four_rule_union_spots": 24
+    },
+    "full_archive_scan_pairs_91_93M": {
+      "w20_mm2_spots": 22,
+      "w20_mm2_placements": 23,
+      "four_rule_union_spots": 25,
+      "sole_extra_spot_outside_82_slice": "ERR1473891.89464032"
+    },
+    "note": "Keep 82-pair slice denominators (21/22, union 24) strictly separate from full-archive scan_pairs denominators (22/23, union 25)."
+  }
+}

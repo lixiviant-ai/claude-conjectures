@@ -1,0 +1,30 @@
+{
+  "title": "Comparative gonadotropin co-absence, moray cod gap audit, and coelacanth FSHB bounds across 29 genomes",
+  "alt": "Three-panel square dark-plate figure auditing 29 vertebrate assemblies across six cohorts. Panel A shows exact same-assembly N-free co-absence and receptor export: 14 lanternfish assemblies (11 species) have 0/14 LHB (6 N-free) and 0/14 LHCGR (5 N-free), with 4 species having both slots N-free in the same assembly, while duplicated FSHB loci have provisional FSHB support with 44/44 single-copy IQ-TREE 2.4.0 pairwise p-AU below 0.001 (max 0.000710; joint-16 max 0.00146; leave-Notolepis-out en bloc H2 not rejected at 0.109); 6 derived deep-sea Aulopiformes (5 species) have 0/6 LHB (4 N-free) and 0/6 LHCGR (2 N-free, both Bathysaurus mollis representing 1 species with both slots N-free; Ipnops is classified as candidate remnant with no intact receptor, retaining a 470-bp degraded LHCGR1 Exon 11 remnant scoring 132 Esox / 140 Oryzias bits with premature stop RDLCLL*YRCGC) with 6/6 gapless FSHB; basal Parasudis fraserbrunneri (cN50 4.18 kb) is unresolved at LHB but retains a stop-free LHCGR2 Exon 11 ORF (511 bits dedicated, 431 bits generic); 4/4 shallow lizardfish controls retain intact LHB, LHCGR1, and FSHB; 2 moray cod species share pseudogenized LHB and LHCGR1; and 2 African coelacanth assemblies from SAMN39710040 retain intact LHB and LHCGR on primary GCF (1/1 each) while both primary GCF and alternate GCA (split alt anchors) carry the identical 141/141 bp oriented DNA (47-aa 3-prime FSHB remnant). Panel B separates Tier 1 moray cod Cys-2 loss from Tier 2 model-dependent deleted bases across 325 identical bp: across 9 Exon 2 references, 8 uniquely favor position 21 (7 carrying Cys plus T. ishikawae carrying CGT Arg) while medaka ties across 21–23; against Gadus morhua (Cys-1 TGC, Cys-2 TGT), Exon 2 whole-codon AA scoring uniquely favors codon 21 Cys-2 (10 mismatches vs 21 at Cys-1), NT scoring gives a 4-way tie across codons 18 to 21 (30 vs 51 at Cys-1), and 3-Gadus Exon 3 fixed-gap scoring (-27 plus -1 bp) gives a 16-way optimum spanning 20–28 intervening bp (40 mismatches vs 41 at 18 bp). Panel C maps the gapless 40,423-bp coelacanth KCNA4-ARL14EP slot (47-aa / 141-bp 3-prime remnant, 54.7 interval / 52.0 whole-genome bits) above all 12 gapless COX20-ARFGEF3 scores: 10 deep-sea slots sit at 23.9 to 30.4 bits versus 70.9 in moray cod and 115 in shallow Harpadon nehereus, explicitly tying the reconciled 20,010-bp (0 Ns) LHB slot specifically to Bathysaurus mollis GCA_048564825.1 with its rejected borderline 29.3-bit FSHB HSP (stop IPNV*, BLAST expect 6.67e-4 interval and approximately 33.4 genome-scaled) alongside the second B. mollis assembly GCA_965279225.1 at 21,121 bp (0 Ns).",
+  "caption": "Comparative synteny, receptor paralog export, moray cod exact gap enumeration, and coelacanth FSHB bounds across 29 assemblies. Panel A distinguishes single-slot N-free empty loci (solid coral squares) from same-assembly N-free LHB plus LHCGR co-absence (cream-centered coral squares: 4 lanternfish species and 2 Bathysaurus mollis assemblies representing 1 species), marks the 470-bp degraded Ipnops LHCGR1 Exon 11 candidate remnant (132 Esox / 140 Oryzias bits, premature stop RDLCLL*YRCGC, no intact receptor; diamond) and basal Parasudis LHCGR2 Exon 11 ORF (511 dedicated / 431 generic bits), summarizes provisional lanternfish FSHB support (44/44 single-copy IQ-TREE 2.4.0 pairwise p-AU < 0.001, max 0.000710; joint-16 max 0.00146; leave-Notolepis-out en bloc H2 = 0.109), and confirms 141/141 bp DNA identity across primary GCF and alternate GCA coelacanth assemblies (SAMN39710040, split alt anchors). Panel B pairs Tier 1 Exon 2 Cys-2 loss (8/9 references uniquely favoring position 21: 7 Cys plus T. ishikawae CGT Arg; medaka 21–23) with exact mismatch enumeration separating Tier 1 Cys-2 loss from Tier 2 model-dependent deleted bases (4-way Exon 2 NT; 16-way 3-Gadus Exon 3 20–28 bp, 40 vs 41 at 18 bp). Panel C maps the gapless 40,423-bp coelacanth KCNA4-ARL14EP slot above all 12 gapless COX20-ARFGEF3 w=2 tblastn scores, tying the reconciled 20,010-bp (0 Ns) LHB slot specifically to Bathysaurus mollis GCA_048564825.1 (rejected 29.3-bit FSHB HSP, stop IPNV*, BLAST expect 6.67e-4 interval / ~33.4 genome-scaled) and noting the second B. mollis slot in GCA_965279225.1 is 21,121 bp (0 Ns).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "giant-oarfish-lhb-comparative.png": "85c1f2227db18d4acd08cc0c2cf48b8507f9505bfb71b494cb8258414a427cc3"
+  },
+  "inputs": {
+    "cox20_synteny.tsv": "eb030ff269c68db1f9880ae1aea1a78697c39033136d79a2246e844186334919",
+    "comparative_manifest.tsv": "809da8a18a0805afc22644ef5b10e4fc7d88b481ccf516b831f8942722db532a",
+    "co_absence_summary.tsv": "824d884d6c3c0147fc672b57ee1901cc122f8d76a111039bd96d8a70dda2bb29",
+    "lhcgr_receptor_hits.tsv": "e6f5c077afb6c1c9fc121035c7b9e253e054de006b75729b1bbd4e52303e28f8",
+    "ipnops_lhcgr1_remnant.tsv": "6da6713ebbc6e3a7e86daeac53037b9b85c9466a93c2e920973aa06e01163e2d",
+    "lanternfish_fshb_single_copy_au_tests.tsv": "b18b9c0267565abd7aca70330eec77dd51dbca4f5cb0517fd9a3a2d5e65e30ec",
+    "moray_cod_gap_enumeration.tsv": "de8df3d46a5d56b1690ae1a5e424590376d35e334523f7f11ffdf6ae8c30c9b1",
+    "coelacanth_fshb_remnant.tsv": "5611292b584a2702ab796028f92d3631f204f8be19eb83b6889958d76a50fcb8",
+    "borderline_lhb_slot_hit_GCA_048564825.tsv": "80b6c687437568e5d8fe0a10239936d46ae354b4af7d36d08bd4dbe507dd1cb8",
+    "gadus_morhua_lhb_exons.fna": "86d260b2b3f42ac676923bffcdac267e221eab37f4d3b804435e4b12c5505e7e",
+    "moray_orangiensis_CM051018_LHB_locus.fna": "a743c8cc7b3d77d9595c00e03a37e0168d404eb4dcff87a8fbebb2b33122b7e9",
+    "moray_marmorata_OMKM01059585.1.fna": "6ea5a58bfb73a72bf6907e60440fa6f485fa85090f1722ded41dc95057ab9102"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

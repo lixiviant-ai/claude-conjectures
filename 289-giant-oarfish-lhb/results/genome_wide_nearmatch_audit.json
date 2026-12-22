@@ -1,0 +1,1075 @@
+{
+  "method": "Earlier narrower seed-free exhaustive bit-parallel semi-global unit-cost edit distance scan (unmodified scan_endpoints.cpp, Myers 1999) of all 22 full 150-bp spanning reads (both strands) against every substring of all 105,196 scaffolds in uncompressed GCA_900302585.1, run at each read's per-query relative cutoff D_cost + 47 (min 47, max 64; covering both absolute <=45 and relative margin <+48), followed by exact reverse-DP start traceback. Top-level fields below (including min_off_target_abs_ed_within_cutoffs = 56) belong strictly to this earlier narrower scan; see exact_closed_genome_wide_bounds and results/genome_wide_per_read_min_offtarget.tsv for the final uniform-cutoff-57 closed scan.",
+  "assembly": "GCA_900302585.1",
+  "scaffolds_scanned": 105196,
+  "total_assembly_bases": 656003707,
+  "unresolved_assembly_sequence": {
+    "total_N_bases": 948948,
+    "fraction_N_bases": 0.001447,
+    "other_iupac_ambiguity_bases": 0,
+    "scaffolds_containing_N": 24219,
+    "distinct_N_gap_runs": 36251,
+    "target_scaffold_OMLC01070958_1_N_bases": 0,
+    "note": "Reference ambiguity/N symbols score as mismatches; assembly gaps and unrepresented haplotypes absent from GCA_900302585.1 remain unresolved."
+  },
+  "spanning_reads_checked": 22,
+  "max_query_D_cost": 17,
+  "max_scan_cutoff_unit_edits": 64,
+  "target_LHB_exon3_clusters_recovered": 22,
+  "off_target_clusters_abs_le_45": 0,
+  "off_target_clusters_rel_le_D_plus_47": 18173,
+  "off_target_same_scaffold_other_interval_rel_le_D_plus_47": 0,
+  "min_off_target_abs_ed_within_cutoffs": 56,
+  "min_off_target_relative_margin_within_cutoffs": 39,
+  "min_margin_to_declared_5_paralogs_edits": 48,
+  "per_query_summary": [
+    {
+      "query_id": "ERR1473891.11042992_R1",
+      "query_D_cost": 0,
+      "relative_cutoff_D_plus_47": 47,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.13023914_R2",
+      "query_D_cost": 1,
+      "relative_cutoff_D_plus_47": 48,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.15852112_R2",
+      "query_D_cost": 14,
+      "relative_cutoff_D_plus_47": 61,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 1859,
+      "min_off_target_ed_within_cutoff": 56,
+      "min_off_target_margin_within_cutoff": 42
+    },
+    {
+      "query_id": "ERR1473891.18481627_R1",
+      "query_D_cost": 0,
+      "relative_cutoff_D_plus_47": 47,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.22262135_R1",
+      "query_D_cost": 1,
+      "relative_cutoff_D_plus_47": 48,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.23538554_R1",
+      "query_D_cost": 8,
+      "relative_cutoff_D_plus_47": 55,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.25752100_R2",
+      "query_D_cost": 6,
+      "relative_cutoff_D_plus_47": 53,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.31838979_R2",
+      "query_D_cost": 9,
+      "relative_cutoff_D_plus_47": 56,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.35273048_R1",
+      "query_D_cost": 0,
+      "relative_cutoff_D_plus_47": 47,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.42742299_R1",
+      "query_D_cost": 1,
+      "relative_cutoff_D_plus_47": 48,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.45999694_R1",
+      "query_D_cost": 0,
+      "relative_cutoff_D_plus_47": 47,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.46878074_R2",
+      "query_D_cost": 0,
+      "relative_cutoff_D_plus_47": 47,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.58849936_R2",
+      "query_D_cost": 6,
+      "relative_cutoff_D_plus_47": 53,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.64355988_R1",
+      "query_D_cost": 0,
+      "relative_cutoff_D_plus_47": 47,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.64355988_R2",
+      "query_D_cost": 0,
+      "relative_cutoff_D_plus_47": 47,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.6446938_R1",
+      "query_D_cost": 1,
+      "relative_cutoff_D_plus_47": 48,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.65496355_R1",
+      "query_D_cost": 1,
+      "relative_cutoff_D_plus_47": 48,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.69782186_R2",
+      "query_D_cost": 1,
+      "relative_cutoff_D_plus_47": 48,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.70299300_R2",
+      "query_D_cost": 4,
+      "relative_cutoff_D_plus_47": 51,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.70789301_R2",
+      "query_D_cost": 2,
+      "relative_cutoff_D_plus_47": 49,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.73406071_R2",
+      "query_D_cost": 8,
+      "relative_cutoff_D_plus_47": 55,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 0,
+      "min_off_target_ed_within_cutoff": null,
+      "min_off_target_margin_within_cutoff": null
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "query_D_cost": 17,
+      "relative_cutoff_D_plus_47": 64,
+      "off_target_clusters_abs_le_45": 0,
+      "off_target_clusters_rel_le_D_plus_47": 16314,
+      "min_off_target_ed_within_cutoff": 56,
+      "min_off_target_margin_within_cutoff": 39
+    }
+  ],
+  "off_target_abs_le_45_details": [],
+  "strongest_off_target_rel_le_D_plus_47_top30": [
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01011222.1",
+      "contig_len": 3784,
+      "min_start0": 1643,
+      "max_end0": 1781,
+      "best_ends": [
+        1781
+      ],
+      "optimal_starts": [
+        1643
+      ],
+      "best_unit_edits": 56,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 39,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 38,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TCAAGATTTGATGCATCCCCAATATAGCCAGCCTGAGGCCTTCGGGGCCTCTGGAGGTCC"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01042531.1",
+      "contig_len": 21572,
+      "min_start0": 240,
+      "max_end0": 372,
+      "best_ends": [
+        372
+      ],
+      "optimal_starts": [
+        240,
+        241,
+        242
+      ],
+      "best_unit_edits": 56,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 39,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 37,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAAAACATTTGATCCGTTGCATGTCGGGTTGCCCCCCACCGGAGGGGTTGTCAGTGTTGC"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01023140.1",
+      "contig_len": 10335,
+      "min_start0": 3220,
+      "max_end0": 3358,
+      "best_ends": [
+        3356,
+        3357,
+        3358
+      ],
+      "optimal_starts": [
+        3220
+      ],
+      "best_unit_edits": 57,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 40,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 35,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAATACCCGTGTGACGTTCCTCTGTCAGTAGTGCAGACTGGGGGGAGCTGCCGACAGATG"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01097581.1",
+      "contig_len": 6305,
+      "min_start0": 2890,
+      "max_end0": 3010,
+      "best_ends": [
+        3010
+      ],
+      "optimal_starts": [
+        2890,
+        2891
+      ],
+      "best_unit_edits": 57,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 40,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 42,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "GAATCGTAAGTGCCTTTCTCTCGTCTCTGCTGATGTTGGATGGCGTCGCAATACCATGAC"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01100598.1",
+      "contig_len": 20119,
+      "min_start0": 19199,
+      "max_end0": 19325,
+      "best_ends": [
+        19325
+      ],
+      "optimal_starts": [
+        19199
+      ],
+      "best_unit_edits": 57,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 40,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 29,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAATCCTTTTAATGACTTGTGATCATATCGTTGCCCAATCCGAGGCAACTGTAGATGTGA"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01000922.1",
+      "contig_len": 33526,
+      "min_start0": 217,
+      "max_end0": 345,
+      "best_ends": [
+        345
+      ],
+      "optimal_starts": [
+        217,
+        223,
+        224,
+        225
+      ],
+      "best_unit_edits": 58,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 41,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 14,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAACATTAAAACAGATTAGTGTGACAAGTCCCAGTTTGCACGCTGTGAGGCCCGTACACT"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01009992.1",
+      "contig_len": 3840,
+      "min_start0": 2966,
+      "max_end0": 3093,
+      "best_ends": [
+        3093
+      ],
+      "optimal_starts": [
+        2966
+      ],
+      "best_unit_edits": 58,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 41,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 33,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGACTTCTGCCAACGGTTCTGCTCTTGTGGTCTCGACTCTCAGTGAGGGGCTCAGATGCT"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01019234.1",
+      "contig_len": 1926,
+      "min_start0": 1157,
+      "max_end0": 1281,
+      "best_ends": [
+        1281
+      ],
+      "optimal_starts": [
+        1157,
+        1158,
+        1159
+      ],
+      "best_unit_edits": 58,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 41,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 25,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "GCAACTGAGAGCCAGTTCTCTGTCAACACGCTTTGCCGATCTGGAGAGCACGAGTGTCGA"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "-",
+      "contig": "OMLC01089608.1",
+      "contig_len": 5200,
+      "min_start0": 2896,
+      "max_end0": 3025,
+      "best_ends": [
+        3019,
+        3025
+      ],
+      "optimal_starts": [
+        2896,
+        2897,
+        2898,
+        2899,
+        2900
+      ],
+      "best_unit_edits": 58,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 41,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 34,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAAATCTGCTTTGGGGAATATTTCTGACCCAGTGGTGACCTGTCCAGCCTGGTTCGCCAC"
+    },
+    {
+      "query_id": "ERR1473891.15852112_R2",
+      "strand": "+",
+      "contig": "OMLC01032588.1",
+      "contig_len": 7738,
+      "min_start0": 1897,
+      "max_end0": 2032,
+      "best_ends": [
+        2032
+      ],
+      "optimal_starts": [
+        1897
+      ],
+      "best_unit_edits": 56,
+      "query_D_cost": 14,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 61,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 31,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "AAGGCAGGGATGCACCCTAGGGGAGTCGCCAGTCCATCACAGGGCACAGCAGTTAGGGGG"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01004755.1",
+      "contig_len": 8939,
+      "min_start0": 5680,
+      "max_end0": 5809,
+      "best_ends": [
+        5808,
+        5809
+      ],
+      "optimal_starts": [
+        5680
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 27,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGAAGGTTTGATGTATGGCATTCATAACCGATGGAACCTCAGGGGCCGTGATAGCCCAGT"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01020060.1",
+      "contig_len": 16236,
+      "min_start0": 85,
+      "max_end0": 223,
+      "best_ends": [
+        223
+      ],
+      "optimal_starts": [
+        85,
+        87,
+        96,
+        97
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 21,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGTCTTTGTGTTTCCCTGTTTCTCCACCACATCGCCTGCGCCTCTGAGGGAGCTTGTGAA"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01028775.1",
+      "contig_len": 7093,
+      "min_start0": 1180,
+      "max_end0": 1309,
+      "best_ends": [
+        1309
+      ],
+      "optimal_starts": [
+        1180,
+        1181,
+        1182,
+        1183,
+        1184,
+        1188,
+        1189
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 19,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TCGGACCGCAGATGTGCTCAGTCATCATCTGTCTGTGGAGTCTGAAGGCGTCACGGTCTG"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01033684.1",
+      "contig_len": 1203,
+      "min_start0": 599,
+      "max_end0": 734,
+      "best_ends": [
+        732,
+        734
+      ],
+      "optimal_starts": [
+        599
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 26,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAAACACATCACCAATGCCTCATACGTCTGTCTACCCTCTGAAGCGGTCCAGACCTGAAC"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01038881.1",
+      "contig_len": 6999,
+      "min_start0": 1635,
+      "max_end0": 1748,
+      "best_ends": [
+        1748
+      ],
+      "optimal_starts": [
+        1635
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 12,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAACTTTTCATTGTCTATAGTGATGTCATCGAGGGGAGATACATTCCCTCCCAGTGGCCA"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01041985.1",
+      "contig_len": 53990,
+      "min_start0": 46613,
+      "max_end0": 46741,
+      "best_ends": [
+        46741
+      ],
+      "optimal_starts": [
+        46613
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 24,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAAATCTCTTGATACCAATGTTCCATTTTGGCCTGGTATTGAGGGGCCACAGTAAGTCAG"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01042268.1",
+      "contig_len": 21749,
+      "min_start0": 10964,
+      "max_end0": 11087,
+      "best_ends": [
+        11087
+      ],
+      "optimal_starts": [
+        10964
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 19,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAAACTTCTGAATGACACCGTCACACTTCCAGGTGAATGGATTTCCAGCATTTCATGGCA"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01054870.1",
+      "contig_len": 5864,
+      "min_start0": 2401,
+      "max_end0": 2548,
+      "best_ends": [
+        2536,
+        2538,
+        2546,
+        2548
+      ],
+      "optimal_starts": [
+        2401
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 45,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TACACGTTTGGCCGTGCCCTCCATCTGTTGATGCGGTCGCCGAGGGTCCGTGATAAGTCC"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01055521.1",
+      "contig_len": 26403,
+      "min_start0": 19453,
+      "max_end0": 19585,
+      "best_ends": [
+        19585
+      ],
+      "optimal_starts": [
+        19453,
+        19454
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 22,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TTGAGTTCTATCCCTGTGTGGGTCTATGTCTGTCTGGGCCTGCCGGGGGTCCTAGCAGGT"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01058683.1",
+      "contig_len": 3563,
+      "min_start0": 1500,
+      "max_end0": 1627,
+      "best_ends": [
+        1627
+      ],
+      "optimal_starts": [
+        1500
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 20,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TAACTACAGATGATTACGTACCATGGTTGCAGGCTTTTGGACGTTCATGATGTCCTGTCT"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01076013.1",
+      "contig_len": 7870,
+      "min_start0": 4289,
+      "max_end0": 4427,
+      "best_ends": [
+        4427
+      ],
+      "optimal_starts": [
+        4289,
+        4292
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 26,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGCTCCGTGAGCCGTCTCTATCCGCTGGGACTGTGGAGGCGAGTCGGTGTGGTCCACTAG"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "+",
+      "contig": "OMLC01100338.1",
+      "contig_len": 2332,
+      "min_start0": 349,
+      "max_end0": 473,
+      "best_ends": [
+        471,
+        472,
+        473
+      ],
+      "optimal_starts": [
+        349
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 28,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TATCTTGGTGCCCATCCGGCAAAGGGTGGGGAAACCTCCTGGACAGGTCACCAGTCCATC"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "-",
+      "contig": "OMLC01007299.1",
+      "contig_len": 10730,
+      "min_start0": 7353,
+      "max_end0": 7481,
+      "best_ends": [
+        7479,
+        7480,
+        7481
+      ],
+      "optimal_starts": [
+        7353
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 22,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGGGCATCCATGATGACATCTCGGTATGAAAAATGACCGACGCGGCCCGCCACACTGCCC"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "-",
+      "contig": "OMLC01024315.1",
+      "contig_len": 13527,
+      "min_start0": 9198,
+      "max_end0": 9338,
+      "best_ends": [
+        9338
+      ],
+      "optimal_starts": [
+        9198
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 20,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGTGCTGCCAGTGGAGGGGATCATCGTGTTCGACTGTACCTCTACCAGGAGCTCAGATTT"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "-",
+      "contig": "OMLC01043136.1",
+      "contig_len": 14956,
+      "min_start0": 3363,
+      "max_end0": 3492,
+      "best_ends": [
+        3492
+      ],
+      "optimal_starts": [
+        3363,
+        3364,
+        3365
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 15,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "AGTGCTCATTGCCACTGTTCTTGGCCTGTTCAGCTTCTTGGAGGTGTCTGGTTGCTGCTG"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "-",
+      "contig": "OMLC01076191.1",
+      "contig_len": 3529,
+      "min_start0": 304,
+      "max_end0": 430,
+      "best_ends": [
+        429,
+        430
+      ],
+      "optimal_starts": [
+        304
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 25,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGTGCTGCCTGTTAACTGGGGACACTGGGACCCTTAAAGGCCACACCATTGTGGTGCAGA"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "-",
+      "contig": "OMLC01079085.1",
+      "contig_len": 2195,
+      "min_start0": 458,
+      "max_end0": 586,
+      "best_ends": [
+        584,
+        585,
+        586
+      ],
+      "optimal_starts": [
+        458
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 21,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGGCTCCTTCAGGAAACATGTTGAAGTGTTCTAGAACAAGACCCTGAGCCCCTAACTGCC"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "-",
+      "contig": "OMLC01097229.1",
+      "contig_len": 20821,
+      "min_start0": 12090,
+      "max_end0": 12222,
+      "best_ends": [
+        12221,
+        12222
+      ],
+      "optimal_starts": [
+        12090
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 26,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TCCGCTGCCCTGCTGTAGGCTGAGAGACCCAGTGGTCACGACCAGTCAGGTACGTGACGG"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "-",
+      "contig": "OMLC01099768.1",
+      "contig_len": 21159,
+      "min_start0": 2322,
+      "max_end0": 2454,
+      "best_ends": [
+        2443,
+        2444,
+        2454
+      ],
+      "optimal_starts": [
+        2322
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 28,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGAATGCTGTCAATGCTGTGTCATGTGCATTGGCACCTCGGAGACCCGTGATGCTCCAGC"
+    },
+    {
+      "query_id": "ERR1473891.89487674_R2",
+      "strand": "-",
+      "contig": "OMLC01100448.1",
+      "contig_len": 1952,
+      "min_start0": 1636,
+      "max_end0": 1770,
+      "best_ends": [
+        1767,
+        1768,
+        1769,
+        1770
+      ],
+      "optimal_starts": [
+        1636
+      ],
+      "best_unit_edits": 59,
+      "query_D_cost": 17,
+      "relative_margin_vs_D": 42,
+      "relative_cutoff_D_plus_47": 64,
+      "passes_abs_le_45": false,
+      "passes_rel_le_D_plus_47": true,
+      "n_bases_in_interval": 0,
+      "n_endpoints_in_cluster": 26,
+      "classification": "off_target_other_scaffold",
+      "interval_seq_preview": "TGATCTGCAGCTGTAGGATGAGCGTTATGCCGTGGAGCTCAGCAGACACTGAGGCTGCTG"
+    }
+  ],
+  "replaces_earlier_seeded_screen": "Replaces the earlier 10x15-mer seeded filter (which only guaranteed completeness for <=9 mismatches). This seed-free scan is mathematically complete over all represented sequence in GCA_900302585.1.",
+  "exact_closed_genome_wide_bounds": {
+    "method": "Exact seed-free scan using unmodified scan_endpoints.cpp (Myers 1999) across all 22 spanning reads and all 105,196 scaffolds (656,003,707 bp) of GCA_900302585.1 run at uniform cutoff 57 across all 22 queries. Every query found an off-target alternative at 53-57 edits, strictly below its best 5-paralog panel cost (60-65), making cutoff 57 exact for all 22 global off-target minima. Exact start coordinates verified via reverse-DP traceback and forward Myers re-evaluation. Zero same-scaffold off-target alternatives occur on OMLC01070958.1 outside [150,900) through 57 edits; weak same-scaffold similarity begins at 64 edits (ERR1473891.6446938_R1 + against [950,1079) and ERR1473891.69782186_R2 - against [967,1085)).",
+    "target_exclusion_rule": "exclude_OMLC01070958.1_target_exon3_window_0based_[150,900)",
+    "off_target_on_OMLC01070958_1_outside_target_window": 0,
+    "exact_global_min_offtarget_abs_ed_all_22_reads": 53,
+    "exact_global_min_offtarget_abs_ed_queries": [
+      "ERR1473891.22262135_R1"
+    ],
+    "exact_global_min_offtarget_margin_all_22_reads": 39,
+    "five_paralog_21rep_sorted_margins": [
+      48,
+      48,
+      54,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      60,
+      60,
+      61,
+      61,
+      61,
+      61,
+      62,
+      62,
+      62,
+      64,
+      64
+    ],
+    "exact_all_genomic_21rep_sorted_margins": [
+      39,
+      42,
+      48,
+      48,
+      49,
+      50,
+      51,
+      51,
+      52,
+      53,
+      54,
+      54,
+      55,
+      55,
+      55,
+      55,
+      55,
+      55,
+      55,
+      56,
+      56
+    ],
+    "reassignment_cost_comparison_21reps": {
+      "first_1_spot": {
+        "five_named_paralogs": 48,
+        "all_admissible_genomic_exact": 39
+      },
+      "first_2_spots": {
+        "five_named_paralogs": 96,
+        "all_admissible_genomic_exact": 81
+      },
+      "first_18_spots": {
+        "five_named_paralogs": 1037,
+        "all_admissible_genomic_exact": 921
+      },
+      "first_19_spots_leave_2": {
+        "five_named_paralogs": 1099,
+        "all_admissible_genomic_exact": 976
+      },
+      "all_21_spots": {
+        "five_named_paralogs": 1227,
+        "all_admissible_genomic_exact": 1088
+      }
+    },
+    "per_read_table_file": "results/genome_wide_per_read_min_offtarget.tsv",
+    "terminology_note": "The minimum observed off-target edit distance across the 656 Mb assembly (53 edits) is reported strictly as an empirical assembly-wide minimum edit distance, not an evolutionary divergence rate or noise floor. Reassignment costs in reassignment_cost_comparison_21reps are minimum sums over chosen subsets of the 21 representatives under the declared additive model (for 19 specified spots, genome-wide sums span 976-1,007 and 5-paralog sums span 1,099-1,131); allele D vs. I separation remains 1 edit per representative."
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "tool": "Unmodified independent scan_pairs.cpp (compiled MSVC x64 C++17 /O2; verified on test_pairs.py 82 real + 240 synthetic pairs)",
+  "archive": "ERR1473891",
+  "pairs_verified_DONE": 91928279,
+  "reads_verified": 183856558,
+  "total_placements_all_4_rules": 82,
+  "unique_spots_across_all_4_rules": 25,
+  "all_hit_spots_sorted": [
+    "ERR1473891.11042992",
+    "ERR1473891.13023914",
+    "ERR1473891.15852112",
+    "ERR1473891.18481627",
+    "ERR1473891.21407319",
+    "ERR1473891.22262135",
+    "ERR1473891.23538554",
+    "ERR1473891.25752100",
+    "ERR1473891.31838979",
+    "ERR1473891.35273048",
+    "ERR1473891.42742299",
+    "ERR1473891.45999694",
+    "ERR1473891.46878074",
+    "ERR1473891.55175268",
+    "ERR1473891.58683736",
+    "ERR1473891.58849936",
+    "ERR1473891.64355988",
+    "ERR1473891.6446938",
+    "ERR1473891.65496355",
+    "ERR1473891.69782186",
+    "ERR1473891.70299300",
+    "ERR1473891.70789301",
+    "ERR1473891.73406071",
+    "ERR1473891.89464032",
+    "ERR1473891.89487674"
+  ],
+  "hits_outside_original_82_slice_count": 1,
+  "hits_outside_original_82_slice": [
+    {
+      "pair_ordinal": "89464032",
+      "spot_id": "ERR1473891.89464032",
+      "mate": "2",
+      "strand": "-",
+      "width": "20",
+      "allowed_mm": "2",
+      "start0_oriented": "70",
+      "middle_fwd": "AA",
+      "minQ": "2",
+      "left_mm": "0",
+      "right_mm": "1"
+    }
+  ],
+  "non_AA_hits_count": 0,
+  "non_AA_hits": [],
+  "rule_breakdown": {
+    "w15_mm0": {
+      "width": 15,
+      "allowed_mm": 0,
+      "unique_spots": 22,
+      "total_placements": 23,
+      "middle_counts": {
+        "AA": 23
+      },
+      "at_least_one_spanning_mate_Q20": 12,
+      "every_spanning_mate_Q20": 11,
+      "both_mates_span": 1,
+      "both_mates_span_and_both_Q20": 0,
+      "mate_conflicts": 0,
+      "spots_outside_original_82_slice": []
+    },
+    "w20_mm0": {
+      "width": 20,
+      "allowed_mm": 0,
+      "unique_spots": 18,
+      "total_placements": 19,
+      "middle_counts": {
+        "AA": 19
+      },
+      "at_least_one_spanning_mate_Q20": 9,
+      "every_spanning_mate_Q20": 8,
+      "both_mates_span": 1,
+      "both_mates_span_and_both_Q20": 0,
+      "mate_conflicts": 0,
+      "spots_outside_original_82_slice": []
+    },
+    "w25_mm0": {
+      "width": 25,
+      "allowed_mm": 0,
+      "unique_spots": 16,
+      "total_placements": 17,
+      "middle_counts": {
+        "AA": 17
+      },
+      "at_least_one_spanning_mate_Q20": 8,
+      "every_spanning_mate_Q20": 7,
+      "both_mates_span": 1,
+      "both_mates_span_and_both_Q20": 0,
+      "mate_conflicts": 0,
+      "spots_outside_original_82_slice": []
+    },
+    "w20_mm2": {
+      "width": 20,
+      "allowed_mm": 2,
+      "unique_spots": 22,
+      "total_placements": 23,
+      "middle_counts": {
+        "AA": 23
+      },
+      "at_least_one_spanning_mate_Q20": 9,
+      "every_spanning_mate_Q20": 8,
+      "both_mates_span": 1,
+      "both_mates_span_and_both_Q20": 0,
+      "mate_conflicts": 0,
+      "spots_outside_original_82_slice": [
+        "ERR1473891.89464032"
+      ]
+    }
+  },
+  "unpacked_fastq_verification": {
+    "source_sra": "ERR1473891.sra (19,715,349,292 bytes, verified MD5 e17bb2ec9731be354ca7aa9ef122c42a)",
+    "unpacked_pairs": 91928279,
+    "unpacked_reads": 183856558,
+    "unpacked_bases": 27578483700,
+    "orphan_reads": 0,
+    "r1_total_bytes": 41535756656,
+    "r2_total_bytes": 41535756656,
+    "contiguous_partitions": [
+      {
+        "part": 0,
+        "first_spot": 1,
+        "last_spot": 15321380,
+        "pairs_verified": 15321380,
+        "r1_bytes": 6903409350,
+        "r2_bytes": 6903409350,
+        "placements_found": 9,
+        "copy_s": 201.2,
+        "scan_s": 141.8
+      },
+      {
+        "part": 1,
+        "first_spot": 15321381,
+        "last_spot": 30642760,
+        "pairs_verified": 15321380,
+        "r1_bytes": 6925989182,
+        "r2_bytes": 6925989182,
+        "placements_found": 17,
+        "copy_s": 232.9,
+        "scan_s": 139.9
+      },
+      {
+        "part": 2,
+        "first_spot": 30642761,
+        "last_spot": 45964140,
+        "pairs_verified": 15321380,
+        "r1_bytes": 6925959566,
+        "r2_bytes": 6925959566,
+        "placements_found": 12,
+        "copy_s": 233.5,
+        "scan_s": 142.2
+      },
+      {
+        "part": 3,
+        "first_spot": 45964141,
+        "last_spot": 61285520,
+        "pairs_verified": 15321380,
+        "r1_bytes": 6926853824,
+        "r2_bytes": 6926853824,
+        "placements_found": 14,
+        "copy_s": 237.4,
+        "scan_s": 161.6
+      },
+      {
+        "part": 4,
+        "first_spot": 61285521,
+        "last_spot": 76606900,
+        "pairs_verified": 15321380,
+        "r1_bytes": 6927006522,
+        "r2_bytes": 6927006522,
+        "placements_found": 28,
+        "copy_s": 234.5,
+        "scan_s": 173.8
+      },
+      {
+        "part": 5,
+        "first_spot": 76606901,
+        "last_spot": 91928279,
+        "pairs_verified": 15321379,
+        "r1_bytes": 6926538212,
+        "r2_bytes": 6926538212,
+        "placements_found": 2,
+        "copy_s": 232.3,
+        "scan_s": 171.9
+      }
+    ],
+    "total_scan_pairs_elapsed_s": 2312.7
+  }
+}

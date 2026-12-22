@@ -1,0 +1,18 @@
+{
+  "case": "conjecture_289_regalecus_glesne_lhb",
+  "contig": "OMLC01070958.1",
+  "start0": 393,
+  "left": "ACTCTCGTAGGGGCAGTCAG",
+  "assembly_middle": "AA",
+  "alternative_middle": "AAA",
+  "right": "TGTCCATGGCACAGTGGCCG",
+  "max_middle": 10,
+  "min_phred": 20,
+  "strand": "-",
+  "blocks0": [
+    [
+      333,
+      581
+    ]
+  ]
+}

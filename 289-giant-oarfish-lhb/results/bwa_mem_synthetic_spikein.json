@@ -1,0 +1,619 @@
+{
+  "n_pairs_per_condition": 1000,
+  "aligner": "bwa mem 0.7.19-r1273 + samtools 1.24 fixmate/sort/markdup",
+  "conditions": {
+    "D_only": {
+      "index_D": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 748,
+        "true_spanning_I": 0,
+        "called_D": 674,
+        "called_I": 0,
+        "called_other": 12,
+        "conflict": 5,
+        "uncalled": 309,
+        "wrong_D_vs_I_swap": 0,
+        "wrong_other_seq_error": 12,
+        "markdup_flagged_pairs": 14,
+        "sensitivity_D_among_true_spanning": {
+          "k": 674,
+          "n": 748,
+          "rate": 0.90107,
+          "wilson_ci95": [
+            0.87758,
+            0.92046
+          ]
+        }
+      },
+      "index_I": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 748,
+        "true_spanning_I": 0,
+        "called_D": 643,
+        "called_I": 0,
+        "called_other": 15,
+        "conflict": 3,
+        "uncalled": 339,
+        "wrong_D_vs_I_swap": 0,
+        "wrong_other_seq_error": 15,
+        "markdup_flagged_pairs": 14,
+        "sensitivity_D_among_true_spanning": {
+          "k": 643,
+          "n": 748,
+          "rate": 0.859626,
+          "wilson_ci95": [
+            0.83289,
+            0.882686
+          ]
+        }
+      },
+      "paired_two_index_decision_audit": {
+        "paired_contingency_callD__callI": {
+          "D__D": 642,
+          "D__other": 4,
+          "D__uncalled": 28,
+          "conflict__D": 1,
+          "conflict__conflict": 3,
+          "conflict__other": 1,
+          "other__other": 10,
+          "other__uncalled": 2,
+          "uncalled__uncalled": 309
+        },
+        "index_D_false_swaps_resolved_on_index_I": [],
+        "strict_concordant_two_index_rule": {
+          "called_D": 642,
+          "called_I": 0,
+          "two_index_D_vs_I_conflict": 0,
+          "single_index_only_no_call": 28,
+          "other_or_conflict": 21,
+          "no_call_both_uncalled": 309,
+          "wrong_D_vs_I_swap": 0,
+          "conditional_recall_D": {
+            "k": 642,
+            "n": 748,
+            "rate": 0.858289,
+            "wilson_ci95": [
+              0.831462,
+              0.881454
+            ]
+          }
+        },
+        "combined_union_two_index_rule": {
+          "called_D": 670,
+          "called_I": 0,
+          "two_index_D_vs_I_conflict": 0,
+          "other_or_conflict": 21,
+          "no_call_both_uncalled": 309,
+          "wrong_D_vs_I_swap": 0,
+          "conditional_recall_D": {
+            "k": 670,
+            "n": 748,
+            "rate": 0.895722,
+            "wilson_ci95": [
+              0.871761,
+              0.915639
+            ]
+          }
+        }
+      }
+    },
+    "I_only": {
+      "index_D": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 0,
+        "true_spanning_I": 746,
+        "called_D": 1,
+        "called_I": 640,
+        "called_other": 17,
+        "conflict": 4,
+        "uncalled": 338,
+        "wrong_D_vs_I_swap": 1,
+        "wrong_other_seq_error": 17,
+        "markdup_flagged_pairs": 14,
+        "sensitivity_I_among_true_spanning": {
+          "k": 640,
+          "n": 746,
+          "rate": 0.857909,
+          "wilson_ci95": [
+            0.831018,
+            0.881133
+          ]
+        }
+      },
+      "index_I": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 0,
+        "true_spanning_I": 746,
+        "called_D": 0,
+        "called_I": 669,
+        "called_other": 14,
+        "conflict": 5,
+        "uncalled": 312,
+        "wrong_D_vs_I_swap": 0,
+        "wrong_other_seq_error": 14,
+        "markdup_flagged_pairs": 14,
+        "sensitivity_I_among_true_spanning": {
+          "k": 669,
+          "n": 746,
+          "rate": 0.896783,
+          "wilson_ci95": [
+            0.872879,
+            0.916621
+          ]
+        }
+      },
+      "paired_two_index_decision_audit": {
+        "paired_contingency_callD__callI": {
+          "D__uncalled": 1,
+          "I__I": 639,
+          "I__conflict": 1,
+          "conflict__I": 1,
+          "conflict__conflict": 3,
+          "other__conflict": 1,
+          "other__other": 12,
+          "other__uncalled": 4,
+          "uncalled__I": 29,
+          "uncalled__other": 2,
+          "uncalled__uncalled": 307
+        },
+        "index_D_false_swaps_resolved_on_index_I": [
+          {
+            "pair_id": "I_only.0466",
+            "truth": "I",
+            "call_on_D": "D",
+            "call_on_I": "uncalled"
+          }
+        ],
+        "strict_concordant_two_index_rule": {
+          "called_D": 0,
+          "called_I": 639,
+          "two_index_D_vs_I_conflict": 0,
+          "single_index_only_no_call": 30,
+          "other_or_conflict": 24,
+          "no_call_both_uncalled": 307,
+          "wrong_D_vs_I_swap": 0,
+          "conditional_recall_I": {
+            "k": 639,
+            "n": 746,
+            "rate": 0.856568,
+            "wilson_ci95": [
+              0.829587,
+              0.879896
+            ]
+          }
+        },
+        "combined_union_two_index_rule": {
+          "called_D": 1,
+          "called_I": 668,
+          "two_index_D_vs_I_conflict": 0,
+          "other_or_conflict": 24,
+          "no_call_both_uncalled": 307,
+          "wrong_D_vs_I_swap": 1,
+          "conditional_recall_I": {
+            "k": 668,
+            "n": 746,
+            "rate": 0.895442,
+            "wilson_ci95": [
+              0.871422,
+              0.915411
+            ]
+          }
+        }
+      }
+    },
+    "Mixed_50_50_paired": {
+      "index_D": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 384,
+        "true_spanning_I": 383,
+        "called_D": 340,
+        "called_I": 325,
+        "called_other": 10,
+        "conflict": 6,
+        "uncalled": 319,
+        "wrong_D_vs_I_swap": 1,
+        "wrong_other_seq_error": 10,
+        "markdup_flagged_pairs": 16,
+        "sensitivity_D_among_true_spanning": {
+          "k": 339,
+          "n": 384,
+          "rate": 0.882812,
+          "wilson_ci95": [
+            0.846786,
+            0.911255
+          ]
+        },
+        "sensitivity_I_among_true_spanning": {
+          "k": 325,
+          "n": 383,
+          "rate": 0.848564,
+          "wilson_ci95": [
+            0.809213,
+            0.880992
+          ]
+        }
+      },
+      "index_I": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 384,
+        "true_spanning_I": 383,
+        "called_D": 325,
+        "called_I": 338,
+        "called_other": 12,
+        "conflict": 5,
+        "uncalled": 320,
+        "wrong_D_vs_I_swap": 0,
+        "wrong_other_seq_error": 12,
+        "markdup_flagged_pairs": 15,
+        "sensitivity_D_among_true_spanning": {
+          "k": 325,
+          "n": 384,
+          "rate": 0.846354,
+          "wilson_ci95": [
+            0.806871,
+            0.878976
+          ]
+        },
+        "sensitivity_I_among_true_spanning": {
+          "k": 338,
+          "n": 383,
+          "rate": 0.882507,
+          "wilson_ci95": [
+            0.846396,
+            0.911021
+          ]
+        }
+      },
+      "paired_two_index_decision_audit": {
+        "paired_contingency_callD__callI": {
+          "D__D": 325,
+          "D__other": 4,
+          "D__uncalled": 11,
+          "I__I": 325,
+          "conflict__I": 1,
+          "conflict__conflict": 4,
+          "conflict__other": 1,
+          "other__conflict": 1,
+          "other__other": 6,
+          "other__uncalled": 3,
+          "uncalled__I": 12,
+          "uncalled__other": 1,
+          "uncalled__uncalled": 306
+        },
+        "index_D_false_swaps_resolved_on_index_I": [
+          {
+            "pair_id": "Mixed_50_50_paired.0966",
+            "truth": "I",
+            "call_on_D": "D",
+            "call_on_I": "uncalled"
+          }
+        ],
+        "strict_concordant_two_index_rule": {
+          "called_D": 325,
+          "called_I": 325,
+          "two_index_D_vs_I_conflict": 0,
+          "single_index_only_no_call": 23,
+          "other_or_conflict": 21,
+          "no_call_both_uncalled": 306,
+          "wrong_D_vs_I_swap": 0,
+          "conditional_recall_D": {
+            "k": 325,
+            "n": 384,
+            "rate": 0.846354,
+            "wilson_ci95": [
+              0.806871,
+              0.878976
+            ]
+          },
+          "conditional_recall_I": {
+            "k": 325,
+            "n": 383,
+            "rate": 0.848564,
+            "wilson_ci95": [
+              0.809213,
+              0.880992
+            ]
+          }
+        },
+        "combined_union_two_index_rule": {
+          "called_D": 336,
+          "called_I": 337,
+          "two_index_D_vs_I_conflict": 0,
+          "other_or_conflict": 21,
+          "no_call_both_uncalled": 306,
+          "wrong_D_vs_I_swap": 1,
+          "conditional_recall_D": {
+            "k": 335,
+            "n": 384,
+            "rate": 0.872396,
+            "wilson_ci95": [
+              0.835298,
+              0.902117
+            ]
+          },
+          "conditional_recall_I": {
+            "k": 337,
+            "n": 383,
+            "rate": 0.879896,
+            "wilson_ci95": [
+              0.843509,
+              0.908737
+            ]
+          }
+        }
+      }
+    },
+    "I_3_left_flank_SNPs": {
+      "index_D": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 0,
+        "true_spanning_I": 746,
+        "called_D": 1,
+        "called_I": 585,
+        "called_other": 16,
+        "conflict": 3,
+        "uncalled": 395,
+        "wrong_D_vs_I_swap": 1,
+        "wrong_other_seq_error": 16,
+        "markdup_flagged_pairs": 14,
+        "sensitivity_I_among_true_spanning": {
+          "k": 585,
+          "n": 746,
+          "rate": 0.784182,
+          "wilson_ci95": [
+            0.753245,
+            0.812208
+          ]
+        }
+      },
+      "index_I": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 0,
+        "true_spanning_I": 746,
+        "called_D": 0,
+        "called_I": 668,
+        "called_other": 14,
+        "conflict": 4,
+        "uncalled": 314,
+        "wrong_D_vs_I_swap": 0,
+        "wrong_other_seq_error": 14,
+        "markdup_flagged_pairs": 14,
+        "sensitivity_I_among_true_spanning": {
+          "k": 668,
+          "n": 746,
+          "rate": 0.895442,
+          "wilson_ci95": [
+            0.871422,
+            0.915411
+          ]
+        }
+      },
+      "paired_two_index_decision_audit": {
+        "paired_contingency_callD__callI": {
+          "D__uncalled": 1,
+          "I__I": 585,
+          "conflict__I": 1,
+          "conflict__conflict": 2,
+          "other__conflict": 1,
+          "other__other": 11,
+          "other__uncalled": 4,
+          "uncalled__I": 82,
+          "uncalled__conflict": 1,
+          "uncalled__other": 3,
+          "uncalled__uncalled": 309
+        },
+        "index_D_false_swaps_resolved_on_index_I": [
+          {
+            "pair_id": "I_3_left_flank_SNPs.0466",
+            "truth": "I",
+            "call_on_D": "D",
+            "call_on_I": "uncalled"
+          }
+        ],
+        "strict_concordant_two_index_rule": {
+          "called_D": 0,
+          "called_I": 585,
+          "two_index_D_vs_I_conflict": 0,
+          "single_index_only_no_call": 83,
+          "other_or_conflict": 23,
+          "no_call_both_uncalled": 309,
+          "wrong_D_vs_I_swap": 0,
+          "conditional_recall_I": {
+            "k": 585,
+            "n": 746,
+            "rate": 0.784182,
+            "wilson_ci95": [
+              0.753245,
+              0.812208
+            ]
+          }
+        },
+        "combined_union_two_index_rule": {
+          "called_D": 1,
+          "called_I": 667,
+          "two_index_D_vs_I_conflict": 0,
+          "other_or_conflict": 23,
+          "no_call_both_uncalled": 309,
+          "wrong_D_vs_I_swap": 1,
+          "conditional_recall_I": {
+            "k": 667,
+            "n": 746,
+            "rate": 0.894102,
+            "wilson_ci95": [
+              0.869966,
+              0.914199
+            ]
+          }
+        }
+      }
+    },
+    "I_1bp_left_flank_del": {
+      "index_D": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 0,
+        "true_spanning_I": 744,
+        "called_D": 3,
+        "called_I": 636,
+        "called_other": 18,
+        "conflict": 3,
+        "uncalled": 340,
+        "wrong_D_vs_I_swap": 3,
+        "wrong_other_seq_error": 18,
+        "markdup_flagged_pairs": 14,
+        "sensitivity_I_among_true_spanning": {
+          "k": 636,
+          "n": 744,
+          "rate": 0.854839,
+          "wilson_ci95": [
+            0.827703,
+            0.878329
+          ]
+        }
+      },
+      "index_I": {
+        "mapped_to_OMLC01070958_1": 1000,
+        "true_spanning_D": 0,
+        "true_spanning_I": 744,
+        "called_D": 0,
+        "called_I": 667,
+        "called_other": 15,
+        "conflict": 5,
+        "uncalled": 313,
+        "wrong_D_vs_I_swap": 0,
+        "wrong_other_seq_error": 15,
+        "markdup_flagged_pairs": 14,
+        "sensitivity_I_among_true_spanning": {
+          "k": 667,
+          "n": 744,
+          "rate": 0.896505,
+          "wilson_ci95": [
+            0.872543,
+            0.916395
+          ]
+        }
+      },
+      "paired_two_index_decision_audit": {
+        "paired_contingency_callD__callI": {
+          "D__other": 3,
+          "I__I": 635,
+          "I__conflict": 1,
+          "conflict__conflict": 3,
+          "other__conflict": 1,
+          "other__other": 10,
+          "other__uncalled": 7,
+          "uncalled__I": 32,
+          "uncalled__other": 2,
+          "uncalled__uncalled": 306
+        },
+        "index_D_false_swaps_resolved_on_index_I": [
+          {
+            "pair_id": "I_1bp_left_flank_del.0329",
+            "truth": "I",
+            "call_on_D": "D",
+            "call_on_I": "other"
+          },
+          {
+            "pair_id": "I_1bp_left_flank_del.0622",
+            "truth": "I",
+            "call_on_D": "D",
+            "call_on_I": "other"
+          },
+          {
+            "pair_id": "I_1bp_left_flank_del.0713",
+            "truth": "I",
+            "call_on_D": "D",
+            "call_on_I": "other"
+          }
+        ],
+        "strict_concordant_two_index_rule": {
+          "called_D": 0,
+          "called_I": 635,
+          "two_index_D_vs_I_conflict": 0,
+          "single_index_only_no_call": 32,
+          "other_or_conflict": 27,
+          "no_call_both_uncalled": 306,
+          "wrong_D_vs_I_swap": 0,
+          "conditional_recall_I": {
+            "k": 635,
+            "n": 744,
+            "rate": 0.853495,
+            "wilson_ci95": [
+              0.82627,
+              0.877088
+            ]
+          }
+        },
+        "combined_union_two_index_rule": {
+          "called_D": 0,
+          "called_I": 667,
+          "two_index_D_vs_I_conflict": 0,
+          "other_or_conflict": 27,
+          "no_call_both_uncalled": 306,
+          "wrong_D_vs_I_swap": 0,
+          "conditional_recall_I": {
+            "k": 667,
+            "n": 744,
+            "rate": 0.896505,
+            "wilson_ci95": [
+              0.872543,
+              0.916395
+            ]
+          }
+        }
+      }
+    },
+    "Paralog_only": {
+      "index_D": {
+        "mapped_to_OMLC01070958_1": 0,
+        "true_spanning_D": 0,
+        "true_spanning_I": 0,
+        "called_D": 0,
+        "called_I": 0,
+        "called_other": 0,
+        "conflict": 0,
+        "uncalled": 1000,
+        "wrong_D_vs_I_swap": 0,
+        "wrong_other_seq_error": 0,
+        "markdup_flagged_pairs": 1
+      },
+      "index_I": {
+        "mapped_to_OMLC01070958_1": 0,
+        "true_spanning_D": 0,
+        "true_spanning_I": 0,
+        "called_D": 0,
+        "called_I": 0,
+        "called_other": 0,
+        "conflict": 0,
+        "uncalled": 1000,
+        "wrong_D_vs_I_swap": 0,
+        "wrong_other_seq_error": 0,
+        "markdup_flagged_pairs": 1
+      },
+      "paired_two_index_decision_audit": {
+        "paired_contingency_callD__callI": {
+          "uncalled__uncalled": 1000
+        },
+        "index_D_false_swaps_resolved_on_index_I": [],
+        "strict_concordant_two_index_rule": {
+          "called_D": 0,
+          "called_I": 0,
+          "two_index_D_vs_I_conflict": 0,
+          "single_index_only_no_call": 0,
+          "other_or_conflict": 0,
+          "no_call_both_uncalled": 1000,
+          "wrong_D_vs_I_swap": 0
+        },
+        "combined_union_two_index_rule": {
+          "called_D": 0,
+          "called_I": 0,
+          "two_index_D_vs_I_conflict": 0,
+          "other_or_conflict": 0,
+          "no_call_both_uncalled": 1000,
+          "wrong_D_vs_I_swap": 0
+        }
+      }
+    }
+  },
+  "paired_two_index_parity_note": "Paired (call_on_D, call_on_I) contingency tables and combined two-index decision rules were computed using the exact same deterministic 6,000 synthetic pairs (seed 20261222); per-index counts verified 100% identical to every single read count of the 105,196-scaffold whole-genome run.",
+  "terminology_note": "Conditional recall uses each condition's true-spanning denominator (e.g., 640/746 = 85.8% on Index D vs 669/746 = 89.7% on Index I for I_only; 585/746 = 78.4% vs 668/746 = 89.5% for I_3_left_flank_SNPs; 636/744 = 85.5% vs 667/744 = 89.7% for I_1bp_left_flank_del), kept strictly separate from call-yield ratios (such as 669/674). Single-index D-reference runs show residual reference bias (including 1, 1, and 3 false D calls in I_only, I_3_left_flank_SNPs, and I_1bp_left_flank_del, plus 1 in Mixed_50_50_paired). Under the strict concordant two-index decision rule (requiring both Index D and Index I to agree: (D,D)->D, (I,I)->I), false D/I swaps drop to 0 across all 6 conditions (symmetric 325/384 = 84.6% D vs 325/383 = 84.9% I in Mixed_50_50_paired, at the cost of 23-83 single-index-only no-calls). Under the permissive combined union two-index rule (accepting single-index calls when the other index is uncalled), all 3 false D swaps in I_1bp_left_flank_del are caught as (D,other) conflicts (0 swaps), while 1 edge pair (0466/0966: (D,uncalled)) remains a false D swap in I_only, Mixed_50_50_paired, and I_3_left_flank_SNPs."
+}

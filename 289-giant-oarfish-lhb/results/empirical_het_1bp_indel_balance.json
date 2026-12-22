@@ -1,0 +1,76 @@
+{
+  "scope": "Small 2-locus empirical spot-check of non-target genuinely heterozygous 1-bp indels (alt>=4, ref>=4, 12<=depth<=60, 0.20<=AF<=0.80, MAPQ>=30, non-duplicate) across the 10 seeded 240-bp control-locus neighborhoods in ERR1473891 (342,543-pair / 685,086-read 16-mer superset aligned with bwa mem 0.7.19-r1273 -t 8 -K 100000000 -I 308.05,68.72,605,17 against complete 105,196-scaffold Index D), clustered/deduplicated for linkage within 150 bp.",
+  "n_raw_sites_before_linkage_dedup": 4,
+  "n_independent_loci": 2,
+  "n_independent_1bp_deletion_loci": 1,
+  "n_independent_1bp_insertion_loci": 1,
+  "deduplicated_2locus_alt_templates": 18,
+  "deduplicated_2locus_ref_templates": 22,
+  "deduplicated_2locus_alt_over_ref_ratio": 0.8182,
+  "independent_loci": [
+    {
+      "locus_id": "OMLC01000046.1:2080",
+      "contig": "OMLC01000046.1",
+      "span_pos0": [
+        2080,
+        2080
+      ],
+      "indel_type": "1bp_D",
+      "representative_alt_templates": 9,
+      "representative_ref_templates": 14,
+      "representative_total_templates": 23,
+      "representative_alt_fraction": 0.3913,
+      "representative_alt_to_ref_ratio": 0.6429,
+      "linkage_note": "Single isolated heterozygous 1-bp deletion."
+    },
+    {
+      "locus_id": "OMLC01000219.1:4006-4057",
+      "contig": "OMLC01000219.1",
+      "span_pos0": [
+        4006,
+        4057
+      ],
+      "indel_type": "1bp_I_compound",
+      "representative_alt_templates": 9,
+      "representative_ref_templates": 8,
+      "representative_total_templates": 17,
+      "representative_alt_fraction": 0.5294,
+      "representative_alt_to_ref_ratio": 1.125,
+      "linkage_note": "One 51-bp compound locus containing three linked 1-bp insertions: pos0 4006 and 4016 are cis-linked on 9/9 identical alt reads and 17/17 identical covering reads (9/8, AF=0.5294, alt/ref=1.125), while pos0 4057 sits on the trans haplotype across a 13/13 subset of those exact 17 covering reads (7/6, AF=0.5385, alt/ref=1.1667). Counted once (via representative 9/8) to prevent linkage triple-counting.",
+      "linked_component_sites": [
+        {
+          "pos0": 4006,
+          "indel_type": "1bp_I",
+          "phase_relation": "cis_with_4016",
+          "alt_templates": 9,
+          "ref_templates": 8,
+          "total_templates": 17,
+          "alt_fraction": 0.5294,
+          "alt_to_ref_ratio": 1.125
+        },
+        {
+          "pos0": 4016,
+          "indel_type": "1bp_I",
+          "phase_relation": "cis_with_4006",
+          "alt_templates": 9,
+          "ref_templates": 8,
+          "total_templates": 17,
+          "alt_fraction": 0.5294,
+          "alt_to_ref_ratio": 1.125
+        },
+        {
+          "pos0": 4057,
+          "indel_type": "1bp_I",
+          "phase_relation": "trans_to_4006_4016",
+          "alt_templates": 7,
+          "ref_templates": 6,
+          "total_templates": 13,
+          "alt_fraction": 0.5385,
+          "alt_to_ref_ratio": 1.1667
+        }
+      ]
+    }
+  ],
+  "note": "Small 2-locus empirical spot-check (not a genome-wide distribution) complementing the coupled synthetic BWA-MEM D/I reference-swap spike-in inside this exact ERR1473891 library.",
+  "selection_bias_caveat": "These 2 empirical heterozygous 1-bp indel loci were selected by requiring detectable alternate alleles (alt>=4, ref>=4, 0.20<=AF<=0.80); therefore their 18/22 balance is a small descriptive check rather than a protection against systematic allele dropout."
+}

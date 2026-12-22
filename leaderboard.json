@@ -1,0 +1,46 @@
+{
+  "schema": "lixiviant.claude-conjectures.leaderboard.v1",
+  "updated_utc": "2026-12-22T03:25:00Z",
+  "audited_count": 1,
+  "entries": [
+    {
+      "conjecture_id": 289,
+      "folder": "289-giant-oarfish-lhb",
+      "title": "Giant oarfish LHB single-base frameshift and comparative LHB/FSHB loss",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/289",
+      "verdict": "DATA_SUPPORTS_WITH_BOUNDS",
+      "headline_finding": "Full ERR1473891 scanned input (91,928,279 pairs; small site-spanning subset) yields 0 intact matches under the four declared flank rules, 21 primary D templates, and a 31-spot shared clean D intersection across both D/I references and both BWA-MEM & minimap2 on the 3.74M-pair superset (D-only gives 33 clean D across 36/37 spanning, I gives 31 across 33 spanning; 0 clean intact I; 22/31 junction Q20 vs 9/31 full 42-bp Q20; uniform cutoff 57 closed 656 Mb min off-target edit distance 53 with 0 hits <=45 and 0 same-scaffold <=57; directional AAA to AA slippage 0/80, 95% UB 4.51%), alongside R. russelii Cys-6 C to R + independent +1 T, T. ishikawae Exon 2 CGT (Arg at Cys-2), Moray cod 9-ref Exon 2 resolution to Cys-2, same-assembly N-free co-absence in 4 lanternfish species and replicated B. mollis (21,121-bp slot on GCA_965279225.1 and 20,010-bp slot on GCA_048564825.1; Ipnops candidate_remnant_no_intact_receptor; basal Parasudis LHCGR2 Ex11 ORF; 44/44 single-copy IQ-TREE raw pairwise p-AU < 0.001, max 0.000710, joint-16 max 0.00146, H2 0.109 giving provisional lanternfish FSHB support), and coelacanth 141/141 bp 3' FSHB remnant in a gapless 40,423-bp slot.",
+      "what_settles_it": "Targeted Sanger amplicon sequencing of LHB Exon 3 in unrelated wild R. glesne specimens (0/10 chromosomes across 5 fish gives 25.89% 95% UB; 30 diploids needed for <5% at 4.87%), independent genomic DNA reads spanning both R. russelii lesions (prioritized over negative adult brain RNA SRR29199358) and raw reads for T. ishikawae SAMN41562723 (0 public SRA runs), calibrated exon-specific HMMER3 profile screening across the 12 gapless COX20-ARFGEF3 slots plus L. menadoensis FSHB raw reads, and in vivo spawning-stage endocrine assays for ovulation physiology.",
+      "lixiviant_workflows": [
+        "sequence.adjudicate-locus.v1",
+        "sequence.paralog-molecule-support.v1",
+        "sequence.certified-compare.v1",
+        "sequence.fastq-qc.v2",
+        "phylo.sequence.audit"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/",
+        "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/",
+        "https://lixiviant.ai/docs/modules/sequence/certified-compare/",
+        "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+        "https://lixiviant.ai/docs/modules/phylogenetics/sequence-audit/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/giant-oarfish-lhb/",
+      "verifier_script": "289-giant-oarfish-lhb/verify_conjecture_289.py",
+      "verifier_runtime_s": 6.1,
+      "accessions": [
+        "GCA_900302585.1",
+        "ERR1473891",
+        "GCA_060712675.1",
+        "GCA_060712655.1",
+        "GCA_048545015.1",
+        "GCA_900302295.1",
+        "GCA_027704905.1",
+        "GCA_900302325.1",
+        "GCF_037176945.1",
+        "GCA_037215105.1"
+      ],
+      "audited_date": "2026-12-21"
+    }
+  ]
+}

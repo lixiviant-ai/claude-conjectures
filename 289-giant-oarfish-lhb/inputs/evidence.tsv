@@ -1,0 +1,22 @@
+family_id	pair_ordinal_1	spot_id	spanning_mate	best_spanning_strand	upstream_700bp_start0	upstream_700bp_end0	upstream_700bp_insert_bp	local_scaffold_start0	local_scaffold_end0	local_scaffold_outer_span_bp	r1_scaffold_ed_D	r2_scaffold_ed_D	flank_L_mm	flank_R_mm	middle_fwd	allele	minQ_42bp_best_mate	minQ_site	any_spanning_mate_Q20	every_spanning_mate_Q20	both_mates_span_42bp	both_mates_span_and_both_Q20	passes_20bp_exact	ed_D	ed_I	best_paralog	ed_best_paralog	paralog_margin	upstream_neg1_cause
+fam_01	6446938	ERR1473891.6446938	R1	-	218	538	320	220	538	318	1	2	0	1	AA	D	2	18	False	False	False	False	False	1	2	GPB5a_OMLC01026126.1	60	59	
+fam_02	11042992	ERR1473891.11042992	R1	+	287	633	346	287	633	346	0	9	0	0	AA	D	2	7	False	False	False	False	True	0	1	TSHBa_OMLC01081728.1	64	64	
+fam_03	13023914	ERR1473891.13023914	R2	-	238	505	267	238	505	267	0	1	0	0	AA	D	27	34	True	True	False	False	True	1	2	TSHBa_OMLC01081728.1	62	61	
+fam_04	15852112	ERR1473891.15852112	R2	+	378	743	365	379	743	364	2	14	0	0	AA	D	7	23	False	False	False	False	True	14	15	TSHBa_OMLC01081728.1	62	48	
+fam_05	18481627	ERR1473891.18481627	R1	+	289	661	372	289	661	372	0	8	0	0	AA	D	25	32	True	True	False	False	True	0	1	TSHBb_OMLC01024384.1	64	64	
+fam_06	22262135	ERR1473891.22262135	R1	+	318	555	237	319	555	236	1	2	0	0	AA	D	28	34	True	True	False	False	True	1	2	TSHBa_OMLC01081728.1	63	62	
+fam_07	23538554	ERR1473891.23538554	R1	-	250	530	280	252	530	278	8	10	2	1	AA	D	2	2	False	False	False	False	False	8	9	TSHBa_OMLC01081728.1	62	54	
+fam_08	25752100	ERR1473891.25752100	R2	+	341	777	436	341	777	436	0	6	0	0	AA	D	7	20	False	False	False	False	True	6	7	GPB5a_OMLC01026126.1	64	58	
+fam_09	31838979	ERR1473891.31838979	R2	+	377	613	236	377	613	236	1	9	0	0	AA	D	34	34	True	True	False	False	True	9	10	GPB5a_OMLC01026126.1	64	55	
+fam_10	35273048	ERR1473891.35273048	R1	-	111	529	418	111	529	418	0	0	0	0	AA	D	18	34	False	False	False	False	True	0	1	GPB5a_OMLC01026126.1	61	61	
+fam_11	42742299	ERR1473891.42742299	R1	-	311	461	-1	45	461	416	1	10	0	0	AA	D	8	27	False	False	False	False	True	1	2	TSHBb_OMLC01024384.1	62	61	R2 maps to OMLC01070958.1 [45,192)/(195) (+, cost 10), extending 55 bp upstream of the 700-bp upstream window [100,800), causing inflated window ed_D > 15.
+fam_12	45999694	ERR1473891.45999694	R1	+	384	534	-1	384	819	435	0	0	0	0	AA	D	34	38	True	True	False	False	True	0	1	GPB5a_OMLC01026126.1	61	61	R1 [384,534) (+, cost 0) and R2 [669,819) (-, cost 0) are exact 0-edit matches (outer span 435 bp), but R2 extends 19 bp past the 700-bp upstream window end at pos 800, inflating window ed_D to 19 (>15).
+fam_13	46878074	ERR1473891.46878074	R2	-	163	504	341	164	504	340	1	0	0	0	AA	D	24	32	True	True	False	False	True	0	1	GPB5a_OMLC01026126.1	62	62	
+fam_14	58849936	ERR1473891.58849936	R2	-	191	515	324	192	515	323	1	6	0	0	AA	D	19	34	False	False	False	False	True	6	7	TSHBa_OMLC01081728.1	62	56	
+fam_15	64355988	ERR1473891.64355988	R2	-	315	507	192	315	507	192	0	0	0	0	AA	D	31	34	True	False	True	False	True	0	1	TSHBa_OMLC01081728.1	62	62	
+fam_16	65496355	ERR1473891.65496355	R1	-	178	511	333	178	511	333	1	1	0	0	AA	D	7	34	False	False	False	False	True	1	2	TSHBa_OMLC01081728.1	61	60	
+fam_17	69782186	ERR1473891.69782186	R2	+	369	705	336	369	705	336	0	1	0	0	AA	D	23	23	True	True	False	False	True	1	2	TSHBa_OMLC01081728.1	61	60	
+fam_18	70299300	ERR1473891.70299300	R2	-	151	479	328	152	479	327	2	4	0	0	AA	D	6	22	False	False	False	False	True	4	5	TSHBb_OMLC01024384.1	61	57	
+fam_19	70789301	ERR1473891.70789301	R2	+	354	750	396	354	750	396	0	2	0	0	AA	D	32	32	True	True	False	False	True	2	3	GPB5a_OMLC01026126.1	62	60	
+fam_20	73406071	ERR1473891.73406071	R2	+	302	743	441	302	743	441	0	8	0	0	AA	D	7	7	False	False	False	False	True	8	9	TSHBa_OMLC01081728.1	62	54	
+fam_21	89487674	ERR1473891.89487674	R2	+	354	504	-1	355	654	299	2	17	2	0	AA	D	6	29	False	False	False	False	False	17	18	GPB5a_OMLC01026126.1	65	48	R1 [504,654) (-, cost 2) and R2 [355,504) (+, cost 17) form an inward pair (outer span 299 bp), but R2 full-read edit distance 17 exceeded the upstream pair-concordance threshold ed_D <= 15.

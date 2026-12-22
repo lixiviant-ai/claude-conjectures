@@ -1,0 +1,302 @@
+[
+  {
+    "pair_id": "glesne_D_vs_glesne_I",
+    "optimal_local_score": 490,
+    "slack": 0,
+    "locked_base_pairs": 246,
+    "locked_runs": [
+      {
+        "length": 166,
+        "query_start": 1,
+        "reference_start": 1
+      },
+      {
+        "length": 80,
+        "query_start": 169,
+        "reference_start": 170
+      }
+    ],
+    "uncertain_spans": [
+      {
+        "query_span": [
+          167,
+          168
+        ],
+        "reference_span": [
+          167,
+          169
+        ]
+      }
+    ],
+    "query_len": 248,
+    "ref_len": 249,
+    "unit_edit_distance": 1,
+    "global_affine_score": 491
+  },
+  {
+    "pair_id": "glesne_D_vs_russelii",
+    "optimal_local_score": 394,
+    "slack": 0,
+    "locked_base_pairs": 245,
+    "locked_runs": [
+      {
+        "length": 166,
+        "query_start": 1,
+        "reference_start": 1
+      },
+      {
+        "length": 28,
+        "query_start": 169,
+        "reference_start": 170
+      },
+      {
+        "length": 51,
+        "query_start": 198,
+        "reference_start": 200
+      }
+    ],
+    "uncertain_spans": [
+      {
+        "query_span": [
+          167,
+          168
+        ],
+        "reference_span": [
+          167,
+          169
+        ]
+      },
+      {
+        "query_span": [
+          197,
+          197
+        ],
+        "reference_span": [
+          198,
+          199
+        ]
+      }
+    ],
+    "query_len": 248,
+    "ref_len": 250,
+    "unit_edit_distance": 20,
+    "global_affine_score": 396
+  },
+  {
+    "pair_id": "glesne_I_vs_russelii",
+    "optimal_local_score": 402,
+    "slack": 0,
+    "locked_base_pairs": 248,
+    "locked_runs": [
+      {
+        "length": 197,
+        "query_start": 1,
+        "reference_start": 1
+      },
+      {
+        "length": 51,
+        "query_start": 199,
+        "reference_start": 200
+      }
+    ],
+    "uncertain_spans": [
+      {
+        "query_span": [
+          198,
+          198
+        ],
+        "reference_span": [
+          198,
+          199
+        ]
+      }
+    ],
+    "query_len": 249,
+    "ref_len": 250,
+    "unit_edit_distance": 19,
+    "global_affine_score": 403
+  },
+  {
+    "pair_id": "glesne_I_vs_tishikawae",
+    "optimal_local_score": 261,
+    "slack": 0,
+    "locked_base_pairs": 227,
+    "locked_runs": [
+      {
+        "length": 119,
+        "query_start": 3,
+        "reference_start": 3
+      },
+      {
+        "length": 4,
+        "query_start": 123,
+        "reference_start": 122
+      },
+      {
+        "length": 104,
+        "query_start": 129,
+        "reference_start": 129
+      }
+    ],
+    "uncertain_spans": [
+      {
+        "query_span": [
+          1,
+          2
+        ],
+        "reference_span": [
+          1,
+          2
+        ]
+      },
+      {
+        "query_span": [
+          122,
+          122
+        ],
+        "reference_span": [
+          122,
+          121
+        ]
+      },
+      {
+        "query_span": [
+          127,
+          128
+        ],
+        "reference_span": [
+          126,
+          128
+        ]
+      },
+      {
+        "query_span": [
+          233,
+          249
+        ],
+        "reference_span": [
+          233,
+          234
+        ]
+      }
+    ],
+    "query_len": 249,
+    "ref_len": 234,
+    "unit_edit_distance": 51,
+    "global_affine_score": 247
+  },
+  {
+    "pair_id": "russelii_vs_tishikawae",
+    "optimal_local_score": 227,
+    "slack": 0,
+    "locked_base_pairs": 221,
+    "locked_runs": [
+      {
+        "length": 119,
+        "query_start": 3,
+        "reference_start": 3
+      },
+      {
+        "length": 4,
+        "query_start": 123,
+        "reference_start": 122
+      },
+      {
+        "length": 46,
+        "query_start": 129,
+        "reference_start": 129
+      },
+      {
+        "length": 5,
+        "query_start": 177,
+        "reference_start": 179
+      },
+      {
+        "length": 14,
+        "query_start": 184,
+        "reference_start": 184
+      },
+      {
+        "length": 33,
+        "query_start": 201,
+        "reference_start": 200
+      }
+    ],
+    "uncertain_spans": [
+      {
+        "query_span": [
+          1,
+          2
+        ],
+        "reference_span": [
+          1,
+          2
+        ]
+      },
+      {
+        "query_span": [
+          122,
+          122
+        ],
+        "reference_span": [
+          122,
+          121
+        ]
+      },
+      {
+        "query_span": [
+          127,
+          128
+        ],
+        "reference_span": [
+          126,
+          128
+        ]
+      },
+      {
+        "query_span": [
+          175,
+          176
+        ],
+        "reference_span": [
+          175,
+          178
+        ]
+      },
+      {
+        "query_span": [
+          182,
+          183
+        ],
+        "reference_span": [
+          184,
+          183
+        ]
+      },
+      {
+        "query_span": [
+          198,
+          200
+        ],
+        "reference_span": [
+          198,
+          199
+        ]
+      },
+      {
+        "query_span": [
+          234,
+          250
+        ],
+        "reference_span": [
+          233,
+          234
+        ]
+      }
+    ],
+    "query_len": 250,
+    "ref_len": 234,
+    "unit_edit_distance": 55,
+    "global_affine_score": 222
+  }
+]

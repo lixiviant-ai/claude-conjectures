@@ -1,0 +1,152 @@
+{
+  "selection_rule": "Pre-declared 10 N-free >15 kb scaffolds in GCA_900302585.1 (excluding OMLC01070958.1); 5 AA and 5 AAA homopolymers with 20-bp flanks GC in [0.52,0.66], no >=4-bp flank homopolymers, genome-wide unique L and R 20-mers (1 hit each across 105,196 scaffolds).",
+  "deduplication_rule": "Exact 20-bp flanks with 0-10 bp middle; Q20+ requires min Phred >= 20 across full 42/43-bp flank+site span on every spanning mate and 0 mate conflicts; deduplicated per locus by (R1[:20], R2[:20]) sequence-prefix pair.",
+  "directional_q20": {
+    "AAA_to_AA_deletion_direction": {
+      "loci": 5,
+      "dedup_ref_q20": 80,
+      "dedup_alt_1bp": 0,
+      "dedup_other": 0,
+      "cp95_two_sided_upper": 0.045064,
+      "cp95_one_sided_upper": 0.036754,
+      "lowq_ref": 43,
+      "lowq_alt_1bp": 0,
+      "lowq_other": 0,
+      "any_spanning_mate_q20_spots": 80,
+      "any_spanning_mate_q20_alt_1bp": 0
+    },
+    "AA_to_AAA_insertion_direction": {
+      "loci": 5,
+      "dedup_ref_q20": 56,
+      "dedup_alt_1bp": 0,
+      "dedup_other": 0,
+      "cp95_two_sided_upper": 0.06375,
+      "cp95_one_sided_upper": 0.05209,
+      "lowq_ref": 51,
+      "lowq_alt_1bp": 0,
+      "lowq_other": 1,
+      "any_spanning_mate_q20_spots": 58,
+      "any_spanning_mate_q20_alt_1bp": 0,
+      "any_spanning_mate_q20_cp95_two_sided_upper": 0.061621,
+      "every_vs_any_extra_2_spots": [
+        "ERR1473891.17968896",
+        "ERR1473891.55088478"
+      ]
+    },
+    "pooled_all_10_loci": {
+      "loci": 10,
+      "dedup_ref_q20": 136,
+      "dedup_alt_1bp": 0,
+      "dedup_other": 0,
+      "cp95_two_sided_upper": 0.02676,
+      "cp95_one_sided_upper": 0.021787,
+      "lowq_ref": 94,
+      "lowq_alt_1bp": 0,
+      "lowq_other": 1,
+      "conflicts": 0
+    }
+  },
+  "leave_one_locus_out": [
+    {
+      "omitted_locus": "single_copy_bg_1_AA",
+      "direction": "AA->AAA",
+      "omitted_n_q20": 11,
+      "remaining_direction_n": 45,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.078705,
+      "remaining_pooled_n": 125,
+      "remaining_pooled_cp95_two_sided_ub": 0.02908
+    },
+    {
+      "omitted_locus": "single_copy_bg_2_AA",
+      "direction": "AA->AAA",
+      "omitted_n_q20": 8,
+      "remaining_direction_n": 48,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.073973,
+      "remaining_pooled_n": 128,
+      "remaining_pooled_cp95_two_sided_ub": 0.028408
+    },
+    {
+      "omitted_locus": "single_copy_bg_4_AA",
+      "direction": "AA->AAA",
+      "omitted_n_q20": 15,
+      "remaining_direction_n": 41,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.086044,
+      "remaining_pooled_n": 121,
+      "remaining_pooled_cp95_two_sided_ub": 0.030027
+    },
+    {
+      "omitted_locus": "single_copy_bg_5_AA",
+      "direction": "AA->AAA",
+      "omitted_n_q20": 10,
+      "remaining_direction_n": 46,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.077062,
+      "remaining_pooled_n": 126,
+      "remaining_pooled_cp95_two_sided_ub": 0.028852
+    },
+    {
+      "omitted_locus": "single_copy_bg_6_AA",
+      "direction": "AA->AAA",
+      "omitted_n_q20": 12,
+      "remaining_direction_n": 44,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.08042,
+      "remaining_pooled_n": 124,
+      "remaining_pooled_cp95_two_sided_ub": 0.029311
+    },
+    {
+      "omitted_locus": "single_copy_bg_3_AAA",
+      "direction": "AAA->AA",
+      "omitted_n_q20": 20,
+      "remaining_direction_n": 60,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.059629,
+      "remaining_pooled_n": 116,
+      "remaining_pooled_cp95_two_sided_ub": 0.0313
+    },
+    {
+      "omitted_locus": "single_copy_bg_8_AAA",
+      "direction": "AAA->AA",
+      "omitted_n_q20": 14,
+      "remaining_direction_n": 66,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.054359,
+      "remaining_pooled_n": 122,
+      "remaining_pooled_cp95_two_sided_ub": 0.029784
+    },
+    {
+      "omitted_locus": "single_copy_bg_9_AAA",
+      "direction": "AAA->AA",
+      "omitted_n_q20": 10,
+      "remaining_direction_n": 70,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.051334,
+      "remaining_pooled_n": 126,
+      "remaining_pooled_cp95_two_sided_ub": 0.028852
+    },
+    {
+      "omitted_locus": "single_copy_bg_10_AAA",
+      "direction": "AAA->AA",
+      "omitted_n_q20": 22,
+      "remaining_direction_n": 58,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.061621,
+      "remaining_pooled_n": 114,
+      "remaining_pooled_cp95_two_sided_ub": 0.031841
+    },
+    {
+      "omitted_locus": "single_copy_bg_11_AAA",
+      "direction": "AAA->AA",
+      "omitted_n_q20": 14,
+      "remaining_direction_n": 66,
+      "remaining_direction_slippage": 0,
+      "remaining_direction_cp95_two_sided_ub": 0.054359,
+      "remaining_pooled_n": 122,
+      "remaining_pooled_cp95_two_sided_ub": 0.029784
+    }
+  ],
+  "scope_note": "Q20+ control observations calibrate high-quality spanning calls (minQ_span >= 20) only; they do not directly calibrate low-quality reads (including the LHB Exon 3 template with min site Q2). Low-Q control observations are reported separately alongside Q20+ observations. Reverse-direction (AA->AAA) controls give 0/56 under every-spanning-mate Q20 (95% CP UB 6.38%) and 0/58 under any-spanning-mate Q20 (95% CP UB 6.16%). Provenance caveat: inputs/control_loci_reads.tsv exports the spanning windows and qualities so spots can be regrouped and qualities verified, but lacks full 150-bp control FASTQ reads to independently rerun recruitment."
+}

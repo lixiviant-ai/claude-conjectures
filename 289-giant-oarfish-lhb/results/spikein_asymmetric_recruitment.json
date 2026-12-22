@@ -1,0 +1,497 @@
+{
+  "seed": 20261221,
+  "n_pairs_per_condition": 2000,
+  "read_length": 150,
+  "flank_length": 20,
+  "quality_profile_source": "Real ERR1473891 1-in-1,000 pilot paired mate qualities (20,000 empirical R1/R2 Phred+33 pairs; base errors drawn at exact 10^(-Q/10))",
+  "coupled_design": "Identical simulated fragment starts, insert sizes (N(335,65) clipped [160,550]), strand flips, mate quality strings, and cycle error draws across all conditions.",
+  "pipeline_stages_tested": [
+    "Stage 1: Full-run 16-mer LHB seed recruitment table (OMLC01070958.1 [0, 2600) D, I, and 52 single-bp insertion 16-mers)",
+    "Stage 2: 12-mer Exon-3 prefilter (>=6 hits, step=3) + exact semi-global edit distance <= 15 on D/I 700-bp window",
+    "Stage 3: Joint compatible 20-bp anchor enumeration (both literal 0-mm and sensitive <=2-mm per flank, 0-10 bp middle)"
+  ],
+  "theoretical_single_read_span_ratio_I_over_D": 0.990826,
+  "relative_recovery_ratios_I_over_D": {
+    "sensitive_2mm_matched_single_allele": {
+      "ratio": 0.988518,
+      "ci95": [
+        0.926309,
+        1.054905
+      ]
+    },
+    "sensitive_2mm_50_50_mixed": {
+      "ratio": 0.898204,
+      "ci95": [
+        0.819002,
+        0.985065
+      ]
+    },
+    "literal_20bp_Q20_any_matched": {
+      "ratio": 0.985866,
+      "ci95": [
+        0.89281,
+        1.08862
+      ]
+    },
+    "sensitive_2mm_1_left_flank_SNP_I_vs_D": {
+      "ratio": 0.989373,
+      "ci95": [
+        0.926105,
+        1.056963
+      ]
+    }
+  },
+  "conditions": {
+    "D_only_matched": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 1182,
+      "true_spanning_D": 1182,
+      "true_spanning_I": 0,
+      "stage1_16mer_recruited": 2000,
+      "stage2_ex3_ed15_recruited": 1787,
+      "sens_20bp_2mm": {
+        "D": 958,
+        "I": 0,
+        "other": 7,
+        "conflict": 1,
+        "wrong_allele": 7,
+        "D_true_span": 958,
+        "I_true_span": 0
+      },
+      "lit_20bp_allQ": {
+        "D": 824,
+        "I": 0,
+        "other": 6,
+        "wrong_allele": 6
+      },
+      "lit_20bp_Q20_any": {
+        "D": 566,
+        "I": 0,
+        "other": 1,
+        "wrong_allele": 1
+      },
+      "lit_20bp_Q20_all": {
+        "D": 560,
+        "I": 0,
+        "other": 1,
+        "wrong_allele": 1
+      },
+      "dedup_unique_endpoints_sens": 962,
+      "sens_recall_D_among_true_spanning": {
+        "k": 958,
+        "n": 1182,
+        "rate": 0.810491,
+        "wilson_ci95": [
+          0.787156,
+          0.831814
+        ]
+      }
+    },
+    "I_only_matched": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 1175,
+      "true_spanning_D": 0,
+      "true_spanning_I": 1175,
+      "stage1_16mer_recruited": 2000,
+      "stage2_ex3_ed15_recruited": 1787,
+      "sens_20bp_2mm": {
+        "D": 0,
+        "I": 947,
+        "other": 10,
+        "conflict": 2,
+        "wrong_allele": 10,
+        "D_true_span": 0,
+        "I_true_span": 947
+      },
+      "lit_20bp_allQ": {
+        "D": 0,
+        "I": 816,
+        "other": 8,
+        "wrong_allele": 8
+      },
+      "lit_20bp_Q20_any": {
+        "D": 0,
+        "I": 558,
+        "other": 2,
+        "wrong_allele": 2
+      },
+      "lit_20bp_Q20_all": {
+        "D": 0,
+        "I": 552,
+        "other": 2,
+        "wrong_allele": 2
+      },
+      "dedup_unique_endpoints_sens": 955,
+      "sens_recall_I_among_true_spanning": {
+        "k": 947,
+        "n": 1175,
+        "rate": 0.805957,
+        "wilson_ci95": [
+          0.782364,
+          0.827557
+        ]
+      }
+    },
+    "Mixed_50_50_D_I_matched": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 1177,
+      "true_spanning_D": 621,
+      "true_spanning_I": 556,
+      "stage1_16mer_recruited": 2000,
+      "stage2_ex3_ed15_recruited": 1788,
+      "sens_20bp_2mm": {
+        "D": 501,
+        "I": 450,
+        "other": 8,
+        "conflict": 2,
+        "wrong_allele": 8,
+        "D_true_span": 501,
+        "I_true_span": 450
+      },
+      "lit_20bp_allQ": {
+        "D": 426,
+        "I": 394,
+        "other": 7,
+        "wrong_allele": 7
+      },
+      "lit_20bp_Q20_any": {
+        "D": 293,
+        "I": 270,
+        "other": 1,
+        "wrong_allele": 1
+      },
+      "lit_20bp_Q20_all": {
+        "D": 292,
+        "I": 265,
+        "other": 1,
+        "wrong_allele": 1
+      },
+      "dedup_unique_endpoints_sens": 957,
+      "sens_recall_D_among_true_spanning": {
+        "k": 501,
+        "n": 621,
+        "rate": 0.806763,
+        "wilson_ci95": [
+          0.773861,
+          0.835893
+        ]
+      },
+      "sens_recall_I_among_true_spanning": {
+        "k": 450,
+        "n": 556,
+        "rate": 0.809353,
+        "wilson_ci95": [
+          0.774622,
+          0.839838
+        ]
+      }
+    },
+    "D_1_left_flank_SNP": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 1182,
+      "true_spanning_D": 1182,
+      "true_spanning_I": 0,
+      "stage1_16mer_recruited": 2000,
+      "stage2_ex3_ed15_recruited": 1781,
+      "sens_20bp_2mm": {
+        "D": 941,
+        "I": 0,
+        "other": 7,
+        "conflict": 0,
+        "wrong_allele": 7,
+        "D_true_span": 941,
+        "I_true_span": 0
+      },
+      "lit_20bp_allQ": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_any": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_all": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "dedup_unique_endpoints_sens": 944,
+      "sens_recall_D_among_true_spanning": {
+        "k": 941,
+        "n": 1182,
+        "rate": 0.796108,
+        "wilson_ci95": [
+          0.772198,
+          0.8181
+        ]
+      }
+    },
+    "I_1_left_flank_SNP": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 1175,
+      "true_spanning_D": 0,
+      "true_spanning_I": 1175,
+      "stage1_16mer_recruited": 2000,
+      "stage2_ex3_ed15_recruited": 1780,
+      "sens_20bp_2mm": {
+        "D": 0,
+        "I": 931,
+        "other": 9,
+        "conflict": 1,
+        "wrong_allele": 9,
+        "D_true_span": 0,
+        "I_true_span": 931
+      },
+      "lit_20bp_allQ": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_any": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_all": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "dedup_unique_endpoints_sens": 937,
+      "sens_recall_I_among_true_spanning": {
+        "k": 931,
+        "n": 1175,
+        "rate": 0.79234,
+        "wilson_ci95": [
+          0.768213,
+          0.814563
+        ]
+      }
+    },
+    "I_1_right_flank_SNP": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 1175,
+      "true_spanning_D": 0,
+      "true_spanning_I": 1175,
+      "stage1_16mer_recruited": 2000,
+      "stage2_ex3_ed15_recruited": 1781,
+      "sens_20bp_2mm": {
+        "D": 0,
+        "I": 926,
+        "other": 10,
+        "conflict": 2,
+        "wrong_allele": 10,
+        "D_true_span": 0,
+        "I_true_span": 926
+      },
+      "lit_20bp_allQ": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_any": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_all": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "dedup_unique_endpoints_sens": 934,
+      "sens_recall_I_among_true_spanning": {
+        "k": 926,
+        "n": 1175,
+        "rate": 0.788085,
+        "wilson_ci95": [
+          0.763799,
+          0.810494
+        ]
+      }
+    },
+    "I_2_clustered_left_SNPs": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 1175,
+      "true_spanning_D": 0,
+      "true_spanning_I": 1175,
+      "stage1_16mer_recruited": 2000,
+      "stage2_ex3_ed15_recruited": 1774,
+      "sens_20bp_2mm": {
+        "D": 0,
+        "I": 878,
+        "other": 9,
+        "conflict": 0,
+        "wrong_allele": 9,
+        "D_true_span": 0,
+        "I_true_span": 878
+      },
+      "lit_20bp_allQ": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_any": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_all": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "dedup_unique_endpoints_sens": 883,
+      "sens_recall_I_among_true_spanning": {
+        "k": 878,
+        "n": 1175,
+        "rate": 0.747234,
+        "wilson_ci95": [
+          0.721606,
+          0.77125
+        ]
+      }
+    },
+    "I_3_left_flank_SNPs_exceeds_rule": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 1175,
+      "true_spanning_D": 0,
+      "true_spanning_I": 1175,
+      "stage1_16mer_recruited": 2000,
+      "stage2_ex3_ed15_recruited": 1767,
+      "sens_20bp_2mm": {
+        "D": 0,
+        "I": 1,
+        "other": 0,
+        "conflict": 0,
+        "wrong_allele": 0,
+        "D_true_span": 0,
+        "I_true_span": 1
+      },
+      "lit_20bp_allQ": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_any": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_all": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "dedup_unique_endpoints_sens": 1,
+      "sens_recall_I_among_true_spanning": {
+        "k": 1,
+        "n": 1175,
+        "rate": 0.000851,
+        "wilson_ci95": [
+          0.00015,
+          0.004805
+        ]
+      }
+    },
+    "I_1bp_left_flank_del_exceeds_rule": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 1182,
+      "true_spanning_D": 0,
+      "true_spanning_I": 1182,
+      "stage1_16mer_recruited": 2000,
+      "stage2_ex3_ed15_recruited": 1780,
+      "sens_20bp_2mm": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "conflict": 0,
+        "wrong_allele": 0,
+        "D_true_span": 0,
+        "I_true_span": 0
+      },
+      "lit_20bp_allQ": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_any": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_all": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "dedup_unique_endpoints_sens": 0,
+      "sens_recall_I_among_true_spanning": {
+        "k": 0,
+        "n": 1182,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.003239
+        ]
+      }
+    },
+    "Paralog_only_5_loci": {
+      "n_simulated_pairs": 2000,
+      "true_spanning_pairs": 0,
+      "true_spanning_D": 0,
+      "true_spanning_I": 0,
+      "stage1_16mer_recruited": 286,
+      "stage2_ex3_ed15_recruited": 0,
+      "sens_20bp_2mm": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "conflict": 0,
+        "wrong_allele": 0,
+        "D_true_span": 0,
+        "I_true_span": 0
+      },
+      "lit_20bp_allQ": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_any": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "lit_20bp_Q20_all": {
+        "D": 0,
+        "I": 0,
+        "other": 0,
+        "wrong_allele": 0
+      },
+      "dedup_unique_endpoints_sens": 0
+    }
+  },
+  "scope_note": "Demonstrates symmetric I/D recovery (~0.99-1.00) through all three stages of the sensitive pipeline on matched haplotypes and 1-2 flank SNPs, with zero paralog leakage (0/2,000). Explicitly exposes the expected failure boundary of ungapped <=2mm flanking anchors when an unknown haplotype carries >=3 SNPs or an indel inside a 20-bp flank; whole-genome BWA-MEM mapping onto both D and I assemblies independently addresses diverged-flank and flank-indel haplotypes."
+}

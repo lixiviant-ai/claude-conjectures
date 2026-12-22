@@ -1,0 +1,83 @@
+[
+  {
+    "excess_edit_slack": 0,
+    "total_edit_budget": 80,
+    "optimal_total_edits": 80,
+    "total_template_families": 21,
+    "min_lhb_molecules": 21,
+    "max_lhb_molecules": 21,
+    "threshold_3mol_outcome": "required"
+  },
+  {
+    "excess_edit_slack": 20,
+    "total_edit_budget": 100,
+    "optimal_total_edits": 80,
+    "total_template_families": 21,
+    "min_lhb_molecules": 21,
+    "max_lhb_molecules": 21,
+    "threshold_3mol_outcome": "required"
+  },
+  {
+    "excess_edit_slack": 47,
+    "total_edit_budget": 127,
+    "optimal_total_edits": 80,
+    "total_template_families": 21,
+    "min_lhb_molecules": 21,
+    "max_lhb_molecules": 21,
+    "threshold_3mol_outcome": "required"
+  },
+  {
+    "excess_edit_slack": 48,
+    "total_edit_budget": 128,
+    "optimal_total_edits": 80,
+    "total_template_families": 21,
+    "min_lhb_molecules": 20,
+    "max_lhb_molecules": 21,
+    "threshold_3mol_outcome": "required"
+  },
+  {
+    "excess_edit_slack": 100,
+    "total_edit_budget": 180,
+    "optimal_total_edits": 80,
+    "total_template_families": 21,
+    "min_lhb_molecules": 19,
+    "max_lhb_molecules": 21,
+    "threshold_3mol_outcome": "required"
+  },
+  {
+    "excess_edit_slack": 500,
+    "total_edit_budget": 580,
+    "optimal_total_edits": 80,
+    "total_template_families": 21,
+    "min_lhb_molecules": 12,
+    "max_lhb_molecules": 21,
+    "threshold_3mol_outcome": "required"
+  },
+  {
+    "excess_edit_slack": 1098,
+    "total_edit_budget": 1178,
+    "optimal_total_edits": 80,
+    "total_template_families": 21,
+    "min_lhb_molecules": 3,
+    "max_lhb_molecules": 21,
+    "threshold_3mol_outcome": "required"
+  },
+  {
+    "excess_edit_slack": 1099,
+    "total_edit_budget": 1179,
+    "optimal_total_edits": 80,
+    "total_template_families": 21,
+    "min_lhb_molecules": 2,
+    "max_lhb_molecules": 21,
+    "threshold_3mol_outcome": "ambiguous"
+  },
+  {
+    "excess_edit_slack": 1200,
+    "total_edit_budget": 1280,
+    "optimal_total_edits": 80,
+    "total_template_families": 21,
+    "min_lhb_molecules": 1,
+    "max_lhb_molecules": 21,
+    "threshold_3mol_outcome": "ambiguous"
+  }
+]

@@ -1,0 +1,5 @@
+# Enforce uniform LF line endings and exact byte preservation for SHA-256-verified slices across Windows, macOS, and Linux
+* text=auto eol=lf
+*.png binary
+*/inputs/* -text
+*/results/* -text

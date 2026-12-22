@@ -1,0 +1,35 @@
+{
+  "title": "Giant oarfish LHB Exon 3 Tier 1 read support and closed genome-wide versus 5-paralog and allele bounds",
+  "alt": "Two-panel dark-plate figure separating independently verifiable Tier 1 data from model-conditional Tier 2 bounds for giant oarfish LHB Exon 3. Panel A top aligns LHB Exon 3 codons 1 to 83 across ribbonfish T. ishikawae as the Exon 3 frame comparator (stop at codon 78; carrying Exon 2 Cys-2 CGT Arg and 11 canonical cysteines), Russell's oarfish R. russelii (Cys-6 C to R and independent +1 T stop at codon 67), and giant oarfish R. glesne fish_47 (-1 T deletion at codon 57 causing stop at codon 70 and loss of Cys-11 and Cys-12), separated by a 28-bp 6-path locked alignment block containing 6 mismatches (not identical), with dashed restored ORFs to codon 83 marking a candidate ancestral TAG to TGG stop loss at codon 78. Panel A bottom summarizes full 91.93M-pair ERR1473891 input scanning (of which only a small subset spans this locus) and nested mapper support: 31 shared clean D spots (33 on D, 31 on I; 0 clean I; 21 primary plus 3 15-bp-only plus 7 additional; 22/31 junction Q20) match identically across both D and I whole-genome references and both BWA-MEM and minimap2, alongside 6 reconciled non-stable edge spots in the 37-spot union; the primary 20-bp anchor scan recovers 21/21 D templates (11+/10-, 0 intact under the 4 declared flank rules), with 9 any-spanning-mate Q20 (6+/3-), 8 every-spanning-mate Q20 (6+/2-), and 0 both-mates-span-and-Q20; directional AAA to AA control slippage is 0/80 Q20+ across 5 loci (95% upper bound 4.51%), and balanced heterozygote miss probability crosses 5% at r = 0.153 for 0/21 versus r = 0.419 under the 37-spot P(X <= 6) stress test. Panel B top shows exact closed 656 Mb per-read edit margins across all 22 spanning reads (105,196 scaffolds) at uniform closed scan cutoff 57: 0 off-target hits at or below 45 edits, 0 same-scaffold off-target hits through 57 edits (weak same-scaffold similarity begins at edit distance 64 outside the excluded target window), exact closed genome-wide off-target minimum edit distance 53 (observed for ERR1473891.22262135_R1 on OMLC01086854.1 with margin +52), 20/22 reads at margin +48 to +56, and two noisy R2 reads at +39 and +42, contrasted against allele D to I at +1 edit per read (22/22). Panel B bottom contrasts three exact minimum-subset cumulative edit-slack curves across 21 representatives: allele D to I leaves 2 templates at +19 edits and switches all 21 at +21; closed 656 Mb genome-wide alternatives drop the first template at +39, the second at +81, require a +976 minimum subset cost to leave 2 (arbitrary 19-spot subsets span 976 to 1,007), and switch all 21 at +1,088; and the Tier 2 5-paralog model-conditional panel shifts the first template at +48, requires a +1,099 minimum subset cost to leave 2 (arbitrary 19-spot subsets span 1,099 to 1,131), and switches all 21 at +1,227 edits.",
+  "caption": "Tier 1 primary-data support, exact closed 656 Mb genome-wide bounds, and Tier 2 model-conditional bounds for the giant oarfish (R. glesne fish_47) LHB Exon 3 -1 T deletion. Panel A aligns Exon 3 across T. ishikawae (Exon 3 comparator; Exon 2 Cys-2 CGT Arg, 11 canonical Cys), R. russelii, and R. glesne above ERR1473891 full-archive scanning (91.93M input pairs; 0 intact under the 4 declared flank rules) and nested D/I mapper support (31 shared clean D spots across BWA-MEM and minimap2: 33 on D, 31 on I, 0 clean I, 22/31 junction Q20, plus 6 reconciled non-stable edge spots), exact Q20 predicates, directional AAA to AA controls (0/80 Q20+ across 5 loci; 95% Clopper-Pearson upper bound 4.51%), and conditional heterozygote 5% thresholds (r = 0.153 for 0/21 versus r = 0.419 for the 37-spot stress test). Panel B contrasts exact per-read closed 656 Mb off-target margins at uniform scan cutoff 57 (0 same-scaffold alternatives <= 57, weak similarity at 64 outside the target window; exact genome-wide minimum edit distance 53 for ERR1473891.22262135_R1 on OMLC01086854.1, margin +52; 0 off-target hits <=45; 20/22 reads at >=+48; two noisy R2 reads at +39 and +42) against allele D to I (+1 edit/read) above all three exact minimum-subset cumulative edit-slack curves across 21 representatives: allele D to I (+19 / +21), closed 656 Mb alternatives (+39, +81, +976 min to leave 2, arbitrary 19-spot range 976-1,007, +1,088 all 21), and the Tier 2 5-paralog panel (+48, +1,099 min to leave 2, arbitrary 19-spot range 1,099-1,131, +1,227 all 21).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "giant-oarfish-lhb-hero.png": "1f771ac8ea4a1345b1d3270418b46d54494ca58ec7ffdd258f616d5154a6df88"
+  },
+  "inputs": {
+    "codons.tsv": "7edbda189ab8b3594eb0b64c5694453e6a86c38ecfa078259f81a1388eab8772",
+    "evidence.tsv": "7259a525ef90cca0bd2b64027112e33876b999731a79813fb6a39933f43cc2de",
+    "locus.fa": "cd8dd812f3057f2640aeecc7a4ff15025061405059262602a698bc1bed9a07ef",
+    "spanning_reads.fa": "60b233fd0fa97220ab7bca60d0f59124cfa89d9b60e80e158d34d38d35b6aa96",
+    "lampridiform_lhb_comparison.json": "1cc0a1072129bdc640d11b9c802ef17904abba816c9d1c9e775e1b0b9853194b",
+    "trachipterus_lhb_exon_audit.tsv": "abaefaf3a997603e2a8cdae6e67fcde9c4373e234acbacf41476ade261ac0e51",
+    "decision1_audit_summary.json": "871a355dbe20f2bc8215122143375c7c5bc20bf5b2952eda0745dbdb911dfa77",
+    "full_archive_scan_pairs_audit.json": "5cc41dd516cb955db51e0efd44a0ddf42d3bd20666a12c467de1d04a7a3e6894",
+    "bwa_mem_benchmark_summary.json": "91639a17a767debf95646cdd7a2f56a8d3ff9d228209894d9375c2bdda8a4d2b",
+    "bwa_mem_junction_reconciliation.tsv": "8fba94dde3987a5011d2303bfe84ef05406e16aeecb17b704ce411dee6e4cc27",
+    "controls_calibration_summary.json": "515e09b27c2845c88fa3bafe5893925babbce5966d94d999c49562ccea5ddbfd",
+    "sensitivity.tsv": "a935143445fd72dffd664791a4c9e4e083a6c25a16ee8c54a253038c3a3b7060",
+    "genome_wide_nearmatch_audit.json": "9ae24c9d40f777f80d2604f7bd0de6c113c23f0d0080e80cf07e87231f017b3e",
+    "genome_wide_per_read_min_offtarget.tsv": "970d2ded922ceded2fd3d254879217b12c9319a3ac257e637b1f4e23cdd06e11",
+    "paralog_support_bounds.json": "edcf87d8b083761a97e11397da6994952fac8cc8fceca069ad731e4db5545cc1",
+    "exon3_pairwise_compare.json": "2d22f28afe208cc5457631ed6cd2693e90c22f3fb8defdae2e92fbbd7a81e4e1",
+    "replay_panel_distances.tsv": "f015ffa5076a38319c7331ee73996f373fe8e94e18bc1d1061068421588e0598"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}
