@@ -1,0 +1,28 @@
+accession	category	organism	record_type_or_level	assembly_or_gene	verification_note
+GCF_003339765.1	assembly	Macaca mulatta	Chromosome	Mmul_10	total_bp=2971314966
+GCF_037993035.2	assembly	Macaca fascicularis	Complete Genome	T2T-MFA8v1.1	total_bp=3060038958
+GCF_036323735.1	assembly	Rattus norvegicus	Chromosome	GRCr8	total_bp=2849581192
+GCA_050437135.1	assembly	Mus musculus	Complete Genome	T2T_mhaESC_v1.0	total_bp=2772909741
+GCF_014441545.1	assembly	Canis lupus familiaris	Chromosome	ROS_Cfam_1.0	total_bp=2396858295
+GCF_028641065.1	assembly	Leucoraja erinaceus	Chromosome	Leri_hhj_1	total_bp=2190844947
+GCF_015708825.1	assembly	Lethenteron reissneri	Chromosome	ASM1570882v1	total_bp=resolved_eutils
+GCF_964198595.1	assembly	Lampetra fluviatilis	Chromosome	kcLamFluv1.1	total_bp=1042458987
+GCA_035128595.1	assembly	Eptatretus atami	Chromosome	Eptata_v1	total_bp=2517612418
+GCA_900186335.3	assembly	Eptatretus burgeri	Scaffold	Eburgeri_4.0	total_bp=2617748542
+GCF_049350105.2	assembly	Macaca mulatta	Complete Genome	T2T-MMU8v2.0	total_bp=3115120525
+GCF_027887165.1	assembly	Monodelphis domestica	Chromosome	mMonDom1.pri	total_bp=resolved_eutils
+GCF_037038515.1	assembly	Microtus pennsylvanicus	Chromosome	mMicPen1.hap1	total_bp=2369119668
+GCA_963919715.1	assembly	Microtus obscurus	Scaffold	Marv_v2	total_bp=2292888885
+GCF_018167655.1	assembly	Microtus oregoni	Contig	Mior012	total_bp=3017107361
+GCA_902806775.1	assembly	Microtus agrestis	Contig	Field_vole_promethion_pilon	total_bp=2258814014
+ENSDART00000187194.1	transcript	Danio rerio	protein_coding	chr1:33383644-33487375(+)	42/42_aa_identical;29_syn_codons;pos1_2_3=3_0_29;dhrsx_5UTR_uORF
+XM_068223699.1	transcript_supplemental	Danio rerio	mRNA_predicted	chr9_LOC101884336	zebrafish_2nd_WGD_copy;41/42_aa_I12V;19_codon_diffs;1_aa_diff
+ENSXETT00000098201.2	transcript	Xenopus tropicalis	protein_coding	chr2:38619160-38668540(+)	42/42_aa_identical;26_syn_codons;pos1_2_3=1_0_26
+ENSOART00020074562.2	transcript	Ovis aries	retired_ensembl_rel109	ARS-UI_Ramb_v3.0	retired_transcript_verified_via_ensembl_archive
+ENSACCT00020013061.1	transcript	Aquila chrysaetos chrysaetos	protein_coding	chr23:12334977-12552271(-)	42/42_aa_identical;13_syn_codons;pos1_2_3=1_0_13
+ENSOTST00005173344.1	transcript	Oncorhynchus tshawytscha	protein_coding	LG14:11234058-11244856(+)	38/42_aa_MQSFLSPFNK;26_codon_diffs;4_aa_diffs
+URS000226DBC9	rnacentral	Homo sapiens	lncRNA_1581nt	TCONS_00273345_OA989413.1	contains_exact_129nt_ORF_at_0based_5..134;5nt_5UTR_omits_-106_ATG
+A0AAV1H1H8	uniprot	Xyrichtys novacula	TrEMBL_113aa	N_extended_fusion	C_terminal_42aa_identical_to_human_peptide
+GAB5584382.1	genbank_protein	Prionailurus iriomotensis	hypothetical_42aa	BAAHRX010000019.1:1431104..1431232(-)	42/42_aa_identical;predicted_CDS_entry_not_MS_evidence
+CAK7313715.1	genbank_protein	Vulpes lagopus	hypothetical_42aa	CAWUPA010001557.1:121859876..121860004(+)	42/42_aa_identical;predicted_CDS_entry_not_MS_evidence
+EAW98694.1	genbank_protein	Homo sapiens	hCG1981875_partial_235aa	CH471074.1	first_30aa_MQSLISPVTK..VILW_identical_then_frameshifted_model

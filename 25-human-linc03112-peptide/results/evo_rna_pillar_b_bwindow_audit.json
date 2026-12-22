@@ -1,0 +1,273 @@
+{
+  "n_gap_summary": {
+    "total_disrupted_ohnolog_b_rows": 34,
+    "disrupted_b_windows_with_N_in_400kb": 13,
+    "disrupted_b_windows_with_N_species": [
+      {
+        "species": "Merluccius_productus",
+        "contig": "JAOPJI010000080.1",
+        "dn400k_N_bp": 115202,
+        "has_exon3_tga_scar": false
+      },
+      {
+        "species": "Synaphobranchus_kaupii",
+        "contig": "CM056383.1",
+        "dn400k_N_bp": 1500,
+        "has_exon3_tga_scar": false
+      },
+      {
+        "species": "Arctogadus_glacialis",
+        "contig": "OZ177893.1",
+        "dn400k_N_bp": 588,
+        "has_exon3_tga_scar": true
+      },
+      {
+        "species": "Coryphaenoides_armatus",
+        "contig": "CM130880.1",
+        "dn400k_N_bp": 500,
+        "has_exon3_tga_scar": true
+      },
+      {
+        "species": "Gadus_macrocephalus",
+        "contig": "NC_082401.1",
+        "dn400k_N_bp": 500,
+        "has_exon3_tga_scar": true
+      },
+      {
+        "species": "Pollachius_pollachius",
+        "contig": "NC_136936.1",
+        "dn400k_N_bp": 400,
+        "has_exon3_tga_scar": true
+      },
+      {
+        "species": "Micromesistius_poutassou",
+        "contig": "NC_140284.1",
+        "dn400k_N_bp": 400,
+        "has_exon3_tga_scar": true
+      },
+      {
+        "species": "Boreogadus_saida",
+        "contig": "OZ177905.1",
+        "dn400k_N_bp": 373,
+        "has_exon3_tga_scar": true
+      },
+      {
+        "species": "Stylephorus_chordatus",
+        "contig": "CM166144.1",
+        "dn400k_N_bp": 200,
+        "has_exon3_tga_scar": true
+      },
+      {
+        "species": "Polyacanthonotus_merretti",
+        "contig": "CM175686.1",
+        "dn400k_N_bp": 200,
+        "has_exon3_tga_scar": false
+      },
+      {
+        "species": "Ciliata_mustela",
+        "contig": "OZ499952.1",
+        "dn400k_N_bp": 200,
+        "has_exon3_tga_scar": true
+      },
+      {
+        "species": "Conger_conger",
+        "contig": "NC_083762.1",
+        "dn400k_N_bp": 200,
+        "has_exon3_tga_scar": false
+      },
+      {
+        "species": "Anguilla_japonica",
+        "contig": "CM114468.1",
+        "dn400k_N_bp": 29,
+        "has_exon3_tga_scar": false
+      }
+    ],
+    "tga_scar_species_count": 18,
+    "tga_scar_species_with_N_in_400kb_window": 8,
+    "tga_scar_78nt_segments_containing_N": 0,
+    "note": "Thirteen of 34 disrupted Ohnolog B 400-kb downstream windows contain assembly N-gaps (including 8 of the 18 TGA-scar species); all 18/18 scored 78-nt exon-3 scar segments themselves contain zero N bases."
+  },
+  "focal_both_strand_audits": {
+    "Albula_goreensis_CM040761_1": {
+      "species": "Albula_goreensis",
+      "contig": "CM040761.1",
+      "orf_strand": "+",
+      "orf_bed0": [
+        25408081,
+        25408210
+      ],
+      "downstream_400kb_avail_bp": 400000,
+      "downstream_400kb_N_bp": 0,
+      "strands": {
+        "zf_dhrsx_324aa": {
+          "same_strand": {
+            "chain_min_score_50_cov_aa": 0,
+            "chain_min_score_50_pct": 0.0,
+            "chain_min_score_50_score": 0,
+            "chain_min_score_50_passes_40pct": false,
+            "stop_free_min_score_50_cov_aa": 0,
+            "stop_free_min_score_50_pct": 0.0,
+            "hsps": []
+          },
+          "opposite_strand": {
+            "chain_min_score_50_cov_aa": 0,
+            "chain_min_score_50_pct": 0.0,
+            "chain_min_score_50_score": 0,
+            "chain_min_score_50_passes_40pct": false,
+            "stop_free_min_score_50_cov_aa": 0,
+            "stop_free_min_score_50_pct": 0.0,
+            "hsps": []
+          }
+        },
+        "gmo_dhrsx_284aa": {
+          "same_strand": {
+            "chain_min_score_50_cov_aa": 107,
+            "chain_min_score_50_pct": 37.68,
+            "chain_min_score_50_score": 107,
+            "chain_min_score_50_passes_40pct": false,
+            "stop_free_min_score_50_cov_aa": 26,
+            "stop_free_min_score_50_pct": 9.15,
+            "hsps": [
+              {
+                "q_span": [
+                  69,
+                  150
+                ],
+                "g_span": [
+                  25572284,
+                  25572527
+                ],
+                "strand": "+",
+                "dn_bp_from_orf_end": 164074,
+                "score": 56,
+                "ident_aa": 15,
+                "len_aa": 81,
+                "pident_pct": 18.5,
+                "internal_stops": 1
+              },
+              {
+                "q_span": [
+                  158,
+                  184
+                ],
+                "g_span": [
+                  25661646,
+                  25661724
+                ],
+                "strand": "+",
+                "dn_bp_from_orf_end": 253436,
+                "score": 51,
+                "ident_aa": 11,
+                "len_aa": 26,
+                "pident_pct": 42.3,
+                "internal_stops": 0
+              }
+            ]
+          },
+          "opposite_strand": {
+            "chain_min_score_50_cov_aa": 35,
+            "chain_min_score_50_pct": 12.32,
+            "chain_min_score_50_score": 66,
+            "chain_min_score_50_passes_40pct": false,
+            "stop_free_min_score_50_cov_aa": 35,
+            "stop_free_min_score_50_pct": 12.32,
+            "hsps": [
+              {
+                "q_span": [
+                  0,
+                  35
+                ],
+                "g_span": [
+                  25665515,
+                  25665620
+                ],
+                "strand": "-",
+                "dn_bp_from_orf_end": 257305,
+                "score": 66,
+                "ident_aa": 15,
+                "len_aa": 35,
+                "pident_pct": 42.9,
+                "internal_stops": 0
+              }
+            ]
+          }
+        }
+      },
+      "interpretation": "On CM040761.1 (+), zf_dhrsx yields 0/324 aa at score >= 50 on both strands. The archived gmo_dhrsx 107/284 (37.7%) same-strand count comes solely from two marginal fragments: q[69:150] (81 aa, score 56, only 15/81 = 18.5% identity, 1 internal stop) and q[158:184] (26 aa, score 51, 11/26 = 42.3% low-complexity G/R/A match). Restricting to stop-free hits drops gmo_dhrsx same-strand coverage to 26/284 (9.15%). Opposite-strand gmo_dhrsx yields only a single isolated 35-aa N-terminal hit (12.3%). No multi-exon dhrsx chain crosses 40% on either strand."
+    },
+    "Merluccius_productus_JAOPJI010000080_1": {
+      "species": "Merluccius_productus",
+      "contig": "JAOPJI010000080.1",
+      "orf_strand": "+",
+      "orf_bed0": [
+        8330283,
+        8330412
+      ],
+      "downstream_400kb_avail_bp": 400000,
+      "downstream_400kb_N_bp": 115202,
+      "strands": {
+        "zf_dhrsx_324aa": {
+          "same_strand": {
+            "chain_min_score_50_cov_aa": 0,
+            "chain_min_score_50_pct": 0.0,
+            "chain_min_score_50_score": 0,
+            "chain_min_score_50_passes_40pct": false,
+            "stop_free_min_score_50_cov_aa": 0,
+            "stop_free_min_score_50_pct": 0.0,
+            "hsps": []
+          },
+          "opposite_strand": {
+            "chain_min_score_50_cov_aa": 0,
+            "chain_min_score_50_pct": 0.0,
+            "chain_min_score_50_score": 0,
+            "chain_min_score_50_passes_40pct": false,
+            "stop_free_min_score_50_cov_aa": 0,
+            "stop_free_min_score_50_pct": 0.0,
+            "hsps": []
+          }
+        },
+        "gmo_dhrsx_284aa": {
+          "same_strand": {
+            "chain_min_score_50_cov_aa": 0,
+            "chain_min_score_50_pct": 0.0,
+            "chain_min_score_50_score": 0,
+            "chain_min_score_50_passes_40pct": false,
+            "stop_free_min_score_50_cov_aa": 0,
+            "stop_free_min_score_50_pct": 0.0,
+            "hsps": []
+          },
+          "opposite_strand": {
+            "chain_min_score_50_cov_aa": 0,
+            "chain_min_score_50_pct": 0.0,
+            "chain_min_score_50_score": 0,
+            "chain_min_score_50_passes_40pct": false,
+            "stop_free_min_score_50_cov_aa": 0,
+            "stop_free_min_score_50_pct": 0.0,
+            "hsps": []
+          }
+        }
+      },
+      "downstream_first_50kb_N_bp": 7425,
+      "downstream_first_50kb_major_N_gaps_rel_bp": [
+        [
+          11765,
+          11865
+        ],
+        [
+          12695,
+          14322
+        ],
+        [
+          18770,
+          20469
+        ],
+        [
+          22012,
+          24350
+        ]
+      ],
+      "exact_12mer_hits_to_M_merluccius_78nt_scar_in_50kb": 0,
+      "interpretation": "On JAOPJI010000080.1 (+), both zf_dhrsx and gmo_dhrsx yield 0/324 and 0/284 aa at score >= 50 on both strands. However, the 400-kb downstream window contains 115,202 N bases (28.8% gaps), including 7,425 N bases in the first 50 kb (a 1,627-bp N-gap at +12,695..+14,322 and 100-bp gap at +11,765..+11,865), and shows 0 exact 12-mer matches to the Merluccius merluccius 78-nt exon-3 scar, accounting for the absence of a scored scar row in M. productus."
+    }
+  }
+}

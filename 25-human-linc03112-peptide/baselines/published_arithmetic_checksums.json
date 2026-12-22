@@ -1,0 +1,30 @@
+{
+  "rat_217_86_single_phase_checksum": {
+    "before_inframe": 189,
+    "before_total": 217,
+    "before_pct": 87.1,
+    "after_inframe": 103,
+    "after_total": 131,
+    "after_pct": 78.63
+  },
+  "human_124_disjoint_three_frame": [
+    47,
+    25,
+    52
+  ],
+  "human_min_transfers_target_lead": 3,
+  "human_min_rival_deletions_target_lead": 6,
+  "human_min_transfers_strict_majority": 16,
+  "human_grch38_orf_bed0": [
+    2584025,
+    2584154
+  ],
+  "human_grch38_codons_2_to_34_bed0": [
+    2584052,
+    2584151
+  ],
+  "junction_first_other_failing_gt99": {
+    "gtex_brain_16786": 168,
+    "target_als_8882": 89
+  }
+}

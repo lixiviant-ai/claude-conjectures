@@ -1,0 +1,271 @@
+{
+  "package": "25-human-linc03112-peptide",
+  "file_count": 53,
+  "files": [
+    {
+      "path": "baselines/published_arithmetic_checksums.json",
+      "bytes": 624,
+      "sha256": "6af95ae0978a9476f47b6c236052a8ea4e2b0eab86dd2ef8e8ca197b9a6a1165"
+    },
+    {
+      "path": "inputs/evo_rna_human_grch38_chrX_plus129.fa",
+      "bytes": 165,
+      "sha256": "1f1e0ec8beeb36720e4a930808efe30ef35a9cfcee5b9e01ffb15b7e48a8605e"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_a_accessions_ledger.tsv",
+      "bytes": 3078,
+      "sha256": "09ccd0ceac47815c852363ce4d5d06d146968485d11f81897d6ec963cc20b059"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_a_homolog_orfs_129nt.fa",
+      "bytes": 1257,
+      "sha256": "b5b82a5dfdfc40a213f62be0572d86dc46d92d4cb92345f4702462c20f4214e3"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_b_ctrl_gadus_morhua_ohnA.fa",
+      "bytes": 15720,
+      "sha256": "ed7ac95076f630b4e2f3c4967f30243142abe9e0b98bd4ab098f6c4a769fc004"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_b_ctrl_gadus_morhua_ohnA_blocks.tsv",
+      "bytes": 312,
+      "sha256": "ce48243be5f6384c470a929719ec5625d33bb08e3ae166dbea5d40e27e4baff4"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_b_ctrl_zeus_faber_ohnB.fa",
+      "bytes": 58898,
+      "sha256": "c78296dd5fdd672feac8732f439d3a552604f5d8ccac99628a45d0150de8c15c"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_b_ctrl_zeus_faber_ohnB_blocks.tsv",
+      "bytes": 307,
+      "sha256": "46ceb83c9e0bb559b958987db86d4246accbb9a5b1aee26d68c0d95503e7ec7f"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_b_dhrsx_zf_NP_001243648.1.fa",
+      "bytes": 365,
+      "sha256": "9d612a1b836c4de93afd4365f122dd14f73f0b0bcbe9dc591b9a611da58bc968"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_b_fish_ohnolog_b_orfs.fa",
+      "bytes": 7647,
+      "sha256": "ff88126a21f93f000d4effe2bbd2051c05c06ca12ce0596cb6b457943a33bef9"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_b_gadiformes_ex3_scar_78nt.fa",
+      "bytes": 2640,
+      "sha256": "647faac4574efd2400bb1a10609a2467e381486e8321030b9b88c6e15e7d70fa"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_b_scar_gadus_morhua_ohnB.fa",
+      "bytes": 13122,
+      "sha256": "b0a999e58b57f75f2ef30a19b2bd861fc6baa4da389a3f9c3641c7287af38079"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_b_scar_gadus_morhua_ohnB_blocks.tsv",
+      "bytes": 68,
+      "sha256": "87f79b17d4e7c74250a1adc0bbb2959f33ac89fb560d77619eea3909c2ee7a23"
+    },
+    {
+      "path": "inputs/evo_rna_pillar_c_leung2021_pb27739_1.fa",
+      "bytes": 2119,
+      "sha256": "bfd9dd408d5eaf5cf87d221a9a138e44ad6072d5b9be54b2d7778cb19d0d63c3"
+    },
+    {
+      "path": "inputs/proteomics_peptides_and_controls.tsv",
+      "bytes": 468,
+      "sha256": "8451c9776ae0243f6e46b1d318a3af2e3319292549f8877c449cf5754a51624e"
+    },
+    {
+      "path": "inputs/ribo_human_71studies_mixture_matrix.tsv",
+      "bytes": 190,
+      "sha256": "6ea62731709757aeb4407de470e3f4b6ff45df71388e22252ef33b92eb684adf"
+    },
+    {
+      "path": "inputs/ribo_human_71studies_mixture_weights.tsv",
+      "bytes": 167,
+      "sha256": "d671b1d7a60da7dfab1c842a17e359684e8c6deaf00fb9790298576285382c6e"
+    },
+    {
+      "path": "inputs/ribo_human_h9_srp328685_hits.tsv",
+      "bytes": 21855,
+      "sha256": "2a63b20e162b80a8e0c5c6d7d0c2c7bb763265d9f6c22307d597bd25424046a3"
+    },
+    {
+      "path": "inputs/ribo_macaque_brain_erp111066_hits.tsv",
+      "bytes": 29902,
+      "sha256": "75c994fc1e0e4c1a5c1edcd4a6391def82b54445881d21617497219d3f97d050"
+    },
+    {
+      "path": "inputs/ribo_mouse_t2t_orf_hits.tsv",
+      "bytes": 29167,
+      "sha256": "cdbf65db43e2587b063488846be358baf56215cd225a405b88b4e7b56ea7748c"
+    },
+    {
+      "path": "inputs/ribo_rat_adult_somata_orf_hits.tsv",
+      "bytes": 18847,
+      "sha256": "cc7252f86c07f8c65be043f41e0d8817e608045cdfb302eeef65cec26bf38020"
+    },
+    {
+      "path": "inputs/ribo_rat_batch_a_orf_hits.tsv",
+      "bytes": 39324,
+      "sha256": "3ea962b14f66e27a573f14eb8c7ebff90607f2576bd3c2255a60d2b427738f85"
+    },
+    {
+      "path": "inputs/ribo_rat_batch_b_orf_hits.tsv",
+      "bytes": 37378,
+      "sha256": "dad3816666988281d3488d5a843aff4ae1715bfc7cbfa9f646f0f0403bc19d35"
+    },
+    {
+      "path": "inputs/ribo_rat_biever_neuropil_orf_hits.tsv",
+      "bytes": 26390,
+      "sha256": "a48c622dee8497df17172abb4bd4727f9480036f919d900b7143e8fc74917343"
+    },
+    {
+      "path": "inputs/ribo_rat_biever_somata_polysome_orf_hits.tsv",
+      "bytes": 21270,
+      "sha256": "6c437363b8eab3fdc8b5603f4726abf5833a83a58e3a73a04cb8e832d14ef72a"
+    },
+    {
+      "path": "inputs/ribo_rat_dhrsxl1_window.fa",
+      "bytes": 4197,
+      "sha256": "8467049520654aa0dedab2897428ddd0102ca8201248592dc9448c539ea30d02"
+    },
+    {
+      "path": "results/biophysics_kd19_shuffle_bound.json",
+      "bytes": 5241,
+      "sha256": "bfc7eb70c793d97942134aaa39dd1fe087887554c5a2f2e5aa6ea478923f5366"
+    },
+    {
+      "path": "results/citations_verified.json",
+      "bytes": 19507,
+      "sha256": "02f58c5543e6dc7463f03b0b694db835bc27fc95ad9224eeeb566aeaa1aa4e1b"
+    },
+    {
+      "path": "results/claims_reconciliation_c25_01_to_14.tsv",
+      "bytes": 20345,
+      "sha256": "927543f9eda423e60cde2310b1b7672f852c46299da3e0e47487d7a5b46f458c"
+    },
+    {
+      "path": "results/evo_rna_pillar_a_codon_comparison.json",
+      "bytes": 20452,
+      "sha256": "a7c2d19072f349887209b08926dc6ae5518f7d0c8c352d93d59359061fcbe61c"
+    },
+    {
+      "path": "results/evo_rna_pillar_a_pairwise_compare_summary.json",
+      "bytes": 2882,
+      "sha256": "36abc1394b2c08308e12d37badfe9fd0e99c40c2f7047469ec4aabff082eafca"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_38species_master_ledger.tsv",
+      "bytes": 36938,
+      "sha256": "0568079e786fd64430daaac5c6533286dc2f445254b21e2762ccf8b8ae563ac6"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_audit25_fish_controls.json",
+      "bytes": 8495,
+      "sha256": "dfc5c21be5dcaab31a24161d1e885d0a863a68fab3e29db91337c74447688ed9"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_bounded_neutral_sensitivity.json",
+      "bytes": 16941,
+      "sha256": "aa392842d5c3c426aea342095f7872ccdeda1c7d06667ee1f1d98626614251a1"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_bwindow_audit.json",
+      "bytes": 8995,
+      "sha256": "cd6111931bbbd6b32b03ba05b12aee06817ef61395e30b275bc520e26fdc47a7"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_cod_eel_pairs.json",
+      "bytes": 22769,
+      "sha256": "d744fb1f2a6dbcbfead8a6dabbd8c7ea63761f384e0841a2c86680e5b241fb0d"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_cod_eel_pairs.tsv",
+      "bytes": 3588,
+      "sha256": "0f8e7de163bec3c3d7c336462680622be5d657f8548e6b833903caeb61f85407"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_deep_postloss_benchmarks.json",
+      "bytes": 2988,
+      "sha256": "1a1578e238d93f070eed20a2159a702a9d1de1186217e89c58102bada5efa577"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_gadiformes_ex3_scar.tsv",
+      "bytes": 5284,
+      "sha256": "418bd9913a5207f70d69f3c998f33a19839a327a7d637947e6c646bc5016b1e9"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_ohnolog_a_evidence.tsv",
+      "bytes": 17649,
+      "sha256": "790b930da8de8ac5d68956a1f1288ee011124efc84961f16978ae61546855ec1"
+    },
+    {
+      "path": "results/evo_rna_pillar_b_pairwise_compare_summary.json",
+      "bytes": 5084,
+      "sha256": "0bafdc46206efec75641881345b0f88534f6dcba331c84c52e3946bdc90c9951"
+    },
+    {
+      "path": "results/evo_rna_pillar_c_adjudicate_summary.json",
+      "bytes": 751,
+      "sha256": "b13aad2ea292ecc31d7c1dae584f916cfc9721ba41417b0999448f6e736101e5"
+    },
+    {
+      "path": "results/evo_rna_pillar_c_h9_rnaseq_runs.tsv",
+      "bytes": 1031,
+      "sha256": "23017d2f5df20a12894b2684b4ca719aa1a71b43814e2190626b6f016f7ce444"
+    },
+    {
+      "path": "results/evo_rna_pillar_c_leung2021_cortex_isoseq.json",
+      "bytes": 8288,
+      "sha256": "f6f49bd520bf2081887142f7c3bf15f7f39e98acf7be0b0b790594fa8ad50ef5"
+    },
+    {
+      "path": "results/evo_rna_pillar_c_recount3_junctions.json",
+      "bytes": 9915,
+      "sha256": "aa3fb2e1a3ab6fbd187bc75dcb2f443bdf73da898e5759b93fc9bf815be37633"
+    },
+    {
+      "path": "results/evo_rna_pillar_c_recount3_junctions.tsv",
+      "bytes": 1966,
+      "sha256": "17575fcdaeb8536bca9d4a0bab26959cb9fca3df0ba50a0962c6493dbbe0d870"
+    },
+    {
+      "path": "results/lixiviant_pillar_def_workflow_summaries.json",
+      "bytes": 14639,
+      "sha256": "27ebe9d6d0030e8de63e8eeca827155e20d8ab53e613096082b0fee9984be71d"
+    },
+    {
+      "path": "results/proteomics_pillar_f_biophysics_and_metadata.json",
+      "bytes": 13736,
+      "sha256": "4b45577f88b9fc9226ca6c92ac9f40e497afadfc91b8db2e1fb883b096356ab0"
+    },
+    {
+      "path": "results/ribo_microprotein_input_arrays.json",
+      "bytes": 39676,
+      "sha256": "badb61a573a50109284eaa7b81c1452197b94ca64cda13fe6aad92d9d4474627"
+    },
+    {
+      "path": "results/ribo_pillar_d_mouse_replication.json",
+      "bytes": 10371,
+      "sha256": "b2334f4f545669f7db3ba12b9cb312380e23e2806df63bcdcf8f01ff126da608"
+    },
+    {
+      "path": "results/ribo_pillar_d_rat_15runs_attrition_and_cohorts.json",
+      "bytes": 82017,
+      "sha256": "4d30f1bc09bd9921e6bb0983daba91acf680df6cf631b86428167d4bacc449da"
+    },
+    {
+      "path": "results/ribo_pillar_e_exact_mixture_identifiability.json",
+      "bytes": 20168,
+      "sha256": "61bd3734a83930adb3471729fa429f78b83dcc835bff44ef6255a8d1bd2b22b2"
+    },
+    {
+      "path": "results/ribo_pillar_e_human_h9_and_macaque.json",
+      "bytes": 59932,
+      "sha256": "4bfbb784ee20d940a9334e11c5943f835f075f1065529ff4d019dbb04527079a"
+    }
+  ]
+}

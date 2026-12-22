@@ -1,0 +1,9 @@
+study	run_accession	experiment_accession	sample_alias	sample_title	layout	read_pairs	mean_read_len_per_mate_bp	can_single_mate_span_182nt_orf_to_donor_gap
+SRP454117	SRR25579794	SRX21308411	H9_DMSO_2	Human sample from Homo sapiens	PAIRED	60998304	99.5	False
+SRP454117	SRR25579793	SRX21308412	H9_DMSO_3	Human sample from Homo sapiens	PAIRED	60179121	99.5	False
+SRP454117	SRR25579795	SRX21308410	H9_DMSO_1	Human sample from Homo sapiens	PAIRED	60598674	99.5	False
+SRP425167	SRR23675672	SRX19538514	GSM7074437	Motor neurons under normal gravity NG3	PAIRED	21607660	150.0	False
+SRP425167	SRR23675673	SRX19538513	GSM7074436	Motor neurons under normal gravity NG2	PAIRED	20873787	150.0	False
+SRP425167	SRR23675674	SRX19538512	GSM7074435	Motor neurons under normal gravity NG1	PAIRED	27409113	150.0	False
+SRP570292	SRR32687932	SRX27991145	GSM8844202	Neuron, differentiated 35 days replication2	PAIRED	25177366	150.0	False
+SRP570292	SRR32687933	SRX27991144	GSM8844201	Neuron, differentiated 35 days replication1	PAIRED	24097784	150.0	False

@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2026-12-22T03:25:00Z",
-  "audited_count": 1,
+  "updated_utc": "2026-12-25T17:00:00Z",
+  "audited_count": 2,
   "entries": [
     {
       "conjecture_id": 289,
@@ -41,6 +41,47 @@
         "GCA_037215105.1"
       ],
       "audited_date": "2026-12-21"
+    },
+    {
+      "conjecture_id": 25,
+      "folder": "25-human-linc03112-peptide",
+      "title": "Human LINC03112 42-aa conserved micropeptide",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/25",
+      "verdict": "DATA_SUPPORTS_WITH_BOUNDS",
+      "headline_finding": "Tier 1 primary-data checks across 38 ray-finned fish genomes (80 candidate intervals; 69 intact 42-aa ORFs, DHRSX-blinded synteny), Leung et al. human cortex Iso-Seq (PB.27739.1), recount3 junctions, and 3,000,716,946 Ribo-seq reads across 27 runs in 4 species confirm core evolutionary, splicing, and rodent-translation pillars with tightened quantitative bounds: 34/34 disrupted focal Ohnolog B loci (18 Gadiformes + 1 Stylephorus + 15 Elopomorpha, not 34 independent losses; 13/34 400-kb windows with N-gaps; 11/15 elopomorph B rows list SH3RF3 alone, 4 also NLGN4XB; B-vs-A 126-nt clade margin >= 3 nt gadiforms and >= 4 nt elopomorphs), 18/18 N-free 78-nt Stylephorus + Gadiformes exon-3 loci share an AGA to TGA nonsense triplet aligning to zebrafish dhrsx residue 38 (E38) vs. intact AGA (4/5 longer exons, 5/6 wider panel, 191/324 = 59.0%) in Zeus faber, and 37/38 genomes retain assembled dhrsx homologs elsewhere (34 linked = 29 intact Ohnolog A ORFs + 1 disrupted Pacific cod A interval on NC_082388.1 starting CAG with codon-31 TAA stop and partial dhrsx 130/324 zf / 2/5 longer exons + 3 ORF-less A + 1 pre-3R; 2 split incl. M. productus uncertain linkage on JAOPJI010015445.1; 1 unlinked), while bounded endpoint neutral comparisons (<= 41 sense residues, codons 2-42) lead with 8 both-TGA Gadiformes pairs (1 aa diff vs. 57.01 expected) alongside all 9 flank-matched Gadiformes pairs (1 vs. 59.95), 2 N-free Gadiformes (0 vs. 19.44), 6 flank-matched Elopomorpha (2 vs. 22.91), 2 multi-marker B Elopomorpha (0 vs. 8.17), 3 N-free Elopomorpha (0 vs. 14.35), and 7th unmatched pair (1 vs. 34.40 at pS); PB.27739.1 (2,033 nt, 6 CCS, 0/18 fusions, 73/126 = 57.94% ORF GC, 97/106 = 91.51% upstream GC) links the 42-aa ORF and competing -106 ATG ovORF (nt 455 ATG to TTG creates ovORF His36Leu while UUG initiation is possible), separating paper CPAT (29,998/32,802 = 91.5%) from deposited SQANTI2/GMST (59,592/65,473 = 91.02%, start-less 158-aa CDS 3-479); recount3 gtexv2 matches GTEx Brain (16,786/16,894 = 99.36%), Target ALS (8,882/8,924 = 99.53%), 0 direct DHRSX, and resolves the sole pan-SRA long-range hit (SRR7094746) to nested ZBED1 exon 2; 100%-coverage Ribo-seq (1,070 rat hits across 5 cohorts, shared BioSample SAMN15014698; whole-c35 t=102/103/104 counts 99/23/14 [hi-per Adult Somata 2/71, both t=102]/15/69) replicates the rat batch split with Batch B surviving whole-c35 exclusion (94/112 = 83.93% UMI, 89/94 = 94.68% hi-per UMI) and whole-c35+36 removal (82/98 UMI, 77/81 hi-per UMI; 3/1,070 c20-26 P-sites vs. 131/1,070 overlapping inserts; 20/20 official .sra c7-19 spots = 8 distinct inserts scoped to 7-19, 9 with t=103), splits Mouse T2T into full-span ERP111066 brain (150/220 codons 1-42; exported L=29 control counts [1,125,971, 32,578, 27,504] = 94.93%) vs. partial SRP429843 (11/22), shows Macaque L=29 pos 113 sensitivity ([23, 9, 49] to [23, 9, 28]; 0 P-sites vs. 74 overlaps in [-106, 0), incl. 63 L=29 = 61 identical at -132 plus 2 at -4/-5), and in Human H9 Clontech smRNA defines explicit DMSO control denominators (67.24% L=25-35, 66.69% L=25-36, 66.01% matched), disambiguates 5' ends from exact P-sites (13 vs. 3 at -106, all 3 DMSO in Rep 3; 1 vs. 0 at 0), and establishes matched-control joint-rephasing LR invariance across all 4 offset rules (descriptive log score +14.77 all 25 / +9.83 collapsed 21; Reps 1-2 +8.51/+9.91 vs. Rep 3 -3.65; L>=31 +17.20 vs. L<=30 -2.43); exact KD19 subset-sum DP bounds P(max KD19 >= 634/190) <= 0.002420 (tail <= 8.71e-10) and dual-DP run-transition P <= 0.001601 (283,072,819/176,848,560,525, tail <= 1.654e-12; conditional simulation-specification discrepancy); MSV000080000/PXD004651 documents mouse-lung proteomics alongside lipidomics, mouse N-term is MQSLVSPVTK (I5V, -14.0157 Da), and human Ac-M(ox)QSLISPVTK collides at 0.0000 Da (C50H88N12O17S1) with ACTB EITALAPSTMK. Separately, under Tier 2 declared models (50 study runs + 1 smoke = 51 verified runs; 53 frozen files, 13/13 --self-test rebuilding all 31 positional arrays and 3 control kernels), proteomics.microprotein-evidence.v1 single-run 95% simultaneous Poisson bounds (dropped bins entered at observed count 0 within unchanged supports) stay positive in Rat Batch B excl. whole c35 (>= 6.68% c30-37, >= 3.06% c27-41) and excl. c35 + pos 99 (>= 1.23% / >= 0.47%), Mouse Brain L=29 (>= 7.05%), and pooled Macaque L=29 (42-aa >= 0.33%, ov129aa >= 3.55%; losing a positive 42-aa lower guarantee at 4dp precision 0.0000 when excluding ERR2812364 or ERR2812365), while exact-mean linear mixture sensitivity on human [47, 25, 52] yields single-kernel 13/31 <= p_0 <= 27/49, sharp ceilings <= 24.3041% (550/2263) and <= 25.2811% (L34+L28), outward-floored LP dual lower bounds across all 4 H9 DMSO sets (>= 50.92% bg on 27/36, >= 51.98% on 23, >= 51.79% on 28; >= 43.30% / >= 43.3041% SRR19165065 L=28), and a 7,875-table finite-sample multinomial illustration (p = 0.22514 / 0.17276).",
+      "what_settles_it": "Targeted PRM or SRM mass spectrometry on detergent-solubilized human cortex or iPSC-derived neurons using heavy-isotope synthetic standards for MQSLISPVTK (unmodified and Ac-M(ox)) and DVDCDHGI to resolve the exact ACTB C50H88N12O17S1 constitutional isomer by MS/MS fragment ions and retention time, plus an unconfounded dual-frame perturbation design (avoiding single-base nt 455 ATG to TTG mutagenesis, which introduces His36Leu in the competing 73-aa ovORF while near-cognate UUG initiation is possible) paired with independent measurements of both reading frames, RNA abundance and splicing, and peptide-versus-RNA rescue.",
+      "lixiviant_workflows": [
+        "proteomics.microprotein-evidence.v1",
+        "sequence.certified-compare.v1",
+        "sequence.adjudicate-locus.v1",
+        "sequence.fastq-qc.v2",
+        "sequence.paralog-molecule-support.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/proteomics/microprotein-evidence/",
+        "https://lixiviant.ai/docs/modules/sequence/certified-compare/",
+        "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/",
+        "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+        "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/human-linc03112-peptide/",
+      "verifier_script": "25-human-linc03112-peptide/verify_conjecture_25.py",
+      "verifier_runtime_s": 0.54,
+      "accessions": [
+        "NC_000023.11",
+        "NC_000024.10",
+        "GCF_036323735.1",
+        "GCA_050437135.1",
+        "GCF_960531495.2",
+        "GCA_056824565.1",
+        "PRJNA664117",
+        "SRP264878",
+        "SRP211959",
+        "ERP111066",
+        "SRP429843",
+        "SRP328685"
+      ],
+      "audited_date": "2026-12-25"
     }
   ]
 }

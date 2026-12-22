@@ -1,0 +1,257 @@
+{
+  "Zeus_faber_OhnologB_intact_ancestral": {
+    "check": "fish",
+    "inputs": {
+      "window": "inputs/evo_rna_pillar_b_ctrl_zeus_faber_ohnB.fa",
+      "protein": "inputs/evo_rna_pillar_b_dhrsx_zf_NP_001243648.1.fa",
+      "blocks": "inputs/evo_rna_pillar_b_ctrl_zeus_faber_ohnB_blocks.tsv",
+      "strand": "+",
+      "boundary": 0,
+      "window_genomic_bed0": [
+        2597983,
+        2656797
+      ],
+      "orf_genomic_bed0": [
+        2583083,
+        2583212
+      ],
+      "offset_past_orf_stop_bp": 14771
+    },
+    "sha256": {
+      "window": "c78296dd5fdd672feac8732f439d3a552604f5d8ccac99628a45d0150de8c15c",
+      "protein": "9d612a1b836c4de93afd4365f122dd14f73f0b0bcbe9dc591b9a611da58bc968",
+      "blocks": "46ceb83c9e0bb559b958987db86d4246accbb9a5b1aee26d68c0d95503e7ec7f"
+    },
+    "result": {
+      "scope": "Given accepted ungapped blocks only. Homology, chain validity and eligibility need independent review.",
+      "query_residues": 324,
+      "paired_residues": 191,
+      "identities": 114,
+      "paired_at_least_40_percent": true,
+      "downstream_bases_in_file": 58814,
+      "downstream_N_count": 0,
+      "blocks": [
+        {
+          "q": [
+            6,
+            34
+          ],
+          "g": [
+            851,
+            935
+          ],
+          "query": "CILGFIRLYLDGVKVLLYQLFNKSFRLP",
+          "subject": "CVLPSLKVYLVGLQVMLVQLFRRPFRLP",
+          "identities": 14
+        },
+        {
+          "q": [
+            35,
+            70
+          ],
+          "g": [
+            1929,
+            2034
+          ],
+          "query": "LPEQNGKVAIVTGGTRGMGYEISRHLVSLDMHVII",
+          "subject": "MPRQDGKVAIVTGGARGIGYEVARHMACLGAHVII",
+          "identities": 23
+        },
+        {
+          "q": [
+            93,
+            127
+          ],
+          "g": [
+            44901,
+            45003
+          ],
+          "query": "VEFMYLDLASLTSVRQFVQRYNAKGLPLHVLVNN",
+          "subject": "VEFQKLDLASLQSIHQFAQSFKERSLPLNTLVNN",
+          "identities": 20
+        },
+        {
+          "q": [
+            127,
+            197
+          ],
+          "g": [
+            45203,
+            45413
+          ],
+          "query": "AGVMLVPERRTEDGFELHFGLNYLGHFLLTNLLLGALRKTGKPGKCSRIVIMSSATHYGGRLTLDDLQGR",
+          "subject": "ASVMLVPEGRTEDGFEQHFGVNYLGHFLLTWLLLDRMKDSGKCGSFSRVVNLSSSAHRVGEIRLDDLNSR",
+          "identities": 44
+        },
+        {
+          "q": [
+            265,
+            289
+          ],
+          "g": [
+            57742,
+            57814
+          ],
+          "query": "RTPAEGASTAIYAAAASELEGIGG",
+          "subject": "QTPAEGAATVLYTALSPALEGEAG",
+          "identities": 13
+        }
+      ]
+    }
+  },
+  "Gadus_morhua_OhnologA_intact_sister_copy": {
+    "check": "fish",
+    "inputs": {
+      "window": "inputs/evo_rna_pillar_b_ctrl_gadus_morhua_ohnA.fa",
+      "protein": "inputs/evo_rna_pillar_b_dhrsx_zf_NP_001243648.1.fa",
+      "blocks": "inputs/evo_rna_pillar_b_ctrl_gadus_morhua_ohnA_blocks.tsv",
+      "strand": "+",
+      "boundary": 229
+    },
+    "sha256": {
+      "window": "ed7ac95076f630b4e2f3c4967f30243142abe9e0b98bd4ab098f6c4a769fc004",
+      "protein": "9d612a1b836c4de93afd4365f122dd14f73f0b0bcbe9dc591b9a611da58bc968",
+      "blocks": "ce48243be5f6384c470a929719ec5625d33bb08e3ae166dbea5d40e27e4baff4"
+    },
+    "result": {
+      "scope": "Given accepted ungapped blocks only. Homology, chain validity and eligibility need independent review.",
+      "query_residues": 324,
+      "paired_residues": 195,
+      "identities": 135,
+      "paired_at_least_40_percent": true,
+      "downstream_bases_in_file": 15430,
+      "downstream_N_count": 996,
+      "blocks": [
+        {
+          "q": [
+            3,
+            34
+          ],
+          "g": [
+            3823,
+            3916
+          ],
+          "query": "LLHCILGFIRLYLDGVKVLLYQLFNKSFRLP",
+          "subject": "LLAVFVPLMRVYLCGVKVLIYQLFNRSFTLP",
+          "identities": 19
+        },
+        {
+          "q": [
+            35,
+            70
+          ],
+          "g": [
+            8853,
+            8958
+          ],
+          "query": "LPEQNGKVAIVTGGTRGMGYEISRHLVSLDMHVII",
+          "subject": "LPRQNGRVAIVTGGARGMGFEIARHLAGLGMHVLI",
+          "identities": 26
+        },
+        {
+          "q": [
+            94,
+            127
+          ],
+          "g": [
+            9918,
+            10017
+          ],
+          "query": "EFMYLDLASLTSVRQFVQRYNAKGLPLHVLVNN",
+          "subject": "EFLYLDMASQKSVRLFAQRFKDRGLPLHVLVNN",
+          "identities": 23
+        },
+        {
+          "q": [
+            127,
+            197
+          ],
+          "g": [
+            11139,
+            11349
+          ],
+          "query": "AGVMLVPERRTEDGFELHFGLNYLGHFLLTNLLLGALRKTGKPGKCSRIVIMSSATHYGGRLTLDDLQGR",
+          "subject": "AGVMLVPELQTEEGVELHYGLNFLGHFLLTGLLLETLARSGTPGRSARVVNMASATHYGGRLDLDNLNSR",
+          "identities": 47
+        },
+        {
+          "q": [
+            263,
+            289
+          ],
+          "g": [
+            14581,
+            14659
+          ],
+          "query": "LFRTPAEGASTAIYAAAASELEGIGG",
+          "subject": "LVQTPAEGASTAIYAAVSPELEGVGG",
+          "identities": 20
+        }
+      ]
+    }
+  },
+  "Gadus_morhua_OhnologB_post_loss_ex3_tga_scar": {
+    "check": "fish",
+    "inputs": {
+      "window": "inputs/evo_rna_pillar_b_scar_gadus_morhua_ohnB.fa",
+      "protein": "inputs/evo_rna_pillar_b_dhrsx_zf_NP_001243648.1.fa",
+      "blocks": "inputs/evo_rna_pillar_b_scar_gadus_morhua_ohnB_blocks.tsv",
+      "strand": "+",
+      "boundary": 229
+    },
+    "sha256": {
+      "window": "b0a999e58b57f75f2ef30a19b2bd861fc6baa4da389a3f9c3641c7287af38079",
+      "protein": "9d612a1b836c4de93afd4365f122dd14f73f0b0bcbe9dc591b9a611da58bc968",
+      "blocks": "87f79b17d4e7c74250a1adc0bbb2959f33ac89fb560d77619eea3909c2ee7a23"
+    },
+    "result": {
+      "scope": "Given accepted ungapped blocks only. Homology, chain validity and eligibility need independent review.",
+      "query_residues": 324,
+      "paired_residues": 26,
+      "identities": 14,
+      "paired_at_least_40_percent": false,
+      "downstream_bases_in_file": 12830,
+      "downstream_N_count": 0,
+      "blocks": [
+        {
+          "q": [
+            38,
+            64
+          ],
+          "g": [
+            11981,
+            12059
+          ],
+          "query": "QNGKVAIVTGGTRGMGYEISRHLVSL",
+          "subject": "QDGKVAIVTGGAMGFGDEVPCYMACL",
+          "identities": 14
+        }
+      ]
+    }
+  },
+  "compact_control_vs_full_window_reconciliation": {
+    "Gadus_morhua_OhnologA": {
+      "compact_control_paired_residues": 195,
+      "full_400kb_window_paired_residues": 261,
+      "query_length_aa": 324,
+      "delta_residues": -66,
+      "exact_cause": "The full 400-kb window chain (min_score=50, allowing <=6-aa query overhang between exons) chains 6 exons covering 261/324 aa, including exon 7 q[193:266] (73 aa, score 219, 0 stops), which overhangs exon 6 q[127:197] by 4 aa and exon 8 q[263:289] by 3 aa. Strict zero-overlap chaining required for compact ungapped block verification excludes q[193:266], reducing covered residues by 73 - 4 - 3 = 66 (261 -> 195/324; both comfortably exceed the 40% = 130/324 threshold)."
+    },
+    "Gadus_morhua_OhnologB": {
+      "compact_control_paired_residues": 26,
+      "full_400kb_window_paired_residues": 29,
+      "query_length_aa": 324,
+      "delta_residues": -3,
+      "exact_cause": "The full 400-kb window hit covers 29/324 aa at q[35:64] (IP*QDGKVAIVTGGAMGFGDEVPCYMACL), containing the exon-3 TGA stop codon at 0-based query index 37 (1-based zebrafish dhrsx residue 38, E38 in NP_001243648.1). Stop-free block trimming for compact verification removes the 3-residue prefix IP* (q[35:38]), leaving 26/324 aa at q[38:64] (both well below 130/324)."
+    },
+    "Zeus_faber_OhnologB": {
+      "compact_control_paired_residues": 191,
+      "full_400kb_window_paired_residues": 191,
+      "query_length_aa": 324,
+      "delta_residues": 0,
+      "exact_cause": "All 5 compact ungapped blocks are non-overlapping and stop-free in both full and compact runs (191/324 = 59.0% zf_dhrsx coverage), corresponding to 4/5 intact longer exons (ex5_intact_no_stop_count = 4) and 5/6 in the wider exon panel (ex6_intact_no_stop_count = 5); the 5 detected ungapped blocks are kept distinct from the 5-longer-exon denominator (0/5 in disrupted B loci) and do not define the full exon count of the gene.",
+      "longer_exons_intact_of_5": 4,
+      "wider_panel_exons_intact_of_6": 5
+    }
+  }
+}

@@ -1,0 +1,2424 @@
+{
+  "workflow_id": "proteomics.microprotein-evidence.v1",
+  "evidence_regime": "95% simultaneous Poisson confidence box (target_error=1/20, outward-rounded 4dp)",
+  "kernels": {
+    "rat_batch_b_L28": [
+      [
+        28,
+        12,
+        "9395/10000"
+      ],
+      [
+        28,
+        11,
+        "577/10000"
+      ],
+      [
+        28,
+        10,
+        "28/10000"
+      ]
+    ],
+    "mouse_brain_L29": [
+      [
+        29,
+        12,
+        "9493/10000"
+      ],
+      [
+        29,
+        11,
+        "275/10000"
+      ],
+      [
+        29,
+        10,
+        "232/10000"
+      ]
+    ],
+    "macaque_brain_L29": [
+      [
+        29,
+        12,
+        "9371/10000"
+      ],
+      [
+        29,
+        11,
+        "349/10000"
+      ],
+      [
+        29,
+        10,
+        "280/10000"
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "run_label": "rat_bb_L28_c30_37_raw",
+      "suite": "baseline_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 30-37 [87,111)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "Raw, all reads",
+      "total_kept": 152,
+      "frame_counts": [
+        143,
+        9,
+        0
+      ],
+      "psite_rel_counts": [
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          3
+        ],
+        [
+          90,
+          18
+        ],
+        [
+          93,
+          2
+        ],
+        [
+          96,
+          10
+        ],
+        [
+          99,
+          22
+        ],
+        [
+          102,
+          86
+        ],
+        [
+          103,
+          4
+        ],
+        [
+          105,
+          4
+        ],
+        [
+          106,
+          2
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.3976,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c30_37_umi",
+      "suite": "baseline_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 30-37 [87,111)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "UMI, all molecules",
+      "total_kept": 74,
+      "frame_counts": [
+        71,
+        3,
+        0
+      ],
+      "psite_rel_counts": [
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          90,
+          7
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          96,
+          5
+        ],
+        [
+          99,
+          17
+        ],
+        [
+          102,
+          37
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          106,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.2023,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c30_37_umi_no_c35",
+      "suite": "baseline_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 30-37 [87,111)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "UMI, exclude psite_rel == 102 only (retains 1 UMI at psite_rel == 103)",
+      "total_kept": 37,
+      "frame_counts": [
+        34,
+        3,
+        0
+      ],
+      "psite_rel_counts": [
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          90,
+          7
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          96,
+          5
+        ],
+        [
+          99,
+          17
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          106,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0656,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c27_41_raw",
+      "suite": "baseline_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 27-41 [78,123)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "Raw, all reads",
+      "total_kept": 159,
+      "frame_counts": [
+        144,
+        13,
+        2
+      ],
+      "psite_rel_counts": [
+        [
+          79,
+          3
+        ],
+        [
+          80,
+          2
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          3
+        ],
+        [
+          90,
+          18
+        ],
+        [
+          93,
+          2
+        ],
+        [
+          96,
+          10
+        ],
+        [
+          99,
+          22
+        ],
+        [
+          102,
+          86
+        ],
+        [
+          103,
+          4
+        ],
+        [
+          105,
+          4
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          112,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.2388,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c27_41_umi",
+      "suite": "baseline_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 27-41 [78,123)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "UMI, all molecules",
+      "total_kept": 78,
+      "frame_counts": [
+        72,
+        5,
+        1
+      ],
+      "psite_rel_counts": [
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          90,
+          7
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          96,
+          5
+        ],
+        [
+          99,
+          17
+        ],
+        [
+          102,
+          37
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          112,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.1049,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c27_41_umi_no_c35",
+      "suite": "baseline_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 27-41 [78,123)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "UMI, exclude psite_rel == 102 only (retains 1 UMI at psite_rel == 103)",
+      "total_kept": 41,
+      "frame_counts": [
+        35,
+        5,
+        1
+      ],
+      "psite_rel_counts": [
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          90,
+          7
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          96,
+          5
+        ],
+        [
+          99,
+          17
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          112,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0303,
+        1.0
+      ]
+    },
+    {
+      "run_label": "mouse_brain_L29_c27_42_known_raw",
+      "suite": "baseline_known_raw",
+      "species": "Mus_musculus",
+      "window": "codons 27-42 [78,126)",
+      "read_length": 29,
+      "target_source": "Mouse_42aa",
+      "mask": "ERP111066 2 brains, raw L=29",
+      "total_kept": 105,
+      "frame_counts": [
+        79,
+        22,
+        4
+      ],
+      "psite_rel_counts": [
+        [
+          78,
+          2
+        ],
+        [
+          87,
+          5
+        ],
+        [
+          90,
+          9
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          94,
+          1
+        ],
+        [
+          95,
+          4
+        ],
+        [
+          96,
+          1
+        ],
+        [
+          99,
+          17
+        ],
+        [
+          102,
+          4
+        ],
+        [
+          103,
+          11
+        ],
+        [
+          105,
+          2
+        ],
+        [
+          106,
+          4
+        ],
+        [
+          111,
+          5
+        ],
+        [
+          118,
+          6
+        ],
+        [
+          120,
+          27
+        ],
+        [
+          123,
+          6
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0705,
+        0.9863
+      ]
+    },
+    {
+      "run_label": "macaque_L29_c26_38_target_42aa",
+      "suite": "baseline_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_42aa",
+      "mask": "ERP111066 3 brains, raw L=29",
+      "total_kept": 70,
+      "frame_counts": [
+        20,
+        7,
+        43
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          2
+        ],
+        [
+          77,
+          5
+        ],
+        [
+          78,
+          8
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          3
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          5
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          4
+        ],
+        [
+          101,
+          3
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          21
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0033,
+        0.9322
+      ]
+    },
+    {
+      "run_label": "macaque_L29_c26_38_rival_ov129aa",
+      "suite": "baseline_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_ov129aa",
+      "mask": "ERP111066 3 brains, raw L=29",
+      "total_kept": 70,
+      "frame_counts": [
+        20,
+        7,
+        43
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          2
+        ],
+        [
+          77,
+          5
+        ],
+        [
+          78,
+          8
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          3
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          5
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          4
+        ],
+        [
+          101,
+          3
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          21
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0355,
+        0.9914
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c30_37_umi_no_c35_whole",
+      "suite": "sensitivity_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 30-37 [87,111)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "UMI, exclude whole codon 35 (psite_rel in {102,103,104})",
+      "runs_included": null,
+      "excluded_psite_rel": [
+        102,
+        103,
+        104
+      ],
+      "total_kept": 36,
+      "frame_counts": [
+        34,
+        2,
+        0
+      ],
+      "psite_rel_counts": [
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          90,
+          7
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          96,
+          5
+        ],
+        [
+          99,
+          17
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          106,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0668,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c30_37_raw_no_c35_whole",
+      "suite": "sensitivity_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 30-37 [87,111)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "Raw, exclude whole codon 35 (psite_rel in {102,103,104})",
+      "runs_included": null,
+      "excluded_psite_rel": [
+        102,
+        103,
+        104
+      ],
+      "total_kept": 62,
+      "frame_counts": [
+        57,
+        5,
+        0
+      ],
+      "psite_rel_counts": [
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          3
+        ],
+        [
+          90,
+          18
+        ],
+        [
+          93,
+          2
+        ],
+        [
+          96,
+          10
+        ],
+        [
+          99,
+          22
+        ],
+        [
+          105,
+          4
+        ],
+        [
+          106,
+          2
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.1441,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c30_37_umi_no_c35_whole_no_p99",
+      "suite": "sensitivity_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 30-37 [87,111)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "UMI, exclude whole codon 35 (102..104) AND pos 99",
+      "runs_included": null,
+      "excluded_psite_rel": [
+        99,
+        102,
+        103,
+        104
+      ],
+      "total_kept": 19,
+      "frame_counts": [
+        17,
+        2,
+        0
+      ],
+      "psite_rel_counts": [
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          90,
+          7
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          96,
+          5
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          106,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0123,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c27_41_umi_no_c35_whole",
+      "suite": "sensitivity_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 27-41 [78,123)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "UMI, exclude whole codon 35 (psite_rel in {102,103,104})",
+      "runs_included": null,
+      "excluded_psite_rel": [
+        102,
+        103,
+        104
+      ],
+      "total_kept": 40,
+      "frame_counts": [
+        35,
+        4,
+        1
+      ],
+      "psite_rel_counts": [
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          90,
+          7
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          96,
+          5
+        ],
+        [
+          99,
+          17
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          112,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0306,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c27_41_raw_no_c35_whole",
+      "suite": "sensitivity_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 27-41 [78,123)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "Raw, exclude whole codon 35 (psite_rel in {102,103,104})",
+      "runs_included": null,
+      "excluded_psite_rel": [
+        102,
+        103,
+        104
+      ],
+      "total_kept": 69,
+      "frame_counts": [
+        58,
+        9,
+        2
+      ],
+      "psite_rel_counts": [
+        [
+          79,
+          3
+        ],
+        [
+          80,
+          2
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          3
+        ],
+        [
+          90,
+          18
+        ],
+        [
+          93,
+          2
+        ],
+        [
+          96,
+          10
+        ],
+        [
+          99,
+          22
+        ],
+        [
+          105,
+          4
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          112,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0709,
+        1.0
+      ]
+    },
+    {
+      "run_label": "rat_bb_L28_c27_41_umi_no_c35_whole_no_p99",
+      "suite": "sensitivity_known_raw",
+      "species": "Rattus_norvegicus",
+      "window": "codons 27-41 [78,123)",
+      "read_length": 28,
+      "target_source": "Rat_Dhrsxl1_42aa",
+      "mask": "UMI, exclude whole codon 35 (102..104) AND pos 99",
+      "runs_included": null,
+      "excluded_psite_rel": [
+        99,
+        102,
+        103,
+        104
+      ],
+      "total_kept": 23,
+      "frame_counts": [
+        18,
+        4,
+        1
+      ],
+      "psite_rel_counts": [
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          90,
+          7
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          96,
+          5
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          112,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0047,
+        1.0
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_drop113_42aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_42aa",
+      "mask": "All 3 animals, exclude pos 113 peak (n=21)",
+      "runs_included": [
+        "ERR2812364",
+        "ERR2812365",
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [
+        113
+      ],
+      "total_kept": 49,
+      "frame_counts": [
+        20,
+        7,
+        22
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          2
+        ],
+        [
+          77,
+          5
+        ],
+        [
+          78,
+          8
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          3
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          5
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          4
+        ],
+        [
+          101,
+          3
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          107,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0038,
+        0.9942
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_drop113_ov129aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_ov129aa",
+      "mask": "All 3 animals, exclude pos 113 peak (n=21)",
+      "runs_included": [
+        "ERR2812364",
+        "ERR2812365",
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [
+        113
+      ],
+      "total_kept": 49,
+      "frame_counts": [
+        20,
+        7,
+        22
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          2
+        ],
+        [
+          77,
+          5
+        ],
+        [
+          78,
+          8
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          3
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          5
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          4
+        ],
+        [
+          101,
+          3
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          107,
+          1
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0001,
+        0.9894
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_drop78_42aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_42aa",
+      "mask": "All 3 animals, exclude pos 78 largest F0 peak (n=8)",
+      "runs_included": [
+        "ERR2812364",
+        "ERR2812365",
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [
+        78
+      ],
+      "total_kept": 62,
+      "frame_counts": [
+        12,
+        7,
+        43
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          2
+        ],
+        [
+          77,
+          5
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          3
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          5
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          4
+        ],
+        [
+          101,
+          3
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          21
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0003,
+        0.9216
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_drop78_ov129aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_ov129aa",
+      "mask": "All 3 animals, exclude pos 78 largest F0 peak (n=8)",
+      "runs_included": [
+        "ERR2812364",
+        "ERR2812365",
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [
+        78
+      ],
+      "total_kept": 62,
+      "frame_counts": [
+        12,
+        7,
+        43
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          2
+        ],
+        [
+          77,
+          5
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          3
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          5
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          4
+        ],
+        [
+          101,
+          3
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          21
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0393,
+        0.9981
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_loao_no64_42aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_42aa",
+      "mask": "Leave-one-animal-out: exclude ERR2812364 (keep 65+66)",
+      "runs_included": [
+        "ERR2812365",
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 41,
+      "frame_counts": [
+        12,
+        2,
+        27
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          1
+        ],
+        [
+          77,
+          2
+        ],
+        [
+          78,
+          3
+        ],
+        [
+          80,
+          4
+        ],
+        [
+          84,
+          2
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          90,
+          3
+        ],
+        [
+          95,
+          1
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          4
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          14
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0,
+        0.9627
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_loao_no64_ov129aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_ov129aa",
+      "mask": "Leave-one-animal-out: exclude ERR2812364 (keep 65+66)",
+      "runs_included": [
+        "ERR2812365",
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 41,
+      "frame_counts": [
+        12,
+        2,
+        27
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          1
+        ],
+        [
+          77,
+          2
+        ],
+        [
+          78,
+          3
+        ],
+        [
+          80,
+          4
+        ],
+        [
+          84,
+          2
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          90,
+          3
+        ],
+        [
+          95,
+          1
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          4
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          14
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0202,
+        1.0
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_loao_no65_42aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_42aa",
+      "mask": "Leave-one-animal-out: exclude ERR2812365 (keep 64+66)",
+      "runs_included": [
+        "ERR2812364",
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 42,
+      "frame_counts": [
+        10,
+        6,
+        26
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          2
+        ],
+        [
+          77,
+          3
+        ],
+        [
+          78,
+          5
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          3
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          99,
+          1
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          11
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0,
+        0.9706
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_loao_no65_ov129aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_ov129aa",
+      "mask": "Leave-one-animal-out: exclude ERR2812365 (keep 64+66)",
+      "runs_included": [
+        "ERR2812364",
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 42,
+      "frame_counts": [
+        10,
+        6,
+        26
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          2
+        ],
+        [
+          77,
+          3
+        ],
+        [
+          78,
+          5
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          3
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          99,
+          1
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          11
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0133,
+        0.9988
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_loao_no66_42aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_42aa",
+      "mask": "Leave-one-animal-out: exclude ERR2812366 (keep 64+65)",
+      "runs_included": [
+        "ERR2812364",
+        "ERR2812365"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 57,
+      "frame_counts": [
+        18,
+        6,
+        33
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          1
+        ],
+        [
+          77,
+          5
+        ],
+        [
+          78,
+          8
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          2
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          3
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          4
+        ],
+        [
+          95,
+          1
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          3
+        ],
+        [
+          101,
+          3
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          113,
+          17
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0034,
+        0.9499
+      ]
+    },
+    {
+      "run_label": "mac_L29_c26_38_loao_no66_ov129aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 26-38 [75,114)",
+      "read_length": 29,
+      "target_source": "Macaque_ov129aa",
+      "mask": "Leave-one-animal-out: exclude ERR2812366 (keep 64+65)",
+      "runs_included": [
+        "ERR2812364",
+        "ERR2812365"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 57,
+      "frame_counts": [
+        18,
+        6,
+        33
+      ],
+      "psite_rel_counts": [
+        [
+          76,
+          1
+        ],
+        [
+          77,
+          5
+        ],
+        [
+          78,
+          8
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          2
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          3
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          4
+        ],
+        [
+          95,
+          1
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          3
+        ],
+        [
+          101,
+          3
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          113,
+          17
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0263,
+        0.9925
+      ]
+    },
+    {
+      "run_label": "mac_L29_c27_38_animal64_42aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 27-38 [78,114)",
+      "read_length": 29,
+      "target_source": "Macaque_42aa",
+      "mask": "Single-animal ERR2812364 codons 27-38",
+      "runs_included": [
+        "ERR2812364"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 25,
+      "frame_counts": [
+        8,
+        4,
+        13
+      ],
+      "psite_rel_counts": [
+        [
+          78,
+          5
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          2
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          2
+        ],
+        [
+          95,
+          1
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          113,
+          7
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0032,
+        0.9887
+      ]
+    },
+    {
+      "run_label": "mac_L29_c27_38_animal64_ov129aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 27-38 [78,114)",
+      "read_length": 29,
+      "target_source": "Macaque_ov129aa",
+      "mask": "Single-animal ERR2812364 codons 27-38",
+      "runs_included": [
+        "ERR2812364"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 25,
+      "frame_counts": [
+        8,
+        4,
+        13
+      ],
+      "psite_rel_counts": [
+        [
+          78,
+          5
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          80,
+          2
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          90,
+          2
+        ],
+        [
+          95,
+          1
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          113,
+          7
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0047,
+        0.9942
+      ]
+    },
+    {
+      "run_label": "mac_L29_c27_38_animal65_42aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 27-38 [78,114)",
+      "read_length": 29,
+      "target_source": "Macaque_42aa",
+      "mask": "Single-animal ERR2812365 codons 27-38",
+      "runs_included": [
+        "ERR2812365"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 26,
+      "frame_counts": [
+        10,
+        1,
+        15
+      ],
+      "psite_rel_counts": [
+        [
+          78,
+          3
+        ],
+        [
+          84,
+          2
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          90,
+          2
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          3
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          113,
+          10
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0008,
+        0.977
+      ]
+    },
+    {
+      "run_label": "mac_L29_c27_38_animal65_ov129aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 27-38 [78,114)",
+      "read_length": 29,
+      "target_source": "Macaque_ov129aa",
+      "mask": "Single-animal ERR2812365 codons 27-38",
+      "runs_included": [
+        "ERR2812365"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 26,
+      "frame_counts": [
+        10,
+        1,
+        15
+      ],
+      "psite_rel_counts": [
+        [
+          78,
+          3
+        ],
+        [
+          84,
+          2
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          90,
+          2
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          3
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          113,
+          10
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0118,
+        0.9986
+      ]
+    },
+    {
+      "run_label": "mac_L29_c27_38_animal66_42aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 27-38 [78,114)",
+      "read_length": 29,
+      "target_source": "Macaque_42aa",
+      "mask": "Single-animal ERR2812366 codons 27-38",
+      "runs_included": [
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 12,
+      "frame_counts": [
+        2,
+        0,
+        10
+      ],
+      "psite_rel_counts": [
+        [
+          80,
+          4
+        ],
+        [
+          90,
+          1
+        ],
+        [
+          95,
+          1
+        ],
+        [
+          99,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          4
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0,
+        0.9965
+      ]
+    },
+    {
+      "run_label": "mac_L29_c27_38_animal66_ov129aa",
+      "suite": "sensitivity_known_raw",
+      "species": "Macaca_mulatta",
+      "window": "codons 27-38 [78,114)",
+      "read_length": 29,
+      "target_source": "Macaque_ov129aa",
+      "mask": "Single-animal ERR2812366 codons 27-38",
+      "runs_included": [
+        "ERR2812366"
+      ],
+      "excluded_psite_rel": [],
+      "total_kept": 12,
+      "frame_counts": [
+        2,
+        0,
+        10
+      ],
+      "psite_rel_counts": [
+        [
+          80,
+          4
+        ],
+        [
+          90,
+          1
+        ],
+        [
+          95,
+          1
+        ],
+        [
+          99,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          113,
+          4
+        ]
+      ],
+      "outward_4dp_bounds": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "edited_bin_and_scope_notes": {
+    "dropped_position_encoding": "In every peak-exclusion sensitivity run (rat codon-35 t=102, whole codon-35 t=102..104, and pos 99; macaque pos 113 and pos 78), the declared ORF window extents and full set of reachable raw (read_length, position) categories remain unchanged from the baseline run (e.g., 26 reachable categories in rat c30-37, 41 in macaque c26-38), while dropped positions are removed from the sparse observed-count list. Consequently, each dropped position enters the simultaneous Poisson count model with observed count 0 (an edited-data sensitivity under an observed-zero bin constraint, rather than omission of that bin from the observation support). A zero-constrained bin can alter the resulting interval compared with leaving the bin unconstrained.",
+    "simultaneous_poisson_scope": "Each 95% simultaneous Poisson confidence box applies strictly within its own single-run declared model family (declared ORF extents, fixed calibration kernel, and independent Poisson bin counts). Coverage does not extend across post-hoc peak selection, duplicate/UMI dependence, calibration uncertainty, or all sensitivity runs simultaneously.",
+    "zero_endpoint_precision_scope": "Where leave-one-animal-out (excl_ERR2812364, excl_ERR2812365) or single-animal (ERR2812366) intervals display a 0.0 (0.0000) lower endpoint, this indicates loss of a positive lower guarantee at 4-decimal outward precision; a rounded lower endpoint or an outer enclosure touching zero does not by itself establish a feasible exact-zero allocation.",
+    "public_verification_scope": "Public verification deterministically rebuilds all 31 sparse positional count arrays (22 distinct vectors), totals, frame counts, and all 3 rounded control kernels (rat L=28, mouse L=29, macaque L=29) from frozen hit TSVs and control calibrations, and checks exact cross-file transcription of the outward-rounded 4dp endpoints; the interval solver and unrounded endpoints remain Tier 2 workflow outputs."
+  }
+}

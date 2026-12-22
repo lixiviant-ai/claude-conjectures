@@ -1,0 +1,99 @@
+{
+  "peptide": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+  "length_aa": 42,
+  "window_width_aa": 19,
+  "window_geometry": "linear_non_circular",
+  "number_of_linear_windows": 24,
+  "hydrophobicity_scale": "unweighted_Kyte_Doolittle_integer_tenths",
+  "overall_mean_kd": 1.521429,
+  "native_peak_tenths_sum": 634,
+  "native_peak_mean_kd": 3.336842,
+  "native_peak_span_1based": [
+    11,
+    29
+  ],
+  "native_peak_sequence": "AILVALFIFAILLILYVIL",
+  "combinatorial_dp": {
+    "all_labelled_19_subsets": 446775310800,
+    "qualifying_subsets_ge_native_634": 45038376,
+    "qualifying_subsets_gt_native_635": 42749843,
+    "qualifying_subsets_ge_3p0_570": 720011294,
+    "one_window_prob_ge_native_fraction": "625533/6205212650",
+    "one_window_prob_ge_native_float": 0.00010080766531022914,
+    "union_bound_any_window_ge_native_fraction": "7506396/3102606325",
+    "union_bound_any_window_ge_native_float": 0.0024193839674454994,
+    "binomial_tail_ge_17_of_1000_at_union_upper": 8.701325418220335e-10,
+    "binomial_tail_ge_17_of_1000_conservative_cap": 8.71e-10,
+    "dp_runtime_seconds": 0.0777,
+    "dependence_note": "The union bound over all 24 linear 19-aa windows holds under arbitrary overlap dependence within a permutation without assuming window independence.",
+    "union_bound_outward_6dp_cap": 0.00242,
+    "union_bound_outward_label": "<= 0.002420 (exact 7506396/3102606325 = 0.002419383967...)"
+  },
+  "monte_carlo_sensitivity": {
+    "library": "numpy 2.4.0",
+    "rng": "PCG64 default_rng",
+    "seed": 25,
+    "trials": 2000000,
+    "runtime_seconds": 2.277,
+    "events": {
+      "peak_ge_native_634": {
+        "cutoff_tenths": 634,
+        "cutoff_mean_kd": 3.336842,
+        "hits": 3058,
+        "fraction": 0.001529,
+        "percent": 0.1529
+      },
+      "peak_gt_native_635": {
+        "cutoff_tenths": 635,
+        "cutoff_mean_kd": 3.342105,
+        "hits": 2898,
+        "fraction": 0.001449,
+        "percent": 0.1449
+      },
+      "peak_ge_3p0_illustrative_570": {
+        "cutoff_tenths": 570,
+        "cutoff_mean_kd": 3.0,
+        "hits": 39103,
+        "fraction": 0.0195515,
+        "percent": 1.95515
+      }
+    }
+  },
+  "conditional_interpretation": "Conditional simulation-specification discrepancy only: under uniform permutations of all 42 residues, 24 linear 19-aa windows, and unweighted Kyte-Doolittle mean >= native peak (634/190 = 3.336842), the combinatorial union bound limits P(max KD_19 >= native) to <= 0.002420 (exact 7506396/3102606325) and P(Bin(1000, p_union) >= 17) to <= 8.71e-10; the sharper exact run-transition bound limits P(max KD_19 >= native) to <= 0.001601 (exact 283072819/176848560525) and P(Bin(1000, p_run) >= 17) to <= 1.654e-12. An illustrative lower cutoff (>= 3.0, yielding 1.955% in Monte Carlo) readily accommodates 17/1000. Reconciling the reported 17/1000 figure requires Conjecture #25's exact event definition, hydrophobicity scale, threshold, terminal/charge restrictions, shuffle rule, and random seed; these bounds do not imply error or misconduct and leave biological function and membrane localization open.",
+  "exact_run_transition_bound": {
+    "method": "Let A_i mark linear 19-aa window i (i = 1..24) reaching the cutoff KD sum in tenths under a uniform permutation of 42 labelled positions. Every permutation with any hit contains at least one run start, so P(any hit) <= E[run starts] = p + 23*(p - q), where p = P(A_1) and q = P(A_1 and A_2). The adjacent-window joint numerator is cross-checked by two independent exact DP formulations.",
+    "by_cutoff_tenths": {
+      "570": {
+        "single_window_p_fraction": "360005647/223387655400",
+        "adjacent_joint_q_numerator": 145236124542,
+        "adjacent_joint_q_denominator": 195240810819600,
+        "adjacent_joint_q_fraction": "24206020757/32540135136600",
+        "run_transition_any_hit_upper_fraction": "782431733/36276627800",
+        "run_transition_any_hit_upper_float": 0.02156848032605721,
+        "run_transition_any_hit_outward_6dp_cap": 0.021569,
+        "binomial_tail_ge_17_of_1000_exact_float": 0.8673185785968002
+      },
+      "634": {
+        "single_window_p_fraction": "625533/6205212650",
+        "adjacent_joint_q_numerator": 6950004144,
+        "adjacent_joint_q_denominator": 195240810819600,
+        "adjacent_joint_q_fraction": "144791753/4067516892075",
+        "run_transition_any_hit_upper_fraction": "283072819/176848560525",
+        "run_transition_any_hit_upper_float": 0.0016006509646426198,
+        "run_transition_any_hit_outward_6dp_cap": 0.001601,
+        "binomial_tail_ge_17_of_1000_exact_float": 1.6530331162062442e-12,
+        "binomial_tail_ge_17_of_1000_outward_cap": 1.654e-12
+      },
+      "635": {
+        "single_window_p_fraction": "42749843/446775310800",
+        "adjacent_joint_q_numerator": 6565931236,
+        "adjacent_joint_q_denominator": 195240810819600,
+        "adjacent_joint_q_fraction": "1641482809/48810202704900",
+        "run_transition_any_hit_upper_fraction": "3231999293/2122182726300",
+        "run_transition_any_hit_upper_float": 0.0015229599472967872,
+        "run_transition_any_hit_outward_6dp_cap": 0.001523,
+        "binomial_tail_ge_17_of_1000_exact_float": 7.62363964853671e-13
+      }
+    }
+  }
+}

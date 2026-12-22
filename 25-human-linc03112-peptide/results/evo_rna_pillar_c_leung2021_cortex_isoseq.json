@@ -1,0 +1,237 @@
+{
+  "source": "Leung et al. 2021 (Cell Reports, DOI 10.1016/j.celrep.2021.110022; PRJNA664117; Zenodo 7611814 & 5588498)",
+  "isoform_ids": {
+    "HumanCTX": "PB.27739.1",
+    "AdultCTX": "PB.22049.1"
+  },
+  "donor_sample": "AdultCTX5 (A194-95)",
+  "smrt_movie": "m54082_180817_142929",
+  "supporting_ccs_read_count": 6,
+  "supporting_ccs_read_ids": [
+    "m54082_180817_142929/11665667/ccs",
+    "m54082_180817_142929/51118610/ccs",
+    "m54082_180817_142929/53543871/ccs",
+    "m54082_180817_142929/64619225/ccs",
+    "m54082_180817_142929/72942486/ccs",
+    "m54082_180817_142929/73728481/ccs"
+  ],
+  "genomic_build": "GRCh38",
+  "chrom": "chrX",
+  "strand": "-",
+  "exons_1based_inclusive": [
+    [
+      2583844,
+      2584608
+    ],
+    [
+      2566025,
+      2567292
+    ]
+  ],
+  "intron_1based_inclusive": [
+    2567293,
+    2583843
+  ],
+  "transcript_length_nt": 2033,
+  "five_prime_utr_to_42aa_atg_nt": 454,
+  "contains_intact_42aa_orf": true,
+  "orf_42aa_1based": [
+    455,
+    583
+  ],
+  "orf_42aa_frame": 1,
+  "orf_42aa_atg_length_rank": 10,
+  "contains_upstream_minus106_atg_73aa_ovorf": true,
+  "ovorf_73aa_1based": [
+    349,
+    570
+  ],
+  "ovorf_73aa_frame": 0,
+  "ovorf_73aa_atg_length_rank": 5,
+  "longest_atg_orf_1based": [
+    979,
+    1311
+  ],
+  "longest_atg_orf_aa_len": 110,
+  "sqanti2_gmst_coding_call": "coding",
+  "sqanti2_gmst_cds_1based": [
+    3,
+    479
+  ],
+  "sqanti2_gmst_orf_aa_len": 158,
+  "sqanti2_gmst_frame": 2,
+  "sqanti2_gmst_has_atg_start": false,
+  "sqanti2_gmst_in_frame_with_42aa": false,
+  "sqanti2_gmst_in_frame_with_73aa_ovorf": false,
+  "sqanti2_within_cage_peak": true,
+  "sqanti2_dist_to_cage_peak_bp": 2,
+  "sqanti2_polyA_motif": "AATAAA",
+  "sqanti2_rts_stage": "FALSE",
+  "sqanti2_humanctx_total_isoforms": 65473,
+  "sqanti2_humanctx_coding_isoforms": 59592,
+  "sqanti2_humanctx_coding_pct": 91.02,
+  "unfiltered_cupcake_humanctx_locus_isoforms": 18,
+  "unfiltered_cupcake_linc03112_to_dhrsx_fusions": 0,
+  "fetal_datasets_detecting_linc03112_orf_exon": 0,
+  "top_10_atg_orfs": [
+    {
+      "aa_len": 110,
+      "start_1based": 979,
+      "end_1based": 1311,
+      "frame": 0,
+      "peptide": "MTVNKDKGHLPHPSLILPSHHWVTRTHGQCHLWGHAGICNLHPSLWSHPAISAPLPGPFCCEVFVHLALVQSRNSQGFQCPREAHWNCLLLLLARDVHRTNQLQIIPSLE",
+      "length_rank": 1
+    },
+    {
+      "aa_len": 87,
+      "start_1based": 1418,
+      "end_1based": 1681,
+      "frame": 1,
+      "peptide": "MLQGRDTEDSPSSLLPSDPKYSYPVCCKKEKSCLGRTASPYRYRLGTLHMKQESQKFLEANLAFVTARPTGCVRHILNLITCESCIA",
+      "length_rank": 2
+    },
+    {
+      "aa_len": 82,
+      "start_1based": 1058,
+      "end_1based": 1306,
+      "frame": 1,
+      "peptide": "MGSVTSGAMLASVTSIHPCGPIQPSLPPCLAHSVVKFSSTLLLCRVGIHRGSNAQGKPIGTVYSYYWLETSTGQISFRLYHR",
+      "length_rank": 3
+    },
+    {
+      "aa_len": 74,
+      "start_1based": 1082,
+      "end_1based": 1306,
+      "frame": 1,
+      "peptide": "MLASVTSIHPCGPIQPSLPPCLAHSVVKFSSTLLLCRVGIHRGSNAQGKPIGTVYSYYWLETSTGQISFRLYHR",
+      "length_rank": 4
+    },
+    {
+      "aa_len": 73,
+      "start_1based": 349,
+      "end_1based": 570,
+      "frame": 0,
+      "peptide": "MRRGAGAGLRARSGVVSAAPRAPARPPPSRAPRWGHAVSHLAGDQGDPGGPLHLRHPPHPLRDPLVHLPRCGL",
+      "length_rank": 5
+    },
+    {
+      "aa_len": 68,
+      "start_1based": 1347,
+      "end_1based": 1553,
+      "frame": 2,
+      "peptide": "MQSMLPASYRLHPVQMASFCVQSKCSREEIQRIPHHHCCQVTPNIPILSVVKRKNHVLEEQHRPTDTD",
+      "length_rank": 6
+    },
+    {
+      "aa_len": 65,
+      "start_1based": 1356,
+      "end_1based": 1553,
+      "frame": 2,
+      "peptide": "MLPASYRLHPVQMASFCVQSKCSREEIQRIPHHHCCQVTPNIPILSVVKRKNHVLEEQHRPTDTD",
+      "length_rank": 7
+    },
+    {
+      "aa_len": 53,
+      "start_1based": 1392,
+      "end_1based": 1553,
+      "frame": 2,
+      "peptide": "MASFCVQSKCSREEIQRIPHHHCCQVTPNIPILSVVKRKNHVLEEQHRPTDTD",
+      "length_rank": 8
+    },
+    {
+      "aa_len": 50,
+      "start_1based": 1513,
+      "end_1based": 1665,
+      "frame": 0,
+      "peptide": "MSWKNSIALQIQTRHFAHETRVPEISRSKSRIRDRQTYGMCKAHSQSHHL",
+      "length_rank": 9
+    },
+    {
+      "aa_len": 42,
+      "start_1based": 455,
+      "end_1based": 583,
+      "frame": 1,
+      "peptide": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+      "length_rank": 10
+    }
+  ],
+  "upstream_atg_starts_before_455_1based": [
+    116,
+    349
+  ],
+  "gc_content_audit": {
+    "upstream_minus106_to_0": {
+      "pb27739_1based": [
+        349,
+        454
+      ],
+      "gc_bases": 97,
+      "total_bases": 106,
+      "gc_fraction": 0.915094,
+      "gc_percent": 91.51
+    },
+    "orf_42aa_codons_1_to_42": {
+      "pb27739_1based": [
+        455,
+        580
+      ],
+      "gc_bases": 73,
+      "total_bases": 126,
+      "gc_fraction": 0.579365,
+      "gc_percent": 57.94,
+      "note": "Exact GC across the 42 sense codons (73/126 = 57.94%)."
+    },
+    "orf_42aa_including_tga_stop": {
+      "pb27739_1based": [
+        455,
+        583
+      ],
+      "gc_bases": 74,
+      "total_bases": 129,
+      "gc_fraction": 0.573643,
+      "gc_percent": 57.36
+    }
+  },
+  "cpat_vs_sqanti2_gmst_separation": {
+    "leung2021_paper_cpat_coding_isoforms": 29998,
+    "leung2021_paper_cpat_total_isoforms": 32802,
+    "leung2021_paper_cpat_coding_pct_reported": 91.5,
+    "leung2021_paper_cpat_coding_pct_exact": 91.4517,
+    "leung2021_paper_cpat_human_threshold": 0.364,
+    "leung2021_pmc_id": "PMC8609283",
+    "sqanti2_gmst_humanctx_coding_isoforms": 59592,
+    "sqanti2_gmst_humanctx_total_isoforms": 65473,
+    "sqanti2_gmst_humanctx_coding_pct": 91.02,
+    "cpat_table_present_in_zenodo_7611814_or_5588498": false,
+    "zenodo_code_cpat_path_reference": "SziKayLeung-Whole_Transcriptome_Paper-79581ab/Output/Input_Variables.R references local HPC Human_ORF.csv (not deposited in Zenodo 7611814 SQANTI2.zip/Cupcake_collapse.zip or Zenodo 5588498)",
+    "interpretation_note": "CPAT (29,998/32,802 = 91.5% in Leung et al. 2021, PMC8609283) and SQANTI2/GeneMarkS-T (59,592/65,473 = 91.02% in the deposited HumanCTX classification export) operate on different transcript sets and predictors. Because the CPAT output row for PB.27739.1 is absent from the public Zenodo exports, we do not attribute CPAT's prediction to any specific candidate ORF (such as the 110-aa exon-2 ORF); only the deposited SQANTI2/GMST call (start-less frame-2 158-aa CDS 3..479) is directly observed in the public files. Length rank (#10 of 28 complete ATG-ORFs) is a sequence length ordering, not an initiation probability."
+  },
+  "atg_to_ttg_experimental_confound": {
+    "target_42aa_atg_pb27739_1based": [
+      455,
+      457
+    ],
+    "mutated_base_pb27739_1based": 455,
+    "mutated_base_pb27739_0based": 454,
+    "mutation_sense_strand": "A>T (ATG->TTG)",
+    "competing_ovorf_73aa_pb27739_1based": [
+      349,
+      570
+    ],
+    "competing_ovorf_codon_number_1based": 36,
+    "competing_ovorf_codon_pb27739_1based": [
+      454,
+      456
+    ],
+    "position_within_ovorf_codon_1based": 2,
+    "competing_ovorf_native_codon": "CAT",
+    "competing_ovorf_native_aa": "H",
+    "competing_ovorf_mutated_codon": "CTT",
+    "competing_ovorf_mutated_aa": "L",
+    "competing_ovorf_missense_change": "His36Leu",
+    "uug_near_cognate_initiation_doi": "10.1093/narcan/zcae023",
+    "is_unconfounded_42aa_test": false,
+    "confound_note": "Mutating the 42-aa start codon ATG->TTG at PB.27739.1 nt 455 (A>T) is doubly confounded: (1) nt 455 is the middle base of codon 36 (CAT, nt 454-456) of the competing -106 ATG 73-aa ovORF, creating a His36Leu (CAT->CTT) missense change in that overlapping ORF; and (2) UUG can itself support near-cognate translation initiation (Dasgupta & Prensner 2024, NAR Cancer 6(2):zcae023, DOI 10.1093/narcan/zcae023). Accordingly, ATG->TTG does not provide an unconfounded 42-aa-only perturbation; functional assays require independent measurement of both reading frames, RNA abundance, splicing, and peptide-vs-RNA rescue."
+  },
+  "h9_short_read_assembly_qualification": "Single-mate mean read lengths across the 8 H9 neuron RNA-seq runs (99.5-150.0 bp; evo_rna_pillar_c_h9_rnaseq_runs.tsv) are shorter than the 182-nt stop-to-donor gap, meaning no single mate spans ORF and splice donor simultaneously; however, mean single-mate lengths alone do not refute paired-fragment linkage or de novo short-read transcript assembly."
+}

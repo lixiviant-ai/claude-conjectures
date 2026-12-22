@@ -1,0 +1,18 @@
+{
+  "canonical_PB27739_LINC03112_splice": {
+    "workflow": "sequence.adjudicate-locus.v1",
+    "mode": "splice_vs_deletion",
+    "verified": true,
+    "outcome": "unique_canonical_splice_required",
+    "canonical_splice_required": true,
+    "finding_summary": "Canonical GT-AG splice explanation strictly outperforms continuous deletion across the declared slack budget."
+  },
+  "srav3h_SRR7094746_ZBED1_splice": {
+    "workflow": "sequence.adjudicate-locus.v1",
+    "mode": "splice_vs_deletion",
+    "verified": true,
+    "outcome": "unique_canonical_splice_required",
+    "canonical_splice_required": true,
+    "finding_summary": "Canonical GT-AG splice explanation strictly outperforms continuous deletion across the declared slack budget."
+  }
+}

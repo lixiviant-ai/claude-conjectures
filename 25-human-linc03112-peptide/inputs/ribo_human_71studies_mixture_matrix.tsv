@@ -1,0 +1,4 @@
+bin	observed	LINC03112_42aa	ovORF_sym82	ovORF_H9_L28	uniform_bg
+frame0_42aa	47	41/50	9/100	3606/8285	1/3
+frame1_resid	25	9/100	9/100	877/16570	1/3
+frame2_ovORF	52	9/100	41/50	8481/16570	1/3

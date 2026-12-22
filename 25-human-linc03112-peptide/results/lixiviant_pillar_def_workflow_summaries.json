@@ -1,0 +1,390 @@
+{
+  "rounding_convention": "outward_4dp (lower bounds floored, upper bounds ceiled; never rounded inward)",
+  "verified_run_accounting": {
+    "microprotein_evidence_v1_study_runs": 43,
+    "fastq_qc_v2_study_runs": 1,
+    "paralog_molecule_support_v1_study_runs": 2,
+    "pillar_abc_pairwise_compare_v1_study_runs": 2,
+    "pillar_abc_adjudicate_locus_v1_study_runs": 2,
+    "total_verified_study_runs_across_5_workflows": 50,
+    "initial_fasta_smoke_test_runs": 1,
+    "total_verified_execution_receipts": 51
+  },
+  "runs": [
+    {
+      "workflow_id": "sequence.fastq-qc.v2",
+      "docs_url": "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+      "pillar": "D",
+      "run_label": "rat_batch_b_orf_288_fastq_qc",
+      "verified_run_count": 1,
+      "exit_code": 0,
+      "verified": true,
+      "outcome": {
+        "reads": 288,
+        "total_bases": 14976,
+        "read_length_min_max": [
+          52,
+          52
+        ],
+        "q20_fraction": "613/624",
+        "q30_fraction": "7325/7488",
+        "panel_screen_k15_targets": 11,
+        "panel_screen_matched_dhrsxl1": 288,
+        "panel_screen_ambiguous_rrna_mtdna": 0,
+        "panel_screen_unassigned": 0,
+        "scope_qualification": "Targeted 11-sequence local contamination screen (Dhrsxl1 + rat/human rRNA and mtDNA); not a genome-wide uniqueness check."
+      }
+    },
+    {
+      "workflow_id": "sequence.paralog-molecule-support.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/",
+      "pillar": "D",
+      "run_label": "rat_batch_b_umi_molecule_support",
+      "verified_run_count": 1,
+      "exit_code": 0,
+      "verified": true,
+      "outcome": {
+        "mode": "paralog_panel_support",
+        "outcome_summary": "required_across_all_feasible_placements",
+        "orf_0_126_molecules_min_max": [
+          155,
+          155
+        ],
+        "codons_27_41_molecules_min_max": [
+          124,
+          124
+        ],
+        "codon_35_overlap_molecules_min_max": [
+          104,
+          104
+        ]
+      }
+    },
+    {
+      "workflow_id": "sequence.paralog-molecule-support.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/",
+      "pillar": "E",
+      "run_label": "human_par1_chrX_vs_chrY_copy_identifiability",
+      "verified_run_count": 1,
+      "exit_code": 0,
+      "verified": true,
+      "outcome": {
+        "mode": "paralog_panel_support",
+        "outcome_summary": "possible_but_copy_nonidentifiable",
+        "chrX_par1_molecules_min_max": [
+          0,
+          47
+        ],
+        "chrY_par1_molecules_min_max": [
+          0,
+          47
+        ],
+        "scope_qualification": "Conditional thought experiment for an XY sample because donor sex and individual read records from the pooled 71-study human table are unpublished; 100% PAR1 identity makes chrX vs chrY origin non-identifiable whenever both copies are present, while preserving peptide identity."
+      }
+    },
+    {
+      "workflow_id": "proteomics.microprotein-evidence.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/proteomics/microprotein-evidence/",
+      "pillar": "D",
+      "run_label": "rat_batch_b_L28_known_raw_poisson95_suite",
+      "verified_run_count": 12,
+      "exit_code": 0,
+      "verified": true,
+      "outcome": {
+        "calibration_source": "Separate 22-gene Rat Batch B L=28 control kernel (93.95% / 5.77% / 0.28%)",
+        "evidence_regime": "95% simultaneous Poisson count intervals across raw positions (KNOWN_RAW; outward-rounded 4dp); exact input positional arrays exported in results/ribo_microprotein_input_arrays.json",
+        "codons_30_37_raw": [
+          0.3976,
+          1.0
+        ],
+        "codons_30_37_umi": [
+          0.2023,
+          1.0
+        ],
+        "codons_30_37_umi_excl_psite102": [
+          0.0656,
+          1.0
+        ],
+        "codons_30_37_umi_excl_whole_c35_102_104": [
+          0.0668,
+          1.0
+        ],
+        "codons_30_37_raw_excl_whole_c35_102_104": [
+          0.1441,
+          1.0
+        ],
+        "codons_30_37_umi_excl_whole_c35_and_pos99": [
+          0.0123,
+          1.0
+        ],
+        "codons_27_41_raw": [
+          0.2388,
+          1.0
+        ],
+        "codons_27_41_umi": [
+          0.1049,
+          1.0
+        ],
+        "codons_27_41_umi_excl_psite102": [
+          0.0303,
+          1.0
+        ],
+        "codons_27_41_umi_excl_whole_c35_102_104": [
+          0.0306,
+          1.0
+        ],
+        "codons_27_41_raw_excl_whole_c35_102_104": [
+          0.0709,
+          1.0
+        ],
+        "codons_27_41_umi_excl_whole_c35_and_pos99": [
+          0.0047,
+          1.0
+        ],
+        "edited_bin_note": "Dropped positions (t=102, t=102..104, pos 99) are set to observed count 0 within the unchanged reachable window support (edited-data sensitivity under observed-zero bin constraints); 95% simultaneous Poisson scope applies strictly within each declared run."
+      }
+    },
+    {
+      "workflow_id": "proteomics.microprotein-evidence.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/proteomics/microprotein-evidence/",
+      "pillar": "D",
+      "run_label": "rat_batch_b_L28_full_orf_126nt_budget_outer_intervals",
+      "verified_run_count": 2,
+      "exit_code": 0,
+      "verified": true,
+      "outcome": {
+        "calibration_source": "Separate 22-gene Rat Batch B L=28 control kernel (93.95% / 5.77% / 0.28%)",
+        "window": "full 126-nt ORF (codons 1-42; raw and UMI)",
+        "full_orf_raw_target_share_bounds": [
+          0.0,
+          1.0
+        ],
+        "full_orf_umi_target_share_bounds": [
+          0.0,
+          1.0
+        ],
+        "interpretation": "Full 126-nt ORF KNOWN_RAW simultaneous Poisson runs exhausted the solver budget and returned outer [0, 1] intervals, motivating the narrower c27-41 and c30-37 subwindows (which answer window-specific questions)."
+      }
+    },
+    {
+      "workflow_id": "proteomics.microprotein-evidence.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/proteomics/microprotein-evidence/",
+      "pillar": "D",
+      "run_label": "mouse_brain_L29_known_raw_poisson95",
+      "verified_run_count": 1,
+      "exit_code": 0,
+      "verified": true,
+      "outcome": {
+        "calibration_source": "Separate 20-gene Mouse ERP111066 L=29 control kernel (94.93% / 2.75% / 2.32%)",
+        "window": "codons 27-42 (n=105 L=29 footprints across 2 mouse brains)",
+        "mouse_42aa_frame0_share_bounds": [
+          0.0705,
+          0.9863
+        ]
+      }
+    },
+    {
+      "workflow_id": "proteomics.microprotein-evidence.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/proteomics/microprotein-evidence/",
+      "pillar": "E",
+      "run_label": "macaque_brain_L29_known_raw_poisson95_dual_frame_and_sensitivity",
+      "verified_run_count": 18,
+      "exit_code": 0,
+      "verified": true,
+      "outcome": {
+        "calibration_source": "Separate 18-gene Macaque ERP111066 L=29 control kernel (93.71% / 3.49% / 2.80%)",
+        "pooled_c26_38_all_3_animals": {
+          "frames": [
+            20,
+            7,
+            43
+          ],
+          "42aa_bounds": [
+            0.0033,
+            0.9322
+          ],
+          "ov129aa_bounds": [
+            0.0355,
+            0.9914
+          ]
+        },
+        "pooled_c26_38_excl_pos113": {
+          "frames": [
+            20,
+            7,
+            22
+          ],
+          "42aa_bounds": [
+            0.0038,
+            0.9942
+          ],
+          "ov129aa_bounds": [
+            0.0001,
+            0.9894
+          ]
+        },
+        "pooled_c26_38_excl_pos78": {
+          "frames": [
+            12,
+            7,
+            43
+          ],
+          "42aa_bounds": [
+            0.0003,
+            0.9216
+          ],
+          "ov129aa_bounds": [
+            0.0393,
+            0.9981
+          ]
+        },
+        "leave_one_animal_out_c26_38": {
+          "excl_ERR2812364": {
+            "42aa": [
+              0.0,
+              0.9627
+            ],
+            "ov129aa": [
+              0.0202,
+              1.0
+            ]
+          },
+          "excl_ERR2812365": {
+            "42aa": [
+              0.0,
+              0.9706
+            ],
+            "ov129aa": [
+              0.0133,
+              0.9988
+            ]
+          },
+          "excl_ERR2812366": {
+            "42aa": [
+              0.0034,
+              0.9499
+            ],
+            "ov129aa": [
+              0.0263,
+              0.9925
+            ]
+          }
+        },
+        "single_animal_c27_38": {
+          "ERR2812364": {
+            "frames": [
+              8,
+              4,
+              13
+            ],
+            "42aa": [
+              0.0032,
+              0.9887
+            ],
+            "ov129aa": [
+              0.0047,
+              0.9942
+            ]
+          },
+          "ERR2812365": {
+            "frames": [
+              10,
+              1,
+              15
+            ],
+            "42aa": [
+              0.0008,
+              0.977
+            ],
+            "ov129aa": [
+              0.0118,
+              0.9986
+            ]
+          },
+          "ERR2812366": {
+            "frames": [
+              2,
+              0,
+              10
+            ],
+            "42aa": [
+              0.0,
+              0.9965
+            ],
+            "ov129aa": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "interpretation": "Pooled L=29 c26-38 bounds are positive for both frames ([0.0033, 0.9322] and [0.0355, 0.9914]) but exhibit sharp sensitivity: removing pos 113 (21/43 rival hits, edited to observed count 0 within the unchanged 41-category support) moves ov129aa to [0.0001, 0.9894], removing pos 78 (8/20 F0 hits) moves 42aa to [0.0003, 0.9216], and leaving out either ERR2812364 or ERR2812365 loses a positive 42aa lower guarantee at 4-decimal outward precision (0.0000; an outer enclosure touching zero does not by itself establish a feasible exact-zero allocation). Aggregate dual-frame counts do not demonstrate co-translation within the same cell or molecule."
+      }
+    },
+    {
+      "workflow_id": "proteomics.microprotein-evidence.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/proteomics/microprotein-evidence/",
+      "pillar": "E",
+      "run_label": "human_71studies_folded_and_raw_alias_suite",
+      "verified_run_count": 8,
+      "exit_code": 0,
+      "verified": true,
+      "outcome": {
+        "unanchored_folded_target_share_bounds": [
+          "0",
+          "1"
+        ],
+        "raw_position_alias_competing_target_shares": [
+          "47/99",
+          "0"
+        ],
+        "anchored_folded_sym82_2orf_exact_outcome": "incompatible_with_declared_2orf_model",
+        "anchored_folded_sym82_2orf_poisson95_unfinished_subdivision_union": [
+          [
+            "39/128",
+            "5/8"
+          ],
+          [
+            "41/64",
+            "43/64"
+          ]
+        ],
+        "anchored_folded_heterogeneous_asymmetric_2orf_no_background_enclosure": [
+          [
+            "7/16",
+            "89/128"
+          ]
+        ],
+        "anchored_folded_heterogeneous_asymmetric_premise_note": "2-ORF-only no-background model where declared p_+2 <= 0.20 < observed 25/124 (0.2016).",
+        "folded_three_frame_scope_diagnostics_count": 2,
+        "folded_coverage_qualification_diagnostics_count": 1,
+        "interpretation": "Across all 8 verified Human 71-study runs, folded 3-frame totals without raw per-length calibration cannot bound target share away from zero unless asymmetric leakage and background are excluded by external premises."
+      }
+    },
+    {
+      "workflow_id": "proteomics.microprotein-evidence.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/proteomics/microprotein-evidence/",
+      "pillar": "F",
+      "run_label": "pb27739_1_tryptic_peptide_origin_IL_equivalence",
+      "verified_run_count": 2,
+      "exit_code": 0,
+      "verified": true,
+      "outcome": {
+        "transcript": "PB.27739.1 (Leung et al. 2021, 2,033 nt, 30 ATG starts)",
+        "aliases": "I/L isobaric equivalence",
+        "MQSLISPVTK_distinct_origins": 1,
+        "MQSLISPVTK_first_base_0based": 454,
+        "MQSLISPVTK_first_base_1based": 455,
+        "DVDCDHGI_distinct_origins": 1,
+        "DVDCDHGI_first_base_0based": 556,
+        "DVDCDHGI_first_base_1based": 557,
+        "scope_qualification": "Transcript-local uniqueness on PB.27739.1 only (does not exclude proteome-wide isomers such as ACTB EITALAPSTMK)."
+      }
+    }
+  ],
+  "microprotein_edited_bin_and_scope_notes": {
+    "dropped_position_encoding": "In every peak-exclusion sensitivity run (rat codon-35 t=102, whole codon-35 t=102..104, and pos 99; macaque pos 113 and pos 78), the declared ORF window extents and full set of reachable raw (read_length, position) categories remain unchanged from the baseline run (e.g., 26 reachable categories in rat c30-37, 41 in macaque c26-38), while dropped positions are removed from the sparse observed-count list. Consequently, each dropped position enters the simultaneous Poisson count model with observed count 0 (an edited-data sensitivity under an observed-zero bin constraint, rather than omission of that bin from the observation support). A zero-constrained bin can alter the resulting interval compared with leaving the bin unconstrained.",
+    "simultaneous_poisson_scope": "Each 95% simultaneous Poisson confidence box applies strictly within its own single-run declared model family (declared ORF extents, fixed calibration kernel, and independent Poisson bin counts). Coverage does not extend across post-hoc peak selection, duplicate/UMI dependence, calibration uncertainty, or all sensitivity runs simultaneously.",
+    "zero_endpoint_precision_scope": "Where leave-one-animal-out (excl_ERR2812364, excl_ERR2812365) or single-animal (ERR2812366) intervals display a 0.0 (0.0000) lower endpoint, this indicates loss of a positive lower guarantee at 4-decimal outward precision; a rounded lower endpoint or an outer enclosure touching zero does not by itself establish a feasible exact-zero allocation.",
+    "public_verification_scope": "Public verification deterministically rebuilds all 31 sparse positional count arrays (22 distinct vectors), totals, frame counts, and all 3 rounded control kernels (rat L=28, mouse L=29, macaque L=29) from frozen hit TSVs and control calibrations, and checks exact cross-file transcription of the outward-rounded 4dp endpoints; the interval solver and unrounded endpoints remain Tier 2 workflow outputs."
+  }
+}

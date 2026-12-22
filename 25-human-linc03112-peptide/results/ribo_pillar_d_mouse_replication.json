@@ -1,0 +1,474 @@
+{
+  "reference_locus": {
+    "assembly": "Mouse T2T (GCA_050437135.1)",
+    "chrom": "chrX distal PAR (CM115069.1)",
+    "orf_bed0": [
+      170487079,
+      170487208
+    ],
+    "strand": "-",
+    "peptide_42aa": "MQSLVSPVTKALLVALFIFAILLILYVILWYICRDVDCDHGL",
+    "note": "Absent from GRCm39 (mm39) due to unassembled distal chrX PAR; codon 42 is the final sense codon (stop-codon P-sites fall outside [0,126))."
+  },
+  "total_reads_scanned_100pct": 520270719,
+  "per_study_summary": {
+    "ERP111066": {
+      "total_hits": 220,
+      "frames": [
+        150,
+        59,
+        11
+      ],
+      "f0_pct": 68.18,
+      "occupied_codons_all": 25,
+      "occupied_codons_f0": 23,
+      "f0_hits_codon_1": 5,
+      "f0_hits_codon_42": 8,
+      "all_hits_codon_1": 6,
+      "all_hits_codon_42": 8,
+      "endpoint_coverage_note": "Brain (ERR2812382 + ERR2812383): spans both ORF ends (5 F0 hits at codon 1, 8 F0 hits at codon 42; 25 occupied codons / 23 F0)."
+    },
+    "SRP429843": {
+      "total_hits": 22,
+      "frames": [
+        11,
+        8,
+        3
+      ],
+      "f0_pct": 50.0,
+      "occupied_codons_all": 7,
+      "occupied_codons_f0": 5,
+      "f0_hits_codon_1": 2,
+      "f0_hits_codon_42": 0,
+      "all_hits_codon_1": 2,
+      "all_hits_codon_42": 0,
+      "endpoint_coverage_note": "WT primary cortical neurons (SRR23998721): partial support only (5 occupied F0 codons, 2 F0 hits at codon 1, 0 hits at codon 42)."
+    }
+  },
+  "combined_frames": [
+    161,
+    67,
+    14
+  ],
+  "per_run": {
+    "ERR2812382": {
+      "study": "ERP111066",
+      "alias": "mouse_brain_ribo_1",
+      "group": "mouse_brain_wang2020",
+      "raw_reads": 125913653,
+      "adapter_found": 118833802,
+      "ctrl_matched": 1712541,
+      "ctrl_L25_33_inframe_pct": 85.55,
+      "orf_L25_34_frames": [
+        116,
+        43,
+        9
+      ],
+      "orf_L25_34_inframe_pct": 69.05,
+      "codons": {
+        "1": 1,
+        "5": 1,
+        "6": 11,
+        "9": 1,
+        "11": 2,
+        "12": 7,
+        "18": 1,
+        "19": 1,
+        "21": 1,
+        "26": 3,
+        "27": 3,
+        "29": 1,
+        "30": 2,
+        "31": 12,
+        "32": 7,
+        "33": 3,
+        "34": 23,
+        "35": 15,
+        "36": 15,
+        "38": 10,
+        "40": 14,
+        "41": 29,
+        "42": 5
+      },
+      "calibration_L25_34": {
+        "25": {
+          "n_cds": 46525,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            27602,
+            16182,
+            2741
+          ],
+          "psite_inframe_pct": 59.33
+        },
+        "26": {
+          "n_cds": 54794,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            35439,
+            5525,
+            13830
+          ],
+          "psite_inframe_pct": 64.68
+        },
+        "27": {
+          "n_cds": 98068,
+          "offset_p": 11,
+          "psite_frame_counts": [
+            47699,
+            21838,
+            28531
+          ],
+          "psite_inframe_pct": 48.64
+        },
+        "28": {
+          "n_cds": 556282,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            472665,
+            74679,
+            8938
+          ],
+          "psite_inframe_pct": 84.97
+        },
+        "29": {
+          "n_cds": 644136,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            613308,
+            18921,
+            11907
+          ],
+          "psite_inframe_pct": 95.21
+        },
+        "30": {
+          "n_cds": 97050,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            86295,
+            2761,
+            7994
+          ],
+          "psite_inframe_pct": 88.92
+        },
+        "31": {
+          "n_cds": 10000,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            7040,
+            860,
+            2100
+          ],
+          "psite_inframe_pct": 70.4
+        },
+        "32": {
+          "n_cds": 1803,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            816,
+            386,
+            601
+          ],
+          "psite_inframe_pct": 45.26
+        },
+        "33": {
+          "n_cds": 396,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            150,
+            100,
+            146
+          ],
+          "psite_inframe_pct": 37.88
+        },
+        "34": {
+          "n_cds": 50,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            21,
+            13,
+            16
+          ],
+          "psite_inframe_pct": 42.0
+        }
+      }
+    },
+    "ERR2812383": {
+      "study": "ERP111066",
+      "alias": "mouse_brain_ribo_2",
+      "group": "mouse_brain_wang2020",
+      "raw_reads": 88808864,
+      "adapter_found": 87933609,
+      "ctrl_matched": 1311057,
+      "ctrl_L25_33_inframe_pct": 85.77,
+      "orf_L25_34_frames": [
+        34,
+        16,
+        2
+      ],
+      "orf_L25_34_inframe_pct": 65.38,
+      "codons": {
+        "1": 5,
+        "3": 1,
+        "4": 3,
+        "27": 1,
+        "30": 5,
+        "31": 3,
+        "32": 1,
+        "34": 9,
+        "35": 13,
+        "40": 4,
+        "41": 4,
+        "42": 3
+      },
+      "calibration_L25_34": {
+        "25": {
+          "n_cds": 21088,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            11401,
+            8032,
+            1655
+          ],
+          "psite_inframe_pct": 54.06
+        },
+        "26": {
+          "n_cds": 25478,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            16882,
+            2477,
+            6119
+          ],
+          "psite_inframe_pct": 66.26
+        },
+        "27": {
+          "n_cds": 47821,
+          "offset_p": 11,
+          "psite_frame_counts": [
+            18237,
+            13824,
+            15760
+          ],
+          "psite_inframe_pct": 38.14
+        },
+        "28": {
+          "n_cds": 326115,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            274404,
+            45207,
+            6504
+          ],
+          "psite_inframe_pct": 84.14
+        },
+        "29": {
+          "n_cds": 541917,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            512663,
+            13657,
+            15597
+          ],
+          "psite_inframe_pct": 94.6
+        },
+        "30": {
+          "n_cds": 125353,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            104630,
+            2514,
+            18209
+          ],
+          "psite_inframe_pct": 83.47
+        },
+        "31": {
+          "n_cds": 17394,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            11478,
+            711,
+            5205
+          ],
+          "psite_inframe_pct": 65.99
+        },
+        "32": {
+          "n_cds": 3422,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            1873,
+            429,
+            1120
+          ],
+          "psite_inframe_pct": 54.73
+        },
+        "33": {
+          "n_cds": 1664,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            696,
+            288,
+            680
+          ],
+          "psite_inframe_pct": 41.83
+        },
+        "34": {
+          "n_cds": 958,
+          "offset_p": 13,
+          "psite_frame_counts": [
+            449,
+            295,
+            214
+          ],
+          "psite_inframe_pct": 46.87
+        }
+      }
+    },
+    "SRR23998721": {
+      "study": "SRP429843",
+      "alias": "mouse_wt_cortical_neurons_rep1",
+      "group": "mouse_neuron_srp429843",
+      "raw_reads": 305548202,
+      "adapter_found": 303715871,
+      "ctrl_matched": 59890,
+      "ctrl_L25_33_inframe_pct": 79.69,
+      "orf_L25_34_frames": [
+        11,
+        8,
+        3
+      ],
+      "orf_L25_34_inframe_pct": 50.0,
+      "codons": {
+        "1": 2,
+        "3": 2,
+        "21": 3,
+        "26": 1,
+        "35": 4,
+        "36": 4,
+        "40": 6
+      },
+      "calibration_L25_34": {
+        "25": {
+          "n_cds": 508,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            263,
+            147,
+            98
+          ],
+          "psite_inframe_pct": 51.77
+        },
+        "26": {
+          "n_cds": 532,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            305,
+            148,
+            79
+          ],
+          "psite_inframe_pct": 57.33
+        },
+        "27": {
+          "n_cds": 691,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            407,
+            95,
+            189
+          ],
+          "psite_inframe_pct": 58.9
+        },
+        "28": {
+          "n_cds": 1767,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            1112,
+            435,
+            220
+          ],
+          "psite_inframe_pct": 62.93
+        },
+        "29": {
+          "n_cds": 11219,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            10380,
+            592,
+            247
+          ],
+          "psite_inframe_pct": 92.52
+        },
+        "30": {
+          "n_cds": 12074,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            10091,
+            241,
+            1742
+          ],
+          "psite_inframe_pct": 83.58
+        },
+        "31": {
+          "n_cds": 3968,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            2151,
+            94,
+            1723
+          ],
+          "psite_inframe_pct": 54.21
+        },
+        "32": {
+          "n_cds": 595,
+          "offset_p": 13,
+          "psite_frame_counts": [
+            307,
+            254,
+            34
+          ],
+          "psite_inframe_pct": 51.6
+        },
+        "33": {
+          "n_cds": 114,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            62,
+            6,
+            46
+          ],
+          "psite_inframe_pct": 54.39
+        },
+        "34": {
+          "n_cds": 33,
+          "offset_p": 12,
+          "psite_frame_counts": [
+            18,
+            1,
+            14
+          ],
+          "psite_inframe_pct": 54.55
+        }
+      }
+    }
+  },
+  "pooled_erp111066_L29_control_calibration": {
+    "runs": [
+      "ERR2812382",
+      "ERR2812383"
+    ],
+    "read_length": 29,
+    "offset_p": 12,
+    "psite_frame_counts": [
+      1125971,
+      32578,
+      27504
+    ],
+    "n_cds": 1186053,
+    "inframe_pct": 94.9343,
+    "rounded_4dp_kernel_weights": [
+      "9493/10000",
+      "275/10000",
+      "232/10000"
+    ]
+  }
+}

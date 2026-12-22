@@ -1,0 +1,377 @@
+{
+  "intron_coordinate_convention": "1-based inclusive intronic coordinates (chrX:2567293-2583843 (-) corresponds to exon edges 2,583,844 -> 2,567,292)",
+  "chrY_par1_junctions_in_recount3": {
+    "gtexv2": 0,
+    "srav3h": 0,
+    "tcgav2": 0
+  },
+  "gtexv2_brain": {
+    "n_samples_total": 2931,
+    "exact_donor_total_reads": 16894,
+    "to_linc03112_last_exon_reads": 16786,
+    "to_other_acceptors_reads": 108,
+    "pct_to_last_exon": 99.3607,
+    "direct_to_dhrsx_reads": 0,
+    "near_donor_500bp_to_dhrsx_reads": 0,
+    "published_number_matched": 16786,
+    "by_acceptor": [
+      {
+        "start": 2567293,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 16786,
+        "nsamp": 2286,
+        "destination": "LINC03112_last_exon"
+      },
+      {
+        "start": 2570167,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 52,
+        "nsamp": 44,
+        "destination": "LINC03112_alt_exon2"
+      },
+      {
+        "start": 2570099,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 13,
+        "nsamp": 12,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2574290,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 13,
+        "nsamp": 13,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2541592,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 6,
+        "nsamp": 6,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2575835,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 6,
+        "nsamp": 5,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2575032,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 5,
+        "nsamp": 5,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2581589,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 3,
+        "nsamp": 3,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2567282,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 2,
+        "nsamp": 2,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2580184,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 2,
+        "nsamp": 2,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2534377,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 1,
+        "nsamp": 1,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2567086,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 1,
+        "nsamp": 1,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2573418,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 1,
+        "nsamp": 1,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2575428,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 1,
+        "nsamp": 1,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2582278,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 1,
+        "nsamp": 1,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2582481,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 1,
+        "nsamp": 1,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      }
+    ]
+  },
+  "gtexv2_nonbrain": {
+    "exact_donor_total_reads": 19558,
+    "to_linc03112_last_exon_reads": 16192,
+    "to_other_acceptors_reads": 3366,
+    "pct_to_last_exon": 82.7897,
+    "direct_to_dhrsx_reads": 0,
+    "top_acceptors": [
+      {
+        "start": 2567293,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 16192,
+        "nsamp": 6555,
+        "destination": "LINC03112_last_exon"
+      },
+      {
+        "start": 2570167,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 1879,
+        "nsamp": 1468,
+        "destination": "LINC03112_alt_exon2"
+      },
+      {
+        "start": 2574290,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 638,
+        "nsamp": 536,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2570099,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 335,
+        "nsamp": 283,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2575032,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 128,
+        "nsamp": 110,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2581589,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 115,
+        "nsamp": 98,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2582278,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 57,
+        "nsamp": 53,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2580184,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 52,
+        "nsamp": 48,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2575835,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 47,
+        "nsamp": 40,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      },
+      {
+        "start": 2575270,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 32,
+        "nsamp": 30,
+        "destination": "other_intra_LINC03112_or_intergenic"
+      }
+    ]
+  },
+  "target_als": {
+    "n_projects": 5,
+    "n_samples_total": 683,
+    "exact_donor_total_reads": 8924,
+    "to_linc03112_last_exon_reads": 8882,
+    "to_other_acceptors_reads": 42,
+    "pct_to_last_exon": 99.5294,
+    "direct_to_dhrsx_reads": 0,
+    "near_donor_500bp_to_dhrsx_reads": 0,
+    "published_number_matched": 8882,
+    "by_tissue_project": {
+      "TALS_Cortex_Motor_Lateral": {
+        "n_samples": 149,
+        "exact_donor_total": 2642,
+        "exact_donor_to_last_exon": 2635,
+        "exact_donor_to_other": 7
+      },
+      "TALS_Cortex_Motor_Medial": {
+        "n_samples": 148,
+        "exact_donor_total": 3221,
+        "exact_donor_to_last_exon": 3212,
+        "exact_donor_to_other": 9
+      },
+      "TALS_Spinal_Cord_Cervical": {
+        "n_samples": 164,
+        "exact_donor_total": 1187,
+        "exact_donor_to_last_exon": 1178,
+        "exact_donor_to_other": 9
+      },
+      "TALS_Spinal_Cord_Lumbar": {
+        "n_samples": 147,
+        "exact_donor_total": 1262,
+        "exact_donor_to_last_exon": 1252,
+        "exact_donor_to_other": 10
+      },
+      "TALS_Spinal_Cord_Thoracic": {
+        "n_samples": 75,
+        "exact_donor_total": 612,
+        "exact_donor_to_last_exon": 605,
+        "exact_donor_to_other": 7
+      }
+    },
+    "by_acceptor": [
+      {
+        "start": 2567293,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 8882,
+        "nsamp": 639
+      },
+      {
+        "start": 2570167,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 13,
+        "nsamp": 13
+      },
+      {
+        "start": 2541592,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 8,
+        "nsamp": 8
+      },
+      {
+        "start": 2570099,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 6,
+        "nsamp": 6
+      },
+      {
+        "start": 2574290,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 4,
+        "nsamp": 4
+      },
+      {
+        "start": 2582278,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 3,
+        "nsamp": 2
+      },
+      {
+        "start": 2575032,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 3,
+        "nsamp": 2
+      },
+      {
+        "start": 2575835,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 2,
+        "nsamp": 2
+      },
+      {
+        "start": 2524950,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 2,
+        "nsamp": 1
+      },
+      {
+        "start": 2582481,
+        "end": 2583843,
+        "strand": "-",
+        "reads": 1,
+        "nsamp": 1
+      }
+    ]
+  },
+  "srav3h_pan_sra_exact_donor_long_range_check": {
+    "canonical_2567293_2583843_reads": 107565,
+    "canonical_2567293_2583843_samples": 22992,
+    "exact_donor_to_dhrsx_coding_exon_reads": 0,
+    "exact_donor_to_nested_zbed1_exon2": {
+      "snaptron_id": 219813373,
+      "intron_1based": [
+        2490773,
+        2583843
+      ],
+      "strand": "-",
+      "motif": "CT/AC",
+      "acceptor_gene": "ZBED1 (ENSE00004781756, nested inside DHRSX intron 1; NOT a DHRSX coding exon)",
+      "reads": 2,
+      "samples": 1,
+      "run_acc": "SRR7094746",
+      "study_acc": "SRP144369",
+      "sample_title": "PLC_10H118"
+    }
+  },
+  "methodological_qualifications": {
+    "gtex_v10_vs_recount3_gtexv2": "All locally summed GTEx junction counts (16,786/16,894 brain; 16,192/19,558 non-brain) come from the recount3 gtexv2 compilation (Wilks et al. 2021) and are kept explicitly distinct from GTEx v10 portal releases.",
+    "chrY_par1_multimapper_qualification": "Zero reported chrY PAR1 junction rows in recount3 (gtexv2, srav3h, tcgav2) cannot by themselves rule out upstream PAR1 masking or short-read multimapper suppression.",
+    "dhrsx_absence_and_alternative_acceptors": "Zero direct exact-donor and +/-500 bp near-donor junctions to DHRSX are conditional on annotation coordinates, upstream alignment, search range, and export completeness. Canonical usage differs across tissues (99.36% brain vs 82.79% non-brain), and non-canonical acceptor events are not treated as sequencing errors without additional evidence."
+  }
+}

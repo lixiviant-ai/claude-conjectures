@@ -1,0 +1,884 @@
+{
+  "check": "orfs",
+  "inputs": {
+    "fasta": "inputs/evo_rna_pillar_a_homolog_orfs_129nt.fa"
+  },
+  "sha256": {
+    "fasta": "b5b82a5dfdfc40a213f62be0572d86dc46d92d4cb92345f4702462c20f4214e3"
+  },
+  "result": {
+    "Homo_sapiens_GRCh38_NC_000023.11_2584026_2584154_minus": {
+      "translation_including_stop": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI*",
+      "ATG": true,
+      "terminal_stop": true,
+      "internal_stops": [],
+      "compared_to": "Homo_sapiens_GRCh38_NC_000023.11_2584026_2584154_minus",
+      "different_sense_triplets": 0,
+      "changed_translation_positions": 0,
+      "last_triplet": "TGA",
+      "differences": []
+    },
+    "Homo_sapiens_GRCh38_NC_000024.10_2584026_2584154_minus": {
+      "translation_including_stop": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI*",
+      "ATG": true,
+      "terminal_stop": true,
+      "internal_stops": [],
+      "compared_to": "Homo_sapiens_GRCh38_NC_000023.11_2584026_2584154_minus",
+      "different_sense_triplets": 0,
+      "changed_translation_positions": 0,
+      "last_triplet": "TGA",
+      "differences": []
+    },
+    "Danio_rerio_chr1_ENSDART00000187194.1_dhrsx": {
+      "translation_including_stop": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI*",
+      "ATG": true,
+      "terminal_stop": true,
+      "internal_stops": [],
+      "compared_to": "Homo_sapiens_GRCh38_NC_000023.11_2584026_2584154_minus",
+      "different_sense_triplets": 29,
+      "changed_translation_positions": 0,
+      "last_triplet": "TGA",
+      "differences": [
+        {
+          "codon": 4,
+          "reference": "CTC",
+          "observed": "TTA",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 5,
+          "reference": "ATC",
+          "observed": "ATA",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 6,
+          "reference": "TCG",
+          "observed": "TCC",
+          "aa_ref": "S",
+          "aa_obs": "S"
+        },
+        {
+          "codon": 7,
+          "reference": "CCG",
+          "observed": "CCA",
+          "aa_ref": "P",
+          "aa_obs": "P"
+        },
+        {
+          "codon": 8,
+          "reference": "GTG",
+          "observed": "GTC",
+          "aa_ref": "V",
+          "aa_obs": "V"
+        },
+        {
+          "codon": 10,
+          "reference": "AAG",
+          "observed": "AAA",
+          "aa_ref": "K",
+          "aa_obs": "K"
+        },
+        {
+          "codon": 11,
+          "reference": "GCG",
+          "observed": "GCA",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 12,
+          "reference": "ATC",
+          "observed": "ATA",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 14,
+          "reference": "GTG",
+          "observed": "GTT",
+          "aa_ref": "V",
+          "aa_obs": "V"
+        },
+        {
+          "codon": 15,
+          "reference": "GCC",
+          "observed": "GCA",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 16,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 17,
+          "reference": "TTC",
+          "observed": "TTT",
+          "aa_ref": "F",
+          "aa_obs": "F"
+        },
+        {
+          "codon": 18,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 19,
+          "reference": "TTC",
+          "observed": "TTT",
+          "aa_ref": "F",
+          "aa_obs": "F"
+        },
+        {
+          "codon": 20,
+          "reference": "GCC",
+          "observed": "GCG",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 21,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 22,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 24,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 25,
+          "reference": "CTC",
+          "observed": "TTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 28,
+          "reference": "ATC",
+          "observed": "ATA",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 29,
+          "reference": "CTC",
+          "observed": "TTA",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 31,
+          "reference": "TAC",
+          "observed": "TAT",
+          "aa_ref": "Y",
+          "aa_obs": "Y"
+        },
+        {
+          "codon": 32,
+          "reference": "ATC",
+          "observed": "ATA",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 33,
+          "reference": "TGC",
+          "observed": "TGT",
+          "aa_ref": "C",
+          "aa_obs": "C"
+        },
+        {
+          "codon": 34,
+          "reference": "CGC",
+          "observed": "CGA",
+          "aa_ref": "R",
+          "aa_obs": "R"
+        },
+        {
+          "codon": 37,
+          "reference": "GAC",
+          "observed": "GAT",
+          "aa_ref": "D",
+          "aa_obs": "D"
+        },
+        {
+          "codon": 39,
+          "reference": "GAC",
+          "observed": "GAT",
+          "aa_ref": "D",
+          "aa_obs": "D"
+        },
+        {
+          "codon": 41,
+          "reference": "GGC",
+          "observed": "GGA",
+          "aa_ref": "G",
+          "aa_obs": "G"
+        },
+        {
+          "codon": 42,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        }
+      ]
+    },
+    "Danio_rerio_chr9_XM_068223699.1_LOC101884336": {
+      "translation_including_stop": "MQSLISPVTKAVLVALFIFAILLILYVILWYICRDVDCDHGI*",
+      "ATG": true,
+      "terminal_stop": true,
+      "internal_stops": [],
+      "compared_to": "Homo_sapiens_GRCh38_NC_000023.11_2584026_2584154_minus",
+      "different_sense_triplets": 19,
+      "changed_translation_positions": 1,
+      "last_triplet": "TGA",
+      "differences": [
+        {
+          "codon": 3,
+          "reference": "TCT",
+          "observed": "TCG",
+          "aa_ref": "S",
+          "aa_obs": "S"
+        },
+        {
+          "codon": 6,
+          "reference": "TCG",
+          "observed": "TCT",
+          "aa_ref": "S",
+          "aa_obs": "S"
+        },
+        {
+          "codon": 8,
+          "reference": "GTG",
+          "observed": "GTC",
+          "aa_ref": "V",
+          "aa_obs": "V"
+        },
+        {
+          "codon": 10,
+          "reference": "AAG",
+          "observed": "AAA",
+          "aa_ref": "K",
+          "aa_obs": "K"
+        },
+        {
+          "codon": 11,
+          "reference": "GCG",
+          "observed": "GCC",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 12,
+          "reference": "ATC",
+          "observed": "GTG",
+          "aa_ref": "I",
+          "aa_obs": "V"
+        },
+        {
+          "codon": 13,
+          "reference": "CTG",
+          "observed": "CTC",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 15,
+          "reference": "GCC",
+          "observed": "GCG",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 18,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 21,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 22,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 23,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 25,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 29,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 32,
+          "reference": "ATC",
+          "observed": "ATA",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 34,
+          "reference": "CGC",
+          "observed": "AGA",
+          "aa_ref": "R",
+          "aa_obs": "R"
+        },
+        {
+          "codon": 35,
+          "reference": "GAT",
+          "observed": "GAC",
+          "aa_ref": "D",
+          "aa_obs": "D"
+        },
+        {
+          "codon": 38,
+          "reference": "TGT",
+          "observed": "TGC",
+          "aa_ref": "C",
+          "aa_obs": "C"
+        },
+        {
+          "codon": 39,
+          "reference": "GAC",
+          "observed": "GAT",
+          "aa_ref": "D",
+          "aa_obs": "D"
+        }
+      ]
+    },
+    "Xenopus_tropicalis_chr2_ENSXETT00000098201.2": {
+      "translation_including_stop": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI*",
+      "ATG": true,
+      "terminal_stop": true,
+      "internal_stops": [],
+      "compared_to": "Homo_sapiens_GRCh38_NC_000023.11_2584026_2584154_minus",
+      "different_sense_triplets": 26,
+      "changed_translation_positions": 0,
+      "last_triplet": "TGA",
+      "differences": [
+        {
+          "codon": 3,
+          "reference": "TCT",
+          "observed": "TCC",
+          "aa_ref": "S",
+          "aa_obs": "S"
+        },
+        {
+          "codon": 5,
+          "reference": "ATC",
+          "observed": "ATA",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 6,
+          "reference": "TCG",
+          "observed": "TCT",
+          "aa_ref": "S",
+          "aa_obs": "S"
+        },
+        {
+          "codon": 7,
+          "reference": "CCG",
+          "observed": "CCT",
+          "aa_ref": "P",
+          "aa_obs": "P"
+        },
+        {
+          "codon": 10,
+          "reference": "AAG",
+          "observed": "AAA",
+          "aa_ref": "K",
+          "aa_obs": "K"
+        },
+        {
+          "codon": 11,
+          "reference": "GCG",
+          "observed": "GCT",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 12,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 14,
+          "reference": "GTG",
+          "observed": "GTA",
+          "aa_ref": "V",
+          "aa_obs": "V"
+        },
+        {
+          "codon": 15,
+          "reference": "GCC",
+          "observed": "GCT",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 16,
+          "reference": "CTC",
+          "observed": "TTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 18,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 19,
+          "reference": "TTC",
+          "observed": "TTT",
+          "aa_ref": "F",
+          "aa_obs": "F"
+        },
+        {
+          "codon": 21,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 22,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 23,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 25,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 26,
+          "reference": "TAC",
+          "observed": "TAT",
+          "aa_ref": "Y",
+          "aa_obs": "Y"
+        },
+        {
+          "codon": 28,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 29,
+          "reference": "CTC",
+          "observed": "CTA",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 31,
+          "reference": "TAC",
+          "observed": "TAT",
+          "aa_ref": "Y",
+          "aa_obs": "Y"
+        },
+        {
+          "codon": 34,
+          "reference": "CGC",
+          "observed": "CGT",
+          "aa_ref": "R",
+          "aa_obs": "R"
+        },
+        {
+          "codon": 37,
+          "reference": "GAC",
+          "observed": "GAT",
+          "aa_ref": "D",
+          "aa_obs": "D"
+        },
+        {
+          "codon": 38,
+          "reference": "TGT",
+          "observed": "TGC",
+          "aa_ref": "C",
+          "aa_obs": "C"
+        },
+        {
+          "codon": 40,
+          "reference": "CAC",
+          "observed": "CAT",
+          "aa_ref": "H",
+          "aa_obs": "H"
+        },
+        {
+          "codon": 41,
+          "reference": "GGC",
+          "observed": "GGG",
+          "aa_ref": "G",
+          "aa_obs": "G"
+        },
+        {
+          "codon": 42,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        }
+      ]
+    },
+    "Aquila_chrysaetos_chr23_ENSACCT00020013061.1": {
+      "translation_including_stop": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI*",
+      "ATG": true,
+      "terminal_stop": true,
+      "internal_stops": [],
+      "compared_to": "Homo_sapiens_GRCh38_NC_000023.11_2584026_2584154_minus",
+      "different_sense_triplets": 13,
+      "changed_translation_positions": 0,
+      "last_triplet": "TGA",
+      "differences": [
+        {
+          "codon": 3,
+          "reference": "TCT",
+          "observed": "TCC",
+          "aa_ref": "S",
+          "aa_obs": "S"
+        },
+        {
+          "codon": 6,
+          "reference": "TCG",
+          "observed": "TCT",
+          "aa_ref": "S",
+          "aa_obs": "S"
+        },
+        {
+          "codon": 11,
+          "reference": "GCG",
+          "observed": "GCT",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 15,
+          "reference": "GCC",
+          "observed": "GCT",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 16,
+          "reference": "CTC",
+          "observed": "TTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 22,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 23,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 28,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 29,
+          "reference": "CTC",
+          "observed": "CTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 37,
+          "reference": "GAC",
+          "observed": "GAT",
+          "aa_ref": "D",
+          "aa_obs": "D"
+        },
+        {
+          "codon": 38,
+          "reference": "TGT",
+          "observed": "TGC",
+          "aa_ref": "C",
+          "aa_obs": "C"
+        },
+        {
+          "codon": 40,
+          "reference": "CAC",
+          "observed": "CAT",
+          "aa_ref": "H",
+          "aa_obs": "H"
+        },
+        {
+          "codon": 41,
+          "reference": "GGC",
+          "observed": "GGG",
+          "aa_ref": "G",
+          "aa_obs": "G"
+        }
+      ]
+    },
+    "Oncorhynchus_tshawytscha_LG14_ENSOTST00005173344.1": {
+      "translation_including_stop": "MQSFLSPFNKAILVALFIFAILLILYVILWYICRDVDCDHGI*",
+      "ATG": true,
+      "terminal_stop": true,
+      "internal_stops": [],
+      "compared_to": "Homo_sapiens_GRCh38_NC_000023.11_2584026_2584154_minus",
+      "different_sense_triplets": 26,
+      "changed_translation_positions": 4,
+      "last_triplet": "TGA",
+      "differences": [
+        {
+          "codon": 4,
+          "reference": "CTC",
+          "observed": "TTC",
+          "aa_ref": "L",
+          "aa_obs": "F"
+        },
+        {
+          "codon": 5,
+          "reference": "ATC",
+          "observed": "TTG",
+          "aa_ref": "I",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 6,
+          "reference": "TCG",
+          "observed": "TCT",
+          "aa_ref": "S",
+          "aa_obs": "S"
+        },
+        {
+          "codon": 7,
+          "reference": "CCG",
+          "observed": "CCA",
+          "aa_ref": "P",
+          "aa_obs": "P"
+        },
+        {
+          "codon": 8,
+          "reference": "GTG",
+          "observed": "TTT",
+          "aa_ref": "V",
+          "aa_obs": "F"
+        },
+        {
+          "codon": 9,
+          "reference": "ACC",
+          "observed": "AAC",
+          "aa_ref": "T",
+          "aa_obs": "N"
+        },
+        {
+          "codon": 13,
+          "reference": "CTG",
+          "observed": "TTA",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 15,
+          "reference": "GCC",
+          "observed": "GCT",
+          "aa_ref": "A",
+          "aa_obs": "A"
+        },
+        {
+          "codon": 16,
+          "reference": "CTC",
+          "observed": "TTG",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 17,
+          "reference": "TTC",
+          "observed": "TTT",
+          "aa_ref": "F",
+          "aa_obs": "F"
+        },
+        {
+          "codon": 18,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 19,
+          "reference": "TTC",
+          "observed": "TTT",
+          "aa_ref": "F",
+          "aa_obs": "F"
+        },
+        {
+          "codon": 22,
+          "reference": "CTC",
+          "observed": "TTA",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 24,
+          "reference": "ATC",
+          "observed": "ATT",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 25,
+          "reference": "CTC",
+          "observed": "CTT",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 26,
+          "reference": "TAC",
+          "observed": "TAT",
+          "aa_ref": "Y",
+          "aa_obs": "Y"
+        },
+        {
+          "codon": 27,
+          "reference": "GTG",
+          "observed": "GTA",
+          "aa_ref": "V",
+          "aa_obs": "V"
+        },
+        {
+          "codon": 28,
+          "reference": "ATC",
+          "observed": "ATA",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 29,
+          "reference": "CTC",
+          "observed": "CTA",
+          "aa_ref": "L",
+          "aa_obs": "L"
+        },
+        {
+          "codon": 31,
+          "reference": "TAC",
+          "observed": "TAT",
+          "aa_ref": "Y",
+          "aa_obs": "Y"
+        },
+        {
+          "codon": 32,
+          "reference": "ATC",
+          "observed": "ATA",
+          "aa_ref": "I",
+          "aa_obs": "I"
+        },
+        {
+          "codon": 34,
+          "reference": "CGC",
+          "observed": "CGA",
+          "aa_ref": "R",
+          "aa_obs": "R"
+        },
+        {
+          "codon": 35,
+          "reference": "GAT",
+          "observed": "GAC",
+          "aa_ref": "D",
+          "aa_obs": "D"
+        },
+        {
+          "codon": 37,
+          "reference": "GAC",
+          "observed": "GAT",
+          "aa_ref": "D",
+          "aa_obs": "D"
+        },
+        {
+          "codon": 38,
+          "reference": "TGT",
+          "observed": "TGC",
+          "aa_ref": "C",
+          "aa_obs": "C"
+        },
+        {
+          "codon": 41,
+          "reference": "GGC",
+          "observed": "GGT",
+          "aa_ref": "G",
+          "aa_obs": "G"
+        }
+      ]
+    }
+  }
+}

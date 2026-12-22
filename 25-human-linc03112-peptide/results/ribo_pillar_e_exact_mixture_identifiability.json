@@ -1,0 +1,643 @@
+{
+  "human_71studies_observed": [
+    47,
+    25,
+    52
+  ],
+  "human_71studies_total": 124,
+  "scope_disclaimer": "Exact-mean linear sensitivity results under stipulated response families (arbitrary nonnegative source weights, cyclic leakage, uniform background). These are NOT statistical confidence bounds and do not incorporate Poisson sampling error, control-gene calibration uncertainty, or non-uniform background.",
+  "single_rival_kernel_exact_theorem": {
+    "frame_order": [
+      "frame0_42aa",
+      "frame1_resid",
+      "frame2_ovORF"
+    ],
+    "rival_response_notation": "(p_+1, p_+2, p_0) where p_0 is rival correct-frame probability on frame 2",
+    "necessary_and_sufficient_conditions_for_zero_target": [
+      "p_0 > p_+2",
+      "(p_+1 - p_+2) / (p_0 - p_+2) == 22/27 (exact equality, NOT inequality >= 22/27)",
+      "p_0 - p_+2 >= 27/124"
+    ],
+    "compatible_p0_interval_exact": [
+      "13/31",
+      "27/49"
+    ],
+    "compatible_p0_interval_pct": [
+      41.9355,
+      55.102
+    ],
+    "required_ratio_exact": "22/27",
+    "required_ratio_float": 0.814815,
+    "empirical_h9_l28_kernel_exact": [
+      "8481/16570",
+      "3606/8285",
+      "877/16570"
+    ],
+    "empirical_h9_l28_ratio_exact": "6335/7604",
+    "empirical_h9_l28_ratio_float": 0.833114,
+    "h9_l28_alone_plus_uniform_feasible": false,
+    "exact_equality_note": "For one fixed rival kernel plus uniform background matching y = (47, 25, 52) with x_target = 0, exact equality (p_+1 - p_+2)/(p_0 - p_+2) == 22/27 is both necessary and sufficient (with p_0 > p_+2 and p_0 - p_+2 >= 27/124); an inequality >= 22/27 does not suffice for a single fixed kernel. SRR19165065 L=28 (6335/7604 > 22/27) fails alone and requires mixing with a second rival profile to hit 22/27. A model failure cannot uniquely diagnose a 1-nt shift."
+  },
+  "sharp_fixed_matrix_interval": {
+    "columns": [
+      "LINC03112_42aa",
+      "ovORF_sym82",
+      "ovORF_H9_L28",
+      "uniform_bg"
+    ],
+    "feasible_target_share_interval_exact": [
+      "0",
+      "550/2263"
+    ],
+    "feasible_target_share_interval_pct": [
+      0.0,
+      24.304
+    ],
+    "n_vertices": 2,
+    "vertices": [
+      {
+        "target_share_exact": "0",
+        "target_share_pct": 0.0,
+        "weights_exact": {
+          "LINC03112_42aa": "0",
+          "ovORF_sym82": "75140/92491",
+          "ovORF_H9_L28": "72908/1267",
+          "uniform_bg": "6071460/92491"
+        },
+        "shares_pct": {
+          "LINC03112_42aa": 0.0,
+          "ovORF_sym82": 0.6552,
+          "ovORF_H9_L28": 46.4063,
+          "uniform_bg": 52.9385
+        }
+      },
+      {
+        "target_share_exact": "550/2263",
+        "target_share_pct": 24.304,
+        "weights_exact": {
+          "LINC03112_42aa": "2200/73",
+          "ovORF_sym82": "2700/73",
+          "ovORF_H9_L28": "0",
+          "uniform_bg": "4152/73"
+        },
+        "shares_pct": {
+          "LINC03112_42aa": 24.304,
+          "ovORF_sym82": 29.8277,
+          "ovORF_H9_L28": 0.0,
+          "uniform_bg": 45.8683
+        }
+      }
+    ],
+    "background_note": "Zero-target vertex requires 52.94% uniform background (46.41% H9 L=28 rival, 0.66% sym82 rival); maximum-target vertex (24.304%) still requires 45.87% uniform background.",
+    "feasible_target_share_upper_outward_4dp_pct": 24.3041,
+    "feasible_target_share_upper_outward_label": "<= 24.3041% (exact 550/2263 ~ 24.304%)"
+  },
+  "all_empirical_single_library_variant": {
+    "library_run": "SRR19165065",
+    "columns": [
+      "target_L34",
+      "rival_L34",
+      "rival_L28",
+      "uniform_bg"
+    ],
+    "l34_control_counts": [
+      33422,
+      10343,
+      3897
+    ],
+    "l28_control_counts": [
+      8481,
+      7212,
+      877
+    ],
+    "feasible_target_share_interval_exact": [
+      "0",
+      "5665915574/22411710121"
+    ],
+    "feasible_target_share_interval_pct": [
+      0.0,
+      25.281
+    ],
+    "n_vertices": 2,
+    "vertices": [
+      {
+        "target_share_exact": "0",
+        "target_share_pct": 0.0,
+        "weights_exact": {
+          "target_L34": "0",
+          "rival_L34": "179066134/138025491",
+          "rival_L28": "7879167560/138025491",
+          "uniform_bg": "3018975730/46008497"
+        },
+        "shares_pct": {
+          "target_L34": 0.0,
+          "rival_L34": 1.0462,
+          "rival_L28": 46.0362,
+          "uniform_bg": 52.9176
+        }
+      },
+      {
+        "target_share_exact": "5665915574/22411710121",
+        "target_share_pct": 25.281,
+        "weights_exact": {
+          "target_L34": "22663662296/722958391",
+          "rival_L34": "36458808590/722958391",
+          "rival_L28": "0",
+          "uniform_bg": "30524369598/722958391"
+        },
+        "shares_pct": {
+          "target_L34": 25.281,
+          "rival_L34": 40.6694,
+          "rival_L28": 0.0,
+          "uniform_bg": 34.0496
+        }
+      }
+    ],
+    "feasible_target_share_upper_outward_4dp_pct": 25.2811,
+    "feasible_target_share_upper_outward_label": "<= 25.2811% (exact 5665915574/22411710121 ~ 25.281%)"
+  },
+  "zero_target_lp_lower_bounds": {
+    "h9_dmso_27_profiles_L27_35": {
+      "n_profiles": 27,
+      "n_vertices": 26,
+      "max_asymmetry_profile": "SRR19165065_L28",
+      "max_asymmetry_ratio_exact": "6335/7604",
+      "max_asymmetry_ratio_float": 0.833114,
+      "one_read_transfer_48_25_51_required_ratio": "23/26",
+      "one_read_transfer_48_25_51_excludes_zero_fit": true,
+      "min_uniform_bg": {
+        "exact_share": "28480587/55921396",
+        "share_pct": 50.9297,
+        "exact_count": "28480587/450979",
+        "dual_lower_bound_vector": [
+          "2286597/450979",
+          "1127376/450979",
+          "-2061036/450979"
+        ],
+        "minimizing_allocation_shares": {
+          "SRR19165065_L28": "25592365/55921396",
+          "SRR19165067_L35": "462111/13980349",
+          "uniform_bg": "28480587/55921396"
+        },
+        "minimizing_allocation_pct": {
+          "SRR19165065_L28": 45.7649,
+          "SRR19165067_L35": 3.3054,
+          "uniform_bg": 50.9297
+        },
+        "outward_floor_2dp_pct": 50.92,
+        "outward_floor_4dp_pct": 50.9296,
+        "outward_lower_bound_label": ">= 50.92% (outward 4dp >= 50.9296%, exact 28480587/55921396)"
+      },
+      "min_SRR19165065_L28": {
+        "exact_share": "2062965/4763894",
+        "share_pct": 43.3042,
+        "exact_count": "4125930/76837",
+        "dual_lower_bound_vector": [
+          "10389390/998881",
+          "-3910520/998881",
+          "-6478870/998881"
+        ],
+        "minimizing_allocation_shares": {
+          "SRR19165065_L28": "2062965/4763894",
+          "SRR19165067_L34": "200855/4763894",
+          "uniform_bg": "1250037/2381947"
+        },
+        "minimizing_allocation_pct": {
+          "SRR19165065_L28": 43.3042,
+          "SRR19165067_L34": 4.2162,
+          "uniform_bg": 52.4796
+        },
+        "outward_floor_2dp_pct": 43.3,
+        "outward_floor_4dp_pct": 43.3041,
+        "outward_lower_bound_label": ">= 43.30% (outward 4dp >= 43.3041%, exact 2062965/4763894)"
+      }
+    },
+    "h9_dmso_23_profiles_L27_35_ge50pct": {
+      "n_profiles": 23,
+      "n_vertices": 22,
+      "max_asymmetry_profile": "SRR19165065_L28",
+      "max_asymmetry_ratio_exact": "6335/7604",
+      "max_asymmetry_ratio_float": 0.833114,
+      "one_read_transfer_48_25_51_required_ratio": "23/26",
+      "one_read_transfer_48_25_51_excludes_zero_fit": true,
+      "min_uniform_bg": {
+        "exact_share": "371717933/715004336",
+        "share_pct": 51.9882,
+        "exact_count": "371717933/5766164",
+        "dual_lower_bound_vector": [
+          "3479450/1441541",
+          "16970913/5766164",
+          "-13590221/5766164"
+        ],
+        "minimizing_allocation_shares": {
+          "SRR19165065_L28": "482493545/1072506504",
+          "SRR19165065_L29": "2092649/69193968",
+          "uniform_bg": "371717933/715004336"
+        },
+        "minimizing_allocation_pct": {
+          "SRR19165065_L28": 44.9875,
+          "SRR19165065_L29": 3.0243,
+          "uniform_bg": 51.9882
+        },
+        "outward_floor_2dp_pct": 51.98,
+        "outward_floor_4dp_pct": 51.9882,
+        "outward_lower_bound_label": ">= 51.98% (outward 4dp >= 51.9882%, exact 371717933/715004336)"
+      },
+      "min_SRR19165065_L28": {
+        "exact_share": "2062965/4763894",
+        "share_pct": 43.3042,
+        "exact_count": "4125930/76837",
+        "dual_lower_bound_vector": [
+          "10389390/998881",
+          "-3910520/998881",
+          "-6478870/998881"
+        ],
+        "minimizing_allocation_shares": {
+          "SRR19165065_L28": "2062965/4763894",
+          "SRR19165067_L34": "200855/4763894",
+          "uniform_bg": "1250037/2381947"
+        },
+        "minimizing_allocation_pct": {
+          "SRR19165065_L28": 43.3042,
+          "SRR19165067_L34": 4.2162,
+          "uniform_bg": 52.4796
+        },
+        "outward_floor_2dp_pct": 43.3,
+        "outward_floor_4dp_pct": 43.3041,
+        "outward_lower_bound_label": ">= 43.30% (outward 4dp >= 43.3041%, exact 2062965/4763894)"
+      }
+    },
+    "h9_dmso_36_profiles_L25_36": {
+      "n_profiles": 36,
+      "n_vertices": 35,
+      "max_asymmetry_profile": "SRR19165065_L28",
+      "max_asymmetry_ratio_exact": "6335/7604",
+      "max_asymmetry_ratio_float": 0.833114,
+      "one_read_transfer_48_25_51_required_ratio": "23/26",
+      "one_read_transfer_48_25_51_excludes_zero_fit": true,
+      "min_uniform_bg": {
+        "exact_share": "28480587/55921396",
+        "share_pct": 50.9297,
+        "exact_count": "28480587/450979",
+        "dual_lower_bound_vector": [
+          "2286597/450979",
+          "1127376/450979",
+          "-2061036/450979"
+        ],
+        "minimizing_allocation_shares": {
+          "SRR19165065_L28": "25592365/55921396",
+          "SRR19165067_L35": "462111/13980349",
+          "uniform_bg": "28480587/55921396"
+        },
+        "minimizing_allocation_pct": {
+          "SRR19165065_L28": 45.7649,
+          "SRR19165067_L35": 3.3054,
+          "uniform_bg": 50.9297
+        },
+        "outward_floor_2dp_pct": 50.92,
+        "outward_floor_4dp_pct": 50.9296,
+        "outward_lower_bound_label": ">= 50.92% (outward 4dp >= 50.9296%, exact 28480587/55921396)"
+      },
+      "min_SRR19165065_L28": {
+        "exact_share": "2062965/4763894",
+        "share_pct": 43.3042,
+        "exact_count": "4125930/76837",
+        "dual_lower_bound_vector": [
+          "10389390/998881",
+          "-3910520/998881",
+          "-6478870/998881"
+        ],
+        "minimizing_allocation_shares": {
+          "SRR19165065_L28": "2062965/4763894",
+          "SRR19165067_L34": "200855/4763894",
+          "uniform_bg": "1250037/2381947"
+        },
+        "minimizing_allocation_pct": {
+          "SRR19165065_L28": 43.3042,
+          "SRR19165067_L34": 4.2162,
+          "uniform_bg": 52.4796
+        },
+        "outward_floor_2dp_pct": 43.3,
+        "outward_floor_4dp_pct": 43.3041,
+        "outward_lower_bound_label": ">= 43.30% (outward 4dp >= 43.3041%, exact 2062965/4763894)"
+      }
+    },
+    "h9_dmso_28_profiles_L25_36_ge50pct": {
+      "n_profiles": 28,
+      "n_vertices": 27,
+      "max_asymmetry_profile": "SRR19165065_L28",
+      "max_asymmetry_ratio_exact": "6335/7604",
+      "max_asymmetry_ratio_float": 0.833114,
+      "one_read_transfer_48_25_51_required_ratio": "23/26",
+      "one_read_transfer_48_25_51_excludes_zero_fit": true,
+      "min_uniform_bg": {
+        "exact_share": "480952949/928655220",
+        "share_pct": 51.7903,
+        "exact_count": "480952949/7489155",
+        "dual_lower_bound_vector": [
+          "21797117/7489155",
+          "7140366/2496385",
+          "-4150150/1497831"
+        ],
+        "minimizing_allocation_shares": {
+          "SRR19165065_L28": "63960200/139298283",
+          "SRR19165065_L36": "63902813/2785965660",
+          "uniform_bg": "480952949/928655220"
+        },
+        "minimizing_allocation_pct": {
+          "SRR19165065_L28": 45.916,
+          "SRR19165065_L36": 2.2937,
+          "uniform_bg": 51.7903
+        },
+        "outward_floor_2dp_pct": 51.79,
+        "outward_floor_4dp_pct": 51.7902,
+        "outward_lower_bound_label": ">= 51.79% (outward 4dp >= 51.7902%, exact 480952949/928655220)"
+      },
+      "min_SRR19165065_L28": {
+        "exact_share": "2062965/4763894",
+        "share_pct": 43.3042,
+        "exact_count": "4125930/76837",
+        "dual_lower_bound_vector": [
+          "10389390/998881",
+          "-3910520/998881",
+          "-6478870/998881"
+        ],
+        "minimizing_allocation_shares": {
+          "SRR19165065_L28": "2062965/4763894",
+          "SRR19165067_L34": "200855/4763894",
+          "uniform_bg": "1250037/2381947"
+        },
+        "minimizing_allocation_pct": {
+          "SRR19165065_L28": 43.3042,
+          "SRR19165067_L34": 4.2162,
+          "uniform_bg": 52.4796
+        },
+        "outward_floor_2dp_pct": 43.3,
+        "outward_floor_4dp_pct": 43.3041,
+        "outward_lower_bound_label": ">= 43.30% (outward 4dp >= 43.3041%, exact 2062965/4763894)"
+      }
+    },
+    "empirical_target_supply_note": "All lower-bound inequalities are floored strictly outward: min uniform background is >= 50.92% (exact 28480587/55921396 ~ 50.9297%) on 27 L27-35 and 36 L25-36 profiles, >= 51.98% (exact 371717933/715004336 ~ 51.9882%) on 23 L27-35 >=50%-phased profiles, and >= 51.79% (exact 480952949/928655220 ~ 51.7903%) on 28 L25-36 >=50%-phased profiles. Only the unfiltered background minimum is invariant to expanding L=27-35 to L=25-36. Separately minimized SRR19165065 L=28 weight is >= 43.30% (>= 43.3041%, exact 2062965/4763894 ~ 43.3042%) across all four sets (its optimizer need not coincide with the background optimizer), even though SRR19165065 L=28 supplies 0 of 25 H9 DMSO reads on LINC03112."
+  },
+  "human_reference_models": {
+    "sym82_2orf_only": {
+      "kernel": [
+        "41/50",
+        "9/100",
+        "9/100"
+      ],
+      "feasible": false,
+      "reason": "Any nonnegative mixture of frame-0 and frame-2 under [82/100, 9/100, 9/100] has exact frame-1 share 9/100 (9.0%), contradicting observed 25/124 (20.16%)."
+    },
+    "sym82_plus_uniform_bg": {
+      "kernel": [
+        "41/50",
+        "9/100",
+        "9/100"
+      ],
+      "allocation_exact": [
+        "2200/73",
+        "2700/73",
+        "4152/73"
+      ],
+      "allocation_float": [
+        30.137,
+        36.9863,
+        56.8767
+      ],
+      "target_share_exact": "550/2263",
+      "target_share_float": 0.243,
+      "feasible": true
+    },
+    "sym82_3frame_orfs": {
+      "kernel": [
+        "41/50",
+        "9/100",
+        "9/100"
+      ],
+      "allocation_exact": [
+        "3584/73",
+        "4084/73",
+        "1384/73"
+      ],
+      "allocation_float": [
+        49.0959,
+        55.9452,
+        18.9589
+      ],
+      "target_share_exact": "896/2263",
+      "target_share_float": 0.3959,
+      "feasible": true
+    },
+    "rat_batch_b_l28_kernel_on_human": {
+      "kernel": [
+        "962927/1024973",
+        "59192/1024973",
+        "2854/1024973"
+      ],
+      "kernel_float": [
+        0.9395,
+        0.0577,
+        0.0028
+      ],
+      "allocation_exact": [
+        "20089962787040/870825542899",
+        "26280595737413/870825542899",
+        "61611808795023/870825542899"
+      ],
+      "allocation_float": [
+        23.07,
+        30.1789,
+        70.751
+      ],
+      "target_share_exact": "5022490696760/26995591829869",
+      "target_share_float": 0.186,
+      "feasible": true
+    },
+    "asymmetric_zero_target_example": {
+      "kernel": [
+        "23/45",
+        "77/180",
+        "11/180"
+      ],
+      "kernel_float": [
+        0.5111,
+        0.4278,
+        0.0611
+      ],
+      "allocation_exact": [
+        "0",
+        "60",
+        "64"
+      ],
+      "allocation_float": [
+        0.0,
+        60.0,
+        64.0
+      ],
+      "target_share_exact": "0",
+      "feasible": true,
+      "note": "Exact zero-target allocation (0 target, 60 ovORF, 64 uniform bg) reproducing [47, 25, 52] exactly when +1 leakage ratio (p_+1 - p_+2)/(p_0 - p_+2) == 22/27."
+    }
+  },
+  "rat_models": {
+    "rat_batch_b_L25_33_raw_288": {
+      "observed": [
+        254,
+        20,
+        14
+      ],
+      "total": 288,
+      "sym82_3frame_x": [
+        "22808/73",
+        "-592/73",
+        "-1192/73"
+      ],
+      "sym82_3frame_feasible": false,
+      "target_share_sym82_3frame": "2851/2628",
+      "target_share_float": 1.0849
+    },
+    "rat_batch_b_L25_33_umi_no_c35_113": {
+      "observed": [
+        94,
+        9,
+        10
+      ],
+      "total": 113,
+      "sym82_3frame_x": [
+        "8383/73",
+        "-117/73",
+        "-17/73"
+      ],
+      "sym82_3frame_feasible": false,
+      "target_share_sym82_3frame": "8383/8249",
+      "target_share_float": 1.0162
+    },
+    "rat_batch_b_hiper_umi_135": {
+      "observed": [
+        129,
+        5,
+        1
+      ],
+      "total": 135,
+      "sym82_3frame_x": [
+        "11685/73",
+        "-715/73",
+        "-1115/73"
+      ],
+      "sym82_3frame_feasible": false,
+      "target_share_sym82_3frame": "779/657",
+      "target_share_float": 1.1857
+    },
+    "rat_batch_b_hiper_umi_no_c35_95": {
+      "observed": [
+        89,
+        5,
+        1
+      ],
+      "total": 95,
+      "sym82_3frame_x": [
+        "8045/73",
+        "-355/73",
+        "-755/73"
+      ],
+      "sym82_3frame_feasible": false,
+      "target_share_sym82_3frame": "1609/1387",
+      "target_share_float": 1.1601
+    },
+    "rat_published_217_approx": {
+      "observed": [
+        189,
+        14,
+        14
+      ],
+      "total": 217,
+      "sym82_3frame_x": [
+        "16947/73",
+        "-553/73",
+        "-553/73"
+      ],
+      "sym82_3frame_feasible": false,
+      "target_share_sym82_3frame": "2421/2263",
+      "target_share_float": 1.0698
+    },
+    "rat_published_131_no_peak": {
+      "observed": [
+        103,
+        14,
+        14
+      ],
+      "total": 131,
+      "sym82_3frame_x": [
+        "9121/73",
+        "221/73",
+        "221/73"
+      ],
+      "sym82_3frame_feasible": true,
+      "target_share_sym82_3frame": "9121/9563",
+      "target_share_float": 0.9538
+    }
+  },
+  "macaque_brain_L29_model": {
+    "observed_in_orf": [
+      23,
+      9,
+      49
+    ],
+    "total": 81,
+    "observed_in_orf_excl_pos113": [
+      23,
+      9,
+      28
+    ],
+    "total_excl_pos113": 60,
+    "empirical_control_counts": [
+      1319292,
+      49206,
+      39410
+    ],
+    "control_total": 1407908,
+    "three_frame_shares_float": [
+      0.2767,
+      0.0893,
+      0.634
+    ],
+    "two_orf_plus_uniform_bg_shares_float": [
+      0.1874,
+      0.5447,
+      0.2679
+    ]
+  },
+  "finite_sample_multinomial_illustration": {
+    "purpose": "Illustrative post-inspection finite-sample check showing why exact-mean linear constraints must not be mistaken for statistical confidence bounds.",
+    "fixed_model": {
+      "target_weight": "0",
+      "rival_profile": "SRR19165065_L33",
+      "rival_weight": "3/4",
+      "uniform_bg_weight": "1/4",
+      "h9_target_window_observations_from_L33": 2,
+      "SRR19165065_L28_weight": "0"
+    },
+    "probabilities_exact": [
+      "97475/280698",
+      "45563/280698",
+      "68830/140349"
+    ],
+    "expected_counts_n124_4dp": [
+      43.0602,
+      20.1277,
+      60.8121
+    ],
+    "expected_counts_n124_2dp": [
+      43.06,
+      20.13,
+      60.81
+    ],
+    "total_enumerated_multinomial_tables": 7875,
+    "exact_probability_ordered_tail_47_25_52": 0.225143,
+    "exact_probability_ordered_tail_47_25_52_5dp": 0.22514,
+    "exact_probability_ordered_tail_48_25_51": 0.172764,
+    "exact_probability_ordered_tail_48_25_51_5dp": 0.17276,
+    "scope_disclaimer": "Illustrative post-inspection finite-sample check only: chosen after inspecting the counts, NOT a calibrated pooled-study test, NOT an estimated background share, and does not show that H9 calibration profiles transfer to the pooled 71-study table. Although exact-mean linear constraints exclude [48, 25, 51] across all 36 H9 DMSO profiles, both [47, 25, 52] (p = 0.22514) and [48, 25, 51] (p = 0.17276) are routine finite-sample multinomial draws under this fixed zero-target model."
+  }
+}

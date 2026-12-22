@@ -1,0 +1,225 @@
+{
+  "workflow": "sequence.certified-compare.v1",
+  "mode": "local",
+  "verified": true,
+  "pairs": [
+    {
+      "pair_id": "ORF_OhnB_Stylephorus_vs_Gadus_morhua_0AA",
+      "optimal_score": 218,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ORF_OhnB_Coryphaenoides_vs_Gadus_morhua",
+      "optimal_score": 193,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ORF_OhnB_Merluccius_merluccius_vs_Gadus_morhua",
+      "optimal_score": 218,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ORF_OhnB_Lota_lota_vs_Molva_macrophthalma",
+      "optimal_score": 253,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ORF_OhnB_Melanogrammus_vs_Micromesistius",
+      "optimal_score": 253,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ORF_OhnB_Megalops_cyprinoides_vs_Albula_goreensis_0AA",
+      "optimal_score": 178,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ORF_OhnB_Anguilla_anguilla_vs_Anguilla_japonica",
+      "optimal_score": 253,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ORF_OhnB_Conger_conger_vs_Conger_myriaster",
+      "optimal_score": 248,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ORF_OhnB_Gymnothorax_javanicus_vs_Gymnothorax_reevesii",
+      "optimal_score": 253,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ORF_OhnB_Synaphobranchus_kaupii_vs_Ilyophis_sp1",
+      "optimal_score": 253,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 129,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ScarEx3_Zeus_faber_AGA_vs_Stylephorus_TGA",
+      "optimal_score": 90,
+      "locked_run_count": 1,
+      "uncertain_span_count": 1,
+      "locked_runs": [
+        {
+          "length": 75,
+          "query_start": 4,
+          "reference_start": 4
+        }
+      ],
+      "uncertain_spans": [
+        {
+          "query_span": [
+            1,
+            3
+          ],
+          "reference_span": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "pair_id": "ScarEx3_Zeus_faber_AGA_vs_Coryphaenoides_TGA",
+      "optimal_score": 99,
+      "locked_run_count": 1,
+      "uncertain_span_count": 1,
+      "locked_runs": [
+        {
+          "length": 77,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": [
+        {
+          "query_span": [
+            78,
+            78
+          ],
+          "reference_span": [
+            78,
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "pair_id": "ScarEx3_Zeus_faber_AGA_vs_Merluccius_TGA",
+      "optimal_score": 111,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 78,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    },
+    {
+      "pair_id": "ScarEx3_Zeus_faber_AGA_vs_Gadus_morhua_TGA",
+      "optimal_score": 101,
+      "locked_run_count": 1,
+      "uncertain_span_count": 0,
+      "locked_runs": [
+        {
+          "length": 78,
+          "query_start": 1,
+          "reference_start": 1
+        }
+      ],
+      "uncertain_spans": []
+    }
+  ]
+}

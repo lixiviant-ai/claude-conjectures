@@ -1,0 +1,2334 @@
+{
+  "human_grch38_geometry": {
+    "chrom_x": "NC_000023.11",
+    "chrom_y": "NC_000024.10",
+    "orf_bed0": [
+      2584025,
+      2584154
+    ],
+    "strand": "-",
+    "xy_par1_identity_pct": 100.0,
+    "codons_2_to_34_bed0": [
+      2584052,
+      2584151
+    ],
+    "upstream_ovorf_start_offset": -106,
+    "upstream_ovorf_frame": 2,
+    "upstream_ovorf_aa": 73,
+    "upstream_ovorf_stop_offset": 113,
+    "gc_upstream_m106_to_0": {
+      "gc_bp": 97,
+      "len_bp": 106,
+      "pct": 91.51
+    },
+    "gc_orf_c1_to_42": {
+      "gc_bp": 73,
+      "len_bp": 126,
+      "pct": 57.94
+    },
+    "gc_downstream_126_to_200": {
+      "gc_bp": 61,
+      "len_bp": 74,
+      "pct": 82.43
+    }
+  },
+  "human_h9_srp328685": {
+    "total_reads_scanned_100pct": 1147686144,
+    "library_protocol_note": "Per Duffy et al. (2022, DOI 10.1038/s41593-022-01164-9, GEO GSE180240 / GSM6131558), Ribo-seq libraries were prepared with the Clontech smRNA library prep kit (with 3-base 5' clipping via STAR --clip5pNbases 3 and template-switching length handling), whereas paired RNA-seq libraries used the separate Takara Bio SMARTer Stranded Total RNA-seq Pico Input Mammalian V2 kit. Replicate length differences (Reps 1-2 modal L31-35 vs Rep 3 modal L<=30; length and replicate co-vary) are not attributed to SMARTer kit chemistry.",
+    "l26_offset_exception_resolution": {
+      "spot": "SRR19165065.sra.140714893",
+      "ilen": 26,
+      "rel5": -11,
+      "stored_offset_p": 13,
+      "stored_t": 2,
+      "simplified_rule_offset_p": 12,
+      "simplified_rule_t": 1,
+      "source_calibration": "SRR19165065 L=26 separate 23-gene CDS calibration (n_cds=5383, psite_frame_counts=[2676, 1454, 1253], 49.71% in-frame, stop_peak=-19, start_peak=-12)."
+    },
+    "initiation_disambiguation_note": "Raw 5' read-end counts and assigned P-site counts are reported separately alongside replicate totals and usable control footprints (without claiming an unadjusted fold-enrichment ratio). At rel5=-118 (L25-36): 15 Harr (reps 2,6,7) vs 4 DMSO (reps 0,1,3); at exact P-site t=-106 (L25-36): 13 Harr (reps 0,6,7) vs 3 DMSO (reps 0,0,3; all 3 DMSO upstream assignments occur in Replicate 3), because 2 Rep-1 L=36 Harr reads (o=13) and 1 Rep-2 L=31 DMSO read (o=13) land at t=-105, while 1 Rep-1 L=38 Harr read (rel5=-119, o=13) lands at t=-106 outside L25-36. At rel5=-12 (L25-36): 3 Harr (reps 1,2,0) vs 0 DMSO; at exact P-site t=0 (L25-36): 1 Harr (reps 0,1,0) vs 0 DMSO (the other 2 rel5=-12 reads have L32/L33, o=13 -> t=+1).",
+    "offset_and_initiation_audit": {
+      "human_h9_dmso": {
+        "runs": [
+          "SRR19165065",
+          "SRR19165066",
+          "SRR19165067"
+        ],
+        "in_orf_by_offset_rule": {
+          "stored_per_length_L25_36": [
+            16,
+            4,
+            5
+          ],
+          "strict_o12_le30_o13_ge31": [
+            16,
+            5,
+            4
+          ],
+          "fixed_o12": [
+            5,
+            3,
+            17
+          ],
+          "start_peak_L25_36": [
+            10,
+            5,
+            10
+          ],
+          "start_peak_L27_35_stored_fallback": [
+            10,
+            4,
+            11
+          ]
+        },
+        "per_replicate_stored_orf": {
+          "SRR19165065": [
+            8,
+            1,
+            1
+          ],
+          "SRR19165066": [
+            7,
+            2,
+            1
+          ],
+          "SRR19165067": [
+            1,
+            1,
+            3
+          ]
+        },
+        "length_strata_stored_orf": {
+          "L_le_30": [
+            2,
+            1,
+            4
+          ],
+          "L_31_35": [
+            14,
+            3,
+            1
+          ]
+        },
+        "initiation_read_ends_vs_assigned_psites_L25_36": {
+          "read_end_rel5_m118_by_rep": [
+            0,
+            1,
+            3
+          ],
+          "read_end_rel5_m118_total": 4,
+          "psite_exact_m106_by_rep": [
+            0,
+            0,
+            3
+          ],
+          "psite_exact_m106_total": 3,
+          "read_end_rel5_m12_by_rep": [
+            0,
+            0,
+            0
+          ],
+          "read_end_rel5_m12_total": 0,
+          "psite_exact_0_by_rep": [
+            0,
+            0,
+            0
+          ],
+          "psite_exact_0_total": 0
+        },
+        "usable_control_matched_reads_by_rep": [
+          431485,
+          408532,
+          492271
+        ]
+      },
+      "human_h9_harr": {
+        "runs": [
+          "SRR19165068",
+          "SRR19165069",
+          "SRR19165070"
+        ],
+        "in_orf_by_offset_rule": {
+          "stored_per_length_L25_36": [
+            17,
+            6,
+            3
+          ],
+          "strict_o12_le30_o13_ge31": [
+            17,
+            6,
+            3
+          ],
+          "fixed_o12": [
+            12,
+            2,
+            12
+          ],
+          "start_peak_L25_36": [
+            13,
+            2,
+            11
+          ],
+          "start_peak_L27_35_stored_fallback": [
+            13,
+            2,
+            11
+          ]
+        },
+        "per_replicate_stored_orf": {
+          "SRR19165068": [
+            1,
+            1,
+            1
+          ],
+          "SRR19165069": [
+            12,
+            4,
+            1
+          ],
+          "SRR19165070": [
+            4,
+            1,
+            1
+          ]
+        },
+        "length_strata_stored_orf": {
+          "L_le_30": [
+            7,
+            1,
+            2
+          ],
+          "L_31_35": [
+            9,
+            5,
+            1
+          ]
+        },
+        "initiation_read_ends_vs_assigned_psites_L25_36": {
+          "read_end_rel5_m118_by_rep": [
+            2,
+            6,
+            7
+          ],
+          "read_end_rel5_m118_total": 15,
+          "psite_exact_m106_by_rep": [
+            0,
+            6,
+            7
+          ],
+          "psite_exact_m106_total": 13,
+          "read_end_rel5_m12_by_rep": [
+            1,
+            2,
+            0
+          ],
+          "read_end_rel5_m12_total": 3,
+          "psite_exact_0_by_rep": [
+            0,
+            1,
+            0
+          ],
+          "psite_exact_0_total": 1
+        },
+        "usable_control_matched_reads_by_rep": [
+          48470,
+          142340,
+          67134
+        ]
+      }
+    },
+    "per_run": {
+      "SRR19165065": {
+        "study": "SRP328685",
+        "alias": "GSM6131558_Ribo_6h_KCl_DMSO_rep1",
+        "group": "human_h9_dmso",
+        "raw_reads": 157992735,
+        "adapter_found": 156280945,
+        "ctrl_matched": 431485,
+        "ctrl_L25_35_frames": [
+          192438,
+          80492,
+          36935
+        ],
+        "ctrl_L25_35_inframe_pct": 62.1,
+        "target_15mer_cands": 351687,
+        "exact_plus": 26,
+        "sc5_plus": 10,
+        "exact_minus": 14,
+        "orf_L25_36_frames": [
+          8,
+          1,
+          1
+        ],
+        "start0_n": 2,
+        "ov_start_n": 0,
+        "calibration_L25_36": {
+          "25": {
+            "n_cds": 5266,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              3168,
+              1738,
+              360
+            ],
+            "psite_inframe_pct": 60.16,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "26": {
+            "n_cds": 5383,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              2676,
+              1454,
+              1253
+            ],
+            "psite_inframe_pct": 49.71,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "27": {
+            "n_cds": 9219,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              5681,
+              1393,
+              2145
+            ],
+            "psite_inframe_pct": 61.62,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "28": {
+            "n_cds": 16570,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              8481,
+              7212,
+              877
+            ],
+            "psite_inframe_pct": 51.18,
+            "start_peak": -10,
+            "stop_peak": -16
+          },
+          "29": {
+            "n_cds": 17267,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              9022,
+              5671,
+              2574
+            ],
+            "psite_inframe_pct": 52.25,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "30": {
+            "n_cds": 29242,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              18385,
+              2542,
+              8315
+            ],
+            "psite_inframe_pct": 62.87,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "31": {
+            "n_cds": 51327,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              33001,
+              16259,
+              2067
+            ],
+            "psite_inframe_pct": 64.3,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "32": {
+            "n_cds": 51889,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              33861,
+              12604,
+              5424
+            ],
+            "psite_inframe_pct": 65.26,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "33": {
+            "n_cds": 46783,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              25393,
+              16463,
+              4927
+            ],
+            "psite_inframe_pct": 54.28,
+            "start_peak": -13,
+            "stop_peak": -19
+          },
+          "34": {
+            "n_cds": 47662,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              33422,
+              10343,
+              3897
+            ],
+            "psite_inframe_pct": 70.12,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "35": {
+            "n_cds": 29257,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              19348,
+              4813,
+              5096
+            ],
+            "psite_inframe_pct": 66.13,
+            "start_peak": -13,
+            "stop_peak": -16
+          },
+          "36": {
+            "n_cds": 17009,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              8683,
+              4858,
+              3468
+            ],
+            "psite_inframe_pct": 51.05,
+            "start_peak": -15,
+            "stop_peak": -16
+          }
+        }
+      },
+      "SRR19165066": {
+        "study": "SRP328685",
+        "alias": "GSM6131559_Ribo_6h_KCl_DMSO_rep2",
+        "group": "human_h9_dmso",
+        "raw_reads": 155278944,
+        "adapter_found": 152377380,
+        "ctrl_matched": 408532,
+        "ctrl_L25_35_frames": [
+          176133,
+          73286,
+          42826
+        ],
+        "ctrl_L25_35_inframe_pct": 60.27,
+        "target_15mer_cands": 273733,
+        "exact_plus": 27,
+        "sc5_plus": 3,
+        "exact_minus": 10,
+        "orf_L25_36_frames": [
+          7,
+          2,
+          1
+        ],
+        "start0_n": 0,
+        "ov_start_n": 2,
+        "calibration_L25_36": {
+          "25": {
+            "n_cds": 4831,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              2702,
+              1772,
+              357
+            ],
+            "psite_inframe_pct": 55.93,
+            "start_peak": -10,
+            "stop_peak": -19
+          },
+          "26": {
+            "n_cds": 5204,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              2429,
+              1494,
+              1281
+            ],
+            "psite_inframe_pct": 46.68,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "27": {
+            "n_cds": 9208,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              5844,
+              1505,
+              1859
+            ],
+            "psite_inframe_pct": 63.47,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "28": {
+            "n_cds": 15375,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              7284,
+              940,
+              7151
+            ],
+            "psite_inframe_pct": 47.38,
+            "start_peak": -10,
+            "stop_peak": -15
+          },
+          "29": {
+            "n_cds": 16756,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              8130,
+              5750,
+              2876
+            ],
+            "psite_inframe_pct": 48.52,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "30": {
+            "n_cds": 28915,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              18814,
+              2598,
+              7503
+            ],
+            "psite_inframe_pct": 65.07,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "31": {
+            "n_cds": 49989,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              30800,
+              16852,
+              2337
+            ],
+            "psite_inframe_pct": 61.61,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "32": {
+            "n_cds": 49365,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              30762,
+              13067,
+              5536
+            ],
+            "psite_inframe_pct": 62.32,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "33": {
+            "n_cds": 44764,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              23937,
+              15680,
+              5147
+            ],
+            "psite_inframe_pct": 53.47,
+            "start_peak": -13,
+            "stop_peak": -19
+          },
+          "34": {
+            "n_cds": 42185,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              28933,
+              9339,
+              3913
+            ],
+            "psite_inframe_pct": 68.59,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "35": {
+            "n_cds": 25653,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              16498,
+              4289,
+              4866
+            ],
+            "psite_inframe_pct": 64.31,
+            "start_peak": -13,
+            "stop_peak": -16
+          },
+          "36": {
+            "n_cds": 14564,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              7023,
+              4222,
+              3319
+            ],
+            "psite_inframe_pct": 48.22,
+            "start_peak": -15,
+            "stop_peak": -16
+          }
+        }
+      },
+      "SRR19165067": {
+        "study": "SRP328685",
+        "alias": "GSM6131560_Ribo_6h_KCl_DMSO_rep3",
+        "group": "human_h9_dmso",
+        "raw_reads": 253228986,
+        "adapter_found": 251036380,
+        "ctrl_matched": 492271,
+        "ctrl_L25_35_frames": [
+          304562,
+          41092,
+          53304
+        ],
+        "ctrl_L25_35_inframe_pct": 76.34,
+        "target_15mer_cands": 201828,
+        "exact_plus": 30,
+        "sc5_plus": 2,
+        "exact_minus": 10,
+        "orf_L25_36_frames": [
+          1,
+          1,
+          3
+        ],
+        "start0_n": 0,
+        "ov_start_n": 6,
+        "calibration_L25_36": {
+          "25": {
+            "n_cds": 13250,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              9539,
+              1154,
+              2557
+            ],
+            "psite_inframe_pct": 71.99,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "26": {
+            "n_cds": 18462,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              9869,
+              5995,
+              2598
+            ],
+            "psite_inframe_pct": 53.46,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "27": {
+            "n_cds": 61676,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              49000,
+              9903,
+              2773
+            ],
+            "psite_inframe_pct": 79.45,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "28": {
+            "n_cds": 93090,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              73884,
+              10131,
+              9075
+            ],
+            "psite_inframe_pct": 79.37,
+            "start_peak": -11,
+            "stop_peak": -15
+          },
+          "29": {
+            "n_cds": 98205,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              78183,
+              8455,
+              11567
+            ],
+            "psite_inframe_pct": 79.61,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "30": {
+            "n_cds": 77598,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              63776,
+              2078,
+              11744
+            ],
+            "psite_inframe_pct": 82.19,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "31": {
+            "n_cds": 26865,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              14887,
+              430,
+              11548
+            ],
+            "psite_inframe_pct": 55.41,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "32": {
+            "n_cds": 5555,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              3311,
+              1912,
+              332
+            ],
+            "psite_inframe_pct": 59.6,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "33": {
+            "n_cds": 1883,
+            "offset_p": 15,
+            "psite_frame_counts": [
+              905,
+              219,
+              759
+            ],
+            "psite_inframe_pct": 48.06,
+            "start_peak": -15,
+            "stop_peak": -15
+          },
+          "34": {
+            "n_cds": 1390,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              751,
+              515,
+              124
+            ],
+            "psite_inframe_pct": 54.03,
+            "start_peak": -15,
+            "stop_peak": -16
+          },
+          "35": {
+            "n_cds": 984,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              457,
+              300,
+              227
+            ],
+            "psite_inframe_pct": 46.44,
+            "start_peak": -15,
+            "stop_peak": -16
+          },
+          "36": {
+            "n_cds": 727,
+            "offset_p": 15,
+            "psite_frame_counts": [
+              342,
+              139,
+              246
+            ],
+            "psite_inframe_pct": 47.04,
+            "start_peak": -15,
+            "stop_peak": -16
+          }
+        }
+      },
+      "SRR19165068": {
+        "study": "SRP328685",
+        "alias": "GSM6131561_Ribo_6h_KCl_Harr_rep1",
+        "group": "human_h9_harr",
+        "raw_reads": 180871550,
+        "adapter_found": 179290384,
+        "ctrl_matched": 48470,
+        "ctrl_L25_35_frames": [
+          6382,
+          3119,
+          2102
+        ],
+        "ctrl_L25_35_inframe_pct": 55.0,
+        "target_15mer_cands": 128743,
+        "exact_plus": 15,
+        "sc5_plus": 2,
+        "exact_minus": 12,
+        "orf_L25_36_frames": [
+          1,
+          1,
+          1
+        ],
+        "start0_n": 1,
+        "ov_start_n": 2,
+        "calibration_L25_36": {
+          "25": {
+            "n_cds": 588,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              364,
+              162,
+              62
+            ],
+            "psite_inframe_pct": 61.9,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "26": {
+            "n_cds": 454,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              202,
+              121,
+              131
+            ],
+            "psite_inframe_pct": 44.49,
+            "start_peak": -11,
+            "stop_peak": -20
+          },
+          "27": {
+            "n_cds": 595,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              355,
+              103,
+              137
+            ],
+            "psite_inframe_pct": 59.66,
+            "start_peak": -12,
+            "stop_peak": -20
+          },
+          "28": {
+            "n_cds": 782,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              388,
+              87,
+              307
+            ],
+            "psite_inframe_pct": 49.62,
+            "start_peak": -10,
+            "stop_peak": -15
+          },
+          "29": {
+            "n_cds": 763,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              335,
+              152,
+              276
+            ],
+            "psite_inframe_pct": 43.91,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "30": {
+            "n_cds": 1065,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              651,
+              141,
+              273
+            ],
+            "psite_inframe_pct": 61.13,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "31": {
+            "n_cds": 1393,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              801,
+              487,
+              105
+            ],
+            "psite_inframe_pct": 57.5,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "32": {
+            "n_cds": 1433,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              792,
+              434,
+              207
+            ],
+            "psite_inframe_pct": 55.27,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "33": {
+            "n_cds": 1488,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              668,
+              641,
+              179
+            ],
+            "psite_inframe_pct": 44.89,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "34": {
+            "n_cds": 1725,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              1068,
+              480,
+              177
+            ],
+            "psite_inframe_pct": 61.91,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "35": {
+            "n_cds": 1317,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              758,
+              311,
+              248
+            ],
+            "psite_inframe_pct": 57.56,
+            "start_peak": -12,
+            "stop_peak": -17
+          },
+          "36": {
+            "n_cds": 959,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              471,
+              317,
+              171
+            ],
+            "psite_inframe_pct": 49.11,
+            "start_peak": -13,
+            "stop_peak": -16
+          }
+        }
+      },
+      "SRR19165069": {
+        "study": "SRP328685",
+        "alias": "GSM6131562_Ribo_6h_KCl_Harr_rep2",
+        "group": "human_h9_harr",
+        "raw_reads": 258306115,
+        "adapter_found": 257214027,
+        "ctrl_matched": 142340,
+        "ctrl_L25_35_frames": [
+          23429,
+          10253,
+          7030
+        ],
+        "ctrl_L25_35_inframe_pct": 57.55,
+        "target_15mer_cands": 273960,
+        "exact_plus": 35,
+        "sc5_plus": 5,
+        "exact_minus": 16,
+        "orf_L25_36_frames": [
+          12,
+          4,
+          1
+        ],
+        "start0_n": 3,
+        "ov_start_n": 6,
+        "calibration_L25_36": {
+          "25": {
+            "n_cds": 1383,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              841,
+              437,
+              105
+            ],
+            "psite_inframe_pct": 60.81,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "26": {
+            "n_cds": 1216,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              492,
+              419,
+              305
+            ],
+            "psite_inframe_pct": 40.46,
+            "start_peak": -12,
+            "stop_peak": -17
+          },
+          "27": {
+            "n_cds": 2187,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              1253,
+              296,
+              638
+            ],
+            "psite_inframe_pct": 57.29,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "28": {
+            "n_cds": 2989,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              1508,
+              237,
+              1244
+            ],
+            "psite_inframe_pct": 50.45,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "29": {
+            "n_cds": 3366,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              1479,
+              493,
+              1394
+            ],
+            "psite_inframe_pct": 43.94,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "30": {
+            "n_cds": 5453,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              3645,
+              417,
+              1391
+            ],
+            "psite_inframe_pct": 66.84,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "31": {
+            "n_cds": 7159,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              4200,
+              2653,
+              306
+            ],
+            "psite_inframe_pct": 58.67,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "32": {
+            "n_cds": 6438,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              4039,
+              1830,
+              569
+            ],
+            "psite_inframe_pct": 62.74,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "33": {
+            "n_cds": 4770,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              2330,
+              1995,
+              445
+            ],
+            "psite_inframe_pct": 48.85,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "34": {
+            "n_cds": 3622,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              2313,
+              1018,
+              291
+            ],
+            "psite_inframe_pct": 63.86,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "35": {
+            "n_cds": 2129,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              1329,
+              458,
+              342
+            ],
+            "psite_inframe_pct": 62.42,
+            "start_peak": -13,
+            "stop_peak": -16
+          },
+          "36": {
+            "n_cds": 1113,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              561,
+              350,
+              202
+            ],
+            "psite_inframe_pct": 50.4,
+            "start_peak": -13,
+            "stop_peak": -16
+          }
+        }
+      },
+      "SRR19165070": {
+        "study": "SRP328685",
+        "alias": "GSM6131563_Ribo_6h_KCl_Harr_rep3",
+        "group": "human_h9_harr",
+        "raw_reads": 142007814,
+        "adapter_found": 141332375,
+        "ctrl_matched": 67134,
+        "ctrl_L25_35_frames": [
+          12849,
+          2366,
+          3765
+        ],
+        "ctrl_L25_35_inframe_pct": 67.7,
+        "target_15mer_cands": 60009,
+        "exact_plus": 21,
+        "sc5_plus": 1,
+        "exact_minus": 13,
+        "orf_L25_36_frames": [
+          4,
+          1,
+          1
+        ],
+        "start0_n": 0,
+        "ov_start_n": 8,
+        "calibration_L25_36": {
+          "25": {
+            "n_cds": 551,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              331,
+              59,
+              161
+            ],
+            "psite_inframe_pct": 60.07,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "26": {
+            "n_cds": 802,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              433,
+              214,
+              155
+            ],
+            "psite_inframe_pct": 53.99,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "27": {
+            "n_cds": 1870,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              1426,
+              283,
+              161
+            ],
+            "psite_inframe_pct": 76.26,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "28": {
+            "n_cds": 2909,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              2070,
+              335,
+              504
+            ],
+            "psite_inframe_pct": 71.16,
+            "start_peak": -11,
+            "stop_peak": -15
+          },
+          "29": {
+            "n_cds": 3832,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              2575,
+              547,
+              710
+            ],
+            "psite_inframe_pct": 67.2,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "30": {
+            "n_cds": 4468,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              3522,
+              228,
+              718
+            ],
+            "psite_inframe_pct": 78.83,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "31": {
+            "n_cds": 2763,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              1485,
+              70,
+              1208
+            ],
+            "psite_inframe_pct": 53.75,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "32": {
+            "n_cds": 997,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              583,
+              362,
+              52
+            ],
+            "psite_inframe_pct": 58.48,
+            "start_peak": -12,
+            "stop_peak": -16
+          },
+          "33": {
+            "n_cds": 376,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              179,
+              156,
+              41
+            ],
+            "psite_inframe_pct": 47.61,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "34": {
+            "n_cds": 268,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              158,
+              83,
+              27
+            ],
+            "psite_inframe_pct": 58.96,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "35": {
+            "n_cds": 144,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              87,
+              29,
+              28
+            ],
+            "psite_inframe_pct": 60.42,
+            "start_peak": -13,
+            "stop_peak": null
+          },
+          "36": {
+            "n_cds": 84,
+            "offset_p": 15,
+            "psite_frame_counts": [
+              39,
+              17,
+              28
+            ],
+            "psite_inframe_pct": 46.43,
+            "start_peak": -15,
+            "stop_peak": null
+          }
+        }
+      }
+    },
+    "cohorts": {
+      "human_h9_dmso": {
+        "UPSTREAM_ovORF [-106..0)": {
+          "n": 6,
+          "frames": [
+            2,
+            0,
+            4
+          ]
+        },
+        "OV_START [-115..-98]": {
+          "n": 8,
+          "frames": [
+            3,
+            1,
+            4
+          ]
+        },
+        "START_0 [-6..6]": {
+          "n": 2,
+          "frames": [
+            1,
+            0,
+            1
+          ]
+        },
+        "TARGET_ORF [0..126)": {
+          "n": 25,
+          "frames": [
+            16,
+            4,
+            5
+          ]
+        },
+        "CODONS_2_34 [3..102)": {
+          "n": 23,
+          "frames": [
+            16,
+            3,
+            4
+          ]
+        },
+        "CODONS_27_38 [78..114)": {
+          "n": 5,
+          "frames": [
+            3,
+            2,
+            0
+          ]
+        },
+        "POST_STOP [126..285)": {
+          "n": 10,
+          "frames": [
+            2,
+            4,
+            4
+          ]
+        },
+        "sens_per_run_calibrated": {
+          "all": [
+            16,
+            4,
+            5
+          ],
+          "c2_34": [
+            16,
+            3,
+            4
+          ]
+        },
+        "sens_fixed_o12": {
+          "all": [
+            5,
+            3,
+            17
+          ],
+          "c2_34": [
+            4,
+            2,
+            16
+          ]
+        },
+        "sens_fixed_o13": {
+          "all": [
+            17,
+            5,
+            3
+          ],
+          "c2_34": [
+            17,
+            4,
+            2
+          ]
+        }
+      },
+      "human_h9_harr": {
+        "UPSTREAM_ovORF [-106..0)": {
+          "n": 18,
+          "frames": [
+            3,
+            1,
+            14
+          ]
+        },
+        "OV_START [-115..-98]": {
+          "n": 16,
+          "frames": [
+            3,
+            0,
+            13
+          ]
+        },
+        "START_0 [-6..6]": {
+          "n": 4,
+          "frames": [
+            2,
+            2,
+            0
+          ]
+        },
+        "TARGET_ORF [0..126)": {
+          "n": 26,
+          "frames": [
+            17,
+            6,
+            3
+          ]
+        },
+        "CODONS_2_34 [3..102)": {
+          "n": 22,
+          "frames": [
+            16,
+            3,
+            3
+          ]
+        },
+        "CODONS_27_38 [78..114)": {
+          "n": 7,
+          "frames": [
+            5,
+            1,
+            1
+          ]
+        },
+        "POST_STOP [126..285)": {
+          "n": 5,
+          "frames": [
+            2,
+            3,
+            0
+          ]
+        },
+        "sens_per_run_calibrated": {
+          "all": [
+            17,
+            6,
+            3
+          ],
+          "c2_34": [
+            16,
+            3,
+            3
+          ]
+        },
+        "sens_fixed_o12": {
+          "all": [
+            12,
+            2,
+            12
+          ],
+          "c2_34": [
+            8,
+            2,
+            12
+          ]
+        },
+        "sens_fixed_o13": {
+          "all": [
+            12,
+            12,
+            2
+          ],
+          "c2_34": [
+            12,
+            8,
+            2
+          ]
+        }
+      }
+    },
+    "dmso_control_denominators": {
+      "pooled_L25_35": {
+        "counts": [
+          673133,
+          194870,
+          133065
+        ],
+        "n_cds": 1001068,
+        "f0_exact_fraction": "673133/1001068",
+        "f0_pct_4dp": 67.2415,
+        "f0_pct_2dp": 67.24
+      },
+      "pooled_L25_36": {
+        "counts": [
+          689181,
+          204089,
+          140098
+        ],
+        "n_cds": 1033368,
+        "f0_exact_fraction": "689181/1033368",
+        "f0_pct_4dp": 66.6927,
+        "f0_pct_2dp": 66.69
+      },
+      "target_run_length_matched_25_reads": {
+        "denominator_reads": 25,
+        "expected_f0_exact": "234657228106412803306854056570545247905012988932163863/14220499265507259602908489540300879439236427520800250",
+        "expected_f0_4dp": 16.5013,
+        "expected_f0_pct_4dp": 66.0053,
+        "expected_f0_pct_2dp": 66.01
+      },
+      "definition_note": "Explicitly defined DMSO coding-gene control statistics replacing any undefined summary rate: pooled L=25-35 (673,133 / 1,001,068 = 67.24%), pooled L=25-36 (689,181 / 1,033,368 = 66.69%), and target-run-length matched over the 25 DMSO target-window spots (16.5013 / 25 = 66.01%)."
+    },
+    "dmso_matched_control_joint_rephasing_audit": {
+      "all_four_rules_identical_25_spots": true,
+      "conditional_likelihood_ratio_exact_invariance": true,
+      "invariance_identity": "For any read in a fixed (run, length) stratum with coding-gene control vector p and observed frame f, the target and frame-2 rotated rival assign masses p[f] and p[(f+1) mod 3]. Applying a joint offset shift d sends f -> (f+d) mod 3 and rotates the control to p'[j] = p[(j-d) mod 3], leaving both p'[f+d] = p[f] and p'[(f+d+1) mod 3] = p[(f+1) mod 3] unchanged. With fixed read membership and joint control rotation, the conditional likelihood ratio is exactly invariant (verified in exact fraction arithmetic across all 4 rules).",
+      "by_offset_rule": {
+        "stored_per_length_L25_36": {
+          "n": 25,
+          "observed": [
+            16,
+            4,
+            5
+          ],
+          "matched_target_expected_exact": [
+            "234657228106412803306854056570545247905012988932163863/14220499265507259602908489540300879439236427520800250",
+            "1392444498368962224105289793172719545900901071627878017/270189486044637932455261301265716709345492122895204750",
+            "1655321096566195649168526856464905636522262291284116/494852538543292916584727657995818148984417807500375"
+          ],
+          "matched_target_expected_4dp": [
+            16.5013,
+            5.1536,
+            3.3451
+          ],
+          "matched_target_expected_2dp": [
+            16.5,
+            5.15,
+            3.35
+          ],
+          "rotated_rival_expected_exact": [
+            "1392444498368962224105289793172719545900901071627878017/270189486044637932455261301265716709345492122895204750",
+            "1655321096566195649168526856464905636522262291284116/494852538543292916584727657995818148984417807500375",
+            "234657228106412803306854056570545247905012988932163863/14220499265507259602908489540300879439236427520800250"
+          ],
+          "rotated_rival_expected_4dp": [
+            5.1536,
+            3.3451,
+            16.5013
+          ],
+          "rotated_rival_expected_2dp": [
+            5.15,
+            3.35,
+            16.5
+          ],
+          "log_score_target_minus_rival": 14.7728,
+          "log_score_target_minus_rival_2dp": 14.77,
+          "log_score_target_minus_uniform": 4.7169,
+          "log_score_target_minus_uniform_2dp": 4.72
+        },
+        "strict_o12_le30_o13_ge31": {
+          "n": 25,
+          "observed": [
+            16,
+            5,
+            4
+          ],
+          "matched_target_expected_exact": [
+            "231429018910341863081189153316180084487820547091105363/14220499265507259602908489540300879439236427520800250",
+            "197479383456520565482212983601665036941856812501550681/38598498006376847493608757323673815620784588985029250",
+            "12502950097741140441839073505433857304816858847926437/3463967769803050416093093605970727042890924652502625"
+          ],
+          "matched_target_expected_4dp": [
+            16.2743,
+            5.1162,
+            3.6094
+          ],
+          "matched_target_expected_2dp": [
+            16.27,
+            5.12,
+            3.61
+          ],
+          "rotated_rival_expected_exact": [
+            "197479383456520565482212983601665036941856812501550681/38598498006376847493608757323673815620784588985029250",
+            "12502950097741140441839073505433857304816858847926437/3463967769803050416093093605970727042890924652502625",
+            "231429018910341863081189153316180084487820547091105363/14220499265507259602908489540300879439236427520800250"
+          ],
+          "rotated_rival_expected_4dp": [
+            5.1162,
+            3.6094,
+            16.2743
+          ],
+          "rotated_rival_expected_2dp": [
+            5.12,
+            3.61,
+            16.27
+          ],
+          "log_score_target_minus_rival": 14.7728,
+          "log_score_target_minus_rival_2dp": 14.77,
+          "log_score_target_minus_uniform": 4.7169,
+          "log_score_target_minus_uniform_2dp": 4.72
+        },
+        "start_peak_L25_36": {
+          "n": 25,
+          "observed": [
+            10,
+            5,
+            10
+          ],
+          "matched_target_expected_exact": [
+            "1492306147273049769306469360971850978262270104625713486/135094743022318966227630650632858354672746061447602375",
+            "305012239857508167997644949634513617778877480910639/89973188826053257560859574181057845269894146818250",
+            "150219636856723776014298211891935335943304936208107519/14220499265507259602908489540300879439236427520800250"
+          ],
+          "matched_target_expected_4dp": [
+            11.0464,
+            3.39,
+            10.5636
+          ],
+          "matched_target_expected_2dp": [
+            11.05,
+            3.39,
+            10.56
+          ],
+          "rotated_rival_expected_exact": [
+            "305012239857508167997644949634513617778877480910639/89973188826053257560859574181057845269894146818250",
+            "150219636856723776014298211891935335943304936208107519/14220499265507259602908489540300879439236427520800250",
+            "1492306147273049769306469360971850978262270104625713486/135094743022318966227630650632858354672746061447602375"
+          ],
+          "rotated_rival_expected_4dp": [
+            3.39,
+            10.5636,
+            11.0464
+          ],
+          "rotated_rival_expected_2dp": [
+            3.39,
+            10.56,
+            11.05
+          ],
+          "log_score_target_minus_rival": 14.7728,
+          "log_score_target_minus_rival_2dp": 14.77,
+          "log_score_target_minus_uniform": 4.7169,
+          "log_score_target_minus_uniform_2dp": 4.72
+        },
+        "fixed_o12": {
+          "n": 25,
+          "observed": [
+            5,
+            3,
+            17
+          ],
+          "matched_target_expected_exact": [
+            "1234359054511987317458564128590638939414720771395386811/135094743022318966227630650632858354672746061447602375",
+            "2997685732821233695372315090613649622153380204182129/989705077086585833169455315991636297968835615000750",
+            "182507938791146151454092750248637553050525722834085469/14220499265507259602908489540300879439236427520800250"
+          ],
+          "matched_target_expected_4dp": [
+            9.137,
+            3.0289,
+            12.8341
+          ],
+          "matched_target_expected_2dp": [
+            9.14,
+            3.03,
+            12.83
+          ],
+          "rotated_rival_expected_exact": [
+            "2997685732821233695372315090613649622153380204182129/989705077086585833169455315991636297968835615000750",
+            "182507938791146151454092750248637553050525722834085469/14220499265507259602908489540300879439236427520800250",
+            "1234359054511987317458564128590638939414720771395386811/135094743022318966227630650632858354672746061447602375"
+          ],
+          "rotated_rival_expected_4dp": [
+            3.0289,
+            12.8341,
+            9.137
+          ],
+          "rotated_rival_expected_2dp": [
+            3.03,
+            12.83,
+            9.14
+          ],
+          "log_score_target_minus_rival": 14.7728,
+          "log_score_target_minus_rival_2dp": 14.77,
+          "log_score_target_minus_uniform": 4.7169,
+          "log_score_target_minus_uniform_2dp": 4.72
+        }
+      },
+      "descriptive_log_score_differences": {
+        "all_25_reads": {
+          "n": 25,
+          "observed": [
+            16,
+            4,
+            5
+          ],
+          "log_score_target_minus_rival": 14.7728,
+          "log_score_target_minus_rival_2dp": 14.77,
+          "log_score_target_minus_uniform": 4.7169,
+          "log_score_target_minus_uniform_2dp": 4.72
+        },
+        "collapsed_21_unique_run_start_len": {
+          "n": 21,
+          "observed": [
+            12,
+            4,
+            5
+          ],
+          "log_score_target_minus_rival": 9.831,
+          "log_score_target_minus_rival_2dp": 9.83,
+          "log_score_target_minus_uniform": 2.0918,
+          "log_score_target_minus_uniform_2dp": 2.09
+        },
+        "SRR19165065_rep1": {
+          "n": 10,
+          "observed": [
+            8,
+            1,
+            1
+          ],
+          "log_score_target_minus_rival": 8.509,
+          "log_score_target_minus_rival_2dp": 8.51,
+          "log_score_target_minus_uniform": 4.9688,
+          "log_score_target_minus_uniform_2dp": 4.97
+        },
+        "SRR19165066_rep2": {
+          "n": 10,
+          "observed": [
+            7,
+            2,
+            1
+          ],
+          "log_score_target_minus_rival": 9.9147,
+          "log_score_target_minus_rival_2dp": 9.91,
+          "log_score_target_minus_uniform": 3.0505,
+          "log_score_target_minus_uniform_2dp": 3.05
+        },
+        "SRR19165067_rep3": {
+          "n": 5,
+          "observed": [
+            1,
+            1,
+            3
+          ],
+          "log_score_target_minus_rival": -3.6509,
+          "log_score_target_minus_rival_2dp": -3.65,
+          "log_score_target_minus_uniform": -3.3024,
+          "log_score_target_minus_uniform_2dp": -3.3
+        },
+        "L_le_30": {
+          "n": 7,
+          "observed": [
+            2,
+            1,
+            4
+          ],
+          "log_score_target_minus_rival": -2.4298,
+          "log_score_target_minus_rival_2dp": -2.43,
+          "log_score_target_minus_uniform": -2.9927,
+          "log_score_target_minus_uniform_2dp": -2.99
+        },
+        "L_ge_31": {
+          "n": 18,
+          "observed": [
+            14,
+            3,
+            1
+          ],
+          "log_score_target_minus_rival": 17.2027,
+          "log_score_target_minus_rival_2dp": 17.2,
+          "log_score_target_minus_uniform": 7.7095,
+          "log_score_target_minus_uniform_2dp": 7.71
+        }
+      },
+      "scope_disclaimer": "Descriptive log-score differences under a stipulated pure-target vs rotated-rival comparison only; NOT calibrated odds, NOT additive across overlapping rows (length and replicate co-vary), and conditional on rotating the same control records without changing read selection, trimming, or membership. Ignores calibration uncertainty, nonrandom footprint recovery, duplicate dependence, a third frame, and mixtures. Supports suggestive target-register decoding in Reps 1-2 / L>=31 while Rep 3 / L<=30 point opposite; exact initiator, translation completion, and stable human peptide production remain open."
+    }
+  },
+  "macaque_brain_erp111066": {
+    "total_reads_scanned_100pct": 233818843,
+    "upstream_ovorf_aa": 129,
+    "upstream_ovorf_stop_offset": 281,
+    "gc_pct_upstream_m106_to_0": 91.51,
+    "pos113_and_animal_sensitivity": {
+      "L25_36_full_orf": [
+        48,
+        13,
+        96
+      ],
+      "L29_full_orf": [
+        23,
+        9,
+        49
+      ],
+      "L29_full_orf_excl_pos113": [
+        23,
+        9,
+        28
+      ],
+      "L29_c26_38_all": [
+        20,
+        7,
+        43
+      ],
+      "L29_c26_38_excl_pos113": [
+        20,
+        7,
+        22
+      ],
+      "pos113_hits_in_L29_c26_38": 21,
+      "L29_c26_38_f0_positions": [
+        78,
+        84,
+        90,
+        99
+      ],
+      "per_animal_L29": {
+        "ERR2812364": {
+          "full_orf": [
+            11,
+            7,
+            21
+          ],
+          "c26_38": [
+            8,
+            5,
+            16
+          ],
+          "c27_38": [
+            8,
+            4,
+            13
+          ],
+          "L25_36_c27_38": [
+            15,
+            6,
+            29
+          ]
+        },
+        "ERR2812365": {
+          "full_orf": [
+            10,
+            1,
+            17
+          ],
+          "c26_38": [
+            10,
+            1,
+            17
+          ],
+          "c27_38": [
+            10,
+            1,
+            15
+          ],
+          "L25_36_c27_38": [
+            19,
+            2,
+            27
+          ]
+        },
+        "ERR2812366": {
+          "full_orf": [
+            2,
+            1,
+            11
+          ],
+          "c26_38": [
+            2,
+            1,
+            10
+          ],
+          "c27_38": [
+            2,
+            0,
+            10
+          ],
+          "L25_36_c27_38": [
+            8,
+            0,
+            11
+          ]
+        }
+      },
+      "co_translation_caveat": "Aggregate dual-frame counts across pooled brain tissue do not establish simultaneous co-translation inside the same cell or on the same mRNA molecule."
+    },
+    "upstream_interval_m106_to_0_L25_36": {
+      "inferred_psites_count": 0,
+      "overlapping_exported_inserts_count": 74,
+      "l29_rel5_m132_pileup_count": 61,
+      "gc_dropout_status": "hypothetical (requires matched high-GC control loci and trimming/matching simulations)."
+    },
+    "per_run": {
+      "ERR2812364": {
+        "study": "ERP111066",
+        "alias": "macaque_brain_ribo_1",
+        "group": "macaque_brain",
+        "raw_reads": 96579453,
+        "adapter_found": 95453517,
+        "ctrl_matched": 1204131,
+        "ctrl_L25_35_frames": [
+          870957,
+          85984,
+          73272
+        ],
+        "ctrl_L25_35_inframe_pct": 84.54,
+        "target_15mer_cands": 3376,
+        "exact_plus": 139,
+        "sc5_plus": 0,
+        "exact_minus": 0,
+        "orf_L25_36_frames": [
+          20,
+          9,
+          42
+        ],
+        "start0_n": 0,
+        "ov_start_n": 0,
+        "calibration_L27_35": {
+          "27": {
+            "n_cds": 49914,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              22593,
+              14010,
+              13311
+            ],
+            "psite_inframe_pct": 45.26,
+            "start_peak": -10,
+            "stop_peak": -19
+          },
+          "28": {
+            "n_cds": 236131,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              187907,
+              39941,
+              8283
+            ],
+            "psite_inframe_pct": 79.58,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "29": {
+            "n_cds": 486540,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              457107,
+              15826,
+              13607
+            ],
+            "psite_inframe_pct": 93.95,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "30": {
+            "n_cds": 173542,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              149851,
+              2784,
+              20907
+            ],
+            "psite_inframe_pct": 86.35,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "31": {
+            "n_cds": 23871,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              15857,
+              741,
+              7273
+            ],
+            "psite_inframe_pct": 66.43,
+            "start_peak": -13,
+            "stop_peak": -16
+          },
+          "32": {
+            "n_cds": 3346,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              1952,
+              377,
+              1017
+            ],
+            "psite_inframe_pct": 58.34,
+            "start_peak": -13,
+            "stop_peak": -18
+          },
+          "33": {
+            "n_cds": 1003,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              562,
+              137,
+              304
+            ],
+            "psite_inframe_pct": 56.03,
+            "start_peak": -12,
+            "stop_peak": -14
+          },
+          "34": {
+            "n_cds": 265,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              111,
+              66,
+              88
+            ],
+            "psite_inframe_pct": 41.89,
+            "start_peak": -13,
+            "stop_peak": null
+          },
+          "35": {
+            "n_cds": 64,
+            "offset_p": 14,
+            "psite_frame_counts": [
+              22,
+              21,
+              21
+            ],
+            "psite_inframe_pct": 34.38,
+            "start_peak": null,
+            "stop_peak": null
+          }
+        }
+      },
+      "ERR2812365": {
+        "study": "ERP111066",
+        "alias": "macaque_brain_ribo_2",
+        "group": "macaque_brain",
+        "raw_reads": 72102095,
+        "adapter_found": 71401080,
+        "ctrl_matched": 968790,
+        "ctrl_L25_35_frames": [
+          733173,
+          60116,
+          71477
+        ],
+        "ctrl_L25_35_inframe_pct": 84.78,
+        "target_15mer_cands": 1889,
+        "exact_plus": 90,
+        "sc5_plus": 0,
+        "exact_minus": 0,
+        "orf_L25_36_frames": [
+          20,
+          2,
+          39
+        ],
+        "start0_n": 0,
+        "ov_start_n": 0,
+        "calibration_L27_35": {
+          "27": {
+            "n_cds": 20660,
+            "offset_p": 13,
+            "psite_frame_counts": [
+              8390,
+              8214,
+              4056
+            ],
+            "psite_inframe_pct": 40.61,
+            "start_peak": -10,
+            "stop_peak": -19
+          },
+          "28": {
+            "n_cds": 105571,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              74336,
+              25831,
+              5404
+            ],
+            "psite_inframe_pct": 70.41,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "29": {
+            "n_cds": 447842,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              418649,
+              16232,
+              12961
+            ],
+            "psite_inframe_pct": 93.48,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "30": {
+            "n_cds": 219924,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              187848,
+              3440,
+              28636
+            ],
+            "psite_inframe_pct": 85.41,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "31": {
+            "n_cds": 35159,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              22298,
+              1022,
+              11839
+            ],
+            "psite_inframe_pct": 63.42,
+            "start_peak": -13,
+            "stop_peak": -16
+          },
+          "32": {
+            "n_cds": 4998,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              2828,
+              543,
+              1627
+            ],
+            "psite_inframe_pct": 56.58,
+            "start_peak": -13,
+            "stop_peak": -16
+          },
+          "33": {
+            "n_cds": 1488,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              854,
+              224,
+              410
+            ],
+            "psite_inframe_pct": 57.39,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "34": {
+            "n_cds": 485,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              203,
+              107,
+              175
+            ],
+            "psite_inframe_pct": 41.86,
+            "start_peak": -12,
+            "stop_peak": -19
+          },
+          "35": {
+            "n_cds": 177,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              75,
+              58,
+              44
+            ],
+            "psite_inframe_pct": 42.37,
+            "start_peak": -12,
+            "stop_peak": null
+          }
+        }
+      },
+      "ERR2812366": {
+        "study": "ERP111066",
+        "alias": "macaque_brain_ribo_3",
+        "group": "macaque_brain",
+        "raw_reads": 65137295,
+        "adapter_found": 64475517,
+        "ctrl_matched": 1110674,
+        "ctrl_L25_35_frames": [
+          808157,
+          77400,
+          79157
+        ],
+        "ctrl_L25_35_inframe_pct": 83.77,
+        "target_15mer_cands": 1621,
+        "exact_plus": 41,
+        "sc5_plus": 0,
+        "exact_minus": 0,
+        "orf_L25_36_frames": [
+          8,
+          2,
+          15
+        ],
+        "start0_n": 0,
+        "ov_start_n": 0,
+        "calibration_L27_35": {
+          "27": {
+            "n_cds": 39253,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              16204,
+              10274,
+              12775
+            ],
+            "psite_inframe_pct": 41.28,
+            "start_peak": -10,
+            "stop_peak": -19
+          },
+          "28": {
+            "n_cds": 184191,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              139443,
+              37965,
+              6783
+            ],
+            "psite_inframe_pct": 75.71,
+            "start_peak": -12,
+            "stop_peak": -18
+          },
+          "29": {
+            "n_cds": 473526,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              443536,
+              17148,
+              12842
+            ],
+            "psite_inframe_pct": 93.67,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "30": {
+            "n_cds": 177482,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              152182,
+              3091,
+              22209
+            ],
+            "psite_inframe_pct": 85.75,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "31": {
+            "n_cds": 24425,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              16568,
+              914,
+              6943
+            ],
+            "psite_inframe_pct": 67.83,
+            "start_peak": -13,
+            "stop_peak": -16
+          },
+          "32": {
+            "n_cds": 3366,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              2000,
+              477,
+              889
+            ],
+            "psite_inframe_pct": 59.42,
+            "start_peak": -13,
+            "stop_peak": -17
+          },
+          "33": {
+            "n_cds": 962,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              567,
+              179,
+              216
+            ],
+            "psite_inframe_pct": 58.94,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "34": {
+            "n_cds": 302,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              133,
+              71,
+              98
+            ],
+            "psite_inframe_pct": 44.04,
+            "start_peak": -12,
+            "stop_peak": -15
+          },
+          "35": {
+            "n_cds": 82,
+            "offset_p": 12,
+            "psite_frame_counts": [
+              34,
+              25,
+              23
+            ],
+            "psite_inframe_pct": 41.46,
+            "start_peak": -11,
+            "stop_peak": null
+          }
+        }
+      }
+    },
+    "cohorts": {
+      "macaque_brain": {
+        "UPSTREAM_ovORF [-106..0)": {
+          "n": 0,
+          "frames": [
+            0,
+            0,
+            0
+          ]
+        },
+        "OV_START [-115..-98]": {
+          "n": 0,
+          "frames": [
+            0,
+            0,
+            0
+          ]
+        },
+        "START_0 [-6..6]": {
+          "n": 0,
+          "frames": [
+            0,
+            0,
+            0
+          ]
+        },
+        "TARGET_ORF [0..126)": {
+          "n": 157,
+          "frames": [
+            48,
+            13,
+            96
+          ]
+        },
+        "CODONS_2_34 [3..102)": {
+          "n": 111,
+          "frames": [
+            39,
+            7,
+            65
+          ]
+        },
+        "CODONS_27_38 [78..114)": {
+          "n": 117,
+          "frames": [
+            42,
+            8,
+            67
+          ]
+        },
+        "POST_STOP [126..285)": {
+          "n": 30,
+          "frames": [
+            0,
+            18,
+            12
+          ]
+        }
+      }
+    }
+  }
+}
