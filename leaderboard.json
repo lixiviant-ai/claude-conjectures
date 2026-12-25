@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2026-12-25T17:00:00Z",
-  "audited_count": 2,
+  "updated_utc": "2026-12-25T18:10:00Z",
+  "audited_count": 3,
   "entries": [
     {
       "conjecture_id": 289,
@@ -82,6 +82,59 @@
         "SRP328685"
       ],
       "audited_date": "2026-12-25"
+    },
+    {
+      "conjecture_id": 290,
+      "folder": "290-mc38-tumor-origins",
+      "title": "MC38 public mouse samples from at least four unrelated tumors",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/290",
+      "verdict": "DATA_SUPPORTS_WITH_BOUNDS",
+      "headline_finding": "Scanning 962,554,938 read templates (1,886,938,116 reads across 20 full-depth RNA-seq runs: 19 paired + 1 single-end, in 12 BioProjects, backed by 3 deterministic compressed key ledgers) separates Group D (EvoMeter's Tumor 4) on Msh2 V712I (44.7-52.1% VAF across all 6 D runs vs 13/14 non-D at 0 ALT and 1/135 in SRR28047930, depth >= 30 in all 14; frozen in frozen_locus_reads.tsv) and across 1,050 coding transcripts at raw D1xD2 Jaccard 0.7838-0.7978, post-blood3 Jaccard 0.8360-0.8714, and final Jaccard 0.8632-0.8914 under the unified per-blood subtraction predicate (DP >= 10, ALT >= 2, 20*ALT >= DP on cQ20 counts; vs 8 non-D tumor/cell x 6 D raw 0.0311-0.0535, post-blood3 0.0000-0.0098, final 0.0000). On shared_d_alleles.tsv (shared expressed variants), D5 shares 285 raw (241 C>T, 209 >20 bp, 193 no-call, 263 all-splice no-call) vs D6 283 raw (239 C>T, 207 >20 bp, 192 no-call, 262 all-splice no-call; Hjurp 109/550 <20% and H13 7/10 <DP20 in SRR36390741). Both converge to 168 callable across all 11 (12 zero ALT), and under D6 + splice > 20 bp, 120 stay at min DP >= 10 (8 zero), 91 at >= 20 (2 zero: Acly A280T, Slc1a5 T164T), and 37 at >= 103 (1 zero: Acly A280T, min DP 120), alongside 86.7-88.6% / 86.9-88.5% C>T (residual cos6 0.8171-0.9902; 3/136 6-class & 13/136 96-channel bootstrap points exceed upper percentile bounds) and pooled 2/727 across 3 Envigo UK C57BL/6 blood replicates (Blood3 Msh6 A904T 2/22 = 1 exact paired-end duplicate). Dual Group A calibration on blinded Schrors panels excluding 6 MGP B6N germline SNPs recovers 394/421 (93.6%) KL_shared_HC, 452/510 (88.6%) L_private_HC, and 0/227 K_private_HC in MC38-L alongside 399/439 (90.9%) KL_shared_HC, 233/243 (95.9%) K_private_HC, and 48/513 (9.36%) L_private_HC (absent from published K-WES table, DNA-unconfirmed) in MC38-K, leaving zero qualifying K/L ALT calls among callable sites in each of 15 prespecified comparison runs (panel-assay-specific 364/394 five-D, 359/394 six-D, and descriptive dual-anchor K+L 351/385 verified from cleaned_kl_shared_458_matrix.tsv.gz; 0/140 primary non-A overlaps qualify under Pass A panel or Pass B pileup; blinded screen SRR27318396 has no qualifying canonical driver detected at callable loci and carries 1/376 L_private_HC at M05674 Spp1 15/57). Across 11 non-driver autosomes (post-blood3 keys with splice > 10 bp, 73 directed rates from lineage_disjoint_passenger_keys.tsv.gz), 3 MC38-B BioProjects share 87.3-100.0% mutually (82/82 to 111/112) and match external MCA205 bidirectionally (46.7-48.0% forward; 57.1-66.4% reciprocal; exact intersections three_B 165/143/141, three_B_and_MCA205 93/71/69), Group C shares 72.2-85.4% plus 100% trans Trp53 V170L/R178P and Plk1 compatible with heterozygosity with external MCA101, D1 vs D2 shares 125/127 (98.43%) both directions, and all 16 B/MCA205 vs C/MCA101 pairings stay at 0.00-3.66% across 5 audited exception keys (Hnrnpl, Prl2c2, Cherp, Mt1, Ergic3). Forensic audits verify 0 collisions across 3,751 frozen read rows (6,728 unique read-mates), MCA205 Apc A217T single-template coordinates (2/33 -> 1/23, mechanism unproven; MC38-B depths 1, 24, 6), two SRR36390743 Apc Q186* reads compatible with back-splicing (circApc candidate), Rpa1 T368A expressed in MC38-L (16.9%) vs 3'-UTR A>G consistent with RNA editing, SRR28047930 1/984 cQ20 Trp53 double-ALT (plausible error, unproven), 114 ALL_TX hits (66 DNA-unconfirmed K/L-WES discordances, 13 uncertain unannotated, 7/7 BLASTn joins), 0/64 focal blastn-short hits, and 180/180 affine-gap concordance. Comparative and Tier 2 audits report exact Fisher p = 0.595166 (does not contradict a different unreported germline mask), PRJEB56522 ploidy (~2 vs ~5) vs Table S2 CN=1 (54.8%; 0/29,955 shared CN=2), 13,300 MGP B6N SNPs, 14/14 leave-one-gene-out separation on the 42-gene panel (47 runs + 2 aggregates; conditional MWU p = 0.0238, 0.0043), calibrated STR 7/18 exact / 11/18 discordant, conservative 38/44 vs 6/44 callset depth mask, combined-rule power at q = 0.10, k = 2 (Binomial d >= 103 staying >= 95% with d = 120 to 121 dip and KL d >= 180; Beta-Binomial rho = 0.05 d = 40 peak 75.36%, 74.56% limiting power, and conditional Markov <= 89.95% all-depth), infeasible nested 25A/38B pooling (-76.0; exact-mean n_B_main <= 36 vs whole-percent rounding 50.4%), and hypothetical-SD TOST 90% CIs (+11.33 to +17.09 pp). Minimum unrelated original founders, separate A/B donor mice, the 46-study substitution count, and historical 1975 Colon 38 identity remain consistent with #290 and independently unresolved.",
+      "what_settles_it": "Matched tumor/normal WES or long-read DNA phasing across Apc Q186* and W551* (1,097 bp apart) on Group D stocks alongside blinded DNA genotyping of Crick WES SRR30985666 (PRJNA1172697) or preserved pre-1990 Colon 38 archive DNA to settle biallelic Apc phase and 1975 historical provenance, plus prospective sequence-verified head-to-head anti-PD-1/PD-L1 trials comparing authenticated Group A, B, C, and D stocks in matched recipient mouse hosts.",
+      "lixiviant_workflows": [
+        "sequence.fastq-qc.v2",
+        "variant.validate",
+        "variant.normalize",
+        "variant.filter",
+        "variant.compare_callsets",
+        "sequence.adjudicate-locus.v1",
+        "sequence.phase-haplotypes.v1",
+        "sequence.paralog-molecule-support.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+        "https://lixiviant.ai/docs/modules/variant/validate/",
+        "https://lixiviant.ai/docs/modules/variant/normalize/",
+        "https://lixiviant.ai/docs/modules/variant/filter/",
+        "https://lixiviant.ai/docs/modules/variant/compare-callsets/",
+        "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/",
+        "https://lixiviant.ai/docs/modules/sequence/phase-haplotypes/",
+        "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/mc38-tumor-origins/",
+      "verifier_script": "290-mc38-tumor-origins/verify_conjecture_290.py",
+      "verifier_runtime_s": 0.8,
+      "accessions": [
+        "PRJNA698537",
+        "GSE165889",
+        "PRJNA1378553",
+        "GSE313112",
+        "PRJEB56522",
+        "PRJNA813632",
+        "PRJNA1079245",
+        "PRJNA1187211",
+        "PRJNA1530462",
+        "PRJNA678452",
+        "PRJNA859788",
+        "PRJNA1195571",
+        "PRJNA1013927",
+        "PRJNA1055481",
+        "GSE93017",
+        "GSE167284",
+        "GSE178655",
+        "GSE134273"
+      ],
+      "audited_date": "2026-12-22"
     }
   ]
 }

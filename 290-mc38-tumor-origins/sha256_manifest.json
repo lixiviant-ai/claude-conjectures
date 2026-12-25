@@ -1,0 +1,139 @@
+{
+  "conjecture": 290,
+  "version": "v2_closeout",
+  "file_count": 33,
+  "files": {
+    "inputs/blinded_marker_panel_summary.tsv": {
+      "sha256": "368eadbea7ee9d2981bf23b49e3563226ef950ee131be26c7ca2be3531f879d4",
+      "bytes": 800
+    },
+    "inputs/frozen_locus_reads.tsv": {
+      "sha256": "742a26a590a2402da3f24f3b7faabd172ab83f532847f75f9cb1bdd0fc8abc00",
+      "bytes": 2622435
+    },
+    "inputs/independent_intestinal_expression_panel.tsv": {
+      "sha256": "e9b6330e41d323096f8438a0f82d808991f0d8762947a1b63ad2a4d11465707f",
+      "bytes": 9961
+    },
+    "inputs/mgp_b6n_crossgroup_snps.tsv": {
+      "sha256": "8abcfb8f7a3a683d7755ed7a329dc7276df1ebefb0d5081558ae18283db7727d",
+      "bytes": 4764
+    },
+    "inputs/pilot_runs_resolved.tsv": {
+      "sha256": "a654a73256be4159cd561672b527d70ab3eba937c5992317b53224710f801335",
+      "bytes": 7201
+    },
+    "inputs/v2_metadata_freeze_summary.tsv": {
+      "sha256": "165ad7ec5f62b68c1d08ee3922e86e52c5898d30ba744c03acd5c2fcbb08c682",
+      "bytes": 4745
+    },
+    "results/ab_mouse_of_origin_audit.tsv": {
+      "sha256": "73cf0c1cd81bb465838c637cd508aa81d7ef2439ebc49eb4c7257fcd52a3d2b8",
+      "bytes": 9377
+    },
+    "results/all_tx_residual_hits_audit.tsv": {
+      "sha256": "04d83426df79d1b0282e5c7a1f5918530457de3f266d0efe31ef6b98c755cf2c",
+      "bytes": 51583
+    },
+    "results/apc_a217t_forensic_audit.tsv": {
+      "sha256": "0474b81d5743f8e5e5dd84a870910dea0315917c363da51ffcb9a54a5710ed95",
+      "bytes": 25236
+    },
+    "results/bc_passenger_exceptions_20run_audit.tsv": {
+      "sha256": "2da516706bdfe78d9cecb9e31b65d8d2154c9b05c4b96e145ca840873163ce67",
+      "bytes": 41623
+    },
+    "results/blastn_short_31mer_nearmatch.tsv": {
+      "sha256": "fa26ec33ffd717400f326b6dabde75f00120dcd3a1d7b23896e5ba5f276c9b52",
+      "bytes": 15371
+    },
+    "results/build_audit_and_published_checks.json": {
+      "sha256": "f24e95bf03be93bf4c372f4e59dabc037c1dfd0a9577ecf5a1db678dc5500e9f",
+      "bytes": 4402
+    },
+    "results/citations_verified.json": {
+      "sha256": "ec36956de69b13d668003bd256c75040d66bc563e726ce8be963d0043f705a3b",
+      "bytes": 18496
+    },
+    "results/cleaned_kl_shared_458_matrix.tsv.gz": {
+      "sha256": "7a0ea1df6673ddf4ef895ed25c564f1071c859b403f56a2ce77f8aa00bc8269e",
+      "bytes": 82802
+    },
+    "results/dna_mixture_and_power_bounds.tsv": {
+      "sha256": "a82b204988f04e33e89bde5ef2aa8b39313cc6b01056382a969f7a966b7fa43e",
+      "bytes": 70896
+    },
+    "results/double_alt_and_phasing_audit.tsv": {
+      "sha256": "35b486ff6257703a521ea4dffead90fdec7c7be95ff6541d9b5f58f4530c0fdb",
+      "bytes": 19893
+    },
+    "results/driver_and_apc_rpa1_matrix.tsv": {
+      "sha256": "20c73fdf15f6b5a8cb8c7805c2bfcd9803ccb5f2ad46f5318990d37e65d6d1cf",
+      "bytes": 134735
+    },
+    "results/driver_spectrum_join_and_q186_reconciliation.tsv": {
+      "sha256": "be4dd043bedcec6c596702c425317c45c4e4800a86af9dae3a3b244e8faa9dd1",
+      "bytes": 16571
+    },
+    "results/empirical_multirun_dropout_and_k_calibration.tsv": {
+      "sha256": "97be5e05d13ff0902bc27173132d23f3a786e314ad7623cdfcd167b320b066f8",
+      "bytes": 5331
+    },
+    "results/independent_alignment_benchmark.tsv": {
+      "sha256": "741b1264a194be5b3230604bf86a5735e8ea9589ed8bc1e4368f89cc0e30a710",
+      "bytes": 28310
+    },
+    "results/intestinal_expression_scores.tsv": {
+      "sha256": "f803f409877b3fad0af04b66f30ac8f0fa9869f4d4fabdf6ca44dcc87386a03f",
+      "bytes": 18380
+    },
+    "results/lineage_disjoint_passenger_keys.tsv.gz": {
+      "sha256": "50211de227da5833db9330c86e06e11fa58ee995ca5e1f3a1e28511f06976af7",
+      "bytes": 134289
+    },
+    "results/lineage_disjoint_passenger_validation.tsv": {
+      "sha256": "3d2cd2aec9094222ba867d07b99508fea6e041036f7863b22379a4c032a86c1b",
+      "bytes": 22061
+    },
+    "results/literature_pooling_and_provenance_audit.tsv": {
+      "sha256": "b997f1ee8ffe06fb759da1542ab9644a8b0dec50ebf4f90793637f916820fbaa",
+      "bytes": 22721
+    },
+    "results/lixiviant_workflows_summary.tsv": {
+      "sha256": "f0da15d486a016651e3ad736f0b91a58c439cb96c63332ca36ee9053c43e9104",
+      "bytes": 5855
+    },
+    "results/primary_panel_genotyping.tsv": {
+      "sha256": "3410c66385be3ba8154e506cd67b03813bcca3d16ff830fe4028a143c45ad68f",
+      "bytes": 25082
+    },
+    "results/residual_spectra_and_bootstrap.tsv": {
+      "sha256": "23b1b6951d7643146a39996d9512bb795444afdcae07aff489d6e694a45f448d",
+      "bytes": 78655
+    },
+    "results/shared_d_alleles.tsv": {
+      "sha256": "3eca68c7f46a546cb268e46daabb94324628537916b9df48c8ceaeed374d9223",
+      "bytes": 128672
+    },
+    "results/spectrum_96_counts_and_opportunities.tsv": {
+      "sha256": "3cdcfffdb01820003fae5827209d675be8e96b21cc68daa36302bad9e938bafd",
+      "bytes": 122327
+    },
+    "results/spectrum_and_overlap_matrix.tsv": {
+      "sha256": "b6638700c950a4e9ff53c706a5232ffc7b2c2b73a68ab5ae4ecb31bc1407695d",
+      "bytes": 96786
+    },
+    "results/strict_raw_keys_ledger.tsv.gz": {
+      "sha256": "6865ef611dc01f0504eb22a6fd61c33e7e47832c37298cb3f8c6a49f82cbbfb4",
+      "bytes": 279104
+    },
+    "results/variant_compare_24_outcomes.tsv": {
+      "sha256": "39547094e83278c5f3b60bdd8f0379afd758a978362de37c85c0a20a2fa9b3a3",
+      "bytes": 16312
+    },
+    "results/workflow_crosswalk_audit.tsv": {
+      "sha256": "6ae8eed5b6ee60ef9923a781cfb7bf97e4cc7a0dc4799e2ff5eb5859b01328a2",
+      "bytes": 132836
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "conjecture_id": 290,
+  "canonical_url": "https://conjectures.claude.com/genome-gazing/290",
+  "gencode_m23_vs_m36_build_audit": {
+    "m23_total_transcripts": 67056,
+    "m36_total_transcripts": 66408,
+    "shared_base_transcript_ids": 65505,
+    "exact_full_mrna_identical": 65005,
+    "exact_full_mrna_identical_pct": 99.2367,
+    "exact_cds_identical": 65261,
+    "exact_cds_identical_pct": 99.6275,
+    "length_changed_count": 445,
+    "same_len_base_changed_count": 55,
+    "sample_cds_diffs": [
+      [
+        "Mast2",
+        "ENSMUST00000003908",
+        5445,
+        5797,
+        "CDS:191-5392",
+        "CDS:360-5744"
+      ],
+      [
+        "Laptm4a",
+        "ENSMUST00000020909",
+        1773,
+        1839,
+        "CDS:296-1222",
+        "CDS:587-1288"
+      ],
+      [
+        "Ror2",
+        "ENSMUST00000021918",
+        3985,
+        3985,
+        "CDS:248-3082",
+        "CDS:248-3082"
+      ],
+      [
+        "Slc15a2",
+        "ENSMUST00000023616",
+        3994,
+        3994,
+        "CDS:171-2393",
+        "CDS:171-2393"
+      ],
+      [
+        "Slc6a20b",
+        "ENSMUST00000026273",
+        6307,
+        6307,
+        "CDS:207-2114",
+        "CDS:207-2114"
+      ],
+      [
+        "Sele",
+        "ENSMUST00000027874",
+        2912,
+        2942,
+        "CDS:116-1975",
+        "CDS:167-2005"
+      ],
+      [
+        "Kynu",
+        "ENSMUST00000028223",
+        2733,
+        2740,
+        "CDS:92-1489",
+        "CDS:95-1489"
+      ],
+      [
+        "Sema3a",
+        "ENSMUST00000030714",
+        5930,
+        5930,
+        "CDS:650-2968",
+        "CDS:650-2968"
+      ],
+      [
+        "LTO1",
+        "ENSMUST00000033388",
+        2015,
+        2040,
+        "CDS:104-559",
+        "CDS:171-584"
+      ],
+      [
+        "Bco1",
+        "ENSMUST00000034308",
+        2338,
+        2338,
+        "CDS:178-1878",
+        "CDS:178-1878"
+      ],
+      [
+        "Zc3h7a",
+        "ENSMUST00000037633",
+        3825,
+        3825,
+        "CDS:209-3121",
+        "CDS:209-3121"
+      ],
+      [
+        "Muc17",
+        "ENSMUST00000041226",
+        1853,
+        14091,
+        "CDS:195-1331",
+        "CDS:70-13569"
+      ],
+      [
+        "Lmx1b",
+        "ENSMUST00000041730",
+        4790,
+        4887,
+        "CDS:1-1119",
+        "CDS:11-1216"
+      ],
+      [
+        "Fam181b",
+        "ENSMUST00000051179",
+        2003,
+        2002,
+        "CDS:157-1311",
+        "CDS:157-1410"
+      ],
+      [
+        "Phgr1",
+        "ENSMUST00000061360",
+        538,
+        533,
+        "CDS:74-409",
+        "CDS:74-130"
+      ]
+    ]
+  },
+  "mm9_to_grcm39_schrors_liftover": {
+    "primary_chr_mm9_snvs_input": 24690,
+    "lifted_and_mm39_ref_verified": 24680,
+    "verified_rate": 0.999595,
+    "strand_flipped_across_builds": 155,
+    "mm39_ref_mismatch_excluded": 6,
+    "unmapped_mm10_to_mm39_excluded": 4,
+    "splice_junction_adjusted_panel_flanks": 873
+  },
+  "published_arithmetic_checks": {
+    "typed_studies_total": 126,
+    "assigned_counts": {
+      "A": 54,
+      "B": 46,
+      "C": 4,
+      "D": 2,
+      "unassigned": 20
+    },
+    "assigned_sum": 106,
+    "census_total": 734,
+    "census_assignable": 547,
+    "census_unassigned": 187,
+    "fourth_tumor_census_bounds_fraction": [
+      0.002725,
+      0.257493
+    ],
+    "fourth_tumor_census_bounds_percent": [
+      0.272,
+      25.749
+    ],
+    "half_assessable_thresholds_full_n": {
+      "A": 27,
+      "B": 23,
+      "C": 2,
+      "D": 1
+    },
+    "group_d_n2_outcomes_rule_n_gt_0_and_2p_ge_n": {
+      "P_P": [
+        "HIT"
+      ],
+      "P_N": [
+        "HIT"
+      ],
+      "P_U": [
+        "HIT"
+      ],
+      "N_P": [
+        "HIT"
+      ],
+      "N_N": [
+        "MISS"
+      ],
+      "N_U": [
+        "MISS"
+      ],
+      "U_P": [
+        "HIT"
+      ],
+      "U_N": [
+        "MISS"
+      ],
+      "U_U": [
+        "UNTESTED"
+      ]
+    },
+    "marker_sharing_1_of_666_percent": 0.1502,
+    "germline_reported_discordance_unmatched_masks_percent": [
+      1.3437,
+      0.0
+    ]
+  },
+  "discovery_split_allocations_A9_of_11": [
+    {
+      "D_in_discovery": 0,
+      "unassigned_in_discovery": 2,
+      "D_outside_discovery": 2
+    },
+    {
+      "D_in_discovery": 1,
+      "unassigned_in_discovery": 1,
+      "D_outside_discovery": 1
+    },
+    {
+      "D_in_discovery": 2,
+      "unassigned_in_discovery": 0,
+      "D_outside_discovery": 0
+    }
+  ]
+}
