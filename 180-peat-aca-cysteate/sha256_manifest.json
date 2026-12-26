@@ -1,0 +1,92 @@
+{
+  "conjecture": 180,
+  "slug": "180-peat-aca-cysteate",
+  "file_count": 21,
+  "total_bytes": 904827,
+  "files": {
+    "baselines/run_ms2_and_codon_replay.py": {
+      "sha256": "ce8289903799f19a103a143c9cfb1e02524fb64ae19b8520452432a71c9a6f34",
+      "bytes": 18737
+    },
+    "inputs/observed_ms2_centroids.tsv": {
+      "sha256": "4f4d50932d4e099b4fb8a362b212bdc2acf07c1472df58bb34c1b34a34e7fa30",
+      "bytes": 301393
+    },
+    "inputs/pxd019912_19run_crosswalk_and_calibration.tsv": {
+      "sha256": "0e296bc080e7d80418dc53c495945be58a02f4f99aafa466d04711b8d85bb56b",
+      "bytes": 8682
+    },
+    "inputs/raap2_gtdb_r232_572_summary.tsv": {
+      "sha256": "ed7f2968002c757e6d3506471f0e67fc006414172a4b86237acb059e7998981b",
+      "bytes": 60212
+    },
+    "inputs/spruce_codon_support_reads.tsv": {
+      "sha256": "c03c7250bc805bfedda3ae475fa00c63133200c57b49f5d857e42a27c92da272",
+      "bytes": 12416
+    },
+    "inputs/spruce_uncropped_pairs.tsv": {
+      "sha256": "5b73e3d3e1b4d00de7c6954670f1ef496b874f242cc53ace2b384817a8425c8a",
+      "bytes": 40013
+    },
+    "results/aca_symmetric_screen_and_calibration_audit.tsv": {
+      "sha256": "abae82271c9e0750da2f8b67d30653c5a654151c13a9a6f28ecfefc61c857bc2",
+      "bytes": 37735
+    },
+    "results/citations_verified.json": {
+      "sha256": "858a8984d0d5bbb8a5ed3759bbd578c220ad9477a7bfcf15c8d9f53083c65319",
+      "bytes": 25472
+    },
+    "results/cys_oxidation_and_stordalen_controls.tsv": {
+      "sha256": "903170bdc37bc3d2061ca32378f9e4dbcd10e4278e06fe5e2ffea6f3da193eda",
+      "bytes": 10237
+    },
+    "results/decisive_scans_summary.tsv": {
+      "sha256": "d0eb315ab0025b4976812079cda52365dd14b42dcf8c6f3c812dcaa8567e769a",
+      "bytes": 20027
+    },
+    "results/lixiviant_workflows_summary.tsv": {
+      "sha256": "e4548dc706ea63402c3ba3539f5838b02f9239bae8712d651bdbd27a3d3330cc",
+      "bytes": 7035
+    },
+    "results/logical_fdr_50class_inputs.tsv": {
+      "sha256": "fe01ad78c456ff76101f080d0d7612b876e7f8340d1f9fd3cd57284923e6ff7f",
+      "bytes": 20655
+    },
+    "results/paired_genome_pathway_and_pillar3_audit.tsv": {
+      "sha256": "20a5a3f36cad4e4c015c898d3bd37a6228313bc07814733e6827958a13606fff",
+      "bytes": 32731
+    },
+    "results/pillar2_conserved_aca_20aa.tsv": {
+      "sha256": "0dfce5d4e73a5d447aeb99442a48db159763933befb0316bae596122b3f1a21c",
+      "bytes": 18595
+    },
+    "results/pillar2_conserved_aca_per_family_1270.tsv": {
+      "sha256": "b2e6072aa6acc6bf4a1fe99cfbcbf488336c90d423c407a160197bec328616e6",
+      "bytes": 177081
+    },
+    "results/pillar2_tm_topology_61codons_and_sensitivity.tsv": {
+      "sha256": "a9e2e163dc94818699cb82b4c3382d596f638b26b0699efb605c7469361ff62f",
+      "bytes": 27160
+    },
+    "results/pillar3_clade_genes_and_trna_asprs.tsv": {
+      "sha256": "ca510f750680a95d902c609aba063b91ea86cb82a37fee73b7e816dd9382c85e",
+      "bytes": 6307
+    },
+    "results/raw_ms1_rt_and_comet_benchmark.tsv": {
+      "sha256": "7c71c5cddbd68eb7e0dad49b507e3d9c0d518b97eae5bbd048ea9570945749ba",
+      "bytes": 30932
+    },
+    "results/replay_isomer_collision_matrix.tsv": {
+      "sha256": "c19ff2c543205e7f45cfe1afa9c11623a69b772329ce15137def7ee7555f0b05",
+      "bytes": 33004
+    },
+    "results/spruce_dna_codon_audit_summary.tsv": {
+      "sha256": "c050b3715aba59c652ddb654d76f059970261fba089ccfc9114958ac838c82ff",
+      "bytes": 8803
+    },
+    "results/spruce_logan_36_tryptic_contigs.tsv": {
+      "sha256": "4f31368e73b589169e6dff0dc81cc98eee82fb1a283984f5c8b6b11181c67a9e",
+      "bytes": 7600
+    }
+  }
+}

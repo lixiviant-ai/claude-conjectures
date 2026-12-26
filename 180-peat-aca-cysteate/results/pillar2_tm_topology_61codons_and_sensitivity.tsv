@@ -1,0 +1,190 @@
+section	item_key	n_proteins_or_items	n_families	out_count	out_denom	in_count	in_denom	ratio_primary	ratio_secondary	notes
+clade30_1tm_61codons	ACA	2797	1504	4174	465262	739	383701	4.658	na	out=8.971/k; in=1.926/k
+clade30_1tm_61codons	TTA	2797	1504	61	465262	37	383701	1.3596	na	out=0.131/k; in=0.096/k
+clade30_1tm_61codons	ACG	2797	1504	12620	465262	7753	383701	1.3424	na	out=27.125/k; in=20.206/k
+clade30_1tm_61codons	TAT	2797	1504	699	465262	432	383701	1.3344	na	out=1.502/k; in=1.126/k
+clade30_1tm_61codons	TCG	2797	1504	12429	465262	7701	383701	1.331	na	out=26.714/k; in=20.07/k
+clade30_1tm_61codons	AAT	2797	1504	647	465262	410	383701	1.3014	na	out=1.391/k; in=1.069/k
+clade30_1tm_61codons	TCA	2797	1504	1052	465262	681	383701	1.274	na	out=2.261/k; in=1.775/k
+clade30_1tm_61codons	AGC	2797	1504	7809	465262	5086	383701	1.2662	na	out=16.784/k; in=13.255/k
+clade30_1tm_61codons	TCT	2797	1504	945	465262	622	383701	1.253	na	out=2.031/k; in=1.621/k
+clade30_1tm_61codons	ACT	2797	1504	874	465262	581	383701	1.2406	na	out=1.879/k; in=1.514/k
+clade30_1tm_61codons	ACC	2797	1504	16825	465262	11186	383701	1.2404	na	out=36.162/k; in=29.153/k
+clade30_1tm_61codons	AAG	2797	1504	7993	465262	5448	383701	1.21	na	out=17.18/k; in=14.199/k
+clade30_1tm_61codons	AAC	2797	1504	7620	465262	5196	383701	1.2094	na	out=16.378/k; in=13.542/k
+clade30_1tm_61codons	TAC	2797	1504	8570	465262	6066	383701	1.1651	na	out=18.42/k; in=15.809/k
+clade30_1tm_61codons	CAG	2797	1504	12398	465262	8857	383701	1.1544	na	out=26.647/k; in=23.083/k
+clade30_1tm_61codons	TGC	2797	1504	4034	465262	2882	383701	1.1543	na	out=8.67/k; in=7.511/k
+clade30_1tm_61codons	ATT	2797	1504	464	465262	337	383701	1.1355	na	out=0.997/k; in=0.878/k
+clade30_1tm_61codons	TCC	2797	1504	7225	465262	5384	383701	1.1067	na	out=15.529/k; in=14.032/k
+clade30_1tm_61codons	TGT	2797	1504	473	465262	359	383701	1.0866	na	out=1.017/k; in=0.936/k
+clade30_1tm_61codons	GTG	2797	1504	19433	465262	14987	383701	1.0694	na	out=41.768/k; in=39.059/k
+clade30_1tm_61codons	ATC	2797	1504	12949	465262	10071	383701	1.0604	na	out=27.832/k; in=26.247/k
+clade30_1tm_61codons	TTC	2797	1504	11165	465262	8684	383701	1.0603	na	out=23.997/k; in=22.632/k
+clade30_1tm_61codons	CAA	2797	1504	1485	465262	1175	383701	1.0423	na	out=3.192/k; in=3.062/k
+clade30_1tm_61codons	GGC	2797	1504	24973	465262	19781	383701	1.0412	na	out=53.675/k; in=51.553/k
+clade30_1tm_61codons	AGT	2797	1504	708	465262	561	383701	1.0408	na	out=1.522/k; in=1.462/k
+clade30_1tm_61codons	GCG	2797	1504	23378	465262	18542	383701	1.0398	na	out=50.247/k; in=48.324/k
+clade30_1tm_61codons	GTC	2797	1504	22264	465262	17675	383701	1.0388	na	out=47.853/k; in=46.065/k
+clade30_1tm_61codons	TTG	2797	1504	2710	465262	2152	383701	1.0385	na	out=5.825/k; in=5.609/k
+clade30_1tm_61codons	GGG	2797	1504	14116	465262	11241	383701	1.0356	na	out=30.34/k; in=29.296/k
+clade30_1tm_61codons	GTT	2797	1504	1254	465262	1002	383701	1.0321	na	out=2.695/k; in=2.611/k
+clade30_1tm_61codons	TGG	2797	1504	6569	465262	5289	383701	1.0243	na	out=14.119/k; in=13.784/k
+clade30_1tm_61codons	ATA	2797	1504	191	465262	155	383701	1.0162	na	out=0.411/k; in=0.404/k
+clade30_1tm_61codons	CCG	2797	1504	16923	465262	13762	383701	1.0141	na	out=36.373/k; in=35.866/k
+clade30_1tm_61codons	GGA	2797	1504	4150	465262	3447	383701	0.9929	na	out=8.92/k; in=8.984/k
+clade30_1tm_61codons	CTG	2797	1504	16528	465262	13827	383701	0.9858	na	out=35.524/k; in=36.036/k
+clade30_1tm_61codons	GCC	2797	1504	31837	465262	26733	383701	0.9822	na	out=68.428/k; in=69.671/k
+clade30_1tm_61codons	GGT	2797	1504	4900	465262	4130	383701	0.9785	na	out=10.532/k; in=10.764/k
+clade30_1tm_61codons	AAA	2797	1504	567	465262	479	383701	0.9762	na	out=1.219/k; in=1.248/k
+clade30_1tm_61codons	CTC	2797	1504	19755	465262	16867	383701	0.9659	na	out=42.46/k; in=43.959/k
+clade30_1tm_61codons	GTA	2797	1504	726	465262	622	383701	0.9626	na	out=1.56/k; in=1.621/k
+clade30_1tm_61codons	GCT	2797	1504	3093	465262	2664	383701	0.9575	na	out=6.648/k; in=6.943/k
+clade30_1tm_61codons	TTT	2797	1504	540	465262	466	383701	0.9557	na	out=1.161/k; in=1.214/k
+clade30_1tm_61codons	GCA	2797	1504	4277	465262	3744	383701	0.9421	na	out=9.193/k; in=9.758/k
+clade30_1tm_61codons	CCC	2797	1504	11173	465262	9838	383701	0.9366	na	out=24.014/k; in=25.64/k
+clade30_1tm_61codons	CAC	2797	1504	8865	465262	7969	383701	0.9174	na	out=19.054/k; in=20.769/k
+clade30_1tm_61codons	CTA	2797	1504	359	465262	325	383701	0.911	na	out=0.772/k; in=0.847/k
+clade30_1tm_61codons	CTT	2797	1504	1618	465262	1465	383701	0.9108	na	out=3.478/k; in=3.818/k
+clade30_1tm_61codons	CAT	2797	1504	1363	465262	1235	383701	0.9102	na	out=2.93/k; in=3.219/k
+clade30_1tm_61codons	GAC	2797	1504	22647	465262	21818	383701	0.856	na	out=48.676/k; in=56.862/k
+clade30_1tm_61codons	CCT	2797	1504	1753	465262	1697	383701	0.8519	na	out=3.768/k; in=4.423/k
+clade30_1tm_61codons	CCA	2797	1504	1640	465262	1602	383701	0.8443	na	out=3.525/k; in=4.175/k
+clade30_1tm_61codons	ATG	2797	1504	6430	465262	6318	383701	0.8393	na	out=13.82/k; in=16.466/k
+clade30_1tm_61codons	GAG	2797	1504	19806	465262	20060	383701	0.8143	na	out=42.57/k; in=52.28/k
+clade30_1tm_61codons	GAA	2797	1504	3043	465262	3097	383701	0.8103	na	out=6.54/k; in=8.071/k
+clade30_1tm_61codons	AGG	2797	1504	2074	465262	2136	383701	0.8008	na	out=4.458/k; in=5.567/k
+clade30_1tm_61codons	GAT	2797	1504	2656	465262	2759	383701	0.7939	na	out=5.709/k; in=7.19/k
+clade30_1tm_61codons	CGG	2797	1504	12599	465262	14363	383701	0.7234	na	out=27.079/k; in=37.433/k
+clade30_1tm_61codons	CGT	2797	1504	2668	465262	3123	383701	0.7045	na	out=5.734/k; in=8.139/k
+clade30_1tm_61codons	AGA	2797	1504	455	465262	540	383701	0.6949	na	out=0.978/k; in=1.407/k
+clade30_1tm_61codons	CGC	2797	1504	12241	465262	14544	383701	0.6941	na	out=26.31/k; in=37.905/k
+clade30_1tm_61codons	CGA	2797	1504	2469	465262	2999	383701	0.679	na	out=5.307/k; in=7.816/k
+nonclade64_1tm_61codons	AAC	5483	na	20223	922385	10903	714970	1.4377	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	ACG	5483	na	24917	922385	14030	714970	1.3766	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	AGC	5483	na	15648	922385	9193	714970	1.3194	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	AAT	5483	na	3760	922385	2211	714970	1.3182	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TCG	5483	na	25340	922385	15613	714970	1.258	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	AGT	5483	na	3634	922385	2247	714970	1.2536	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CAG	5483	na	25166	922385	15649	714970	1.2465	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	ACA	5483	na	3343	922385	2083	714970	1.244	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	ACC	5483	na	34954	922385	21921	714970	1.236	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	ACT	5483	na	3035	922385	1929	714970	1.2196	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TAT	5483	na	2867	922385	1823	714970	1.219	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TAC	5483	na	16843	922385	10845	714970	1.2038	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TCA	5483	na	3678	922385	2385	714970	1.1954	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TCC	5483	na	14508	922385	9527	714970	1.1804	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TGT	5483	na	1712	922385	1141	714970	1.163	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CAA	5483	na	5378	922385	3645	714970	1.1437	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TCT	5483	na	2229	922385	1513	714970	1.1419	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GGC	5483	na	45201	922385	31759	714970	1.1032	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GGA	5483	na	10097	922385	7212	714970	1.0852	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GTC	5483	na	38626	922385	27741	714970	1.0793	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CCG	5483	na	28253	922385	20635	714970	1.0613	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GTG	5483	na	36473	922385	26731	714970	1.0576	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	ATC	5483	na	28846	922385	21370	714970	1.0463	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TGC	5483	na	6919	922385	5133	714970	1.0448	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GGG	5483	na	22394	922385	16754	714970	1.0361	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GGT	5483	na	13092	922385	9808	714970	1.0347	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TTC	5483	na	24010	922385	18026	714970	1.0324	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	ATT	5483	na	3559	922385	2677	714970	1.0305	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GTT	5483	na	4142	922385	3159	714970	1.0163	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GTA	5483	na	2263	922385	1729	714970	1.0145	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GCG	5483	na	38456	922385	29637	714970	1.0058	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	ATA	5483	na	953	922385	736	714970	1.0037	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TGG	5483	na	12961	922385	10105	714970	0.9942	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TTG	5483	na	8380	922385	6585	714970	0.9864	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GCC	5483	na	59819	922385	47494	714970	0.9763	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	AAG	5483	na	14997	922385	11924	714970	0.9749	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TTT	5483	na	2803	922385	2235	714970	0.9721	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CCC	5483	na	23032	922385	18390	714970	0.9708	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CTC	5483	na	35654	922385	28613	714970	0.9659	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CCA	5483	na	4343	922385	3508	714970	0.9596	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CTG	5483	na	32190	922385	26012	714970	0.9592	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GCA	5483	na	8447	922385	6830	714970	0.9586	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GCT	5483	na	6813	922385	5599	714970	0.9432	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	TTA	5483	na	563	922385	469	714970	0.9305	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CTT	5483	na	3951	922385	3322	714970	0.9219	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CCT	5483	na	3779	922385	3223	714970	0.9088	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CAC	5483	na	16524	922385	14248	714970	0.899	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GAC	5483	na	44250	922385	38276	714970	0.8961	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CTA	5483	na	1227	922385	1087	714970	0.875	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GAT	5483	na	9066	922385	8358	714970	0.8408	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CAT	5483	na	3397	922385	3154	714970	0.8349	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	ATG	5483	na	14226	922385	13442	714970	0.8203	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GAG	5483	na	37058	922385	35903	714970	0.8001	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	GAA	5483	na	9299	922385	9291	714970	0.7758	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	AGG	5483	na	2986	922385	3080	714970	0.7515	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	AAA	5483	na	2138	922385	2282	714970	0.7262	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CGG	5483	na	18771	922385	20763	714970	0.7008	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	AGA	5483	na	960	922385	1082	714970	0.6877	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CGC	5483	na	22761	922385	26102	714970	0.6759	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CGA	5483	na	5825	922385	6970	714970	0.6478	na	64 non-clade sister/outgroup RAAP-2 negative control
+nonclade64_1tm_61codons	CGT	5483	na	5646	922385	6858	714970	0.6381	na	64 non-clade sister/outgroup RAAP-2 negative control
+clade30_1tm_sensitivity	Baseline_all_1TM	2797	1504	4174	465262	739	383701	4.658	3.317	ACC=1.24x; ACG=1.342x; ACT=1.241x; GAT=0.794x; GAC=0.856x; GAA=0.81x; GAG=0.814x
+clade30_1tm_sensitivity	Drop_PknB_only	2783	1503	4073	462042	732	378456	4.558	3.266	ACC=1.234x; ACG=1.338x; ACT=1.231x; GAT=0.796x; GAC=0.859x; GAA=0.811x; GAG=0.816x
+clade30_1tm_sensitivity	Drop_all_repeat_proteins	2738	1492	3668	445964	682	375089	4.524	3.3	ACC=1.216x; ACG=1.32x; ACT=1.245x; GAT=0.809x; GAC=0.862x; GAA=0.829x; GAG=0.83x
+clade30_1tm_sensitivity	Drop_PknB_AND_repeats	2725	1491	3576	443014	675	370297	4.428	3.25	ACC=1.209x; ACG=1.316x; ACT=1.237x; GAT=0.812x; GAC=0.865x; GAA=0.829x; GAG=0.832x
+clade30_1tm_sensitivity	Drop_top1_ACA_families	2774	1503	3827	458575	724	375840	4.332	3.14	ACC=1.228x; ACG=1.329x; ACT=1.231x; GAT=0.797x; GAC=0.864x; GAA=0.813x; GAG=0.82x
+clade30_1tm_sensitivity	Drop_top3_ACA_families	2744	1501	3344	445967	713	372766	3.92	2.917	ACC=1.208x; ACG=1.305x; ACT=1.236x; GAT=0.81x; GAC=0.868x; GAA=0.826x; GAG=0.829x
+clade30_1tm_sensitivity	Drop_top5_ACA_families	2721	1499	3032	434814	706	371302	3.667	2.777	ACC=1.192x; ACG=1.292x; ACT=1.244x; GAT=0.819x; GAC=0.869x; GAA=0.843x; GAG=0.84x
+clade30_1tm_sensitivity	Drop_top10_ACA_families	2656	1494	2643	419216	678	365706	3.401	2.622	ACC=1.182x; ACG=1.273x; ACT=1.272x; GAT=0.835x; GAC=0.872x; GAA=0.858x; GAG=0.85x
+clade30_1tm_sensitivity	Drop_top20_ACA_families	2610	1484	2213	403908	670	361993	2.96	2.356	ACC=1.149x; ACG=1.255x; ACT=1.297x; GAT=0.861x; GAC=0.885x; GAA=0.871x; GAG=0.866x
+clade30_1tm_sensitivity	Drop_top50_ACA_families	2512	1454	1548	377311	624	351500	2.311	1.931	ACC=1.125x; ACG=1.197x; ACT=1.27x; GAT=0.882x; GAC=0.908x; GAA=0.916x; GAG=0.89x
+clade30_1tm_sensitivity	Family_dedup_1_per_family	1504	1504	1937	249581	456	209070	3.558	2.683	ACC=1.199x; ACG=1.279x; ACT=1.241x; GAT=0.83x; GAC=0.888x; GAA=0.857x; GAG=0.827x
+clade30_1tm_config_sensitivity	strict_1tm_kr2_pad5	2797	na	4174	465262	739	383701	4.658	na	pknb_N_in_correct=14/14; GAT=0.794x; GAC=0.856x
+clade30_1tm_config_sensitivity	strict_1tm_kr2_pad0	3120	na	5218	538138	811	417428	4.991	na	pknb_N_in_correct=14/14; GAT=0.791x; GAC=0.869x
+clade30_1tm_config_sensitivity	strict_1tm_kr2_pad10	2563	na	3623	411628	680	356888	4.619	na	pknb_N_in_correct=14/14; GAT=0.801x; GAC=0.849x
+clade30_1tm_config_sensitivity	strict_1tm_kr1_pad5	5045	na	5358	821719	1630	740162	2.961	na	pknb_N_in_correct=14/14; GAT=0.888x; GAC=0.906x
+clade30_1tm_config_sensitivity	strict_1tm_kr3_pad5	1355	na	3076	240784	360	160694	5.702	na	pknb_N_in_correct=11/11; GAT=0.643x; GAC=0.779x
+clade30_1tm_config_sensitivity	strict_1tm_kd15_kr2	3012	na	3375	460937	760	397101	3.826	na	pknb_N_in_correct=11/11; GAT=0.865x; GAC=0.876x
+clade30_1tm_config_sensitivity	strict_1tm_kd18_kr2	2068	na	5454	414383	610	291095	6.281	na	pknb_N_in_correct=23/23; GAT=0.727x; GAC=0.796x
+clade30_1tm_config_sensitivity	with_sp1tm_kr2_pad5	3246	na	4949	525676	1485	457028	2.897	na	pknb_N_in_correct=14/14; GAT=0.798x; GAC=0.867x
+clade30_1tm_paired_stats	within_protein_paired_wilcoxon	1206	na	831	1206	375	1206	2.216	5.19e-49	Paired proteins with >=1 ACA: 831 out>in vs 375 in>out; Wilcoxon signed-rank p=5.19e-49
+clade30_1tm_paired_stats	within_family_paired_sign	739	739	469	739	270	739	1.737	2.35e-13	Paired families with >=1 ACA: 469 out>in vs 270 in>out; two-sided sign test p=2.35e-13
+clade30_1tm_paired_stats	per_genome_clade_reps_gt1	30	na	30	30	0	30	5.30	1.85_to_10.13	30/30 clade species reps show ACA out/in > 1.0x (min=1.85x, median=5.30x, max=10.13x)
+clade30_1tm_paired_stats	aca_given_acn_and_asp_share	2797	1504	4174	34493	739	20259	3.317	4.851	Composition-conditioned ACA/ACN: 12.10% outside vs 3.65% inside (3.32x); ACA/(ACA+GAT+GAC): 14.16% vs 2.92% (4.85x)
+pknb_expanded_44_1tm	ACA_out_vs_in_and_linker	44	28_clade_reps	621	12168	29	15760	27.74	13.20	Usable sense-codon exposure: out=12,168 (raw len 12,202), all_in=15,760 (kin=11,881, linker=3,879); ACA out=621 (51.04/k), in=29 (1.84/k: kin=14, linker=15 [3.87/k]); out/in=27.74x, out/linker=13.20x; all 67/67 ePKs retain GAC/GAT at catalytic HRD/DFG Asp
+pknb_expanded_44_1tm	other_Thr_ACC_ACG_ACT_control	44	28_clade_reps	na	12168	na	15760	2.13	1.33	Pooled non-ACA Thr (ACC+ACG+ACT) out/in=2.13x and out/linker=1.33x; Asp GAT=0.30x, GAC=0.31x; Met ATG=0.15x
+ccmc_wwd_audit	clade_true_ccmc_wwd_asp	27	27_clade_reps	27	27	0	27	1.000	na	27/27 (100%) true clade CcmC orthologs encode functional WWD Asp as ACA (WGVWWTW[ACA]ARLTST); 1 diverged paralog (WAGYWAWD in GCA_021845725.1) uses GAC; 0 ACA at CcmC Cys or Thioredoxin WCGPC Cys
+ccmc_wwd_audit	nonclade64_ccmc_wwd_asp	59	64_nonclade_panel	0	59	59	59	0.000	na	59/59 (100%) non-clade RAAP-2 sister/outgroup CcmC orthologs encode canonical D at the WWD functional Asp
+sulfur_depletion_audit	Cytosolic_no_TM_SP	53209	na	32313	15727124	364521	15727124	0.089	0.205	internalMet=211772 (1.347%); Cys=152749 (0.971%); Met+Cys=2.318%; Asp=6.471%; nonACA_Thr=5.239%
+sulfur_depletion_audit	Cytosolic_ACA_0	37966	na	0	10364285	242304	10364285	0.0	0.0	internalMet=142965 (1.379%); Cys=99339 (0.958%); Met+Cys=2.338%; Asp=6.605%; nonACA_Thr=5.149%
+sulfur_depletion_audit	Cytosolic_ACA_ge5	950	na	12406	445388	8599	445388	1.443	2.785	internalMet=4733 (1.063%); Cys=3866 (0.868%); Met+Cys=1.931%; Asp=4.408%; nonACA_Thr=8.623%
+sulfur_depletion_audit	SingleTM_Cytosolic_dom	2797	na	739	383705	8613	383705	0.086	0.193	internalMet=5372 (1.4%); Cys=3241 (0.845%); Met+Cys=2.245%; Asp=6.405%; nonACA_Thr=5.087%
+sulfur_depletion_audit	SingleTM_Extracellular_dom	2797	na	4174	465262	10366	465262	0.403	0.897	internalMet=5859 (1.259%); Cys=4507 (0.969%); Met+Cys=2.228%; Asp=5.438%; nonACA_Thr=6.517%
+sulfur_depletion_audit	Secreted_SP_only	3330	na	22538	1209837	24329	1209837	0.926	1.863	internalMet=12961 (1.071%); Cys=11368 (0.94%); Met+Cys=2.011%; Asp=4.357%; nonACA_Thr=8.026%
+sulfur_depletion_audit	Secreted_SP_ACA_0	885	na	0	218852	4646	218852	0.0	0.0	internalMet=2534 (1.158%); Cys=2112 (0.965%); Met+Cys=2.123%; Asp=5.504%; nonACA_Thr=5.606%
+sulfur_depletion_audit	Secreted_SP_ACA_1to4	1051	na	2218	302837	6067	302837	0.366	0.732	internalMet=3021 (0.998%); Cys=3046 (1.006%); Met+Cys=2.003%; Asp=4.709%; nonACA_Thr=7.22%
+sulfur_depletion_audit	Secreted_SP_ACA_5to19	1156	na	11338	489214	9711	489214	1.168	2.318	internalMet=5571 (1.139%); Cys=4140 (0.846%); Met+Cys=1.985%; Asp=3.968%; nonACA_Thr=8.395%
+sulfur_depletion_audit	Secreted_SP_ACA_ge20	238	na	8982	198934	3905	198934	2.3	4.515	internalMet=1835 (0.922%); Cys=2070 (1.041%); Met+Cys=1.963%; Asp=3.514%; nonACA_Thr=11.008%
+sulfur_depletion_audit	Repeat_ACA_ge10	579	na	21647	567089	9865	567089	2.194	3.817	internalMet=4674 (0.824%); Cys=5191 (0.915%); Met+Cys=1.74%; Asp=3.702%; nonACA_Thr=11.685%
+sulfur_depletion_audit	Repeat_ACA_ge50	118	na	12094	239973	3407	239973	3.55	5.04	internalMet=1131 (0.471%); Cys=2276 (0.948%); Met+Cys=1.42%; Asp=3.179%; nonACA_Thr=13.725%
+sulfur_depletion_audit	GCA_963770505.1__00052_complete_repeat	1	g__CAVYPR01	173	2362	6	2362	28.833	7.324	Complete ORF (partial_begin=0): 173 ACA (7.32%) vs 4 internal Met + 2 Cys = 6 sulfur residues (0.25%); ACA/(internalMet+Cys)=28.83x
+sulfur_depletion_audit	GCA_052145775.1__02489_5prime_partial_repeat	1	g__CAVYPR01	96	1181	2	1181	48.000	8.129	5'-partial ORF at contig edge (partial_begin=1): 96 ACA (8.13%) vs 2 internal Met + 0 Cys = 2 sulfur residues (0.17%); ACA/(internalMet+Cys)=48.00x
+sulfur_depletion_audit	GCA_963731845.1__00785_complete_repeat	1	g__CAVYPR01	134	1848	6	1848	22.333	7.251	Complete ORF (partial_begin=0): 134 ACA (7.25%) vs 4 internal Met + 2 Cys = 6 sulfur residues (0.32%); ACA/(internalMet+Cys)=22.33x
+acn_odds_ratios_and_ror	Caller1_KD1.6_w19_kr2_primary	2797	nc_N=5483	4174	3343	739	2083	4.6580	3.7628	clade_ACA_rank=#1/61; clade_ACN_OR=3.6364 [3.356, 3.940]; nc_ACA=1.2440x (#8/61); nc_ACN_OR=0.9664; ROR=3.7628; PknB44_orient=26/26; KD_orient_agree=2797/2797 (100.00%)
+acn_odds_ratios_and_ror	Caller1b_KD1.6_w19_kr3_strict	1355	nc_N=2591	3076	2021	360	970	5.7024	4.3690	clade_ACA_rank=#1/61; clade_ACN_OR=4.0305 [3.602, 4.509]; nc_ACA=1.3232x (#9/61); nc_ACN_OR=0.9225; ROR=4.3690; PknB44_orient=20/20; KD_orient_agree=1355/1355 (100.00%)
+topology_callers_ww_ges	Caller2_GES1.0_w20_kr2	3437	nc_N=7432	997	2543	640	2584	1.5658	1.4820	clade_ACA_rank=#1/61; clade_ACN_OR=1.5303 [1.383, 1.693]; nc_ACA=1.0574x (#13/61); nc_ACN_OR=1.0326; ROR=1.4820; PknB44_orient=1/1; KD_orient_agree=726/783 (92.72%)
+topology_callers_ww_ges	Caller2b_GES1.2_w20_kr2	3211	nc_N=6554	1237	2536	704	2490	1.7648	1.6032	clade_ACA_rank=#1/61; clade_ACN_OR=1.6800 [1.529, 1.846]; nc_ACA=1.0987x (#8/61); nc_ACN_OR=1.0479; ROR=1.6032; PknB44_orient=1/1; KD_orient_agree=831/894 (92.95%)
+topology_callers_ww_ges	Caller2c_GES1.0_w20_kr3	1474	nc_N=2987	527	1020	280	1057	1.8948	1.8135	clade_ACA_rank=#1/61; clade_ACN_OR=1.8154 [1.566, 2.104]; nc_ACA=1.0412x (#31/61); nc_ACN_OR=1.0010; ROR=1.8135; PknB44_orient=0/0; KD_orient_agree=384/412 (93.20%)
+topology_callers_ww_ges	Caller3_WWoct0.15_w21_kr2	1708	nc_N=3929	1773	1866	577	1585	3.0431	2.4916	clade_ACA_rank=#1/61; clade_ACN_OR=2.5077 [2.277, 2.762]; nc_ACA=1.1863x (#3/61); nc_ACN_OR=1.0064; ROR=2.4916; PknB44_orient=25/25; KD_orient_agree=373/417 (89.45%)
+topology_callers_ww_ges	Caller3b_WWoct0.25_w21_kr2	1163	nc_N=2659	2037	1632	546	1240	3.5140	2.8057	clade_ACA_rank=#1/61; clade_ACN_OR=2.6490 [2.402, 2.921]; nc_ACA=1.2519x (#11/61); nc_ACN_OR=0.9442; ROR=2.8057; PknB44_orient=26/26; KD_orient_agree=313/335 (93.43%)
+matched_single_tm_orthologs	All_matched_same_orient	1205	same_orient_matched	1997	205620	221	179469	7.8870	5.6255	clade_ACN_OR=6.1255 (#1/61) vs nc_ACA=1.4084x (#3/61, nc_ACN_OR=1.0889) -> ROR=5.6255
+matched_single_tm_orthologs	Strict_1to1_matched_same_orient	563	same_orient_matched	794	96559	106	83295	6.4616	5.1269	clade_ACN_OR=5.2306 (#1/61) vs nc_ACA=1.2634x (#10/61, nc_ACN_OR=1.0202) -> ROR=5.1269
+genus_and_logo_sensitivity	ONLY_g__CAVYPR01	187	rank=#1/61	320	32816	26	23031	8.6378	7.6141	ACN_OR_95CI=[5.0738,11.4262]; GAT=0.9956x; GAC=0.9205x; top3=ACA:8.638x; TAT:2.105x; AAT:1.959x
+genus_and_logo_sensitivity	LOGO_drop_g__CAVYPR01	2610	rank=#1/61	3854	432446	713	360670	4.5082	3.4897	ACN_OR_95CI=[3.2148,3.7881]; GAT=0.7842x; GAC=0.8507x; top3=ACA:4.508x; TTA:1.365x; ACG:1.352x
+genus_and_logo_sensitivity	ONLY_g__DAHUZJ01	271	rank=#1/61	321	46083	57	37823	4.6222	3.7781	ACN_OR_95CI=[2.8338,5.0371]; GAT=0.8542x; GAC=0.8692x; top3=ACA:4.622x; ATT:1.751x; TTA:1.642x
+genus_and_logo_sensitivity	LOGO_drop_g__DAHUZJ01	2526	rank=#1/61	3853	419179	682	345878	4.6616	3.6214	ACN_OR_95CI=[3.331,3.9372]; GAT=0.7887x; GAC=0.8545x; top3=ACA:4.662x; TAT:1.355x; TTA:1.352x
+genus_and_logo_sensitivity	ONLY_g__DASZUK01	617	rank=#1/61	777	99281	133	86884	5.1126	3.8236	ACN_OR_95CI=[3.1697,4.6124]; GAT=0.7704x; GAC=0.8609x; top3=ACA:5.113x; TAT:1.888x; AGC:1.508x
+genus_and_logo_sensitivity	LOGO_drop_g__DASZUK01	2180	rank=#1/61	3397	365981	606	296817	4.5462	3.5904	ACN_OR_95CI=[3.2851,3.924]; GAT=0.799x; GAC=0.8568x; top3=ACA:4.546x; TTA:1.652x; AAT:1.364x
+genus_and_logo_sensitivity	ONLY_g__JAJYVT01	1450	rank=#1/61	2290	242371	455	198174	4.1152	3.2018	ACN_OR_95CI=[2.8862,3.5518]; GAT=0.7712x; GAC=0.8385x; top3=ACA:4.115x; TTA:2.044x; TCA:1.361x
+genus_and_logo_sensitivity	LOGO_drop_g__JAJYVT01	1347	rank=#1/61	1884	222891	284	185527	5.5218	4.3232	ACN_OR_95CI=[3.8063,4.9103]; GAT=0.8191x; GAC=0.8742x; top3=ACA:5.522x; TAT:1.665x; AGC:1.401x
+genus_and_logo_sensitivity	ONLY_g__JAJYWF01	159	rank=#1/61	305	27502	51	21194	4.6087	3.4043	ACN_OR_95CI=[2.5065,4.6235]; GAT=0.762x; GAC=0.8373x; top3=ACA:4.609x; AAT:1.648x; ACG:1.646x
+genus_and_logo_sensitivity	LOGO_drop_g__JAJYWF01	2638	rank=#1/61	3869	437760	688	362507	4.6568	3.6474	ACN_OR_95CI=[3.3563,3.9638]; GAT=0.7948x; GAC=0.8575x; top3=ACA:4.657x; TTA:1.362x; TCG:1.329x
+genus_and_logo_sensitivity	ONLY_g__JBOGGH01	113	rank=#1/61	161	17209	17	16595	9.1327	7.4217	ACN_OR_95CI=[4.4661,12.3332]; GAT=0.8698x; GAC=0.9687x; top3=ACA:9.133x; ATA:1.929x; TAT:1.860x
+genus_and_logo_sensitivity	LOGO_drop_g__JBOGGH01	2684	rank=#1/61	4013	448053	722	367106	4.5540	3.5498	ACN_OR_95CI=[3.2726,3.8506]; GAT=0.7907x; GAC=0.8516x; top3=ACA:4.554x; TTA:1.405x; ACG:1.345x
+pknb_denominators_separated	PknB_KD1.6_kr2_strict_14_proteins	14	subset_in_2797_KD1.6_panel	101	3220	7	5245	23.502	na	Exact 14 strict-motif PknB proteins passing primary KD1.6 kr>=2 pad=5 positive-inside filter (2,797 - 2,783 = 14 in Drop_PknB_only; 14/14 N_in_C_out); out=31.366/k vs in=1.335/k
+pknb_denominators_separated	PknB_strict_motif_singleTM_24_proteins	24	20_clade_reps	174	5994	12	8963	21.682	5.982	All 24 strict-motif (HRDVKPAN/DFG) single-TM PknB proteins (out of 37 strict ePKs across 20 clade reps; incl. 10 that do not pass kr>=2): out=174/5,994 (29.03/k), in=12/8,963 (1.34/k: kin=0/6,490, linker=12/2,473 [4.85/k]); out/in=21.682x, out/linker=5.982x; other Thr 2.010x / 1.296x
+pknb_denominators_separated	PknB_expanded_singleTM_44_proteins	44	28_clade_reps	621	12168	29	15760	27.735	13.198	All 44 expanded single-TM PknB-like ePKs (out of 67 ePKs across 28/30 clade reps; 26/26 in KD1.6 kr>=2): out=621/12,168 (51.04/k), in=29/15,760 (1.84/k: kin=14/11,881, linker=15/3,879 [3.87/k]); out/in=27.735x, out/linker=13.198x; other Thr 2.128x / 1.335x
+panel_crosswalk_vs_conjecture	crosswalk_30rep_2797_vs_conjecture_438	2797	1504	4174	465262	739	383701	4.658	3.763	Explicit panel crosswalk: conjecture #180 reported 7.69x on 438 single-TM proteins (6-genome subset); our 30-rep panel (2,797 proteins, 4.66x, ACN ROR=3.763) and 6-genus panel (597 at kr>=2 -> 4.63x; 291 at kr>=3 -> 5.65x; 563 strict 1:1 matched orthologs -> 6.46x, ROR=5.127) provide directional replication under transparent selection without claiming identical protein count to 438

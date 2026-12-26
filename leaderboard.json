@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2026-12-25T18:10:00Z",
-  "audited_count": 3,
+  "updated_utc": "2026-12-26T17:00:00Z",
+  "audited_count": 4,
   "entries": [
     {
       "conjecture_id": 289,
@@ -135,6 +135,49 @@
         "GSE134273"
       ],
       "audited_date": "2026-12-22"
+    },
+    {
+      "conjecture_id": 180,
+      "folder": "180-peat-aca-cysteate",
+      "title": "Peat bacterial ACA codon and noncanonical cysteate",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/180",
+      "verdict": "DATA_SUPPORTS_WITH_BOUNDS",
+      "headline_finding": "Two-part outcome under DATA_SUPPORTS_WITH_BOUNDS (empirical mass-class, codon-purity, topology, and operon co-conservation bounds supported; direct ribosomal ACA-to-cysteate translation explicitly unresolved). Across 19 SPRUCE metaproteomics runs in PXD019912 (1,060,551 MS2 spectra plus raw .raw MS1/RT/XIC files, no alkylation reported in Methods or modeled in search parameters, 3,267 iso0 calibrants 5-fold OOS CV <= 0.50 ppm) and alkylated Stordalen PXD009096 (23,375 spectra, 0 hits): clean z=2+ scan P4_45 30122 (94.93% purity, 35Cl-Asp absent; raw b4=285.1563721 / b5=436.1508179 -> drift-corrected 285.155473 / 436.149443) yields calibrated b5-b4 = 150.993970 Da (-0.50 ppm Cya vs -22.32 ppm Pala, +19.93 ppm 37Cl-Asp, -22.72 ppm H+35Cl-Asp), backed by clean z=2+ 35717/32541, confirmed co-eluting NH4+ adduct 30153 (refuting 32521), and co-isolated LGG 32622/31837. In independent calibration-free intact-b/y Comet 2026.03.0 (64,131 targets = 128,262 T+D), five ACA-Cya candidate spectra ranked above the first class decoy (uncorrected class estimate 0/5, plus-one estimate 1/5 = 0.20; 0/0 ACA-Cys0; filtering scan-derived VSGG_P4_45_30029_cand from the reported ranking leaves 4/0, plus-one 1/4 = 0.25; three candidates retain primary support while 30029 remains ambiguous and 25599 lacks localization; no confirmatory 1% or 5% FDR claimed; strict 52-genome symmetric count 2/0; conditional 1/10,001 shuffles). Raw MS1 downgrades chimeric z=3+ 31758 (observed_raw_precursor_charge 3 vs assumed_scoring_charge 2; GLGA/LGGA beat LAGG full score 33.545 vs 33.092) and unresolved peptidoform 30029 (b1-off tie via p005 in 6/12 spectra, 0 excl cuts vs Ala_S2SO3 under -SO3, Comet dXC +0.218), excludes P17_45 32591 (+7.34/+7.03 ppm), separates three scoring competitions (Comet XCorr 30122 VAGG 2.329 vs LGGG 2.328 and 32541 1.864 vs 1.864 vs sulfate +0.692/+0.742; independent exact VAGG/LGGG tie SRR13781757_851786; restricted 1.24M conventional 20-AA bog DB excluding LGGG/Cya does not establish unique sequence identity), and exposes 0/5 matched-June+bracket overlap. Assigned PSMs strongly favor a bovine-like trypsin signal (Comet E <= 0.01: 9,741 Bovine P00760-only incl. 83 Cys+3O of 95 DB-wide vs 3 Porcine P00761-only; preserved Rust 8,593 iso0,1 Bovine / 63 iso0 & 87 iso0,1 Cys+3O across 4 localized single-Cys sites incl. Cys171 P4_45 10777 6/6 -H2SO3 + 3 multi-Cys peptides totaling 9 candidate coords vs 3 unmodified Met-free Porcine, conflicting with Wilson et al. Methods text without establishing deliberate reagent identity or oxidation timing), while MS1 R ~ 44,700-46,500 is 3-4x too coarse for exact NIST 34S separation at measured m/z 744 (R >= 136,341 / 176,112; 240,000 practical target). Codon-blind 64-codon SPRUCE DNA scans recover 46/46 raw SRA (45/46 Q >= 20; 42 spots / 40 inferred clusters; exact-22 = 20 spots / 18 exact inferred clusters; SRR5440530.10395780 121-bp apparent overlap, 181/436 bp, 3 mismatches, insert/spacing/origin inferred) and 34 non-edge + 2 edge-truncated = 36/36 Logan contigs across 121 scanned runs (all 36 exported in spruce_logan_36_tryptic_contigs.tsv; 15 shared 45-nt peptide windows) at 100% ACA (0 of other 63 codons; 0/3,334 SRA & 0/2,300 Logan non-tryptic TGT/TGC; BWA-MEM2 40/40 CAVYPR01 vs 0/40 non-clade, 13/18 exact inferred clusters AS-XS <= 8), while 262/267 (98.13%) non-ACA CAVYPR01 PSMs are shared housekeeping (0/267 in 40-50 cm) and both shallow 10-20 cm IAAILP[D]TTSSTR spectra have a conventional GAC explanation in June P13/P4 DNA. Across all 572 GTDB R232 f__RAAP-2 genomes, ACA ranks #1/61 extracellular (4.658x, ACN ROR 3.763; 563 strict 1:1 matched orthologs 6.462x, ROR 5.127; all 6 genera, LOGO, Wimley-White & GES #1/61; separated PknB 14/24/44; 28.83x/48.00x sulfur tension), exact Glu separation gives 40.05-40.11% non-D/T/C/E, pairwise 1,270-family T 25.47% > D 23.02% shifts modestly to D 25.27% > T 22.49% in focal-blind MAFFT (99.41% stability on 1,083 rep-CDS families; CcmC 27/27 vs 59/59), no convincing intact deletion was demonstrated across the 8 (9 under single-HSP 0827) flagged G1:U72 clade assemblies (9 locus rows = 7 adjacent 0826-0828 + 2 unlinked 1166; 3 same-species + 5 same-genus diff-species; GCA_052145775.1 193/542-aa 0828 stub + Scottish SRA full-length 0826 and two junctions on separate contigs; GCA_963824265.1 CDS#1166 418/441 & 433/450 aa; versioned 0827 18/22 union vs 17/22 single-HSP), 4/3,097 core genes stay 0/520 >= 40% (6/3,097 >= 50%; Stachelhaus DHTKMGHVGK 7/10 exact), tRNA-UGU G1:U72 (50/50 vs 0/484) is strictly clade-exclusive, and ND-AspRS GM[E/D]N (44/44: 39 GMEN + 5 GMDN vs 7/462 non-clade GMEN: 6 G1:C72 + 1 absent) is also detected outside the clade. Separated Tier 2 model-conditional workflow bounds cover Model A1/A2/A3 vs B1/B2/B3 source identifiability, empirical BWA AS-XS <= 8 locus flip (4 to 18), 171 localization checks collapsing 30029, and 49-class logical-FDR empty at 25% (R=3 groups at 34%).",
+      "what_settles_it": "Paired iodoacetamide/chloroacetamide-alkylated vs unalkylated LC-MS/MS of a single contemporaneous 40-50 cm SPRUCE P4/P10 peat core spiked with heavy-isotope synthetic VAGG[Cya]VVTLTGTGFR and LGGG[Cya]VVTLTGTGFR standards (Orbitrap practical target R >= 240,000 clearing exact NIST 34S thresholds 136,341/176,112 at measured m/z 744, plus same-tube >=20x metagenomic DNA; noting alkylation cannot recover pre-existing Cys oxidation history and standards confirm chemical identity rather than native decoding), combined with heterologous in vitro tRNA-Thr(UGU) [G1:U72] aminoacylation assays comparing clade ND-AspRS (M82/E83 or M82/D83) against CDS#0827/0828/0826/1166 (with and without CDS#0786 SpoU/TrmH; establishing enzymatic charging capacity, with native decoding requiring ribosome/reporter/isotopic-tracing evidence).",
+      "lixiviant_workflows": [
+        "proteomics.microprotein-evidence.v1",
+        "proteomics.proteoform-localization.v1",
+        "proteomics.logical-fdr.v1",
+        "sequence.certified-compare.v1",
+        "sequence.adjudicate-locus.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/proteomics/microprotein-evidence/",
+        "https://lixiviant.ai/docs/modules/proteomics/proteoform-localization/",
+        "https://lixiviant.ai/docs/modules/proteomics/logical-fdr/",
+        "https://lixiviant.ai/docs/modules/sequence/certified-compare/",
+        "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/peat-aca-cysteate/",
+      "verifier_script": "180-peat-aca-cysteate/verify_conjecture_180.py",
+      "verifier_runtime_s": 0.8,
+      "accessions": [
+        "PXD019912",
+        "PXD009096",
+        "PRJNA1084886",
+        "PRJNA386568",
+        "PRJNA1203648",
+        "SRR13202124",
+        "SRR5440530",
+        "SRR7027822",
+        "SRR7027741",
+        "SRR31840448",
+        "SRR31840449",
+        "SRR31840450",
+        "GCA_963770505.1",
+        "GCA_052145775.1"
+      ],
+      "audited_date": "2026-12-26"
     }
   ]
 }
