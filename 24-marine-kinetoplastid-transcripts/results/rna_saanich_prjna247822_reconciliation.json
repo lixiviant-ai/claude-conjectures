@@ -1,0 +1,27 @@
+{
+  "bioproject": "PRJNA247822",
+  "total_rna_seq_runs": 62,
+  "unique_biosamples": 62,
+  "hawley_2017_unique_cruise_depth_samples": 46,
+  "hawley_2017_replicate_runs": 16,
+  "check_sum_equals_62": true,
+  "replicates_by_cruise": {
+    "SI072": 5,
+    "SI073": 1,
+    "SI074": 5,
+    "SI075": 5
+  },
+  "hiseq2500_paired_runs_yoon_18": 18,
+  "hiseq2500_paired_replicates": 0,
+  "hiseq2000_paired_pilot042_runs": 4,
+  "single_end_runs_total": 40,
+  "layout_instrument_replicate_breakdown": {
+    "PAIRED|Illumina HiSeq 2000|rep=0": 4,
+    "PAIRED|Illumina HiSeq 2500|rep=0": 18,
+    "SINGLE|Illumina HiSeq 2000|rep=0": 15,
+    "SINGLE|Illumina HiSeq 2000|rep=1": 11,
+    "SINGLE|Illumina HiSeq 2500|rep=0": 9,
+    "SINGLE|Illumina HiSeq 2500|rep=1": 5
+  },
+  "reconciliation_note": "All 62 PRJNA247822 RNA-seq runs decompose cleanly into Hawley et al. (2017) 46 unique (cruise, depth) samples + 16 single-end replicate runs (SI072:5, SI073:1, SI074:5, SI075:5). The 18 paired-end HiSeq 2500 runs (SI047, SI048, SI054 x 6 depths) have 0 replicates and match Yoon Methods p. 38 (\"18 RNA-seq runs of a sister lineage\"), while web Fig. 4b cites 61 runs (all 62 minus 1)."
+}

@@ -1,0 +1,595 @@
+{
+  "run_accession": "SRR35609890",
+  "canonical_leader": "CACATTTTTAAA",
+  "exposure_rates": {
+    "target_all_sites": 9,
+    "target_all_spots": 12,
+    "target_all_frags": 706,
+    "target_class1_sites": 6,
+    "target_class1_spots": 8,
+    "target_class1_frags": 437,
+    "control_internal_sites": 2,
+    "control_internal_spots": 2,
+    "control_frags": 232
+  },
+  "preset_shortfall_note": {
+    "culture_preset_min": 20,
+    "culture_observed_all_internal_sites": 9,
+    "culture_observed_ge10nt_leader_sites": 2,
+    "pooled_fig5b_observed": "13/15",
+    "pooled_preset_min": 30,
+    "conditional_upper_bound_if_15_missing_added": "13+15=28 vs threshold, max 25/30 under Yoon accounting; credit KitaKen1 (2026-12-20)"
+  },
+  "junctions": [
+    {
+      "role": "control",
+      "gene": "atp6_b",
+      "pid": "10D_atp6_b",
+      "ps0": 5,
+      "is_canonical_5p": true,
+      "n_spots": 1,
+      "n_mates": 1,
+      "adapter_prefix": "",
+      "leader_obs_clean": "TTTTAAA",
+      "coding_25": "ATCGTTCTTTTCTGCGTTGTGTTAG",
+      "ref_up12": "TAAAC",
+      "B_fixed12_s0": [
+        5
+      ],
+      "B_var_s0": [
+        5
+      ],
+      "B_s1": [
+        4,
+        5,
+        6
+      ],
+      "B_s2": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 3,
+      "nearest_expressed_guide_3p_end": 7,
+      "dist_to_nearest_guide_3p_end": 2,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "possible_ambiguous",
+      "spot_ids": [
+        "SRR35609890.sra.472296"
+      ]
+    },
+    {
+      "role": "control",
+      "gene": "atp6_b",
+      "pid": "10D_atp6_b",
+      "ps0": 31,
+      "is_canonical_5p": false,
+      "n_spots": 1,
+      "n_mates": 1,
+      "adapter_prefix": "",
+      "leader_obs_clean": "TTTTAAA",
+      "coding_25": "CGGTTTTTTCGTGGGATTTCAGTAC",
+      "ref_up12": "CGTTGTGTTAGT",
+      "B_fixed12_s0": [
+        31
+      ],
+      "B_var_s0": [
+        31
+      ],
+      "B_s1": [
+        30,
+        31,
+        32
+      ],
+      "B_s2": [
+        30,
+        31,
+        32
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 3,
+      "nearest_expressed_guide_3p_end": 7,
+      "dist_to_nearest_guide_3p_end": 24,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.10417473"
+      ]
+    },
+    {
+      "role": "control",
+      "gene": "cox3",
+      "pid": "10D_cox3",
+      "ps0": 0,
+      "is_canonical_5p": true,
+      "n_spots": 5,
+      "n_mates": 5,
+      "adapter_prefix": "",
+      "leader_obs_clean": "TTTAAA",
+      "coding_25": "TATGTTTTGTGTAAGATGTGCGTTT",
+      "ref_up12": "",
+      "B_fixed12_s0": [
+        0
+      ],
+      "B_var_s0": [
+        0
+      ],
+      "B_s1": [
+        0,
+        1
+      ],
+      "B_s2": [
+        0,
+        1,
+        2
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 0,
+      "nearest_expressed_guide_3p_end": null,
+      "dist_to_nearest_guide_3p_end": null,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.11883397",
+        "SRR35609890.sra.11884057",
+        "SRR35609890.sra.7841981",
+        "SRR35609890.sra.8065521",
+        "SRR35609890.sra.9758535"
+      ]
+    },
+    {
+      "role": "control",
+      "gene": "cox3",
+      "pid": "10D_cox3",
+      "ps0": 540,
+      "is_canonical_5p": false,
+      "n_spots": 1,
+      "n_mates": 1,
+      "adapter_prefix": "",
+      "leader_obs_clean": "ATTTTAAA",
+      "coding_25": "GAGTTTTGTTGTGATTCAACTGTTT",
+      "ref_up12": "CGTTCTTAGTTT",
+      "B_fixed12_s0": [],
+      "B_var_s0": [],
+      "B_s1": [
+        540
+      ],
+      "B_s2": [
+        539,
+        540,
+        541,
+        542
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 0,
+      "nearest_expressed_guide_3p_end": null,
+      "dist_to_nearest_guide_3p_end": null,
+      "status_fixed12_s0": "unresolved",
+      "status_var_s0": "unresolved",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.2098715"
+      ]
+    },
+    {
+      "role": "control",
+      "gene": "cr4_a",
+      "pid": "10D_cr4_a",
+      "ps0": 0,
+      "is_canonical_5p": true,
+      "n_spots": 2,
+      "n_mates": 2,
+      "adapter_prefix": "",
+      "leader_obs_clean": "CACATTTTTAA",
+      "coding_25": "ATGTTCATTACACTTAGTTTGCCTG",
+      "ref_up12": "",
+      "B_fixed12_s0": [
+        1
+      ],
+      "B_var_s0": [
+        0,
+        1
+      ],
+      "B_s1": [
+        0,
+        1,
+        2
+      ],
+      "B_s2": [
+        0,
+        1,
+        2
+      ],
+      "microhomology_tie_at_s0": true,
+      "G_10d_count_on_gene": 0,
+      "nearest_expressed_guide_3p_end": null,
+      "dist_to_nearest_guide_3p_end": null,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.2853587",
+        "SRR35609890.sra.7541777"
+      ]
+    },
+    {
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "ps0": 1351,
+      "is_canonical_5p": false,
+      "n_spots": 1,
+      "n_mates": 1,
+      "adapter_prefix": "",
+      "leader_obs_clean": "TTTTAAA",
+      "coding_25": "CTTGTTTGCTTTTCGTTTTTCTCGG",
+      "ref_up12": "CTTCGTTTGTGT",
+      "B_fixed12_s0": [
+        1351
+      ],
+      "B_var_s0": [
+        1351
+      ],
+      "B_s1": [
+        1350,
+        1351,
+        1352
+      ],
+      "B_s2": [
+        1350,
+        1351,
+        1352
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 18,
+      "nearest_expressed_guide_3p_end": 1447,
+      "dist_to_nearest_guide_3p_end": 96,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.5495517"
+      ]
+    },
+    {
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "ps0": 1420,
+      "is_canonical_5p": false,
+      "n_spots": 1,
+      "n_mates": 2,
+      "adapter_prefix": "TCCGATCT",
+      "leader_obs_clean": "TTTAAA",
+      "coding_25": "TGTTTCTTACTTCTGATTTTTGTCT",
+      "ref_up12": "TCGTTTTGGTAG",
+      "B_fixed12_s0": [
+        1420
+      ],
+      "B_var_s0": [
+        1420
+      ],
+      "B_s1": [
+        1419,
+        1420,
+        1421
+      ],
+      "B_s2": [
+        1418,
+        1419,
+        1420,
+        1421
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 18,
+      "nearest_expressed_guide_3p_end": 1447,
+      "dist_to_nearest_guide_3p_end": 27,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.11636112"
+      ]
+    },
+    {
+      "role": "target",
+      "gene": "nad4",
+      "pid": "10D_nad4",
+      "ps0": 145,
+      "is_canonical_5p": false,
+      "n_spots": 1,
+      "n_mates": 1,
+      "adapter_prefix": "",
+      "leader_obs_clean": "TTTAAA",
+      "coding_25": "TTGTCAAGTAAGAGTAGTTGATTTA",
+      "ref_up12": "TAGTGAAGCTGG",
+      "B_fixed12_s0": [
+        145
+      ],
+      "B_var_s0": [
+        145
+      ],
+      "B_s1": [
+        144,
+        145,
+        146
+      ],
+      "B_s2": [
+        144,
+        145,
+        146
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 0,
+      "nearest_expressed_guide_3p_end": null,
+      "dist_to_nearest_guide_3p_end": null,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.17262533"
+      ]
+    },
+    {
+      "role": "target",
+      "gene": "nad4",
+      "pid": "10D_nad4",
+      "ps0": 613,
+      "is_canonical_5p": false,
+      "n_spots": 2,
+      "n_mates": 3,
+      "adapter_prefix": "",
+      "leader_obs_clean": "TTTAAA",
+      "coding_25": "TGTGTTAATTTTATTTGATTCTTAC",
+      "ref_up12": "TGTATTCTACAG",
+      "B_fixed12_s0": [
+        613
+      ],
+      "B_var_s0": [
+        613
+      ],
+      "B_s1": [
+        612,
+        613,
+        614
+      ],
+      "B_s2": [
+        611,
+        612,
+        613,
+        614
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 0,
+      "nearest_expressed_guide_3p_end": null,
+      "dist_to_nearest_guide_3p_end": null,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.2178467",
+        "SRR35609890.sra.5609083"
+      ]
+    },
+    {
+      "role": "target",
+      "gene": "nad4",
+      "pid": "10D_nad4",
+      "ps0": 646,
+      "is_canonical_5p": false,
+      "n_spots": 1,
+      "n_mates": 1,
+      "adapter_prefix": "CCGATCT",
+      "leader_obs_clean": "TTTTAA",
+      "coding_25": "AGATGCTTCAATTCTAGGATCTGGT",
+      "ref_up12": "TTACATTTACAG",
+      "B_fixed12_s0": [
+        647
+      ],
+      "B_var_s0": [
+        646,
+        647
+      ],
+      "B_s1": [
+        646,
+        647,
+        648
+      ],
+      "B_s2": [
+        645,
+        646,
+        647,
+        648,
+        649
+      ],
+      "microhomology_tie_at_s0": true,
+      "G_10d_count_on_gene": 0,
+      "nearest_expressed_guide_3p_end": null,
+      "dist_to_nearest_guide_3p_end": null,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.2531431"
+      ]
+    },
+    {
+      "role": "target",
+      "gene": "nad5",
+      "pid": "10D_nad5_stitched_5p_mid",
+      "ps0": 241,
+      "is_canonical_5p": false,
+      "n_spots": 2,
+      "n_mates": 2,
+      "adapter_prefix": "",
+      "leader_obs_clean": "TTTTAAA",
+      "coding_25": "TGTTTTTGTGTGTCGTGGCTGTCTT",
+      "ref_up12": "TTGTTTCTCGCC",
+      "B_fixed12_s0": [
+        241
+      ],
+      "B_var_s0": [
+        241
+      ],
+      "B_s1": [
+        240,
+        241,
+        242
+      ],
+      "B_s2": [
+        240,
+        241,
+        242
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 11,
+      "nearest_expressed_guide_3p_end": 222,
+      "dist_to_nearest_guide_3p_end": 19,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.17784473",
+        "SRR35609890.sra.17789186"
+      ]
+    },
+    {
+      "role": "target",
+      "gene": "nad7_5p",
+      "pid": "10D_nad7_5p",
+      "ps0": 269,
+      "is_canonical_5p": false,
+      "n_spots": 1,
+      "n_mates": 1,
+      "adapter_prefix": "",
+      "leader_obs_clean": "TTTTAAA",
+      "coding_25": "TTTCGTGCATTTCTCGGTGTCGTTT",
+      "ref_up12": "AGTCGTTGGCTT",
+      "B_fixed12_s0": [
+        269
+      ],
+      "B_var_s0": [
+        269
+      ],
+      "B_s1": [
+        268,
+        269,
+        270
+      ],
+      "B_s2": [
+        268,
+        269,
+        270
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 11,
+      "nearest_expressed_guide_3p_end": 299,
+      "dist_to_nearest_guide_3p_end": 30,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.6188757"
+      ]
+    },
+    {
+      "role": "target",
+      "gene": "nad7_5p",
+      "pid": "10D_nad7_5p",
+      "ps0": 444,
+      "is_canonical_5p": false,
+      "n_spots": 1,
+      "n_mates": 1,
+      "adapter_prefix": "",
+      "leader_obs_clean": "CATTTTTAAA",
+      "coding_25": "GCATGTGTGTTTTCTTGGTTCTAGT",
+      "ref_up12": "CGGTGTTCGTTT",
+      "B_fixed12_s0": [
+        444
+      ],
+      "B_var_s0": [
+        444
+      ],
+      "B_s1": [
+        443,
+        444,
+        445
+      ],
+      "B_s2": [
+        443,
+        444,
+        445
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 11,
+      "nearest_expressed_guide_3p_end": 531,
+      "dist_to_nearest_guide_3p_end": 87,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.18157188"
+      ]
+    },
+    {
+      "role": "target",
+      "gene": "nad7_5p",
+      "pid": "10D_nad7_5p",
+      "ps0": 525,
+      "is_canonical_5p": false,
+      "n_spots": 2,
+      "n_mates": 3,
+      "adapter_prefix": "CGTGTGCTCTTCCGATCT",
+      "leader_obs_clean": "CACATTTTTAAA",
+      "coding_25": "GTTTTCGCTTGTTGTCGTTGAGTCT",
+      "ref_up12": "TTCGGTTTTGGT",
+      "B_fixed12_s0": [
+        525
+      ],
+      "B_var_s0": [
+        525
+      ],
+      "B_s1": [
+        524,
+        525,
+        526
+      ],
+      "B_s2": [
+        524,
+        525,
+        526
+      ],
+      "microhomology_tie_at_s0": false,
+      "G_10d_count_on_gene": 11,
+      "nearest_expressed_guide_3p_end": 531,
+      "dist_to_nearest_guide_3p_end": 6,
+      "status_fixed12_s0": "excluded",
+      "status_var_s0": "excluded",
+      "status_s1": "excluded",
+      "status_s2": "excluded",
+      "spot_ids": [
+        "SRR35609890.sra.297314",
+        "SRR35609890.sra.297954"
+      ]
+    }
+  ]
+}

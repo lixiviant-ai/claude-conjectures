@@ -1,0 +1,25 @@
+{
+  "title": "Wild marine DNA recovery, symmetric 22-mer ladder, and 23-read audit for Claude Conjecture 24",
+  "alt": "Two-column dark-plate summary of five marine metagenomes totaling 470.51 million pairs and 941.02 million reads. Left panel compares log-scale recovery depth for wild 10D markers against an explicit zero-hit column: 18S rDNA reaches 915x, cox1 guide arrays reach 54 to 69x, HSP90 reaches 12.56x, EF1A reaches 4.26x, and single-copy nuclear RPB1 reaches 2.98x from 14 distinct fragments and 25 mates. Both Class-1 five-gene targets (4,990 nt) and Class-2 eight guideless mitochondrial genes including nad4 (4,711 nt) show zero long hits of at least 35 nt, giving RPB1-calibrated 95% conditional upper bounds of 8.61% and 9.12% at n equals 14 fragments (4.60% and 4.87% at n equals 25 mates). Right top tracks the symmetric 22-mer filter ladder across four stages from raw S0 (8,923 target, 576 reversed, 3,537 decoy) through post-guide S2 (1,518, 574, 3,446) and symmetric low-complexity masking S3 (1,374, 464, 216, stripping 3,230 of 3,446 or 93.73% decoy homopolymers from S2 to S3) to fully symmetric S6 (287 target, 433 reversed, 216 decoy; distinct fragments 259, 394, and 205; target-to-reversed 0.66x, target-to-decoy 1.33x). Right bottom classifies 22 non-control candidates (zero long matches) into 14 strong competing homologs, 1 truncated wild 10D guide cassette (candidate 08), and 7 weak or unresolved hits alongside 1 wild 10D RPB1 positive control. Sub-annotations report Black Sea ERR13319468 cox1 T-stripped 24-mer hits (2,816 vs 932 raw reversed, 3.02x): 13 of 13 clonal bacterial loci account for 2,116 hits, leaving 700 remaining hits as a descriptive subtraction against raw reversed hits with minor sparse loci open and 295 deduplicated projected-word hits across the other four runs. All 58 exact 30-mer hits resolve as 3 nad7_5p wild guides satisfying the allowed cassette criterion (0 left and 1 right mismatch on mate 1) plus 55 cox1 active-site homologs.",
+  "caption": "Wild marine DNA across five metagenomes (470.51M pairs, 941.02M reads, 190.85 Gb) recovers wild 10D nuclear loci (RPB1 14 distinct paired-end fragments and 25 mates, 2.98x; EF1A 4.26x; HSP90 12.56x), 18S rDNA (915x), and cox1 guide arrays (54–69x), while yielding 0 long DNA hits (>=35 nt) across both Class-1 guided targets (4,990 nt) and Class-2 guideless mitochondrial genes including nad4 (4,711 nt). Exact conditional 95% upper bounds relative to nuclear RPB1 are <= 8.61% for Class-1 and <= 9.12% for Class-2 at deduplicated n = 14 fragments (<= 4.60% and <= 4.87% at n = 25 mates), leaving the Class-1 versus Class-2 ratio non-identifiable. On the Track 4 22-mer ladder, symmetric low-complexity filtering from post-guide S2 to S3 removes 3,230/3,446 (93.73%) decoy homopolymers, and mirrored motif and tail masking (S6) leaves 287 target, 433 reversed, and 216 decoy hits (259, 394, and 205 distinct fragments; target-to-reversed 0.66x, target-to-decoy 1.33x). Of 22 non-control candidates (0/22 meeting long-match criteria), 14 are strong competing non-kinetoplastid homologs, 1 is a truncated wild-10D guide cassette (08), and 7 remain weak or taxonomically unresolved alongside 1 wild-10D RPB1 positive control (23 total). In Black Sea ERR13319468 cox1 T-stripped 24-mers (2,816 vs. 932 raw reversed, 3.02x), 13/13 clonal prokaryotic loci explain 2,116 hits, leaving 700 remaining hits as a descriptive subtraction against raw reversed hits (minor sparse loci open; 295 deduplicated projected-word hits across the other four runs out of 683). All 58 exact 30-mer hits resolve as 3/3 nad7_5p wild guides satisfying the allowed cassette criterion (0 left and 1 right mismatch on mate 1) plus 55/55 cox1 active-site homologs.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "marine-kinetoplastid-transcripts-hero.png": "443b98d66cb281e67726aef5f102240841432194ab045e70e54169fff9260992"
+  },
+  "inputs": {
+    "dna_5run_sequencing_inventory.csv": "d84e822dac46627a8ce46b4de84f268f6fbca471128bf6e635060848df5b2b52",
+    "dna_calibration_and_poisson_bounds.json": "cd1b4b1dc7fcc68b4f82ba1bd45fd6ccb5175552f02fb751e4095150277a4f4b",
+    "dna_pooled_attrition_by_gene.tsv": "1ca6d25e42590aba986b7415cf50394a20292f316b67826721a5e83a4f32782a",
+    "dna_track4_guide_decomposition.json": "edcd4a4fe992eb1d9c7fd29efb2044e08f8eb6a34f2b0154f67f2d278b9650f8",
+    "dna_standout_blast_23.tsv": "d3a391fc280a6b2225b5db6b3754b5881f3e10792b4ac15cf36fae194b9ffb32",
+    "dna_black_sea_cox1_tstripped_audit.json": "7c36c9abbdf9b5e77eb08d3a64a8ee6f58895d638334eedfb0d34b5198fdbf64",
+    "dna_t1_30_full_disposition.tsv": "3b8bb6bd63b8492d1e64a5513bb1b22ac53dec959ababc256564313d5223b446"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

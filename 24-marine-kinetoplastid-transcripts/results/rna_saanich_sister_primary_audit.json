@@ -1,0 +1,254 @@
+{
+  "bioproject": "PRJNA247822",
+  "full_archive_runs_scanned": 3,
+  "total_pairs_scanned_full_archive": 123732471,
+  "total_bases_scanned_full_archive": 37367206242,
+  "additional_prefix_check": {
+    "run_accession": "SRR3719721",
+    "cruise": "SI047",
+    "depth_m": 135,
+    "pairs_scanned": 6000000,
+    "verified_tskew_sister_spots": 0
+  },
+  "per_run_results": [
+    {
+      "run_accession": "SRR3719722",
+      "cruise": "SI047",
+      "depth_m": 200,
+      "total_pairs_scanned": 40462585,
+      "total_bases_scanned": 12219700670,
+      "scanner_hit_rows": 69163,
+      "tskew_rows": 19047,
+      "motif_rows": 864,
+      "exact_10d_guide_flank_18nt_hits": 0,
+      "verified_tskew_sister_spots": 7,
+      "unique_sister_fragments": 4,
+      "sister_spots_by_gene": {
+        "10D_cox1": 7
+      },
+      "sister_spots_by_30aa_bin": {
+        "10D_cox1:60": 1,
+        "10D_cox1:210": 5,
+        "10D_cox1:330": 1
+      },
+      "sister_leader_junctions_found": 0,
+      "sister_u_deficient_intermediates_found": 0
+    },
+    {
+      "run_accession": "SRR3720200",
+      "cruise": "SI054",
+      "depth_m": 150,
+      "total_pairs_scanned": 38658833,
+      "total_bases_scanned": 11674967566,
+      "scanner_hit_rows": 55838,
+      "tskew_rows": 14588,
+      "motif_rows": 233,
+      "exact_10d_guide_flank_18nt_hits": 0,
+      "verified_tskew_sister_spots": 0,
+      "unique_sister_fragments": 0,
+      "sister_spots_by_gene": {},
+      "sister_spots_by_30aa_bin": {},
+      "sister_leader_junctions_found": 0,
+      "sister_u_deficient_intermediates_found": 0
+    },
+    {
+      "run_accession": "SRR3720199",
+      "cruise": "SI048",
+      "depth_m": 200,
+      "total_pairs_scanned": 44611053,
+      "total_bases_scanned": 13472538006,
+      "scanner_hit_rows": 251129,
+      "tskew_rows": 24447,
+      "motif_rows": 1863,
+      "exact_10d_guide_flank_18nt_hits": 0,
+      "verified_tskew_sister_spots": 1,
+      "unique_sister_fragments": 1,
+      "sister_spots_by_gene": {
+        "10D_cox1": 1
+      },
+      "sister_spots_by_30aa_bin": {
+        "10D_cox1:210": 1
+      },
+      "sister_leader_junctions_found": 0,
+      "sister_u_deficient_intermediates_found": 0
+    }
+  ],
+  "pooled_totals": {
+    "verified_tskew_sister_spots": 8,
+    "unique_sister_fragments": 5,
+    "distinct_loci_recovered": 3,
+    "rf_strandedness_consistent": 8,
+    "leader_junctions_recovered_in_3_runs": 0,
+    "u_deficient_intermediates_recovered_in_3_runs": 0,
+    "exact_10d_guide_flank_18nt_hits": 0
+  },
+  "cox1_ghpevy_locus_haplotypes": [
+    {
+      "count": 3,
+      "len": 151,
+      "seq": "GTATTTCAGCATTTGTTTTGGTTTTTCGGTCATCCTGAGGTGTATGTGATTATTGTTCCTGTTTTTGGTATTGTGGGTTTTGTTTTGTGTTCGTTTTCTGGTATTTCGGTTTTTGGTGTTGTTTCGATGGTGTTTAGTGTTTGAGTTATTG"
+    },
+    {
+      "count": 1,
+      "len": 151,
+      "seq": "TTATTTCAGCATTTGTTTTGGTTTTTCGGTCATCCTGAGGTGTATGTGATTATTGTTCCTGTTTTTGGTATTGTGGGTTTTGTTTTGTGTTCGTTTTCTGGTATTTCGGTTTTTGGTGTTGTTTCGATGGTGTTTAGTGTTTGAGTTATTG"
+    },
+    {
+      "count": 1,
+      "len": 151,
+      "seq": "GTGATGTCGTGGTATTTCAGCATTTGTTTTGGTTTTTCGGTCATCCTGAGGTGTATGTGATTATTGTTCCTGTTTTTGGTATTGTGGGTTTTGTTTTGTGTTCGTTTTCTGGTATTTCGGTTTTTCGTGTTGTTTCGATGGTGTTTAGTGT"
+    },
+    {
+      "count": 1,
+      "len": 151,
+      "seq": "CTTCTTTGATGCGGCAGGTGGCGGAGATCCAGTACTATTCCAGCACCTATTTTGGTTCTTTGGTCATCCAGAAGTTTATGTTCTGTTGTTATTATCTATTGGGGTCCTTTCTTTGGTGTTTGCAATTTTCTTTTGTTAGCCTTTGTTTGGT"
+    }
+  ],
+  "literature_discordance_note": "Yoon et al. (2026) Methods p. 38-39 states that in 18 paired RNA-seq runs of the Saanich Inlet sister lineage, 5-prime leader junctions were \"equally frequent in control mRNAs with neither guides nor detectable genes\", whereas the Conjecture #24 webpage (Fig. 5b caption and Limitations) states they were \"even more frequent in sister-species mRNAs without matching guides than in those with them\". Across 123.73M paired reads (37.37 Gb) in three anoxic HiSeq 2500 runs (SI047 200m, SI048 200m, SI054 150m), Class-1 T-skewed sister kinetoplastid transcripts are present at ultra-low steady-state abundance in 200m anoxic waters (consistent with pooling ~61 runs to reach ~3,500 fragments and 164 junctions across 18 runs), with 0 U-deficient editing intermediates and 0 internal leader junctions observed in the recovered reads.",
+  "verified_reads": [
+    {
+      "run": "SRR3719722",
+      "cruise": "SI047",
+      "depth_m": 200,
+      "spot_id": "SRR3719722.sra.13675923",
+      "flags": "RAW,TSKEW",
+      "gene": "10D_cox1",
+      "matched_mate": "R1-",
+      "rf_consistent": true,
+      "aa_matches": 39,
+      "aa_identity": 0.78,
+      "t_frac": 0.5497,
+      "a_frac": 0.0927,
+      "conserved_tga_w": 1,
+      "ref_aa_start": 232,
+      "has_5p_leader_motif": false,
+      "protein_45aa": "VFQHLFWFFGHPEVYVIIVPVFGIVGFVLCSFSGISVFGVVSMVF"
+    },
+    {
+      "run": "SRR3719722",
+      "cruise": "SI047",
+      "depth_m": 200,
+      "spot_id": "SRR3719722.sra.14399393",
+      "flags": "RAW,TSKEW",
+      "gene": "10D_cox1",
+      "matched_mate": "R1-",
+      "rf_consistent": true,
+      "aa_matches": 39,
+      "aa_identity": 0.78,
+      "t_frac": 0.5497,
+      "a_frac": 0.0927,
+      "conserved_tga_w": 1,
+      "ref_aa_start": 232,
+      "has_5p_leader_motif": false,
+      "protein_45aa": "VFQHLFWFFGHPEVYVIIVPVFGIVGFVLCSFSGISVFGVVSMVF"
+    },
+    {
+      "run": "SRR3719722",
+      "cruise": "SI047",
+      "depth_m": 200,
+      "spot_id": "SRR3719722.sra.1619321",
+      "flags": "RAW,TSKEW",
+      "gene": "10D_cox1",
+      "matched_mate": "R1-",
+      "rf_consistent": true,
+      "aa_matches": 38,
+      "aa_identity": 0.76,
+      "t_frac": 0.5563,
+      "a_frac": 0.0927,
+      "conserved_tga_w": 1,
+      "ref_aa_start": 233,
+      "has_5p_leader_motif": false,
+      "protein_45aa": "LFQHLFWFFGHPEVYVIIVPVFGIVGFVLCSFSGISVFGVVSMVF"
+    },
+    {
+      "run": "SRR3719722",
+      "cruise": "SI047",
+      "depth_m": 200,
+      "spot_id": "SRR3719722.sra.16972317",
+      "flags": "TSKEW",
+      "gene": "10D_cox1",
+      "matched_mate": "R2+",
+      "rf_consistent": true,
+      "aa_matches": 28,
+      "aa_identity": 0.56,
+      "t_frac": 0.4901,
+      "a_frac": 0.1589,
+      "conserved_tga_w": 0,
+      "ref_aa_start": 61,
+      "has_5p_leader_motif": false,
+      "protein_45aa": "LTAHGLVMIFAFIMPLILGGFTNYWLPLFVGCPDMLFPRMNNLSF"
+    },
+    {
+      "run": "SRR3719722",
+      "cruise": "SI047",
+      "depth_m": 200,
+      "spot_id": "SRR3719722.sra.7187014",
+      "flags": "TSKEW",
+      "gene": "10D_cox1",
+      "matched_mate": "R1-",
+      "rf_consistent": true,
+      "aa_matches": 35,
+      "aa_identity": 0.7143,
+      "t_frac": 0.5364,
+      "a_frac": 0.1258,
+      "conserved_tga_w": 1,
+      "ref_aa_start": 352,
+      "has_5p_leader_motif": false,
+      "protein_45aa": "GITGLLLANVGLDVILHDTYFVVAHFHYVLSLGAVIAVFGGFFHF"
+    },
+    {
+      "run": "SRR3719722",
+      "cruise": "SI047",
+      "depth_m": 200,
+      "spot_id": "SRR3719722.sra.10974866",
+      "flags": "RAW,TSKEW",
+      "gene": "10D_cox1",
+      "matched_mate": "R1-",
+      "rf_consistent": true,
+      "aa_matches": 39,
+      "aa_identity": 0.78,
+      "t_frac": 0.5497,
+      "a_frac": 0.0927,
+      "conserved_tga_w": 1,
+      "ref_aa_start": 232,
+      "has_5p_leader_motif": false,
+      "protein_45aa": "VFQHLFWFFGHPEVYVIIVPVFGIVGFVLCSFSGISVFGVVSMVF"
+    },
+    {
+      "run": "SRR3719722",
+      "cruise": "SI047",
+      "depth_m": 200,
+      "spot_id": "SRR3719722.sra.40042598",
+      "flags": "RAW,TSKEW",
+      "gene": "10D_cox1",
+      "matched_mate": "R2+",
+      "rf_consistent": true,
+      "aa_matches": 38,
+      "aa_identity": 0.7755,
+      "t_frac": 0.5364,
+      "a_frac": 0.0861,
+      "conserved_tga_w": 0,
+      "ref_aa_start": 229,
+      "has_5p_leader_motif": false,
+      "protein_45aa": "DVVVFQHLFWFFGHPEVYVIIVPVFGIVGFVLCSFSGISVFRVVS"
+    },
+    {
+      "run": "SRR3720199",
+      "cruise": "SI048",
+      "depth_m": 200,
+      "spot_id": "SRR3720199.sra.26336331",
+      "flags": "RAW",
+      "gene": "10D_cox1",
+      "matched_mate": "R2+",
+      "rf_consistent": true,
+      "aa_matches": 28,
+      "aa_identity": 0.56,
+      "t_frac": 0.457,
+      "a_frac": 0.1391,
+      "conserved_tga_w": 0,
+      "ref_aa_start": 221,
+      "has_5p_leader_motif": false,
+      "protein_45aa": "FFDAAGGGDPVLFQHLFWFFGHPEVYVLLLLSIGVLSLVFAIFFC"
+    }
+  ]
+}

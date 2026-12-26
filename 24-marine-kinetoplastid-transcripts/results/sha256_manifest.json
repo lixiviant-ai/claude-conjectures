@@ -1,0 +1,230 @@
+{
+  "conjecture": "24-marine-kinetoplastid-transcripts",
+  "strain": "BEAP0071-10D",
+  "date_utc": "2026-12-26",
+  "revision": "rev3_closeout",
+  "line_endings": "LF",
+  "file_count": 44,
+  "files": [
+    {
+      "path": "inputs/dna_10d_probes_and_controls.fa",
+      "bytes": 25951,
+      "sha256": "71e80e1da82d096200cd93131eba7be28c5097d9a0e373584accd5b770977851"
+    },
+    {
+      "path": "inputs/dna_black_sea_cox1_top20_loci.fa",
+      "bytes": 7360,
+      "sha256": "aec17bc5600df1bebf45f0cb45d28d6f8971d2048ebd69c9ccc0baaa22ed27cd"
+    },
+    {
+      "path": "inputs/dna_blast_top_decoys.fa",
+      "bytes": 8164,
+      "sha256": "135d92c229d74834f783805eb29482b8b058fee189d96cfa955add5fe23003ea"
+    },
+    {
+      "path": "inputs/dna_nad7_5p_t1_30_all3.fa",
+      "bytes": 1993,
+      "sha256": "7070766d06412a2da49734eb3d781478001f76f81e877f39a9123b384f119d8c"
+    },
+    {
+      "path": "inputs/dna_standout_candidates_23.fa",
+      "bytes": 20468,
+      "sha256": "579843ad7bd3ea24d5a4cea31bfd599c23a6b58e694de5ab5dca036d391980f1"
+    },
+    {
+      "path": "inputs/dna_t1_30_nonguide_records.fa",
+      "bytes": 34652,
+      "sha256": "f4206805b29238fa7e6e1e56621a179632e4b9520b180cfbbe0f6248691c1eb2"
+    },
+    {
+      "path": "inputs/rna_10d_clean_udel_spots.fa",
+      "bytes": 9278,
+      "sha256": "0386745a99ddc52f237664e7c225d3e6b9c87e42807d2dc52f66f52409ada1bd"
+    },
+    {
+      "path": "inputs/rna_10d_expressed_guides_top80.fa",
+      "bytes": 8275,
+      "sha256": "456b3c3f5f6cb1b4b97db314398e7e403b7169382173730c7c1151f0f6d7c773"
+    },
+    {
+      "path": "inputs/rna_10d_leader_junction_spots.fa",
+      "bytes": 10824,
+      "sha256": "925c4f9db00b9962e21244ac873f6dfbd467893bba1e6bdde3593863bb4f4106"
+    },
+    {
+      "path": "inputs/rna_coral_4key_spots_full_r1_r2.fa",
+      "bytes": 1502,
+      "sha256": "9b4ba1d7ccbbc3dc84cf47d9dc35f7bc46463d36738623457dd0c34d7a7ecfbb"
+    },
+    {
+      "path": "inputs/rna_coral_arun_extra_reads.fa",
+      "bytes": 9559,
+      "sha256": "9973b3bae138e8607d4a7eb1a878852cdb038ea1e07885ffd892ee59e1541256"
+    },
+    {
+      "path": "inputs/rna_coral_assembled_mrnas.fa",
+      "bytes": 3830,
+      "sha256": "0a465faff63ce4d94c6f3ad0864a62f7ae3eaa6654d982939a8d5794976165c2"
+    },
+    {
+      "path": "inputs/rna_coral_mapped_guides.fa",
+      "bytes": 26972,
+      "sha256": "a6f4f01940af21c6c28281bdea86b0bd5d570a80e6ef6471d5e5b0e093247f70"
+    },
+    {
+      "path": "inputs/rna_saanich_sister_reads.fa",
+      "bytes": 3746,
+      "sha256": "9ddf1660ef6c8640585770b2ccdaedd4d76200bbc01a7f7c89f028b08f55b69d"
+    },
+    {
+      "path": "results/citations_verified.json",
+      "bytes": 19956,
+      "sha256": "f2e314743c4faf8961d143c11e6da8cc84dba5d999d0baff62ba492f41ab2a65"
+    },
+    {
+      "path": "results/dna_5run_6track_attrition.tsv",
+      "bytes": 34325,
+      "sha256": "530fc7ea6f1e2a9b7ca99358ab9087992286cb9771d71a8262d6a1fd12a36754"
+    },
+    {
+      "path": "results/dna_5run_sequencing_inventory.csv",
+      "bytes": 622,
+      "sha256": "d84e822dac46627a8ce46b4de84f268f6fbca471128bf6e635060848df5b2b52"
+    },
+    {
+      "path": "results/dna_benchmark_comparison.json",
+      "bytes": 23588,
+      "sha256": "f9615d76dc275eefd6e9cd7f8730d05e71201a54c0f902e7549f352c906de0fd"
+    },
+    {
+      "path": "results/dna_black_sea_cox1_tstripped_audit.json",
+      "bytes": 25232,
+      "sha256": "7c36c9abbdf9b5e77eb08d3a64a8ee6f58895d638334eedfb0d34b5198fdbf64"
+    },
+    {
+      "path": "results/dna_calibration_and_poisson_bounds.json",
+      "bytes": 25784,
+      "sha256": "cd1b4b1dc7fcc68b4f82ba1bd45fd6ccb5175552f02fb751e4095150277a4f4b"
+    },
+    {
+      "path": "results/dna_chaining_paths_exact.json",
+      "bytes": 36253,
+      "sha256": "208af1aabe204bf76d494759d4cf7d1985c532e1837ec0fbaa063b3e99c70714"
+    },
+    {
+      "path": "results/dna_guide_chaining_and_code4.json",
+      "bytes": 50137,
+      "sha256": "27bff0660a7aa17d28ee3cf3c66e8c426e6ee4ee1d43e88f611c085aaeb4bb24"
+    },
+    {
+      "path": "results/dna_guide_class_split_and_runs.json",
+      "bytes": 36683,
+      "sha256": "bd2f9bba6d92e8572706e1ac0b41b2e381995149a6adff9492aea1a8058653f9"
+    },
+    {
+      "path": "results/dna_guide_pairing_profile_by_pos.tsv",
+      "bytes": 2841,
+      "sha256": "91972bb08fc08fd0aef69824b07186767ea97c792e9bb435299c6b1c0fcd5694"
+    },
+    {
+      "path": "results/dna_guides_rev2_orthology_chaining_and_nulls.json",
+      "bytes": 65173,
+      "sha256": "084c21e30d8bb29ed736378a82e02a5e4921af61cb4492e973613f8180b42b50"
+    },
+    {
+      "path": "results/dna_pooled_attrition_by_gene.tsv",
+      "bytes": 7094,
+      "sha256": "1ca6d25e42590aba986b7415cf50394a20292f316b67826721a5e83a4f32782a"
+    },
+    {
+      "path": "results/dna_standout_blast_23.tsv",
+      "bytes": 18659,
+      "sha256": "d3a391fc280a6b2225b5db6b3754b5881f3e10792b4ac15cf36fae194b9ffb32"
+    },
+    {
+      "path": "results/dna_t1_30_full_disposition.tsv",
+      "bytes": 28037,
+      "sha256": "3b8bb6bd63b8492d1e64a5513bb1b22ac53dec959ababc256564313d5223b446"
+    },
+    {
+      "path": "results/dna_track4_guide_decomposition.json",
+      "bytes": 34981,
+      "sha256": "edcd4a4fe992eb1d9c7fd29efb2044e08f8eb6a34f2b0154f67f2d278b9650f8"
+    },
+    {
+      "path": "results/rna_10d_blind_leader_junctions.csv",
+      "bytes": 2065,
+      "sha256": "f475c2906e5af470fdc9a57d52c79c9261823c49c7f0d9d4a575ecd3a2966a79"
+    },
+    {
+      "path": "results/rna_10d_blind_leader_junctions.json",
+      "bytes": 13577,
+      "sha256": "bd788f8df392642de58fcfc96138706b0b7aae20c5e07c41bff4d0116a3ac86d"
+    },
+    {
+      "path": "results/rna_10d_expressed_guides.json",
+      "bytes": 48844,
+      "sha256": "e030be3278a9faf558b475941fc63eb9cd6b64e9687f4bf684d38d4ff81d4898"
+    },
+    {
+      "path": "results/rna_10d_u_deficient_audit.json",
+      "bytes": 27711,
+      "sha256": "38685d3cbff2e6324e1d9673f7fecf9374fe20dbcf15e8f5945a9328779c7d8d"
+    },
+    {
+      "path": "results/rna_10d_u_deficient_clean_candidates.csv",
+      "bytes": 2816,
+      "sha256": "68992328ae543d3853e6b0ba6ca56c42c663126ffbce2cb506b3862e5eadbc1a"
+    },
+    {
+      "path": "results/rna_10d_wild_guide_end_map_and_alt5p.json",
+      "bytes": 64398,
+      "sha256": "171bdaec4188840df4293407eb33e2d6d71a41db5fd04f194fdaad542cce7f51"
+    },
+    {
+      "path": "results/rna_coral_conditional_scoring_exact.json",
+      "bytes": 23828,
+      "sha256": "4832e29f33232b5e374ab4d0692f08f762e29b25f78aa74b19f2efeec7b61615"
+    },
+    {
+      "path": "results/rna_coral_extra_bases_sites.csv",
+      "bytes": 852,
+      "sha256": "31659f2f61437f635b138e60056e7c7b1a30ba6a7c7bdd8f4d8120723bf3a712"
+    },
+    {
+      "path": "results/rna_coral_fig6_audit.json",
+      "bytes": 64131,
+      "sha256": "dead870c7d3f07c49ad0f622cef6120d4fb3d5baecca480df79424b24a7e6dcd"
+    },
+    {
+      "path": "results/rna_finite_controls_and_denominators.json",
+      "bytes": 5785,
+      "sha256": "1850b8080d61674e978049f6176a9ed55a8322926666cf0d85af9a508c014583"
+    },
+    {
+      "path": "results/rna_s9f_sensitivity_controls.csv",
+      "bytes": 200,
+      "sha256": "1fe0ca858ff6a3dab98bac715f371d6c3a63532e4e347ec6d35c0831556bbaa7"
+    },
+    {
+      "path": "results/rna_saanich_prjna247822_crosswalk.csv",
+      "bytes": 7181,
+      "sha256": "207fa3f13b6ae528f814be495138c839138bdd773de4f61043cdbccf65ab2c9d"
+    },
+    {
+      "path": "results/rna_saanich_prjna247822_reconciliation.json",
+      "bytes": 1170,
+      "sha256": "6a4a5cc1a8c0db6f83752f008e5586b83d93a37611ec0b5aeaa71f4b5affa60b"
+    },
+    {
+      "path": "results/rna_saanich_sister_primary_audit.json",
+      "bytes": 8318,
+      "sha256": "65b6a56186561378049f641538a3563c8096d87b8844b37fb423173501b19b38"
+    },
+    {
+      "path": "baselines/reproduce_conjecture_24_bounds.py",
+      "bytes": 12304,
+      "sha256": "ecb8ab1197bfe60d3b6bbb292ee343aa47252fdcdfcbebf3ab3c5527b03f9c86"
+    }
+  ]
+}

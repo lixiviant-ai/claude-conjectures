@@ -1,0 +1,149 @@
+{
+  "source_panel": "Yoon et al. 2026 Supplementary Fig. 9f (printed p. 50, PDF sheet 51)",
+  "nad7_probe_match": {
+    "probe_id": "10D_nad7_5p",
+    "glms_accession": "GLMS01036135.1",
+    "zero_based_start_in_probe": 513,
+    "zero_based_end_in_probe": 561,
+    "mature_48nt_dna": "TTCGGTTTTGGTGTTTTCGCTTGTTGTCGTTGAGTCTGGTCTCGTTGG",
+    "partial_48nt_dna": "CACATTTTTAAAGTTTTCGCTTGTTGTCGTTGAGTCTGGTCTCGTTGG",
+    "suffix_36nt_dna": "GTTTTCGCTTGTTGTCGTTGAGTCTGGTCTCGTTGG",
+    "suffix_non_t_19nt": "GCGCGGCGGAGCGGCCGGG",
+    "guide_21nt_3to5": "CAAAAGCGAACAACAGCAACU"
+  },
+  "point_checks": [
+    {
+      "case": "suffix36_unchanged",
+      "ref_len": 36,
+      "exact_24mers": 13,
+      "tstripped_16mers": 4,
+      "exact_22mers": 15,
+      "pigeonhole_18mer_halves_hits": 2
+    },
+    {
+      "case": "suffix36_A21C",
+      "ref_len": 36,
+      "exact_24mers": 0,
+      "tstripped_16mers": 0,
+      "exact_22mers": 0,
+      "pigeonhole_18mer_halves_hits": 1
+    },
+    {
+      "case": "mature48_unchanged",
+      "ref_len": 48,
+      "exact_24mers": 25,
+      "tstripped_16mers": 9,
+      "exact_22mers": 27,
+      "pigeonhole_18mer_halves_hits": 2
+    },
+    {
+      "case": "mature48_A33C",
+      "ref_len": 48,
+      "exact_24mers": 9,
+      "tstripped_16mers": 0,
+      "exact_22mers": 11,
+      "pigeonhole_18mer_halves_hits": 1
+    }
+  ],
+  "non_commutativity_control": {
+    "projected_19nt": "GCGCGGCGGAGCGGCCGGG",
+    "reverse_complement_of_projected": "CCCGGCCGCTCCGCCGCGC",
+    "orient_then_strip_len": 19,
+    "strip_then_orient_len": 18,
+    "orient_first_16mer_hits": 4,
+    "strip_first_16mer_hits": 0
+  },
+  "enumerations": {
+    "suffix36_d1": {
+      "length_nt": 36,
+      "distance": 1,
+      "total_variants": 108,
+      "miss_exact_24": 36,
+      "miss_tstripped_16": 68,
+      "miss_exact_22": 24,
+      "miss_all_three": 24,
+      "miss_all_three_frac": 0.222222,
+      "miss_all_three_1based_positions": [
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ]
+      ]
+    },
+    "mature48_d1": {
+      "length_nt": 48,
+      "distance": 1,
+      "total_variants": 144,
+      "miss_exact_24": 0,
+      "miss_tstripped_16": 43,
+      "miss_exact_22": 0,
+      "miss_all_three": 0,
+      "miss_all_three_frac": 0.0,
+      "miss_all_three_1based_positions": []
+    },
+    "mature48_d2": {
+      "length_nt": 48,
+      "distance": 2,
+      "total_variants": 10152,
+      "miss_exact_24": 2700,
+      "miss_tstripped_16": 6167,
+      "miss_exact_22": 1539,
+      "miss_all_three": 1517,
+      "miss_all_three_frac": 0.149429,
+      "miss_all_three_1based_positions": 171
+    }
+  },
+  "published_denominator_reconciliation": {
+    "pooled_10d_junction_hits": 13,
+    "pooled_10d_junction_total": 15,
+    "pooled_10d_junction_pct": 86.67,
+    "pooled_10d_expected_3base": 5.6,
+    "pooled_10d_preset_minimum": 30,
+    "culture_10d_preset_minimum": 20,
+    "pooled_10d_shortfall_sites": 15,
+    "excluded_contrary_ends": 10,
+    "conditional_upper_bound_if_all_10_distinct": 25,
+    "sister_junction_hits": 112,
+    "sister_junction_total": 164,
+    "sister_junction_pct": 68.29,
+    "sister_expected_low": 41,
+    "sister_expected_high": 55,
+    "sister_reclass_to_lose_strict_majority": 30,
+    "sister_reclass_to_reach_upper_null": 57,
+    "culture_10d_fragments": 463,
+    "wild_10d_fragments": 1339,
+    "pooled_10d_fragments": 1802,
+    "u_deficient_10d_fragments": 33,
+    "pooled_u_deficient_pct_if_included": 1.83,
+    "culture_min_positives_for_3pct_if_included": 14,
+    "culture_min_positives_for_3pct_if_readded": 15,
+    "yoon_paper_excluded_inconsistent_fragments": 43,
+    "bookkeeping_sum_33_plus_10": 43
+  },
+  "cohort_restraint_notes": {
+    "culture_43_excluded_vs_33_plus_10": "Yoon Methods p. 38 excludes 43 inconsistent fragments, while Conjecture #24 reports 33 U-deficient fragments and 10 excluded contrary mRNA ends. Although 33 + 10 = 43 is arithmetically compatible, identity of the underlying spot sets is unproven without shared spot IDs and must not be stated as proven equality.",
+    "saanich_18_vs_61_runs_and_3run_scope": "PRJNA247822 contains 62 total RNA-seq runs (46 unique cruise/depth samples + 16 single-end technical replicates; 18 paired-end HiSeq 2500 runs). Yoon Methods p. 38's 18 paired sister runs and Web Fig. 4b's 61 runs can reflect distinct analysis cohorts rather than an internal counting error. Moreover, our 3 full-archive anoxic HiSeq 2500 scans (123.73M pairs yielding 8 verified sister cox1 spots, 0 junctions, 0 U-deficient intermediates) document low per-run abundance but do NOT substitute for an archive-scale re-audit of the ~3,500 sister fragments and 164 sister junctions reported across the full cohort.",
+    "coral_13_21_vs_8_21_denominator": "Our coral RNA audit yields 8/21 exact guide-end starts (10/21 within +/-1 nt) across 21 distinct coral truncated A-run sites, while Anthropic reported 13/21 in coral (combining coral RNA + 41 coral WGS runs with denser guide recovery). Equality of the denominator 21 does NOT confirm identical site-list membership without Anthropic's exact site coordinates.",
+    "udel_recruitment_and_species_comparator": "Mature-transcript / non-T-backbone recruitment cannot calibrate how many deeply unedited (heavily U-deficient) intermediates would fail recruitment altogether; our 0/706 (0/681 exact R1+R2 dedup) finding applies strictly to recruitable intermediates. The 3-6% conventional editing intermediate figure is strictly an external comparator from another kinetoplastid species, not a calibrated expectation for strain 10D."
+  }
+}

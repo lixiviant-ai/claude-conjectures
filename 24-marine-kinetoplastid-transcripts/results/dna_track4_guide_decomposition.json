@@ -1,0 +1,1052 @@
+{
+  "scope": "9 canonical non-redundant target probes across 5 primary wild marine DNA runs (190.85 Gb)",
+  "raw_uncapped_22mer_hits": 8923,
+  "exact_two_flank_guide_hits": 5566,
+  "non_table_remainder": 3357,
+  "non_table_decomposition": {
+    "conserved_motif_or_tail": 1201,
+    "hidden_partial_or_relaxed_guide": 1839,
+    "true_nonguide_nonmotif": 317
+  },
+  "total_guide_attributed_hits": 7405,
+  "total_guide_attributed_pct": 82.99,
+  "conserved_motif_or_tail_hits": 1201,
+  "true_nonguide_nonmotif_residual": 317,
+  "baselines": {
+    "method": "fully_symmetric_s6_lc_and_mirrored_motif_mask",
+    "target_s6_hits": 287,
+    "reversed_s6_hits": 433,
+    "decoy_s6_hits": 216,
+    "ratio_s6_vs_reversed": 0.6628,
+    "ratio_s6_vs_decoy": 1.3287,
+    "target_s6_distinct_fragments": 259,
+    "reversed_s6_distinct_fragments": 394,
+    "decoy_s6_distinct_fragments": 205,
+    "ratio_s6_frags_vs_reversed": 0.6574,
+    "ratio_s6_frags_vs_decoy": 1.2634
+  },
+  "non_table_by_probe": {
+    "10D_cox1": {
+      "conserved_motif_or_tail": 712,
+      "hidden_partial_or_relaxed_guide": 653,
+      "true_nonguide_nonmotif": 52
+    },
+    "10D_nad1_5p": {
+      "hidden_partial_or_relaxed_guide": 90,
+      "true_nonguide_nonmotif": 16
+    },
+    "10D_cob_5p": {
+      "hidden_partial_or_relaxed_guide": 312,
+      "true_nonguide_nonmotif": 30,
+      "conserved_motif_or_tail": 399
+    },
+    "10D_nad7_5p": {
+      "hidden_partial_or_relaxed_guide": 402,
+      "true_nonguide_nonmotif": 74
+    },
+    "10D_nad5_mid": {
+      "hidden_partial_or_relaxed_guide": 138,
+      "true_nonguide_nonmotif": 33
+    },
+    "10D_nad7_3p": {
+      "hidden_partial_or_relaxed_guide": 62,
+      "true_nonguide_nonmotif": 32
+    },
+    "10D_cob_3p": {
+      "hidden_partial_or_relaxed_guide": 118,
+      "true_nonguide_nonmotif": 15
+    },
+    "10D_nad4": {
+      "true_nonguide_nonmotif": 60,
+      "conserved_motif_or_tail": 43
+    },
+    "10D_nad5_5p": {
+      "true_nonguide_nonmotif": 5,
+      "hidden_partial_or_relaxed_guide": 64,
+      "conserved_motif_or_tail": 47
+    }
+  },
+  "wild_vs_culture_nuclear_divergence": {
+    "10D_nuc_EF1A_GLMS01012858.1": {
+      "n_all": 40,
+      "n_clean_le15pct": 34,
+      "pooled_sub_rate_pct": 2.869,
+      "median_rate_pct": 1.987,
+      "mean_rate_pct": 3.118,
+      "pct_zero_mm_reads": 5.9
+    },
+    "10D_nuc_HSP90_GLMS01008306.1": {
+      "n_all": 117,
+      "n_clean_le15pct": 104,
+      "pooled_sub_rate_pct": 1.593,
+      "median_rate_pct": 0.662,
+      "mean_rate_pct": 1.626,
+      "pct_zero_mm_reads": 31.7
+    },
+    "10D_nuc_RPB1_GLMS01002459.1": {
+      "n_all": 25,
+      "n_clean_le15pct": 23,
+      "pooled_sub_rate_pct": 3.601,
+      "median_rate_pct": 3.289,
+      "mean_rate_pct": 3.6,
+      "pct_zero_mm_reads": 0.0
+    },
+    "10D_nuc_TUBB_GLMS01019284.1": {
+      "n_all": 2914,
+      "n_clean_le15pct": 1430,
+      "pooled_sub_rate_pct": 6.329,
+      "median_rate_pct": 3.2,
+      "mean_rate_pct": 6.115,
+      "pct_zero_mm_reads": 28.3
+    },
+    "REF_10D_18S_PZ229094.1": {
+      "n_all": 10661,
+      "n_clean_le15pct": 647,
+      "pooled_sub_rate_pct": 0.93,
+      "median_rate_pct": 0.0,
+      "mean_rate_pct": 1.081,
+      "pct_zero_mm_reads": 62.9
+    }
+  },
+  "counting_unit_definition": {
+    "unit": "maximal_non_overlapping_match_placements_per_mate_probe_track",
+    "note": "Each cell in dna_5run_6track_attrition.tsv counts maximal non-overlapping placements per (mate, probe, track), not distinct paired-end fragments; tandem/repeat motifs can yield multiple placements on one mate or fragment.",
+    "multi_row_examples_count": 10
+  },
+  "symmetric_filter_ladder_s0_to_s6": {
+    "denominators": {
+      "target": {
+        "raw_positions": 5790,
+        "raw_unique_22mers": 5771,
+        "after_lc_positions": 5637,
+        "after_lc_unique_22mers": 5618,
+        "after_motif_mask_positions": 5516,
+        "after_motif_mask_unique_22mers": 5499,
+        "after_lc_and_motif_positions": 5489,
+        "after_lc_and_motif_unique_22mers": 5472,
+        "per_probe": {
+          "10D_cox1": {
+            "len": 1672,
+            "k22_raw": 1651,
+            "k22_after_lc": 1602,
+            "k22_after_motif": 1540,
+            "k22_after_lc_and_motif": 1533
+          },
+          "10D_cob_5p": {
+            "len": 832,
+            "k22_raw": 811,
+            "k22_after_lc": 802,
+            "k22_after_motif": 771,
+            "k22_after_lc_and_motif": 762
+          },
+          "10D_cob_3p": {
+            "len": 323,
+            "k22_raw": 302,
+            "k22_after_lc": 299,
+            "k22_after_motif": 302,
+            "k22_after_lc_and_motif": 299
+          },
+          "10D_nad7_5p": {
+            "len": 988,
+            "k22_raw": 967,
+            "k22_after_lc": 962,
+            "k22_after_motif": 967,
+            "k22_after_lc_and_motif": 962
+          },
+          "10D_nad7_3p": {
+            "len": 262,
+            "k22_raw": 241,
+            "k22_after_lc": 241,
+            "k22_after_motif": 241,
+            "k22_after_lc_and_motif": 241
+          },
+          "10D_nad5_5p": {
+            "len": 237,
+            "k22_raw": 216,
+            "k22_after_lc": 215,
+            "k22_after_motif": 186,
+            "k22_after_lc_and_motif": 186
+          },
+          "10D_nad5_mid": {
+            "len": 520,
+            "k22_raw": 499,
+            "k22_after_lc": 496,
+            "k22_after_motif": 499,
+            "k22_after_lc_and_motif": 496
+          },
+          "10D_nad1_5p": {
+            "len": 261,
+            "k22_raw": 240,
+            "k22_after_lc": 240,
+            "k22_after_motif": 240,
+            "k22_after_lc_and_motif": 240
+          },
+          "10D_nad4": {
+            "len": 884,
+            "k22_raw": 863,
+            "k22_after_lc": 780,
+            "k22_after_motif": 770,
+            "k22_after_lc_and_motif": 770
+          }
+        }
+      },
+      "rev": {
+        "raw_positions": 5790,
+        "raw_unique_22mers": 5771,
+        "after_lc_positions": 5637,
+        "after_lc_unique_22mers": 5618,
+        "after_motif_mask_positions": 5516,
+        "after_motif_mask_unique_22mers": 5499,
+        "after_lc_and_motif_positions": 5489,
+        "after_lc_and_motif_unique_22mers": 5472,
+        "per_probe": {
+          "10D_cox1": {
+            "len": 1672,
+            "k22_raw": 1651,
+            "k22_after_lc": 1602,
+            "k22_after_motif": 1540,
+            "k22_after_lc_and_motif": 1533
+          },
+          "10D_cob_5p": {
+            "len": 832,
+            "k22_raw": 811,
+            "k22_after_lc": 802,
+            "k22_after_motif": 771,
+            "k22_after_lc_and_motif": 762
+          },
+          "10D_cob_3p": {
+            "len": 323,
+            "k22_raw": 302,
+            "k22_after_lc": 299,
+            "k22_after_motif": 302,
+            "k22_after_lc_and_motif": 299
+          },
+          "10D_nad7_5p": {
+            "len": 988,
+            "k22_raw": 967,
+            "k22_after_lc": 962,
+            "k22_after_motif": 967,
+            "k22_after_lc_and_motif": 962
+          },
+          "10D_nad7_3p": {
+            "len": 262,
+            "k22_raw": 241,
+            "k22_after_lc": 241,
+            "k22_after_motif": 241,
+            "k22_after_lc_and_motif": 241
+          },
+          "10D_nad5_5p": {
+            "len": 237,
+            "k22_raw": 216,
+            "k22_after_lc": 215,
+            "k22_after_motif": 186,
+            "k22_after_lc_and_motif": 186
+          },
+          "10D_nad5_mid": {
+            "len": 520,
+            "k22_raw": 499,
+            "k22_after_lc": 496,
+            "k22_after_motif": 499,
+            "k22_after_lc_and_motif": 496
+          },
+          "10D_nad1_5p": {
+            "len": 261,
+            "k22_raw": 240,
+            "k22_after_lc": 240,
+            "k22_after_motif": 240,
+            "k22_after_lc_and_motif": 240
+          },
+          "10D_nad4": {
+            "len": 884,
+            "k22_raw": 863,
+            "k22_after_lc": 780,
+            "k22_after_motif": 770,
+            "k22_after_lc_and_motif": 770
+          }
+        }
+      },
+      "decoy": {
+        "raw_positions": 5790,
+        "raw_unique_22mers": 5790,
+        "after_lc_positions": 5418,
+        "after_lc_unique_22mers": 5418,
+        "after_motif_mask_positions": 5790,
+        "after_motif_mask_unique_22mers": 5790,
+        "after_lc_and_motif_positions": 5418,
+        "after_lc_and_motif_unique_22mers": 5418,
+        "per_probe": {
+          "10D_cox1": {
+            "len": 1672,
+            "k22_raw": 1651,
+            "k22_after_lc": 1554,
+            "k22_after_motif": 1651,
+            "k22_after_lc_and_motif": 1554
+          },
+          "10D_cob_5p": {
+            "len": 832,
+            "k22_raw": 811,
+            "k22_after_lc": 755,
+            "k22_after_motif": 811,
+            "k22_after_lc_and_motif": 755
+          },
+          "10D_cob_3p": {
+            "len": 323,
+            "k22_raw": 302,
+            "k22_after_lc": 297,
+            "k22_after_motif": 302,
+            "k22_after_lc_and_motif": 297
+          },
+          "10D_nad7_5p": {
+            "len": 988,
+            "k22_raw": 967,
+            "k22_after_lc": 841,
+            "k22_after_motif": 967,
+            "k22_after_lc_and_motif": 841
+          },
+          "10D_nad7_3p": {
+            "len": 262,
+            "k22_raw": 241,
+            "k22_after_lc": 218,
+            "k22_after_motif": 241,
+            "k22_after_lc_and_motif": 218
+          },
+          "10D_nad5_5p": {
+            "len": 237,
+            "k22_raw": 216,
+            "k22_after_lc": 191,
+            "k22_after_motif": 216,
+            "k22_after_lc_and_motif": 191
+          },
+          "10D_nad5_mid": {
+            "len": 520,
+            "k22_raw": 499,
+            "k22_after_lc": 493,
+            "k22_after_motif": 499,
+            "k22_after_lc_and_motif": 493
+          },
+          "10D_nad1_5p": {
+            "len": 261,
+            "k22_raw": 240,
+            "k22_after_lc": 219,
+            "k22_after_motif": 240,
+            "k22_after_lc_and_motif": 219
+          },
+          "10D_nad4": {
+            "len": 884,
+            "k22_raw": 863,
+            "k22_after_lc": 850,
+            "k22_after_motif": 863,
+            "k22_after_lc_and_motif": 850
+          }
+        }
+      }
+    },
+    "guide_reads_removed_exact_table": {
+      "target": 5566,
+      "rev": 0,
+      "decoy": 0
+    },
+    "guide_reads_removed_exact_plus_relaxed": {
+      "target": 7405,
+      "rev": 2,
+      "decoy": 91
+    },
+    "low_complexity_22mers_removed_post_guide": {
+      "target": 144,
+      "rev": 110,
+      "decoy": 3230
+    },
+    "decoy_homopolymer_removed_pct": 93.73,
+    "pooled_stages": {
+      "S0_raw_unfiltered": {
+        "target": {
+          "hits": 8923,
+          "unique_mates": 8881,
+          "distinct_fragments": 8254,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5771,
+          "hits_per_1000_pos": 1541.1054,
+          "frags_per_1000_pos": 1425.5613
+        },
+        "rev": {
+          "hits": 576,
+          "unique_mates": 573,
+          "distinct_fragments": 517,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5771,
+          "hits_per_1000_pos": 99.4819,
+          "frags_per_1000_pos": 89.2919
+        },
+        "decoy": {
+          "hits": 3537,
+          "unique_mates": 3435,
+          "distinct_fragments": 3249,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5790,
+          "hits_per_1000_pos": 610.8808,
+          "frags_per_1000_pos": 561.1399
+        },
+        "ratio_target_vs_rev_hits": 15.4913,
+        "ratio_target_vs_rev_frags": 15.9652,
+        "ratio_target_vs_decoy_hits": 2.5228,
+        "ratio_target_vs_decoy_frags": 2.5405,
+        "norm_rate_ratio_target_vs_rev_hits": 15.4913,
+        "norm_rate_ratio_target_vs_decoy_hits": 2.5228
+      },
+      "S1_excl_guide_table_exact": {
+        "target": {
+          "hits": 3357,
+          "unique_mates": 3347,
+          "distinct_fragments": 3126,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5771,
+          "hits_per_1000_pos": 579.7927,
+          "frags_per_1000_pos": 539.8964
+        },
+        "rev": {
+          "hits": 576,
+          "unique_mates": 573,
+          "distinct_fragments": 517,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5771,
+          "hits_per_1000_pos": 99.4819,
+          "frags_per_1000_pos": 89.2919
+        },
+        "decoy": {
+          "hits": 3537,
+          "unique_mates": 3435,
+          "distinct_fragments": 3249,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5790,
+          "hits_per_1000_pos": 610.8808,
+          "frags_per_1000_pos": 561.1399
+        },
+        "ratio_target_vs_rev_hits": 5.8281,
+        "ratio_target_vs_rev_frags": 6.0464,
+        "ratio_target_vs_decoy_hits": 0.9491,
+        "ratio_target_vs_decoy_frags": 0.9621,
+        "norm_rate_ratio_target_vs_rev_hits": 5.8281,
+        "norm_rate_ratio_target_vs_decoy_hits": 0.9491
+      },
+      "S2_excl_all_exact_and_relaxed_guides": {
+        "target": {
+          "hits": 1518,
+          "unique_mates": 1512,
+          "distinct_fragments": 1364,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5771,
+          "hits_per_1000_pos": 262.1762,
+          "frags_per_1000_pos": 235.5786
+        },
+        "rev": {
+          "hits": 574,
+          "unique_mates": 571,
+          "distinct_fragments": 515,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5771,
+          "hits_per_1000_pos": 99.1364,
+          "frags_per_1000_pos": 88.9465
+        },
+        "decoy": {
+          "hits": 3446,
+          "unique_mates": 3344,
+          "distinct_fragments": 3161,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5790,
+          "hits_per_1000_pos": 595.1641,
+          "frags_per_1000_pos": 545.9413
+        },
+        "ratio_target_vs_rev_hits": 2.6446,
+        "ratio_target_vs_rev_frags": 2.6485,
+        "ratio_target_vs_decoy_hits": 0.4405,
+        "ratio_target_vs_decoy_frags": 0.4315,
+        "norm_rate_ratio_target_vs_rev_hits": 2.6446,
+        "norm_rate_ratio_target_vs_decoy_hits": 0.4405
+      },
+      "S3_S2_plus_symmetric_low_complexity_filter": {
+        "target": {
+          "hits": 1374,
+          "unique_mates": 1368,
+          "distinct_fragments": 1223,
+          "searchable_22mer_positions": 5637,
+          "searchable_unique_22mers": 5618,
+          "hits_per_1000_pos": 243.7467,
+          "frags_per_1000_pos": 216.9594
+        },
+        "rev": {
+          "hits": 464,
+          "unique_mates": 462,
+          "distinct_fragments": 422,
+          "searchable_22mer_positions": 5637,
+          "searchable_unique_22mers": 5618,
+          "hits_per_1000_pos": 82.3133,
+          "frags_per_1000_pos": 74.8625
+        },
+        "decoy": {
+          "hits": 216,
+          "unique_mates": 216,
+          "distinct_fragments": 205,
+          "searchable_22mer_positions": 5418,
+          "searchable_unique_22mers": 5418,
+          "hits_per_1000_pos": 39.8671,
+          "frags_per_1000_pos": 37.8368
+        },
+        "ratio_target_vs_rev_hits": 2.9612,
+        "ratio_target_vs_rev_frags": 2.8981,
+        "ratio_target_vs_decoy_hits": 6.3611,
+        "ratio_target_vs_decoy_frags": 5.9659,
+        "norm_rate_ratio_target_vs_rev_hits": 2.9612,
+        "norm_rate_ratio_target_vs_decoy_hits": 6.114
+      },
+      "S4_S2_plus_rev1_motif_tail_mask_mirrored": {
+        "target": {
+          "hits": 317,
+          "unique_mates": 311,
+          "distinct_fragments": 289,
+          "searchable_22mer_positions": 5516,
+          "searchable_unique_22mers": 5499,
+          "hits_per_1000_pos": 57.4692,
+          "frags_per_1000_pos": 52.393
+        },
+        "rev": {
+          "hits": 479,
+          "unique_mates": 476,
+          "distinct_fragments": 437,
+          "searchable_22mer_positions": 5516,
+          "searchable_unique_22mers": 5499,
+          "hits_per_1000_pos": 86.8383,
+          "frags_per_1000_pos": 79.2241
+        },
+        "decoy": {
+          "hits": 3446,
+          "unique_mates": 3344,
+          "distinct_fragments": 3161,
+          "searchable_22mer_positions": 5790,
+          "searchable_unique_22mers": 5790,
+          "hits_per_1000_pos": 595.1641,
+          "frags_per_1000_pos": 545.9413
+        },
+        "ratio_target_vs_rev_hits": 0.6618,
+        "ratio_target_vs_rev_frags": 0.6613,
+        "ratio_target_vs_decoy_hits": 0.092,
+        "ratio_target_vs_decoy_frags": 0.0914,
+        "norm_rate_ratio_target_vs_rev_hits": 0.6618,
+        "norm_rate_ratio_target_vs_decoy_hits": 0.0966
+      },
+      "S5_S3_plus_coding_motif_mask_mirrored": {
+        "target": {
+          "hits": 292,
+          "unique_mates": 286,
+          "distinct_fragments": 264,
+          "searchable_22mer_positions": 5489,
+          "searchable_unique_22mers": 5472,
+          "hits_per_1000_pos": 53.1973,
+          "frags_per_1000_pos": 48.0962
+        },
+        "rev": {
+          "hits": 440,
+          "unique_mates": 438,
+          "distinct_fragments": 400,
+          "searchable_22mer_positions": 5489,
+          "searchable_unique_22mers": 5472,
+          "hits_per_1000_pos": 80.1603,
+          "frags_per_1000_pos": 72.873
+        },
+        "decoy": {
+          "hits": 216,
+          "unique_mates": 216,
+          "distinct_fragments": 205,
+          "searchable_22mer_positions": 5418,
+          "searchable_unique_22mers": 5418,
+          "hits_per_1000_pos": 39.8671,
+          "frags_per_1000_pos": 37.8368
+        },
+        "ratio_target_vs_rev_hits": 0.6636,
+        "ratio_target_vs_rev_frags": 0.66,
+        "ratio_target_vs_decoy_hits": 1.3519,
+        "ratio_target_vs_decoy_frags": 1.2878,
+        "norm_rate_ratio_target_vs_rev_hits": 0.6636,
+        "norm_rate_ratio_target_vs_decoy_hits": 1.3344
+      },
+      "S6_S3_plus_rev1_motif_tail_mask_mirrored": {
+        "target": {
+          "hits": 287,
+          "unique_mates": 281,
+          "distinct_fragments": 259,
+          "searchable_22mer_positions": 5489,
+          "searchable_unique_22mers": 5472,
+          "hits_per_1000_pos": 52.2864,
+          "frags_per_1000_pos": 47.1853
+        },
+        "rev": {
+          "hits": 433,
+          "unique_mates": 431,
+          "distinct_fragments": 394,
+          "searchable_22mer_positions": 5489,
+          "searchable_unique_22mers": 5472,
+          "hits_per_1000_pos": 78.885,
+          "frags_per_1000_pos": 71.7799
+        },
+        "decoy": {
+          "hits": 216,
+          "unique_mates": 216,
+          "distinct_fragments": 205,
+          "searchable_22mer_positions": 5418,
+          "searchable_unique_22mers": 5418,
+          "hits_per_1000_pos": 39.8671,
+          "frags_per_1000_pos": 37.8368
+        },
+        "ratio_target_vs_rev_hits": 0.6628,
+        "ratio_target_vs_rev_frags": 0.6574,
+        "ratio_target_vs_decoy_hits": 1.3287,
+        "ratio_target_vs_decoy_frags": 1.2634,
+        "norm_rate_ratio_target_vs_rev_hits": 0.6628,
+        "norm_rate_ratio_target_vs_decoy_hits": 1.3115
+      }
+    },
+    "per_run_s3_and_s6": {
+      "ERR11547895": {
+        "S3_sym_lc_no_motif_mask": {
+          "target": {
+            "hits": 349,
+            "unique_mates": 345,
+            "distinct_fragments": 332,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 61.9124,
+            "frags_per_1000_pos": 58.8966
+          },
+          "rev": {
+            "hits": 109,
+            "unique_mates": 108,
+            "distinct_fragments": 107,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 19.3365,
+            "frags_per_1000_pos": 18.9817
+          },
+          "decoy": {
+            "hits": 102,
+            "unique_mates": 102,
+            "distinct_fragments": 102,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 18.8261,
+            "frags_per_1000_pos": 18.8261
+          },
+          "ratio_target_vs_rev_hits": 3.2018,
+          "ratio_target_vs_rev_frags": 3.1028,
+          "ratio_target_vs_decoy_hits": 3.4216,
+          "ratio_target_vs_decoy_frags": 3.2549,
+          "norm_rate_ratio_target_vs_rev_hits": 3.2018,
+          "norm_rate_ratio_target_vs_decoy_hits": 3.2886
+        },
+        "S6_fully_symmetric_lc_and_mirrored_motif": {
+          "target": {
+            "hits": 117,
+            "unique_mates": 113,
+            "distinct_fragments": 110,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 21.3154,
+            "frags_per_1000_pos": 20.0401
+          },
+          "rev": {
+            "hits": 96,
+            "unique_mates": 95,
+            "distinct_fragments": 94,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 17.4895,
+            "frags_per_1000_pos": 17.1252
+          },
+          "decoy": {
+            "hits": 102,
+            "unique_mates": 102,
+            "distinct_fragments": 102,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 18.8261,
+            "frags_per_1000_pos": 18.8261
+          },
+          "ratio_target_vs_rev_hits": 1.2188,
+          "ratio_target_vs_rev_frags": 1.1702,
+          "ratio_target_vs_decoy_hits": 1.1471,
+          "ratio_target_vs_decoy_frags": 1.0784,
+          "norm_rate_ratio_target_vs_rev_hits": 1.2188,
+          "norm_rate_ratio_target_vs_decoy_hits": 1.1322
+        }
+      },
+      "ERR13319468": {
+        "S3_sym_lc_no_motif_mask": {
+          "target": {
+            "hits": 853,
+            "unique_mates": 851,
+            "distinct_fragments": 721,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 151.3216,
+            "frags_per_1000_pos": 127.9049
+          },
+          "rev": {
+            "hits": 270,
+            "unique_mates": 269,
+            "distinct_fragments": 231,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 47.8978,
+            "frags_per_1000_pos": 40.9792
+          },
+          "decoy": {
+            "hits": 65,
+            "unique_mates": 65,
+            "distinct_fragments": 54,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 11.997,
+            "frags_per_1000_pos": 9.9668
+          },
+          "ratio_target_vs_rev_hits": 3.1593,
+          "ratio_target_vs_rev_frags": 3.1212,
+          "ratio_target_vs_decoy_hits": 13.1231,
+          "ratio_target_vs_decoy_frags": 13.3519,
+          "norm_rate_ratio_target_vs_rev_hits": 3.1593,
+          "norm_rate_ratio_target_vs_decoy_hits": 12.6133
+        },
+        "S6_fully_symmetric_lc_and_mirrored_motif": {
+          "target": {
+            "hits": 122,
+            "unique_mates": 120,
+            "distinct_fragments": 102,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 22.2263,
+            "frags_per_1000_pos": 18.5826
+          },
+          "rev": {
+            "hits": 255,
+            "unique_mates": 254,
+            "distinct_fragments": 219,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 46.4565,
+            "frags_per_1000_pos": 39.898
+          },
+          "decoy": {
+            "hits": 65,
+            "unique_mates": 65,
+            "distinct_fragments": 54,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 11.997,
+            "frags_per_1000_pos": 9.9668
+          },
+          "ratio_target_vs_rev_hits": 0.4784,
+          "ratio_target_vs_rev_frags": 0.4658,
+          "ratio_target_vs_decoy_hits": 1.8769,
+          "ratio_target_vs_decoy_frags": 1.8889,
+          "norm_rate_ratio_target_vs_rev_hits": 0.4784,
+          "norm_rate_ratio_target_vs_decoy_hits": 1.8527
+        }
+      },
+      "SRR36361187": {
+        "S3_sym_lc_no_motif_mask": {
+          "target": {
+            "hits": 52,
+            "unique_mates": 52,
+            "distinct_fragments": 52,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 9.2248,
+            "frags_per_1000_pos": 9.2248
+          },
+          "rev": {
+            "hits": 27,
+            "unique_mates": 27,
+            "distinct_fragments": 26,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 4.7898,
+            "frags_per_1000_pos": 4.6124
+          },
+          "decoy": {
+            "hits": 15,
+            "unique_mates": 15,
+            "distinct_fragments": 15,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 2.7685,
+            "frags_per_1000_pos": 2.7685
+          },
+          "ratio_target_vs_rev_hits": 1.9259,
+          "ratio_target_vs_rev_frags": 2.0,
+          "ratio_target_vs_decoy_hits": 3.4667,
+          "ratio_target_vs_decoy_frags": 3.4667,
+          "norm_rate_ratio_target_vs_rev_hits": 1.9259,
+          "norm_rate_ratio_target_vs_decoy_hits": 3.3321
+        },
+        "S6_fully_symmetric_lc_and_mirrored_motif": {
+          "target": {
+            "hits": 18,
+            "unique_mates": 18,
+            "distinct_fragments": 18,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 3.2793,
+            "frags_per_1000_pos": 3.2793
+          },
+          "rev": {
+            "hits": 26,
+            "unique_mates": 26,
+            "distinct_fragments": 25,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 4.7367,
+            "frags_per_1000_pos": 4.5546
+          },
+          "decoy": {
+            "hits": 15,
+            "unique_mates": 15,
+            "distinct_fragments": 15,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 2.7685,
+            "frags_per_1000_pos": 2.7685
+          },
+          "ratio_target_vs_rev_hits": 0.6923,
+          "ratio_target_vs_rev_frags": 0.72,
+          "ratio_target_vs_decoy_hits": 1.2,
+          "ratio_target_vs_decoy_frags": 1.2,
+          "norm_rate_ratio_target_vs_rev_hits": 0.6923,
+          "norm_rate_ratio_target_vs_decoy_hits": 1.1845
+        }
+      },
+      "SRR36361188": {
+        "S3_sym_lc_no_motif_mask": {
+          "target": {
+            "hits": 42,
+            "unique_mates": 42,
+            "distinct_fragments": 40,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 7.4508,
+            "frags_per_1000_pos": 7.096
+          },
+          "rev": {
+            "hits": 32,
+            "unique_mates": 32,
+            "distinct_fragments": 32,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 5.6768,
+            "frags_per_1000_pos": 5.6768
+          },
+          "decoy": {
+            "hits": 19,
+            "unique_mates": 19,
+            "distinct_fragments": 19,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 3.5068,
+            "frags_per_1000_pos": 3.5068
+          },
+          "ratio_target_vs_rev_hits": 1.3125,
+          "ratio_target_vs_rev_frags": 1.25,
+          "ratio_target_vs_decoy_hits": 2.2105,
+          "ratio_target_vs_decoy_frags": 2.1053,
+          "norm_rate_ratio_target_vs_rev_hits": 1.3125,
+          "norm_rate_ratio_target_vs_decoy_hits": 2.1247
+        },
+        "S6_fully_symmetric_lc_and_mirrored_motif": {
+          "target": {
+            "hits": 16,
+            "unique_mates": 16,
+            "distinct_fragments": 15,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 2.9149,
+            "frags_per_1000_pos": 2.7327
+          },
+          "rev": {
+            "hits": 30,
+            "unique_mates": 30,
+            "distinct_fragments": 30,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 5.4655,
+            "frags_per_1000_pos": 5.4655
+          },
+          "decoy": {
+            "hits": 19,
+            "unique_mates": 19,
+            "distinct_fragments": 19,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 3.5068,
+            "frags_per_1000_pos": 3.5068
+          },
+          "ratio_target_vs_rev_hits": 0.5333,
+          "ratio_target_vs_rev_frags": 0.5,
+          "ratio_target_vs_decoy_hits": 0.8421,
+          "ratio_target_vs_decoy_frags": 0.7895,
+          "norm_rate_ratio_target_vs_rev_hits": 0.5333,
+          "norm_rate_ratio_target_vs_decoy_hits": 0.8312
+        }
+      },
+      "SRR36361191": {
+        "S3_sym_lc_no_motif_mask": {
+          "target": {
+            "hits": 78,
+            "unique_mates": 78,
+            "distinct_fragments": 78,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 13.8371,
+            "frags_per_1000_pos": 13.8371
+          },
+          "rev": {
+            "hits": 26,
+            "unique_mates": 26,
+            "distinct_fragments": 26,
+            "searchable_22mer_positions": 5637,
+            "searchable_unique_22mers": 5618,
+            "hits_per_1000_pos": 4.6124,
+            "frags_per_1000_pos": 4.6124
+          },
+          "decoy": {
+            "hits": 15,
+            "unique_mates": 15,
+            "distinct_fragments": 15,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 2.7685,
+            "frags_per_1000_pos": 2.7685
+          },
+          "ratio_target_vs_rev_hits": 3.0,
+          "ratio_target_vs_rev_frags": 3.0,
+          "ratio_target_vs_decoy_hits": 5.2,
+          "ratio_target_vs_decoy_frags": 5.2,
+          "norm_rate_ratio_target_vs_rev_hits": 3.0,
+          "norm_rate_ratio_target_vs_decoy_hits": 4.998
+        },
+        "S6_fully_symmetric_lc_and_mirrored_motif": {
+          "target": {
+            "hits": 14,
+            "unique_mates": 14,
+            "distinct_fragments": 14,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 2.5506,
+            "frags_per_1000_pos": 2.5506
+          },
+          "rev": {
+            "hits": 26,
+            "unique_mates": 26,
+            "distinct_fragments": 26,
+            "searchable_22mer_positions": 5489,
+            "searchable_unique_22mers": 5472,
+            "hits_per_1000_pos": 4.7367,
+            "frags_per_1000_pos": 4.7367
+          },
+          "decoy": {
+            "hits": 15,
+            "unique_mates": 15,
+            "distinct_fragments": 15,
+            "searchable_22mer_positions": 5418,
+            "searchable_unique_22mers": 5418,
+            "hits_per_1000_pos": 2.7685,
+            "frags_per_1000_pos": 2.7685
+          },
+          "ratio_target_vs_rev_hits": 0.5385,
+          "ratio_target_vs_rev_frags": 0.5385,
+          "ratio_target_vs_decoy_hits": 0.9333,
+          "ratio_target_vs_decoy_frags": 0.9333,
+          "norm_rate_ratio_target_vs_rev_hits": 0.5385,
+          "norm_rate_ratio_target_vs_decoy_hits": 0.9213
+        }
+      }
+    },
+    "s4_and_s6_residual_audit": {
+      "summary": {
+        "total_hits": 317,
+        "unique_mates": 311,
+        "distinct_fragments": 289,
+        "low_complexity_hits_within_s4": 30,
+        "s6_complex_hits": 287,
+        "s6_complex_distinct_fragments": 259,
+        "exact_len_distribution_s4": {
+          "22": 224,
+          "23": 63,
+          "24": 20,
+          "25": 3,
+          "26": 5,
+          "28": 2
+        },
+        "exact_len_distribution_s6": {
+          "22": 199,
+          "23": 58,
+          "24": 20,
+          "25": 3,
+          "26": 5,
+          "28": 2
+        },
+        "per_run_s4_hits": {
+          "ERR11547895": 125,
+          "ERR13319468": 136,
+          "SRR36361187": 21,
+          "SRR36361188": 17,
+          "SRR36361191": 18
+        },
+        "per_run_s6_hits": {
+          "ERR11547895": 117,
+          "ERR13319468": 122,
+          "SRR36361187": 18,
+          "SRR36361188": 16,
+          "SRR36361191": 14
+        }
+      },
+      "top_hotspot_nad4_bin200_resolved": {
+        "hits": 42,
+        "spots": 41,
+        "example_spot": "ERR11547895.sra.65247175.1",
+        "nt_acc": "OZ507756.1",
+        "taxon": "MAG uncultured Nitrosopumilaceae archaeon",
+        "pident": 78.79,
+        "alen": 231,
+        "qlen": 250,
+        "bits": 197.0,
+        "blast_expect": 2.25e-45,
+        "blast_rid": "JY6GZPB6014"
+      },
+      "unresolved_short_survivors_note": "After resolving nad4 bin=200 (archaeal OZ507756.1) and 14/260 unique S6 mates via local BLASTN, the remaining short 22-28 bp S6 survivors (incl. nad7_5p bin=30 and nad7_3p bin=220 with nt blast_expect >= 0.65) carry 0 hits >= 29 bp and remain explicitly labeled unresolved environmental background."
+    },
+    "relaxed_flank_specificity_audit": {
+      "target": {
+        "non_table_total": 3357,
+        "rev1_broad_removed": 1839,
+        "high_spec_removed": 1766,
+        "broad_only_r_suspect": 73
+      },
+      "rev": {
+        "non_table_total": 576,
+        "rev1_broad_removed": 2,
+        "broad_only_r_suspect": 2
+      },
+      "decoy": {
+        "non_table_total": 3537,
+        "rev1_broad_removed": 91,
+        "broad_only_r_suspect": 88,
+        "high_spec_removed": 3
+      }
+    },
+    "decoy_lc_removal_stage_transition": "S2_to_S3 (3,230/3,446 = 93.73%)"
+  },
+  "rev1_asymmetric_reference_retracted": {
+    "target_residual_hits_s4": 317,
+    "reversed_9_targets_unfiltered": 576,
+    "decoy_9_targets_unfiltered": 3537,
+    "retracted_asymmetric_ratio_vs_reversed": 0.5503,
+    "retracted_asymmetric_ratio_vs_decoy": 0.0896,
+    "retraction_note": "Retracted Rev 1 asymmetric ratio: symmetric low-complexity filtering from S2 to S3 removes 3,230/3,446 (93.73%) of post-guide decoy hits (3,446 -> 216). Use symmetric S6 baselines above."
+  }
+}

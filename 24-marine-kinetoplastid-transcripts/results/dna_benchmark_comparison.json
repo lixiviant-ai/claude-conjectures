@@ -1,0 +1,508 @@
+{
+  "all_model_runs_verified": true,
+  "exact_bioalign_match_local": true,
+  "exact_bioalign_match_unit_edit": true,
+  "pair_count": 19,
+  "scoring_model_notes": {
+    "local_affine_model": "match=+2, mismatch=-3, affine gap cost = 5 + 1*L (equivalent to Biopython PairwiseAligner open_gap_score=-6, extend_gap_score=-1)",
+    "unit_edit_model": "exact Levenshtein global edit distance (sub=1, ins=1, del=1)",
+    "paralog_panel_support": "exact discrete fragment-panel optimization over nonnegative additive costs within budget=30",
+    "adjudicate_locus": "global-anchored-allele affine alignment (mismatch=3, gap_open=3, gap_extend=1)"
+  },
+  "model_comparison_pairs": [
+    {
+      "case_id": "BM01_standout05_ERR115_74079371_R1",
+      "desc": "benchmark_01 (05 Karenia cox1 R1)",
+      "competitor": "10D_cox1",
+      "strand": "+",
+      "ref_win_start": 683,
+      "q_len": 250,
+      "r_win_len": 290,
+      "query_string": "ATCAACACTTATTTTGGTTTTTTGGTCATCCAGAAGTTTACATCTTAATAATTCCAGCATTTGGGATCATTAGCATAATAATTTCTGGAATAGCACAAAAATTAATCTTTGGGAATCAATCAATGATCTTTGCCATGAGCTGTATTTCTCTTCTTGGAAGTGTTGTTTGGGGACATCATATGTATACTGTAGGTTTAGAAACTGATACAAGAGCTTATTTTACAGGAGTTACAATCTTGATATCCTTACC",
+      "competitor_window": "TGGTGGTGATTTAGTCGTGTTTCAGCATTTGTTTTGGTTTTTTGGTCATCCAGAAGTCTATGTGATCGTTTTGCCAGTTTTCGGTGTTGTCGGTTTTGTGCTGTCGTCGTTGCTTGGTTTTGTGGTTTTTAGTGTTTTTAGCATGGTTTTCAGCATTTGGGTCATTGTGTTTCTTGGCTTCTTTGTTTGAGTGCATCATATGTTCGTGGCTGGTTTAGACGTGGACAGTCGGGTTTATTTCGGTGTTATCACAGTTTTCATCGGTGTTCCAACGTGCATTAAGGTTCTTG",
+      "model_local_score": 58,
+      "bioalign_local_score": 58,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 140,
+      "bioalign_unit_edit_dist": 140,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 106
+    },
+    {
+      "case_id": "BM01_standout05_ERR115_74079371_R1",
+      "desc": "benchmark_01 (05 Karenia cox1 R1)",
+      "competitor": "HM067004_Karenia_cox1",
+      "strand": "+",
+      "ref_win_start": 449,
+      "q_len": 250,
+      "r_win_len": 290,
+      "query_string": "ATCAACACTTATTTTGGTTTTTTGGTCATCCAGAAGTTTACATCTTAATAATTCCAGCATTTGGGATCATTAGCATAATAATTTCTGGAATAGCACAAAAATTAATCTTTGGGAATCAATCAATGATCTTTGCCATGAGCTGTATTTCTCTTCTTGGAAGTGTTGTTTGGGGACATCATATGTATACTGTAGGTTTAGAAACTGATACAAGAGCTTATTTTACAGGAGTTACAATCTTGATATCCTTACC",
+      "competitor_window": "TGGAGGAGATCCTATATTCTATCAACACTTATTTTGGTTTTTTGGTCATCCAGAAGTTTACATCTTAATAATTCCAGCATTTGGGATCATTAGCATAATAATTTCTGGAATAACACAAAAATTAATCTTTGGGAACCAATCAATGATCTTTGCCATGAGCTGTATTTCTCTTCTTGGAAGTGTTGTTTGGGGACATCATATGTATACTGTAGGTTTAGAAACTGATACAAGAGCTTATTTTACAGGAGTTACAATCTTGATATCCTTACCAACTGGTACAAAAATCTTTA",
+      "model_local_score": 490,
+      "bioalign_local_score": 490,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 42,
+      "bioalign_unit_edit_dist": 42,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 2
+    },
+    {
+      "case_id": "BM02_standout06_SRR1191_15097294_R1",
+      "desc": "benchmark_02 (06 Dinoflagellate cox1 R1)",
+      "competitor": "10D_cox1",
+      "strand": "+",
+      "ref_win_start": 607,
+      "q_len": 151,
+      "r_win_len": 191,
+      "query_string": "CTTCTAATGGTCTTGGCTGATCTTCATTCTAATACACTTTTCTTTGATCCAATCTTTGGAGGAGATCCTATATTCTATCAACACTTATTTTGGTTTTTTGGACATCCAGAAGTTTACATCTTAATAATTCCAGCATTTGGGATCATTAGCA",
+      "competitor_window": "TCCCAGTTTTGAGTGCTTGTGTTTCATTGGTTTTGTTAGATCGTGTCGTGGCTTCTTCGTTTTTTGATGTTCTCGGTGGTGGTGATTTAGTCGTGTTTCAGCATTTGTTTTGGTTTTTTGGTCATCCAGAAGTCTATGTGATCGTTTTGCCAGTTTTCGGTGTTGTCGGTTTTGTGCTGTCGTCGTTGCTT",
+      "model_local_score": 53,
+      "bioalign_local_score": 53,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 87,
+      "bioalign_unit_edit_dist": 87,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 57
+    },
+    {
+      "case_id": "BM02_standout06_SRR1191_15097294_R1",
+      "desc": "benchmark_02 (06 Dinoflagellate cox1 R1)",
+      "competitor": "GQ501828_Dinoflagellate_cox1",
+      "strand": "+",
+      "ref_win_start": 211,
+      "q_len": 151,
+      "r_win_len": 191,
+      "query_string": "CTTCTAATGGTCTTGGCTGATCTTCATTCTAATACACTTTTCTTTGATCCAATCTTTGGAGGAGATCCTATATTCTATCAACACTTATTTTGGTTTTTTGGACATCCAGAAGTTTACATCTTAATAATTCCAGCATTTGGGATCATTAGCA",
+      "competitor_window": "TACCAATCTTATCAGGAGCTCTTCTAATGGTCTTGGCTGATCTTCATTCTAATACACTTTTCTTTGATCCAATCTTTGGAGGAGATCCTATATTCTATCAACACTTATTTTGGTTTTTTGGACATCCAGAAGTTTACATCTTAATAATTCCAGCATTTGGGATCATTAGCATAATAATTTCTGGAATTTTA",
+      "model_local_score": 302,
+      "bioalign_local_score": 302,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 40,
+      "bioalign_unit_edit_dist": 40,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 0
+    },
+    {
+      "case_id": "BM03_standout23_ERR133_35029944_R1",
+      "desc": "benchmark_03 (23 wild-10D nuclear RPB1 R1 posctrl)",
+      "competitor": "10D_nuc_RPB1_GLMS01002459.1",
+      "strand": "-",
+      "ref_win_start": 712,
+      "q_len": 167,
+      "r_win_len": 207,
+      "query_string": "AACTCCGAGATGCTGTGTGGCGTCTTGGACAAGGCGCAGCTAGGACCGACTCACATGTCCGTGCCACACCTGATCCTGGAGATGTACGGACCTCACCCCGTCGGCGACTTCTTCGGCGCTATTGGTAGGTTGCTGACGATCTACTTGAGGACCCAGGGAATGAGCAT",
+      "competitor_window": "AGCACACCGTTGTCTTCCAGAACTCCGAGATGTTGTGTGGTGTCTTGGACAAGGCGCAGCTAGGACCGACTCACATGTCCGTGCCACACCTGATCCTGGAGATGTACGGGCCTCACCCCGTCGGCGACTTCTTCGGCGCCATCGGTAGGTTGCTGACGATCTACCTGAGGACCCAGGGAATGAGCATGGGGTGCGACGATATGCTCC",
+      "model_local_score": 304,
+      "bioalign_local_score": 304,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 46,
+      "bioalign_unit_edit_dist": 46,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 6
+    },
+    {
+      "case_id": "BM03_standout23_ERR133_35029944_R1",
+      "desc": "benchmark_03 (23 wild-10D nuclear RPB1 R1 posctrl)",
+      "competitor": "10D_cox1_negative_ctrl",
+      "strand": "+",
+      "ref_win_start": 599,
+      "q_len": 167,
+      "r_win_len": 207,
+      "query_string": "ATGCTCATTCCCTGGGTCCTCAAGTAGATCGTCAGCAACCTACCAATAGCGCCGAAGAAGTCGCCGACGGGGTGAGGTCCGTACATCTCCAGGATCAGGTGTGGCACGGACATGTGAGTCGGTCCTAGCTGCGCCTTGTCCAAGACGCCACACAGCATCTCGGAGTT",
+      "competitor_window": "TTGCGTTATCCCAGTTTTGAGTGCTTGTGTTTCATTGGTTTTGTTAGATCGTGTCGTGGCTTCTTCGTTTTTTGATGTTCTCGGTGGTGGTGATTTAGTCGTGTTTCAGCATTTGTTTTGGTTTTTTGGTCATCCAGAAGTCTATGTGATCGTTTTGCCAGTTTTCGGTGTTGTCGGTTTTGTGCTGTCGTCGTTGCTTGGTTTTGT",
+      "model_local_score": 16,
+      "bioalign_local_score": 16,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 110,
+      "bioalign_unit_edit_dist": 110,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 86
+    },
+    {
+      "case_id": "BM04_standout08_ERR133_250352434_R1",
+      "desc": "benchmark_04 (08 truncated wild-10D guide cassette R1, 45bp)",
+      "competitor": "10D_cox1",
+      "strand": "-",
+      "ref_win_start": 701,
+      "q_len": 45,
+      "r_win_len": 85,
+      "query_string": "TCGACGCTCTTCCAGAAGTCTATGTGATCGTTTTACCAACATTCG",
+      "competitor_window": "GTTTCAGCATTTGTTTTGGTTTTTTGGTCATCCAGAAGTCTATGTGATCGTTTTGCCAGTTTTCGGTGTTGTCGGTTTTGTGCTG",
+      "model_local_score": 52,
+      "bioalign_local_score": 52,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 46,
+      "bioalign_unit_edit_dist": 46,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 9
+    },
+    {
+      "case_id": "BM04_standout08_ERR133_250352434_R1",
+      "desc": "benchmark_04 (08 truncated wild-10D guide cassette R1, 45bp)",
+      "competitor": "WILD10D_indep_guide_239850393_m1",
+      "strand": "-",
+      "ref_win_start": 0,
+      "q_len": 45,
+      "r_win_len": 74,
+      "query_string": "TCGACGCTCTTCCAGAAGTCTATGTGATCGTTTTACCAACATTCG",
+      "competitor_window": "GTTACTACATCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAA",
+      "model_local_score": 26,
+      "bioalign_local_score": 26,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 37,
+      "bioalign_unit_edit_dist": 37,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 17
+    },
+    {
+      "case_id": "BM04b_standout08_ERR133_250352434_CTG",
+      "desc": "benchmark_04 (08 assembled contig 326bp vs 10D_cox1 & indep guide cassette)",
+      "competitor": "10D_cox1",
+      "strand": "-",
+      "ref_win_start": 701,
+      "q_len": 326,
+      "r_win_len": 366,
+      "query_string": "TCGACGCTCTTCCAGAAGTCTATGTGATCGTTTTACCAACATTCGCTTTTCGTTCGGGGGAAATACCATGGGTTATTGCATACCCCCTTTCATGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTCCCCGAGGCTCTTGTGGGGGCCTGGTACAATAAAGCGAAGGGAAAACTTGATCACATAGACTCTCCTCATTTGAAGAACGGCGGGAGAGGCCGCGACCAGTGGCCTGGCCGAAAACTCCCCCCGGCCAATATCAACCCTCCCCTATGTTTGGTTTTACCCCAAAAAGGGGGGTAAAAAAATCGCAAACGGGGGAG",
+      "competitor_window": "GTTTCAGCATTTGTTTTGGTTTTTTGGTCATCCAGAAGTCTATGTGATCGTTTTGCCAGTTTTCGGTGTTGTCGGTTTTGTGCTGTCGTCGTTGCTTGGTTTTGTGGTTTTTAGTGTTTTTAGCATGGTTTTCAGCATTTGGGTCATTGTGTTTCTTGGCTTCTTTGTTTGAGTGCATCATATGTTCGTGGCTGGTTTAGACGTGGACAGTCGGGTTTATTTCGGTGTTATCACAGTTTTCATCGGTGTTCCAACGTGCATTAAGGTTCTTGGTTGGTTTTTTGCTTCGTATTTTTCGTCGTCTTGTTTTCTGGGGCTTTTCGTAGTTGTGGTTTTCATAGGTATGTTCCTTCTTGGCGGATTGAC",
+      "model_local_score": 52,
+      "bioalign_local_score": 52,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 199,
+      "bioalign_unit_edit_dist": 199,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 166
+    },
+    {
+      "case_id": "BM04b_standout08_ERR133_250352434_CTG",
+      "desc": "benchmark_04 (08 assembled contig 326bp vs 10D_cox1 & indep guide cassette)",
+      "competitor": "WILD10D_indep_guide_239850393_m1",
+      "strand": "-",
+      "ref_win_start": 0,
+      "q_len": 326,
+      "r_win_len": 251,
+      "query_string": "TCGACGCTCTTCCAGAAGTCTATGTGATCGTTTTACCAACATTCGCTTTTCGTTCGGGGGAAATACCATGGGTTATTGCATACCCCCTTTCATGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTCCCCGAGGCTCTTGTGGGGGCCTGGTACAATAAAGCGAAGGGAAAACTTGATCACATAGACTCTCCTCATTTGAAGAACGGCGGGAGAGGCCGCGACCAGTGGCCTGGCCGAAAACTCCCCCCGGCCAATATCAACCCTCCCCTATGTTTGGTTTTACCCCAAAAAGGGGGGTAAAAAAATCGCAAACGGGGGAG",
+      "competitor_window": "GTTACTACATCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCAATGGGTTATTGCATACCTGTTTTGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTCCCCGAGGCTCTTGTGGGGGCCTGGTGCAATATAGAGACCTACGAAAGACACCCCATGAGAACTCCTCATTTGAAGAACGGCGGGAGAGGCCGCGACCAGTGGCCTGGCCG",
+      "model_local_score": 282,
+      "bioalign_local_score": 282,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 136,
+      "bioalign_unit_edit_dist": 136,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 127
+    },
+    {
+      "case_id": "BM05_standout11_ERR133_5960219_R1",
+      "desc": "benchmark_05 (11 unresolved nad5_5p 23mer R1)",
+      "competitor": "10D_nad5_5p",
+      "strand": "+",
+      "ref_win_start": 148,
+      "q_len": 251,
+      "r_win_len": 89,
+      "query_string": "GTGCTGGCGTCCCTCTTTCGCTTCGTTCCACGGTCACTCGTTTGGGTTTGGATCGTGGTTGTTGTTTCTTTCGGTCCATCGTTTCTTTGCTGCGGTATTGTGGTCGGTTAGCGTCTTGGTGCCGACCCCATTGCCGTCAAGATTGAGGCCGTCACTTCCTCTGCTCGTGGTGTTGCCCTCACTCTGCTCTAGGTTCCTACACTCAATCGTCCGCTTGAGTTTTTGGATCTGTAAGCTTGGCATGGTGGCGC",
+      "competitor_window": "TTTCATTGTGTTTCAGGCTTTCAGGATGTTCGGTTTTTGTCTTCGTTTTCGTTTTGCCTTGTCGTTTTTGGATCGTGGTTGTTGTTTCT",
+      "model_local_score": 47,
+      "bioalign_local_score": 47,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 165,
+      "bioalign_unit_edit_dist": 165,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 165
+    },
+    {
+      "case_id": "BM05_standout11_ERR133_5960219_R1",
+      "desc": "benchmark_05 (11 unresolved nad5_5p 23mer R1)",
+      "competitor": "10D_nad5_stitched_5p_mid",
+      "strand": "+",
+      "ref_win_start": 148,
+      "q_len": 251,
+      "r_win_len": 291,
+      "query_string": "GTGCTGGCGTCCCTCTTTCGCTTCGTTCCACGGTCACTCGTTTGGGTTTGGATCGTGGTTGTTGTTTCTTTCGGTCCATCGTTTCTTTGCTGCGGTATTGTGGTCGGTTAGCGTCTTGGTGCCGACCCCATTGCCGTCAAGATTGAGGCCGTCACTTCCTCTGCTCGTGGTGTTGCCCTCACTCTGCTCTAGGTTCCTACACTCAATCGTCCGCTTGAGTTTTTGGATCTGTAAGCTTGGCATGGTGGCGC",
+      "competitor_window": "TTTCATTGTGTTTCAGGCTTTCAGGATGTTCGGTTTTTGTCTTCGTTTTCGTTTTGCCTTGTCGTTTTTGGATCGTGGTTGTTGTTTCTCGCCTGTTTTTGTGTGTCGTGGCTGTCTTTTTGCGTTGTGTCTTGTCGTCGGTTTTGTTTGGTGTTTTTCTCTCTGGTTTGTTTGTCGCTGCTTTCTTGGCTTTTGTGGTGTCGTTTTTTGGCTTATTTTTGTGCTGCTCCAAGTCTTGTGTTTTTGGTCTTCACGTGTGGTTACCGGATGCTATGGAGGGACCAGTACCAG",
+      "model_local_score": 47,
+      "bioalign_local_score": 47,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 138,
+      "bioalign_unit_edit_dist": 138,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 106
+    },
+    {
+      "case_id": "BM06_standout14_ERR115_41623530_R2",
+      "desc": "benchmark_06 (14 unresolved T3 nad5_mid R2)",
+      "competitor": "10D_nad5_mid",
+      "strand": "+",
+      "ref_win_start": 0,
+      "q_len": 250,
+      "r_win_len": 290,
+      "query_string": "TTACATGTTCATCCAACAATTACGGAAGTCAGTGAAAAAACTAAAAGTGTATATCTCAGTGCAGGGCGGTTAAAAGAGACTGTAGCGTGCGGTACCGTGGGTGAATCAGATGGGATTTTTAGAGCGAATTGGGGGAAAGTGGGGGTGTGTGGGGGGGTGTTGTCTGGGGGTCTGGGGGGGCGTGTCGGCGGGGTGCGGTGTGGGCTGGGTCTTGGGTCGCGCGGGCGTCGCGGTGGGGTCCCTGTGGTGG",
+      "competitor_window": "TCTTCGTTTTCGTTTTGCCTTGTAGTTTTTGGATCGTGGTTGTTGTTTCTCGCCTGTTTTTGTGTGTCGTGGCTGTCTTTTTGCGTTGTGTCTTGTCGTCGGTTTTGTTTGGTGTTTTTCTCTCTGGTTTGTTTGTCGCTGCTTTCTTGGCTTTTGTGGTGTCGTTTTTTGGCTTATTTTTGTGCTGCTCCAAGTCTTGTGTTTTTGGTCTTCACGTGTGGTTACCGGATGCTATGGAGGGACCAGTACCAGTTTCTTCGTTGATTCATGCAGCTACGTTGGTTGTAGCA",
+      "model_local_score": 14,
+      "bioalign_local_score": 14,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 156,
+      "bioalign_unit_edit_dist": 156,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 131
+    },
+    {
+      "case_id": "REC_nad7_t1_30_1_ERR133_239850393_m1",
+      "desc": "recovered nad7_5p t1_30 #1 (239850393.1 m1)",
+      "competitor": "10D_nad7_5p",
+      "strand": "+",
+      "ref_win_start": 15,
+      "q_len": 251,
+      "r_win_len": 291,
+      "query_string": "GTTACTACATCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCAATGGGTTATTGCATACCTGTTTTGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTCCCCGAGGCTCTTGTGGGGGCCTGGTGCAATATAGAGACCTACGAAAGACACCCCATGAGAACTCCTCATTTGAAGAACGGCGGGAGAGGCCGCGACCAGTGGCCTGGCCG",
+      "competitor_window": "TTTTCAGTCGTTTTTACGCTTTTCTTTCGGTCCTCAACATCCTGCTTCTCATGGTGTGCTTGTCGTTTTGTTGGTGCTTTTCGGTGATTTTGTTTCGTTTGTGGACGTTTTCATAGGCTTTTTGCATCGTTCGTCTGAGTTCGTATCGGCTTTTCGTGTTTTTGACGGCATTTTGGGTTATGTGGATCGTTTTGATTATTGTTCGGTTGTTGCTTGTGAGTTCGTTTTTGTTCTTGCTTTTGAGTCGTTGGCTTTTTCGTGCATTTCTCGGTGTCGTTTTGGTTTGCTTGA",
+      "model_local_score": 60,
+      "bioalign_local_score": 60,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 153,
+      "bioalign_unit_edit_dist": 153,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 123
+    },
+    {
+      "case_id": "REC_nad7_t1_30_1_ERR133_239850393_m1",
+      "desc": "recovered nad7_5p t1_30 #1 (239850393.1 m1)",
+      "competitor": "WILD10D_indep_guide_249163588_m2",
+      "strand": "-",
+      "ref_win_start": 0,
+      "q_len": 251,
+      "r_win_len": 207,
+      "query_string": "CGGCCAGGCCACTGGTCGCGGCCTCTCCCGCCGTTCTTCAAATGAGGAGTTCTCATGGGGTGTCTTTCGTAGGTCTCTATATTGCACCAGGCCCCCACAAGAGCCTCGGGGACGTGACCCGCTCGTTCTTGCTCCCCTTATTCCATACCAAAACAGGTATGCAATAACCCATTGGTATTTCCCCCGAACGAATAGAGACGATAAAACGACAAGCACACCATGAGAAGCAGGAAGAGCGTCGATGTAGTAAC",
+      "competitor_window": "AAATGAGGAGTTCTCATGGTGTGTCTTTCGTAGGTCTCTATATTGTACCAGGCCCCCACAAGAGCCTCGGGGACGTGACCCGCTCGTTCTTGCTCCCCTTATTCCATACCATGAAAGGGGGTATGCAATAACCCATGGTATTTCCCCCGAACGAATAGAGACGATAAAACGACAAGCACACCATGAGAAGCAGGAAGAGCGTCGATG",
+      "model_local_score": 369,
+      "bioalign_local_score": 369,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 54,
+      "bioalign_unit_edit_dist": 54,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 54
+    },
+    {
+      "case_id": "REC_nad7_t1_30_2_ERR133_249163588_m1",
+      "desc": "recovered nad7_5p t1_30 #2 (249163588.1 m1)",
+      "competitor": "10D_nad7_5p",
+      "strand": "+",
+      "ref_win_start": 0,
+      "q_len": 251,
+      "r_win_len": 198,
+      "query_string": "TACCTGGGGGGTCGGGGGGGGTCTGGGGGGGTCGGCAAATTGGGGTTTTGGGGGGTACAGAGAAAGGGGGGGTAGCGCTTCATTTTTTTGCGTCGGATCGATCACGACGTTACTACATCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCATGGGTTATTGCATACCCCCTTTCATGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTC",
+      "competitor_window": "ATCTCGTTTAGTAGTTTTTCAGTCGTTTTTACGCTTTTCTTTCGGTCCTCAACATCCTGCTTCTCATGGTGTGCTTGTCGTTTTGTTGGTGCTTTTCGGTGATTTTGTTTCGTTTGTGGACGTTTTCATAGGCTTTTTGCATCGTTCGTCTGAGTTCGTATCGGCTTTTCGTGTTTTTGACGGCATTTTGGGTTATGT",
+      "model_local_score": 60,
+      "bioalign_local_score": 60,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 134,
+      "bioalign_unit_edit_dist": 134,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 132
+    },
+    {
+      "case_id": "REC_nad7_t1_30_2_ERR133_249163588_m1",
+      "desc": "recovered nad7_5p t1_30 #2 (249163588.1 m1)",
+      "competitor": "WILD10D_indep_guide_239850393_m1",
+      "strand": "+",
+      "ref_win_start": 0,
+      "q_len": 251,
+      "r_win_len": 163,
+      "query_string": "TACCTGGGGGGTCGGGGGGGGTCTGGGGGGGTCGGCAAATTGGGGTTTTGGGGGGTACAGAGAAAGGGGGGGTAGCGCTTCATTTTTTTGCGTCGGATCGATCACGACGTTACTACATCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCATGGGTTATTGCATACCCCCTTTCATGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTC",
+      "competitor_window": "GTTACTACATCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCAATGGGTTATTGCATACCTGTTTTGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTCCCCGAGGCTCTTGTGGGGGCCT",
+      "model_local_score": 251,
+      "bioalign_local_score": 251,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 136,
+      "bioalign_unit_edit_dist": 136,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 114
+    },
+    {
+      "case_id": "REC_nad7_t1_30_3_ERR133_249163588_m2",
+      "desc": "recovered nad7_5p t1_30 #3 (249163588.1 m2)",
+      "competitor": "10D_nad7_5p",
+      "strand": "-",
+      "ref_win_start": 22,
+      "q_len": 207,
+      "r_win_len": 247,
+      "query_string": "CATCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCATGGGTTATTGCATACCCCCTTTCATGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTCCCCGAGGCTCTTGTGGGGGCCTGGTACAATATAGAGACCTACGAAAGACACACCATGAGAACTCCTCATTT",
+      "competitor_window": "TCGTTTTTACGCTTTTCTTTCGGTCCTCAACATCCTGCTTCTCATGGTGTGCTTGTCGTTTTGTTGGTGCTTTTCGGTGATTTTGTTTCGTTTGTGGACGTTTTCATAGGCTTTTTGCATCGTTCGTCTGAGTTCGTATCGGCTTTTCGTGTTTTTGACGGCATTTTGGGTTATGTGGATCGTTTTGATTATTGTTCGGTTGTTGCTTGTGAGTTCGTTTTTGTTCTTGCTTTTGAGTCGTTGGCTT",
+      "model_local_score": 60,
+      "bioalign_local_score": 60,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 126,
+      "bioalign_unit_edit_dist": 126,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 97
+    },
+    {
+      "case_id": "REC_nad7_t1_30_3_ERR133_249163588_m2",
+      "desc": "recovered nad7_5p t1_30 #3 (249163588.1 m2)",
+      "competitor": "WILD10D_indep_guide_239850393_m1",
+      "strand": "-",
+      "ref_win_start": 0,
+      "q_len": 207,
+      "r_win_len": 232,
+      "query_string": "CATCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCATGGGTTATTGCATACCCCCTTTCATGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTCCCCGAGGCTCTTGTGGGGGCCTGGTACAATATAGAGACCTACGAAAGACACACCATGAGAACTCCTCATTT",
+      "competitor_window": "GTTACTACATCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCAATGGGTTATTGCATACCTGTTTTGGTATGGAATAAGGGGAGCAAGAACGAGCGGGTCACGTCCCCGAGGCTCTTGTGGGGGCCTGGTGCAATATAGAGACCTACGAAAGACACCCCATGAGAACTCCTCATTTGAAGAACGGCGGGAGAGGCC",
+      "model_local_score": 369,
+      "bioalign_local_score": 369,
+      "local_score_exact_match_bio": true,
+      "model_unit_edit_dist": 35,
+      "bioalign_unit_edit_dist": 35,
+      "unit_edit_exact_match_bio": true,
+      "semiglobal_edit_dist": 8
+    }
+  ],
+  "paralog_mito_reject_summary": {
+    "decision": "excluded_at_budget",
+    "budget": 30,
+    "reject_cost": 24,
+    "coverage_envelopes": [
+      {
+        "maximum_molecules": 0,
+        "minimum_molecules": 0
+      },
+      {
+        "maximum_molecules": 0,
+        "minimum_molecules": 0
+      },
+      {
+        "maximum_molecules": 0,
+        "minimum_molecules": 0
+      },
+      {
+        "maximum_molecules": 1,
+        "minimum_molecules": 1
+      },
+      {
+        "maximum_molecules": 3,
+        "minimum_molecules": 3
+      }
+    ]
+  },
+  "paralog_posctrl_accept_summary": {
+    "decision": "required_at_budget",
+    "budget": 30,
+    "accept_cost": 24,
+    "coverage_envelopes": [
+      {
+        "maximum_molecules": 1,
+        "minimum_molecules": 1
+      },
+      {
+        "maximum_molecules": 3,
+        "minimum_molecules": 3
+      },
+      {
+        "maximum_molecules": 1,
+        "minimum_molecules": 1
+      }
+    ]
+  },
+  "locus_adjudication_summary": {
+    "rev2_adj_BM03_RPB1_real_snp": {
+      "budget": 5,
+      "loci": [
+        {
+          "allele": "A",
+          "end": 21,
+          "start": 20
+        }
+      ],
+      "read": "CTGATCCTGGAGATGTACGGACCTCACCCCGTCGGCGACTTCTTC",
+      "reference": "CTGATCCTGGAGATGTACGGGCCTCACCCCGTCGGCGACTTCTTC",
+      "decisions": [
+        {
+          "accept": {
+            "cost": 3,
+            "path": "====================X========================"
+          },
+          "reject": null,
+          "status": "required_at_budget"
+        }
+      ]
+    },
+    "rev2_adj_BM01_Karenia_vs_HM067004": {
+      "budget": 8,
+      "loci": [
+        {
+          "allele": "G",
+          "end": 21,
+          "start": 20
+        }
+      ],
+      "read": "GCATAATAATTTCTGGAATAGCACAAAAATTAATCTTTGGGAATC",
+      "reference": "GCATAATAATTTCTGGAATAACACAAAAATTAATCTTTGGGAACC",
+      "decisions": [
+        {
+          "accept": {
+            "cost": 6,
+            "path": "====================X======================X="
+          },
+          "reject": null,
+          "status": "required_at_budget"
+        }
+      ]
+    },
+    "rev2_adj_BM01_Karenia_vs_10D_cox1_reject": {
+      "budget": 12,
+      "loci": [
+        {
+          "allele": "T",
+          "end": 21,
+          "start": 20
+        }
+      ],
+      "read": "TCAACACTTATTTTGGTTTTTTGGTCATCCAGAAGTTTACATCTTAATAA",
+      "reference": "TCAGCATTTGTTTTGGTTTTTTGGTCATCCAGAAGTCTATGTGATCGTTT",
+      "decisions": [
+        {
+          "accept": null,
+          "reject": null,
+          "status": "exceeds_budget"
+        }
+      ]
+    },
+    "rev2_adj_nad7_t1_30_vs_10D_nad7_5p_reject": {
+      "budget": 15,
+      "loci": [
+        {
+          "allele": "T",
+          "end": 11,
+          "start": 10
+        }
+      ],
+      "read": "TCGACGCTCTTCCTGCTTCTCATGGTGTGCTTGTCGTTTTATCGTCTCTA",
+      "reference": "GTCCTCAACATCCTGCTTCTCATGGTGTGCTTGTCGTTTTGTTGGTGCTT",
+      "decisions": [
+        {
+          "accept": null,
+          "reject": null,
+          "status": "exceeds_budget"
+        }
+      ]
+    },
+    "rev2_adj_nad7_t1_30_vs_indep_guide_accept": {
+      "budget": 10,
+      "loci": [
+        {
+          "allele": "A",
+          "end": 46,
+          "start": 45
+        }
+      ],
+      "read": "TGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCAATGGGTTATTGCATA",
+      "reference": "TGTGCTTGTCGTTTTATCGTCTCTATTCGTTCGGGGGAAATACCATGGGTTATTGCATAC",
+      "decisions": [
+        {
+          "accept": null,
+          "reject": {
+            "cost": 8,
+            "path": "============================================I===============D"
+          },
+          "status": "excluded_at_budget"
+        }
+      ]
+    }
+  }
+}

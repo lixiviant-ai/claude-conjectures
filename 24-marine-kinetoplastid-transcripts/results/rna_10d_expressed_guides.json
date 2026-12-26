@@ -1,0 +1,1832 @@
+{
+  "run_accession": "SRR35609890",
+  "flank_motif_mrna_sense": "ATTCGTTCGGGGGGAAATACCA",
+  "flank_motif_guide_sense": "TGGTATTTCCCCCCGAACGAAT",
+  "total_flank_positive_spots": 879,
+  "rf_strand_counts": {
+    "guide_sense_RF": 840,
+    "other": 32,
+    "antisense_to_guide_RF": 7
+  },
+  "distinct_expressed_guide_clusters": 289,
+  "nearly_complete_distinct_guides": 106,
+  "nearly_complete_exact_match_ge15nt": 62,
+  "nearly_complete_exact_match_ge18nt": 47,
+  "nearly_complete_exact_match_ge20nt": 33,
+  "reversed_control_matches_ge15_18_20nt": [
+    3,
+    0,
+    0
+  ],
+  "distinct_guides_ge16nt_by_gene": {
+    "control:10D_atp6_b": 3,
+    "control:10D_cr4_cox1tail": 4,
+    "control:10D_rps12": 5,
+    "target:10D_cob_stitched_5p_3p": 20,
+    "target:10D_cox1": 20,
+    "target:10D_cox1_alt5p": 7,
+    "target:10D_nad1_5p": 1,
+    "target:10D_nad5_stitched_5p_mid": 12,
+    "target:10D_nad7_3p": 4,
+    "target:10D_nad7_5p": 11
+  },
+  "guide_template_3p_ends_by_gene": {
+    "10D_atp6_b": [
+      7,
+      217,
+      251
+    ],
+    "10D_cob_stitched_5p_3p": [
+      10,
+      14,
+      68,
+      140,
+      167,
+      170,
+      234,
+      237,
+      285,
+      287,
+      293,
+      315,
+      402,
+      463,
+      525,
+      619,
+      802,
+      816,
+      850,
+      879
+    ],
+    "10D_cox1": [
+      51,
+      91,
+      107,
+      173,
+      174,
+      175,
+      177,
+      178,
+      199,
+      360,
+      361,
+      608,
+      849,
+      951,
+      1165,
+      1447,
+      1475,
+      1574
+    ],
+    "10D_cox1_alt5p": [
+      289,
+      296,
+      321,
+      333,
+      339,
+      425,
+      438
+    ],
+    "10D_cr4_cox1tail": [
+      55,
+      72,
+      189,
+      231
+    ],
+    "10D_nad1_5p": [
+      45
+    ],
+    "10D_nad5_stitched_5p_mid": [
+      62,
+      85,
+      108,
+      163,
+      208,
+      222,
+      467,
+      474,
+      607,
+      626,
+      639
+    ],
+    "10D_nad7_3p": [
+      1,
+      34,
+      197
+    ],
+    "10D_nad7_5p": [
+      73,
+      160,
+      170,
+      299,
+      531,
+      589,
+      609,
+      611,
+      719,
+      761,
+      764
+    ],
+    "10D_rps12": [
+      21,
+      41,
+      66,
+      70,
+      98
+    ]
+  },
+  "top_guides": [
+    {
+      "n_reads": 59,
+      "n_guide_sense": 58,
+      "has_utail": true,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "TACCATTTTTGTCGTTTCGTTTGACACCCATGCGCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 26,
+      "n_guide_sense": 26,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "GATCTCGTTGATGAGGGTATCAACTAATGGAACCAA",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 17,
+        "mrna_start_0based": 361,
+        "mrna_end_0based": 378,
+        "dist_to_flank": 15
+      }
+    },
+    {
+      "n_reads": 21,
+      "n_guide_sense": 21,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "GTCGAGTTGGTGCATGTCGTAGCCTTTATTTCGATCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad5_stitched_5p_mid",
+        "match_len": 20,
+        "mrna_start_0based": 62,
+        "mrna_end_0based": 82,
+        "dist_to_flank": 18
+      }
+    },
+    {
+      "n_reads": 14,
+      "n_guide_sense": 14,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "TTCGGTTTTTGTAACGTGTCATGACCTAATGATGATAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 23,
+        "mrna_start_0based": 173,
+        "mrna_end_0based": 196,
+        "dist_to_flank": 15
+      }
+    },
+    {
+      "n_reads": 14,
+      "n_guide_sense": 14,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 34,
+      "insert": "CGATCTCGCGTTGTTGTAGCCTTAATGACACTAA",
+      "match": null
+    },
+    {
+      "n_reads": 13,
+      "n_guide_sense": 13,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 34,
+      "insert": "CTGGTGATGATTTTCGGCTCTACCATGCAGACAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 16,
+        "mrna_start_0based": 199,
+        "mrna_end_0based": 215,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 12,
+      "n_guide_sense": 12,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "GCTTGTTTTCTGCTTCGTCTCAACCTAATTCGGCACAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_3p",
+        "match_len": 16,
+        "mrna_start_0based": 1,
+        "mrna_end_0based": 17,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 12,
+      "n_guide_sense": 12,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "TTCAAGCGTTTGGTCGCTTTTAATAACATTTTCGCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 12,
+      "n_guide_sense": 12,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 34,
+      "insert": "CTGGCTTTTCGTCTTCTTCACCTATTTTCGCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 11,
+      "n_guide_sense": 11,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "TTCGGTTGATCTCAGTCGCACTTATTACTTGATCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cob_stitched_5p_3p",
+        "match_len": 18,
+        "mrna_start_0based": 68,
+        "mrna_end_0based": 86,
+        "dist_to_flank": 18
+      }
+    },
+    {
+      "n_reads": 10,
+      "n_guide_sense": 10,
+      "has_utail": true,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "TGCTGTCTTGGTTTTGTTGTACTCTCTAACTTGCACAT",
+      "match": null
+    },
+    {
+      "n_reads": 9,
+      "n_guide_sense": 9,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "CTCGGTTTTTGTAACGTGTCACAATTTAATGATGCTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 20,
+        "mrna_start_0based": 174,
+        "mrna_end_0based": 194,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 9,
+      "n_guide_sense": 9,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "TATCGGTGTTTTCCTTTTCGCTACCTAAGAGCACAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_3p",
+        "match_len": 19,
+        "mrna_start_0based": 34,
+        "mrna_end_0based": 53,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 9,
+      "n_guide_sense": 9,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "CGGTGTTGTTTTCGGTCTCACAATAATCTAGCACAT",
+      "match": {
+        "role": "control",
+        "pid": "10D_atp6_b",
+        "match_len": 19,
+        "mrna_start_0based": 251,
+        "mrna_end_0based": 270,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 9,
+      "n_guide_sense": 7,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 34,
+      "insert": "TACGTTTTCGGTTTCTCTTCACACCATTAGCTAA",
+      "match": {
+        "role": "target",
+        "pid": "10D_cob_stitched_5p_3p",
+        "match_len": 20,
+        "mrna_start_0based": 10,
+        "mrna_end_0based": 30,
+        "dist_to_flank": 14
+      }
+    },
+    {
+      "n_reads": 8,
+      "n_guide_sense": 8,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 35,
+      "insert": "TGTGGTCGTCTGTGTTTTTACATACAGTTCACCAT",
+      "match": null
+    },
+    {
+      "n_reads": 8,
+      "n_guide_sense": 8,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 33,
+      "insert": "CATTTTTGTCGTTTCATTTAATACCACAGCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 7,
+      "n_guide_sense": 7,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "GTTTTCGGTCTCGTGGTAGCCTAATAATTCGCACAT",
+      "match": null
+    },
+    {
+      "n_reads": 7,
+      "n_guide_sense": 7,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 35,
+      "insert": "CCTGGTCTTTGTCGTTTTATCTATAATTGGACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1_alt5p",
+        "match_len": 17,
+        "mrna_start_0based": 321,
+        "mrna_end_0based": 338,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 7,
+      "n_guide_sense": 7,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 33,
+      "insert": "CTTGGCTTTTTCGCACATTTCTAAGATTACCAT",
+      "match": null
+    },
+    {
+      "n_reads": 6,
+      "n_guide_sense": 6,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 39,
+      "insert": "GTCGTTTGTTCTTGGTAGGTTCAATAATTACTTGCACAT",
+      "match": null
+    },
+    {
+      "n_reads": 6,
+      "n_guide_sense": 6,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "TTGGTTTTTTGTCCCAGTTGTAACAACAATTTGCACAT",
+      "match": null
+    },
+    {
+      "n_reads": 6,
+      "n_guide_sense": 6,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 34,
+      "insert": "TCTCATCGATTTCCTCCTTCACACATTTCGCTAA",
+      "match": null
+    },
+    {
+      "n_reads": 5,
+      "n_guide_sense": 5,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "TGCGTTCGGTTTGCAGTGGTATCAAACCATTTGTCCAT",
+      "match": null
+    },
+    {
+      "n_reads": 5,
+      "n_guide_sense": 5,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "TCTGTTTTTGGTGTGGTTTTTACAATAACTTTCACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1_alt5p",
+        "match_len": 21,
+        "mrna_start_0based": 339,
+        "mrna_end_0based": 360,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 5,
+      "n_guide_sense": 5,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 35,
+      "insert": "GTCTTTTCGTTTTCTCATTTACCTACTAGCACTAT",
+      "match": {
+        "role": "control",
+        "pid": "10D_rps12",
+        "match_len": 16,
+        "mrna_start_0based": 70,
+        "mrna_end_0based": 86,
+        "dist_to_flank": 19
+      }
+    },
+    {
+      "n_reads": 5,
+      "n_guide_sense": 5,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 34,
+      "insert": "TTCGTTTTCTGTTTCCACACTAACATTGCACTAT",
+      "match": {
+        "role": "control",
+        "pid": "10D_cr4_cox1tail",
+        "match_len": 16,
+        "mrna_start_0based": 72,
+        "mrna_end_0based": 88,
+        "dist_to_flank": 18
+      }
+    },
+    {
+      "n_reads": 5,
+      "n_guide_sense": 5,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 33,
+      "insert": "GTTTGCTGGAGTTACGTATCCCAATCTGACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_5p",
+        "match_len": 17,
+        "mrna_start_0based": 761,
+        "mrna_end_0based": 778,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 5,
+      "n_guide_sense": 5,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 33,
+      "insert": "CTCGTTATCCCAGTTTTAAACACTTGTCGCTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 15,
+        "mrna_start_0based": 602,
+        "mrna_end_0based": 617,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 5,
+      "n_guide_sense": 5,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 29,
+      "insert": "GTCTTGCTTCTTTAAACACAGATGCACAT",
+      "match": null
+    },
+    {
+      "n_reads": 4,
+      "n_guide_sense": 4,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 92,
+      "insert": "CACCGAGATCTACACATCGCCGCTGACACTCTTTCCCTACACGACGCTCTTCCGATCTTTTGTCGTTTTCGGTTCAATTAAATCAGCACTAT",
+      "match": null
+    },
+    {
+      "n_reads": 4,
+      "n_guide_sense": 4,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 39,
+      "insert": "GGTGTCTGTGCGTGCTTTTGTATTTCTAACGTTTACCAT",
+      "match": null
+    },
+    {
+      "n_reads": 4,
+      "n_guide_sense": 4,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "GTTTGCATTGGTTTTTCTTATCTCAACTTTCACCAT",
+      "match": null
+    },
+    {
+      "n_reads": 4,
+      "n_guide_sense": 4,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 35,
+      "insert": "GTTAAGTTTCCCGTTTTTCCACAACATGACGCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 4,
+      "n_guide_sense": 4,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 34,
+      "insert": "GTGGTTGTTGTTTCTCGCTCATAATTGTTACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad5_stitched_5p_mid",
+        "match_len": 18,
+        "mrna_start_0based": 222,
+        "mrna_end_0based": 240,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 4,
+      "n_guide_sense": 4,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 33,
+      "insert": "GGCGAGGTCATTGCTATAATTACAGTTCACTAT",
+      "match": null
+    },
+    {
+      "n_reads": 4,
+      "n_guide_sense": 4,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 30,
+      "insert": "GGTTTCGAGTTCATTATACCACTCGCTTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_5p",
+        "match_len": 15,
+        "mrna_start_0based": 717,
+        "mrna_end_0based": 732,
+        "dist_to_flank": 15
+      }
+    },
+    {
+      "n_reads": 4,
+      "n_guide_sense": 4,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 28,
+      "insert": "GTTCCTTCTTGACAAACTAACAGCACAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 96,
+      "insert": "CCACCGAGATCTACACATCGCCGCTGACACTCTTTCCCTACACGACGCTCGTCCGATCTGTTTCTTGGTGTTTGTCTCGACCTAATTCGTTGCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": true,
+      "is_nearly_complete": true,
+      "insert_len": 40,
+      "insert": "GTTTCCCGTTTTTCCATGATTTGATTAATTACCAGCACAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 40,
+      "insert": "CTTGTCGTTTTGTTGGTGCTTTTCAACAATTCGTCGCTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_5p",
+        "match_len": 24,
+        "mrna_start_0based": 73,
+        "mrna_end_0based": 97,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "GTCGCTTTTAGTACCATTTTTATCATAACGTTTACCAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "TCTCGGCTTTTCGTGTTTTTAACAACATTTTAGCACAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_5p",
+        "match_len": 18,
+        "mrna_start_0based": 160,
+        "mrna_end_0based": 178,
+        "dist_to_flank": 18
+      }
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "GTCGTTTCGTGTTCTTCGTCGATTAACCTCTGCACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cob_stitched_5p_3p",
+        "match_len": 21,
+        "mrna_start_0based": 315,
+        "mrna_end_0based": 336,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 37,
+      "insert": "CGTTCTTTTCTGCGTTGTGTTAACCAATTTAAGCTAT",
+      "match": {
+        "role": "control",
+        "pid": "10D_atp6_b",
+        "match_len": 22,
+        "mrna_start_0based": 7,
+        "mrna_end_0based": 29,
+        "dist_to_flank": 15
+      }
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 37,
+      "insert": "CTGCTTTGTGTCAGTGGTTTCAACTACCTTGCTCTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_5p",
+        "match_len": 22,
+        "mrna_start_0based": 609,
+        "mrna_end_0based": 631,
+        "dist_to_flank": 15
+      }
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 37,
+      "insert": "CCCAGTTTTGAGTGCTTGTATCCCATTAGTTCACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 19,
+        "mrna_start_0based": 608,
+        "mrna_end_0based": 627,
+        "dist_to_flank": 18
+      }
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "TGCTGGAGTTACGTGTTTCAACCTCAATTCGACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_5p",
+        "match_len": 19,
+        "mrna_start_0based": 764,
+        "mrna_end_0based": 783,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "TCGTTGTTTTGTTCGTCTTCATTAACATGGCACTAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 35,
+      "insert": "GGAGTTGAGGTTTGTCTCCATAATAACTTGCACAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 34,
+      "insert": "TGTGTCAGTTTCGTTTTACAACAATATCTACCAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 34,
+      "insert": "TTTTGCTTGTGGCTTTTCGACTAACTTCGCACAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 33,
+      "insert": "GTGGCTTTTCGTCTTCTCCATAAATTTCGCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 33,
+      "insert": "TTCGTTTAGTGGCTGGCATACACCCATCGCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 32,
+      "insert": "GTTATTGTGGCTTTTCAACAACCATGGACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_5p",
+        "match_len": 15,
+        "mrna_start_0based": 375,
+        "mrna_end_0based": 390,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 31,
+      "insert": "CATCGATTTCTTTCTACACACATTTCGCTAA",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad1_5p",
+        "match_len": 15,
+        "mrna_start_0based": 10,
+        "mrna_end_0based": 25,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 29,
+      "insert": "GTTGTCGTTAGGCACTATAATCGGACCAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 28,
+      "insert": "GCGTTATCCCAATTAATAAATGCTCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 3,
+      "n_guide_sense": 3,
+      "has_utail": false,
+      "is_nearly_complete": false,
+      "insert_len": 27,
+      "insert": "CTTTTTCTTATCTACACCGTTTACCAA",
+      "match": null
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 1,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 43,
+      "insert": "TCTGGCATTTGGTATTTTGTGTTTTCGATATCAACAGGACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 24,
+        "mrna_start_0based": 51,
+        "mrna_end_0based": 75,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 41,
+      "insert": "CGATCTGTTTTCATGTCGTTGGAACCTCAATTGTGCACTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cob_stitched_5p_3p",
+        "match_len": 17,
+        "mrna_start_0based": 237,
+        "mrna_end_0based": 254,
+        "dist_to_flank": 19
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 39,
+      "insert": "GGGAGTTTTCAGTCATCGTTTTGACAACATTCGCACTAT",
+      "match": {
+        "role": "control",
+        "pid": "10D_cr4_cox1tail",
+        "match_len": 22,
+        "mrna_start_0based": 231,
+        "mrna_end_0based": 253,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 39,
+      "insert": "CGGCTTTGTGTTTTTCGTTTCGCTCTCCATTTCACACAT",
+      "match": {
+        "role": "control",
+        "pid": "10D_cr4_cox1tail",
+        "match_len": 21,
+        "mrna_start_0based": 55,
+        "mrna_end_0based": 76,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 39,
+      "insert": "GAGGGTTTGTCTTGGCGTTAGTTTCCATAATGTCGCTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cob_stitched_5p_3p",
+        "match_len": 23,
+        "mrna_start_0based": 140,
+        "mrna_end_0based": 163,
+        "dist_to_flank": 15
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 39,
+      "insert": "CGGCAGTGTTGGTGTTTTGTCTAATTATTTCGTTACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 21,
+        "mrna_start_0based": 1475,
+        "mrna_end_0based": 1496,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 39,
+      "insert": "CGATCTGGGTTTTTGGATTTCGAACTTATACTGGACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1_alt5p",
+        "match_len": 17,
+        "mrna_start_0based": 296,
+        "mrna_end_0based": 313,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "GTCGTTTTTGGATCGTGGTTATCATTTCTCATCGCTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad5_stitched_5p_mid",
+        "match_len": 20,
+        "mrna_start_0based": 208,
+        "mrna_end_0based": 228,
+        "dist_to_flank": 18
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "GTGGTCTTTTCGTTTGTTCCACCATAACATTTCGCTAT",
+      "match": null
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "GCTTTGTGTCAGTGGTTTCAGATACCTAATTGCAACAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_5p",
+        "match_len": 21,
+        "mrna_start_0based": 611,
+        "mrna_end_0based": 632,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "GATCTGTTTTTCGTATCTTTTTATCCCACATCGACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cob_stitched_5p_3p",
+        "match_len": 17,
+        "mrna_start_0based": 525,
+        "mrna_end_0based": 542,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "TTCTCGTTTGTTTTCAGCGTATCATAAACTTGGACCAT",
+      "match": {
+        "role": "control",
+        "pid": "10D_rps12",
+        "match_len": 20,
+        "mrna_start_0based": 21,
+        "mrna_end_0based": 41,
+        "dist_to_flank": 18
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 38,
+      "insert": "CGATCTGGTTTTCGGCTTTTTCATAAACATTGCACTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad5_stitched_5p_mid",
+        "match_len": 17,
+        "mrna_start_0based": 626,
+        "mrna_end_0based": 643,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 37,
+      "insert": "TCGGTGTTTTCAGTGGTCTGACCATAATCGTTGCTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 20,
+        "mrna_start_0based": 1165,
+        "mrna_end_0based": 1185,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 37,
+      "insert": "TGGTAGTTTTGTTGCTTTGTAATTAACAGAGGACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad1_5p",
+        "match_len": 20,
+        "mrna_start_0based": 45,
+        "mrna_end_0based": 65,
+        "dist_to_flank": 17
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 37,
+      "insert": "CTTGTTTTCTGCTTCGTCTCAACCTAATTCAGCACAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_nad7_3p",
+        "match_len": 16,
+        "mrna_start_0based": 1,
+        "mrna_end_0based": 17,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 37,
+      "insert": "CGTGTTTCTTGGCTTCTTTATTTAAATACATCACCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 18,
+        "mrna_start_0based": 849,
+        "mrna_end_0based": 867,
+        "dist_to_flank": 18
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "GTCGTCTGTGGTTTTTCATGAACAATTATCGCTTAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cob_stitched_5p_3p",
+        "match_len": 20,
+        "mrna_start_0based": 170,
+        "mrna_end_0based": 190,
+        "dist_to_flank": 16
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "CTTCGTGTTCGTTATCTTACATATTTAGTTTACCAT",
+      "match": null
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "TTCGGTTTTTGTAACGTATCATAACATTGGTCTCAT",
+      "match": {
+        "role": "target",
+        "pid": "10D_cox1",
+        "match_len": 17,
+        "mrna_start_0based": 173,
+        "mrna_end_0based": 190,
+        "dist_to_flank": 19
+      }
+    },
+    {
+      "n_reads": 2,
+      "n_guide_sense": 2,
+      "has_utail": false,
+      "is_nearly_complete": true,
+      "insert_len": 36,
+      "insert": "GTGGATTTCAAGAGAGTTGCCACATTATTTCGATAT",
+      "match": null
+    }
+  ],
+  "rf_strand_called_spots": 847,
+  "guide_sense_spots": 840,
+  "antisense_spots": 7,
+  "orientation_ambiguous_spots": 32,
+  "schema_fix_note": "Rev 1 encoded total_flank_positive_spots=847 (=len(guide_spots) after continuing past 'other') while rf_strand_counts summed to 879 (840+7+32). Fixed explicitly here so totals reconcile identically.",
+  "reconciliation_62_106_vs_113_128": {
+    "exact_15mer_flank_counts": {
+      "total_exact15_spots": 847,
+      "rf_strand_breakdown": {
+        "guide_sense_RF": 840,
+        "antisense_to_guide_RF": 7
+      }
+    },
+    "relaxed_12mer_flank_counts": {
+      "total_relaxed12_spots": 1233,
+      "rf_strand_breakdown": {
+        "guide_sense_RF": 1146,
+        "antisense_to_guide_RF": 87
+      },
+      "additional_relaxed_spots_beyond_exact15": 386
+    },
+    "parameter_sweep_10_configs": [
+      {
+        "config": "A_rev1_exact15_baseline",
+        "n_spots_in": 847,
+        "n_clusters": 288,
+        "n_nearly_complete": 105,
+        "exact_ge15": 62,
+        "exact_ge15_pct": 59.05,
+        "exact_ge18": 47,
+        "gu_wobble_0mm_ge15": 72,
+        "gu_wobble_0mm_ge15_pct": 68.57,
+        "gu_wobble_0mm_ge18": 63,
+        "gu_wobble_1mm_ge18": 72,
+        "gu_wobble_1mm_ge18_pct": 68.57,
+        "rev_ctrl_exact15": 2,
+        "rev_ctrl_gu15": 13,
+        "matching_wild_dna_guides": 93,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 26,
+        "unmatched_examples": [
+          {
+            "insert": "TGCTGTCTTGGTTTTGTTGTACTCTCTAACTTGCACAT",
+            "len": 38,
+            "reads": 10,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTTAAGTTTCCCGTTTTTCCACAACATGACGCTAT",
+            "len": 35,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTTTTCGGTCTCGTGGTAGCCTAATAATTCGCACAT",
+            "len": 36,
+            "reads": 7,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          },
+          {
+            "insert": "GTCGCTTTTAGTACCATTTTTATCATAACGTTTACCAT",
+            "len": 38,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 13
+          },
+          {
+            "insert": "GTCGTTTGTTCTTGGTAGGTTCAATAATTACTTGCACAT",
+            "len": 39,
+            "reads": 6,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          },
+          {
+            "insert": "GTTTCCCGTTTTTCCATGATTTGATTAATTACCAGCACAT",
+            "len": 40,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          }
+        ]
+      },
+      {
+        "config": "B_strict_adapter_clean_len35",
+        "n_spots_in": 847,
+        "n_clusters": 284,
+        "n_nearly_complete": 101,
+        "exact_ge15": 59,
+        "exact_ge15_pct": 58.42,
+        "exact_ge18": 44,
+        "gu_wobble_0mm_ge15": 69,
+        "gu_wobble_0mm_ge15_pct": 68.32,
+        "gu_wobble_0mm_ge18": 60,
+        "gu_wobble_1mm_ge18": 69,
+        "gu_wobble_1mm_ge18_pct": 68.32,
+        "rev_ctrl_exact15": 2,
+        "rev_ctrl_gu15": 13,
+        "matching_wild_dna_guides": 90,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 26,
+        "unmatched_examples": [
+          {
+            "insert": "TGCTGTCTTGGTTTTGTTGTACTCTCTAACTTGCACAT",
+            "len": 38,
+            "reads": 10,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTTAAGTTTCCCGTTTTTCCACAACATGACGCTAT",
+            "len": 35,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTTTTCGGTCTCGTGGTAGCCTAATAATTCGCACAT",
+            "len": 36,
+            "reads": 7,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          },
+          {
+            "insert": "GTCGCTTTTAGTACCATTTTTATCATAACGTTTACCAT",
+            "len": 38,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 13
+          },
+          {
+            "insert": "GTCGTTTGTTCTTGGTAGGTTCAATAATTACTTGCACAT",
+            "len": 39,
+            "reads": 6,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          },
+          {
+            "insert": "GTTTCCCGTTTTTCCATGATTTGATTAATTACCAGCACAT",
+            "len": 40,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          }
+        ]
+      },
+      {
+        "config": "C_clip_AT_flank_len33",
+        "n_spots_in": 847,
+        "n_clusters": 278,
+        "n_nearly_complete": 107,
+        "exact_ge15": 62,
+        "exact_ge15_pct": 57.94,
+        "exact_ge18": 47,
+        "gu_wobble_0mm_ge15": 73,
+        "gu_wobble_0mm_ge15_pct": 68.22,
+        "gu_wobble_0mm_ge18": 64,
+        "gu_wobble_1mm_ge18": 73,
+        "gu_wobble_1mm_ge18_pct": 68.22,
+        "rev_ctrl_exact15": 2,
+        "rev_ctrl_gu15": 12,
+        "matching_wild_dna_guides": 93,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 26,
+        "unmatched_examples": [
+          {
+            "insert": "TGCTGTCTTGGTTTTGTTGTACTCTCTAACTTGCAC",
+            "len": 36,
+            "reads": 10,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTTAAGTTTCCCGTTTTTCCACAACATGACGCT",
+            "len": 33,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTCGCTTTTAGTACCATTTTTATCATAACGTTTACC",
+            "len": 36,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 13
+          },
+          {
+            "insert": "GTTTGCATTGGTTTTTCTTATCTCAACTTTCACC",
+            "len": 34,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 16
+          },
+          {
+            "insert": "GTTTTCGGTCTCGTGGTAGCCTAATAATTCGCAC",
+            "len": 34,
+            "reads": 7,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          },
+          {
+            "insert": "TGGGTTTGTCGTTTTCGGTTCAATTAAATCAGCACT",
+            "len": 36,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          }
+        ]
+      },
+      {
+        "config": "D_guide_sense_only_len33",
+        "n_spots_in": 840,
+        "n_clusters": 277,
+        "n_nearly_complete": 106,
+        "exact_ge15": 62,
+        "exact_ge15_pct": 58.49,
+        "exact_ge18": 47,
+        "gu_wobble_0mm_ge15": 73,
+        "gu_wobble_0mm_ge15_pct": 68.87,
+        "gu_wobble_0mm_ge18": 64,
+        "gu_wobble_1mm_ge18": 73,
+        "gu_wobble_1mm_ge18_pct": 68.87,
+        "rev_ctrl_exact15": 2,
+        "rev_ctrl_gu15": 12,
+        "matching_wild_dna_guides": 92,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 25,
+        "unmatched_examples": [
+          {
+            "insert": "TGCTGTCTTGGTTTTGTTGTACTCTCTAACTTGCAC",
+            "len": 36,
+            "reads": 10,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTTAAGTTTCCCGTTTTTCCACAACATGACGCT",
+            "len": 33,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTCGCTTTTAGTACCATTTTTATCATAACGTTTACC",
+            "len": 36,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 13
+          },
+          {
+            "insert": "GTTTGCATTGGTTTTTCTTATCTCAACTTTCACC",
+            "len": 34,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 16
+          },
+          {
+            "insert": "GTTTTCGGTCTCGTGGTAGCCTAATAATTCGCAC",
+            "len": 34,
+            "reads": 7,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          },
+          {
+            "insert": "TGGGTTTGTCGTTTTCGGTTCAATTAAATCAGCACT",
+            "len": 36,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          }
+        ]
+      },
+      {
+        "config": "E_len34_completenes_exact15",
+        "n_spots_in": 847,
+        "n_clusters": 284,
+        "n_nearly_complete": 124,
+        "exact_ge15": 71,
+        "exact_ge15_pct": 57.26,
+        "exact_ge18": 50,
+        "gu_wobble_0mm_ge15": 85,
+        "gu_wobble_0mm_ge15_pct": 68.55,
+        "gu_wobble_0mm_ge18": 73,
+        "gu_wobble_1mm_ge18": 84,
+        "gu_wobble_1mm_ge18_pct": 67.74,
+        "rev_ctrl_exact15": 3,
+        "rev_ctrl_gu15": 16,
+        "matching_wild_dna_guides": 107,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 31,
+        "unmatched_examples": [
+          {
+            "insert": "TGCTGTCTTGGTTTTGTTGTACTCTCTAACTTGCACAT",
+            "len": 38,
+            "reads": 10,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "CTGGCTTTTCGTCTTCTTCACCTATTTTCGCTAT",
+            "len": 34,
+            "reads": 12,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          },
+          {
+            "insert": "GTTAAGTTTCCCGTTTTTCCACAACATGACGCTAT",
+            "len": 35,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTTTTCGGTCTCGTGGTAGCCTAATAATTCGCACAT",
+            "len": 36,
+            "reads": 7,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          },
+          {
+            "insert": "GTCGCTTTTAGTACCATTTTTATCATAACGTTTACCAT",
+            "len": 38,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 13
+          },
+          {
+            "insert": "GTCGTTTGTTCTTGGTAGGTTCAATAATTACTTGCACAT",
+            "len": 39,
+            "reads": 6,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          }
+        ]
+      },
+      {
+        "config": "F_len33_completeness_exact15",
+        "n_spots_in": 847,
+        "n_clusters": 284,
+        "n_nearly_complete": 145,
+        "exact_ge15": 82,
+        "exact_ge15_pct": 56.55,
+        "exact_ge18": 51,
+        "gu_wobble_0mm_ge15": 99,
+        "gu_wobble_0mm_ge15_pct": 68.28,
+        "gu_wobble_0mm_ge18": 86,
+        "gu_wobble_1mm_ge18": 97,
+        "gu_wobble_1mm_ge18_pct": 66.9,
+        "rev_ctrl_exact15": 3,
+        "rev_ctrl_gu15": 17,
+        "matching_wild_dna_guides": 124,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 35,
+        "unmatched_examples": [
+          {
+            "insert": "TGCTGTCTTGGTTTTGTTGTACTCTCTAACTTGCACAT",
+            "len": 38,
+            "reads": 10,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "CTGGCTTTTCGTCTTCTTCACCTATTTTCGCTAT",
+            "len": 34,
+            "reads": 12,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          },
+          {
+            "insert": "GTTAAGTTTCCCGTTTTTCCACAACATGACGCTAT",
+            "len": 35,
+            "reads": 4,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GTTTTCGGTCTCGTGGTAGCCTAATAATTCGCACAT",
+            "len": 36,
+            "reads": 7,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          },
+          {
+            "insert": "GTCGCTTTTAGTACCATTTTTATCATAACGTTTACCAT",
+            "len": 38,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 13
+          },
+          {
+            "insert": "GTCGTTTGTTCTTGGTAGGTTCAATAATTACTTGCACAT",
+            "len": 39,
+            "reads": 6,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          }
+        ]
+      },
+      {
+        "config": "G_hamming_2mm_cluster_len34",
+        "n_spots_in": 847,
+        "n_clusters": 274,
+        "n_nearly_complete": 117,
+        "exact_ge15": 66,
+        "exact_ge15_pct": 56.41,
+        "exact_ge18": 46,
+        "gu_wobble_0mm_ge15": 80,
+        "gu_wobble_0mm_ge15_pct": 68.38,
+        "gu_wobble_0mm_ge18": 68,
+        "gu_wobble_1mm_ge18": 79,
+        "gu_wobble_1mm_ge18_pct": 67.52,
+        "rev_ctrl_exact15": 3,
+        "rev_ctrl_gu15": 16,
+        "matching_wild_dna_guides": 101,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 30,
+        "unmatched_examples": [
+          {
+            "insert": "GATCTACACCTCGCCGCTGACACTCTTTCCCTACACGACGCTCTTCCGTTCTAT",
+            "len": 54,
+            "reads": 1,
+            "in_wild_dna": false,
+            "best_gu1mm": 12
+          },
+          {
+            "insert": "CCGCCGCTCGTCCGTTCTAGTTTCGTTTGACACCCATGCGCTAG",
+            "len": 44,
+            "reads": 34,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          },
+          {
+            "insert": "CGCTCGTCCGATCGGGAGTTTTTGGGTTTCTCACCTTGCCAG",
+            "len": 42,
+            "reads": 1,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          },
+          {
+            "insert": "TAGCAGTGGTTTTTCTGGGTTCACACTTAAAGATCACTAT",
+            "len": 40,
+            "reads": 1,
+            "in_wild_dna": true,
+            "best_gu1mm": 16
+          },
+          {
+            "insert": "GTTTCCCGTTTTTCCATGATTTGATTAATTACCAGCACAT",
+            "len": 40,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "TATTTCAAGAGAGTTGTCGCTTTACTACCAGTTCACTAT",
+            "len": 39,
+            "reads": 2,
+            "in_wild_dna": true,
+            "best_gu1mm": 11
+          }
+        ]
+      },
+      {
+        "config": "H_hamming_2mm_cluster_len32",
+        "n_spots_in": 847,
+        "n_clusters": 274,
+        "n_nearly_complete": 153,
+        "exact_ge15": 85,
+        "exact_ge15_pct": 55.56,
+        "exact_ge18": 48,
+        "gu_wobble_0mm_ge15": 106,
+        "gu_wobble_0mm_ge15_pct": 69.28,
+        "gu_wobble_0mm_ge18": 90,
+        "gu_wobble_1mm_ge18": 104,
+        "gu_wobble_1mm_ge18_pct": 67.97,
+        "rev_ctrl_exact15": 3,
+        "rev_ctrl_gu15": 19,
+        "matching_wild_dna_guides": 132,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 36,
+        "unmatched_examples": [
+          {
+            "insert": "GATCTACACCTCGCCGCTGACACTCTTTCCCTACACGACGCTCTTCCGTTCTAT",
+            "len": 54,
+            "reads": 1,
+            "in_wild_dna": false,
+            "best_gu1mm": 12
+          },
+          {
+            "insert": "CCGCCGCTCGTCCGTTCTAGTTTCGTTTGACACCCATGCGCTAG",
+            "len": 44,
+            "reads": 34,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          },
+          {
+            "insert": "CGCTCGTCCGATCGGGAGTTTTTGGGTTTCTCACCTTGCCAG",
+            "len": 42,
+            "reads": 1,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          },
+          {
+            "insert": "TAGCAGTGGTTTTTCTGGGTTCACACTTAAAGATCACTAT",
+            "len": 40,
+            "reads": 1,
+            "in_wild_dna": true,
+            "best_gu1mm": 16
+          },
+          {
+            "insert": "GTTTCCCGTTTTTCCATGATTTGATTAATTACCAGCACAT",
+            "len": 40,
+            "reads": 3,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "TATTTCAAGAGAGTTGTCGCTTTACTACCAGTTCACTAT",
+            "len": 39,
+            "reads": 2,
+            "in_wild_dna": true,
+            "best_gu1mm": 11
+          }
+        ]
+      },
+      {
+        "config": "I_relaxed12_flank_len35",
+        "n_spots_in": 1233,
+        "n_clusters": 338,
+        "n_nearly_complete": 172,
+        "exact_ge15": 83,
+        "exact_ge15_pct": 48.26,
+        "exact_ge18": 51,
+        "gu_wobble_0mm_ge15": 100,
+        "gu_wobble_0mm_ge15_pct": 58.14,
+        "gu_wobble_0mm_ge18": 86,
+        "gu_wobble_1mm_ge18": 99,
+        "gu_wobble_1mm_ge18_pct": 57.56,
+        "rev_ctrl_exact15": 4,
+        "rev_ctrl_gu15": 18,
+        "matching_wild_dna_guides": 125,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 35,
+        "unmatched_examples": [
+          {
+            "insert": "CTGCCGCAGACAGCCTTGGCGGAGCCTCCGCCCTGGAGGGACAGGCACTG",
+            "len": 50,
+            "reads": 14,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          },
+          {
+            "insert": "CTGGCTTTTCGTCTTCTTCACCTATTTTCGCTATTC",
+            "len": 36,
+            "reads": 12,
+            "in_wild_dna": true,
+            "best_gu1mm": 17
+          },
+          {
+            "insert": "TGCTGTCTTGGTTTTGTTGTACTCTCTAACTTGCACATTC",
+            "len": 40,
+            "reads": 10,
+            "in_wild_dna": true,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "GGTCGCTGCCGCAGACGGCCTTGGCGGAGCCTCCGCCCTGGAGGGTCAGGCACTG",
+            "len": 55,
+            "reads": 29,
+            "in_wild_dna": false,
+            "best_gu1mm": 12
+          },
+          {
+            "insert": "CCGGCACAGCAGGGTCGTTGAGGGTGCCGTCCGTGTGGACTGCTGACTTCAGTGG",
+            "len": 55,
+            "reads": 6,
+            "in_wild_dna": false,
+            "best_gu1mm": 11
+          },
+          {
+            "insert": "GTTTTCGGTCTCGTGGTAGCCTAATAATTCGCACATTC",
+            "len": 38,
+            "reads": 7,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          }
+        ]
+      },
+      {
+        "config": "J_relaxed12_hamming2mm_len33",
+        "n_spots_in": 1233,
+        "n_clusters": 298,
+        "n_nearly_complete": 180,
+        "exact_ge15": 89,
+        "exact_ge15_pct": 49.44,
+        "exact_ge18": 48,
+        "gu_wobble_0mm_ge15": 112,
+        "gu_wobble_0mm_ge15_pct": 62.22,
+        "gu_wobble_0mm_ge18": 94,
+        "gu_wobble_1mm_ge18": 110,
+        "gu_wobble_1mm_ge18_pct": 61.11,
+        "rev_ctrl_exact15": 3,
+        "rev_ctrl_gu15": 19,
+        "matching_wild_dna_guides": 137,
+        "unmatched_to_12probes_but_confirmed_wild_dna_guide": 37,
+        "unmatched_examples": [
+          {
+            "insert": "GCGGTTTCGGTAAGTAAGCGAGTGTGCGCGGCAAAACAAAAGAAAACTACAGCGC",
+            "len": 55,
+            "reads": 2,
+            "in_wild_dna": false,
+            "best_gu1mm": 12
+          },
+          {
+            "insert": "TGTCGCTGCCGCAGACGGCCTTGGCGGAGCCTCCGCCCGGGAGGGTCAGGCACGG",
+            "len": 55,
+            "reads": 35,
+            "in_wild_dna": false,
+            "best_gu1mm": 12
+          },
+          {
+            "insert": "CCGGCACAGCAGGGTCGTTGAGGGTGCCGTCCGTGTGGACTGCTGACTTCAGTGG",
+            "len": 55,
+            "reads": 6,
+            "in_wild_dna": false,
+            "best_gu1mm": 11
+          },
+          {
+            "insert": "CCTTGTTCTTCTCACGCATCAAGCGCCAGAAGCGGCTCTTAGCCACAACGGT",
+            "len": 52,
+            "reads": 1,
+            "in_wild_dna": false,
+            "best_gu1mm": 15
+          },
+          {
+            "insert": "CCAGCCTCCACTGCACCGATGGGGCGCGAGATCTCGTCGTTAAGATCTTC",
+            "len": 50,
+            "reads": 9,
+            "in_wild_dna": false,
+            "best_gu1mm": 12
+          },
+          {
+            "insert": "CTGCCGCAGACAGCCTTGGCGGAGCCTCCGCCCTGGAGGGACAGGCACTG",
+            "len": 50,
+            "reads": 39,
+            "in_wild_dna": false,
+            "best_gu1mm": 14
+          }
+        ]
+      }
+    ],
+    "cluster_count_note_289_106_vs_288_105": "Rev 1 top-level harvest (289 clusters, 106 nearly complete, 62 exact >=15 nt) used the pre-extracted flank-positive spot table, whereas Rev 2 Config A (288 clusters, 105 nearly complete, 62 exact >=15 nt) re-scanned SRR35609890 directly for the exact 15-mer flank (847 spots: 840 sense + 7 antisense). The 1-cluster / 1-nearly-complete difference reflects a single non-mRNA-matching cluster under the direct re-scan adapter-trimming and clustering cutoff; exact-mRNA hits remain identical (62).",
+    "exact_mrna_vs_wild_cassette_separation": {
+      "rev1_baseline_exact_mrna_ge15": "62/106 (58.49%)",
+      "config_a_len35_exact_mrna_ge15": "62/105 (59.05%)",
+      "config_a_len35_gu_wobble_ge15": "72/105 (68.57%)",
+      "config_a_nonoverlapping_wild_cassette_confirmations": 26,
+      "config_a_combined_biological_guide_confirmations": "98/105 (93.33%)",
+      "config_e_len34_exact_mrna_ge15": "71/124 (57.26%)",
+      "config_e_len34_gu_wobble_ge15": "85/124 (68.55%)",
+      "config_e_nonoverlapping_wild_cassette_confirmations": 31,
+      "config_e_combined_biological_guide_confirmations": "116/124 (93.55%)",
+      "reconciliation_scope_note": "Non-overlapping wild-cassette confirmations (+26 in Config A -> 98/105; +31 in Config E -> 116/124) confirm biological guide identity outside our 12 partial probes, but do NOT reconcile Fig. 4's exact-mRNA 113/128 (88.3%) count, which remains above our exact-mRNA counts (62/106, 62/105, 71/124) and G:U wobble counts (72/105, 85/124) against our 12 assembled 10D probes."
+    }
+  }
+}

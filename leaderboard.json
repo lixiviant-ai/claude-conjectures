@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2026-12-26T17:00:00Z",
-  "audited_count": 4,
+  "updated_utc": "2026-12-26T20:10:43Z",
+  "audited_count": 5,
   "entries": [
     {
       "conjecture_id": 289,
@@ -176,6 +176,48 @@
         "SRR31840450",
         "GCA_963770505.1",
         "GCA_052145775.1"
+      ],
+      "audited_date": "2026-12-26"
+    },
+    {
+      "conjecture_id": 24,
+      "folder": "24-marine-kinetoplastid-transcripts",
+      "title": "Marine kinetoplastid BEAP0071-10D mitochondrial mRNAs and overlapping guide RNA templates",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/24",
+      "verdict": "DATA_SUPPORTS_WITH_BOUNDS",
+      "headline_finding": "Full 100% scans cover 5 wild marine DNA runs (470,510,278 pairs = 941,020,556 mates = 190.85 Gb vs. ENA mixed-unit 816,389,759), cultured BEAP0071-10D RNA SRR35609890 (18,278,196 pairs), 3 anoxic Saanich Inlet PRJNA247822 runs (123,732,471 pairs; 62 = 46 unique + 16 single-end replicates, 18 paired HiSeq 2500 with 0 replicates), and 2 coral RNA runs (SRR31061518 and SRR31061517, 49.21M pairs). Verdict DATA_SUPPORTS_WITH_BOUNDS is strictly scoped to guide association, selective complementarity, wild-DNA absence under the specified searches, and coral positional enrichment; four-base templating, absence of conventional mitochondrial genes, and the cultured 10D mechanism remain unresolved. Wild marine DNA yields 0 long wild-10D coding hits across 6 targets and 10 mito controls, and all 58 exact 30-bp hits resolve completely (3 of 3 nad7 5' wild-10D guide records satisfying the allowed cassette criterion with 0 left and 1 right mismatch on mate 1 plus 55 of 55 cox1 active-site hits beaten by competing homologs under Win64 BLAST+ 2.17.0+). In Black Sea ERR13319468, 13 of 13 high-GC T-stripped 24-mer cox1 clonal loci map to bacterial chromosomes (JY6GZPB6014, 2,116 hits; BS_L02 OZ535210.1 449 hits reconciled read-level 402+47 vs. locus-level 2,416, 56, 337, and 7 = 2,816; deduplicated other-4-run projected words 295 of 683; descriptive subtraction 700 vs. 932 raw reversed; sparse minor loci unresolved). Symmetric Track 4 stage S2 to S3 strips 93.73% of decoy homopolymers (3,230 of 3,446), and stage S6 leaves 287 target hits (259 fragments) vs. 433 reversed (394 fragments, 0.66x) and 216 decoy (205 fragments, 1.33x), with archaeon OZ507756.1 as top hotspot and shorter 22 to 28 bp survivors unresolved. Reclassifying 23 standout records (22 non-control candidates plus 1 nuclear RPB1 control) yields 14 competing non-kinetoplastid homologs, 1 truncated wild-10D guide cassette (08), 7 downgraded unresolved hits, and 1 nuclear RPB1 positive control (0 of 22 long-match; Anthropic's 2 contrary records unidentifiable without spot IDs). Deduplicating nuclear RPB1 from 25 mates to 14 distinct paired-end fragments yields exact conditional 95% upper bounds of 8.607% (<= 8.61%) for 5 guided Class-1 targets and 9.116% (<= 9.12%) for 8 guideless Class-2 mitochondrial genes including nad4 (cox1 <= 25.69%; n = 25 mates gives 4.592%, 4.864%, and 13.705%), leaving zero-over-zero relative abundance unidentifiable and RPB1 confirming nuclear capture only. Wild guides yield 5,207 sense vs. 0 antisense target matches (6,059 across 12 Class-1 probes; 119 overhangs; 12.29x G:U wobble at unselected pos 21 to 29 with 57.32% strict identity). Scanning all 124,916 BEAP0071-10D contigs recovers strictly the 12 known Class-1 guide-tiled contigs and finds no guide-tiled nad4 alternative under stated thresholds. On GLMS01038799.1, 0 exact wild guides match canonical insert positions 3 to 18 (distinct from a separate endpoint map reporting 1 exact-16 start at zero-based 429 and projected insert start 418, missing all 3 nad4 junctions), leaving nad4 an open candidate discrepancy because Anthropic's probe is unpublished and 4 of 20 shuffled protein controls score >= 37.4 bits. In cultured 10D RNA, 28 distinct RF-consistent pairs favoring alternative 5' cox1 (GLMS01048796.1) provide collective coverage across boundaries B1 through B4 (single-read spans 7, 15, 18, 11; paired bridges 13, 19, 17, 7). Of those 28 pairs, 0 directly span all four boundaries in a single read and 2 bridge all four (SRR35609890.sra.5055809 across a mate gap with 0 direct spans; SRR35609890.sra.5303481 spanning B2 through B4 in R1 and bridging B1 via R2), while library chimerism remains possible and the 48-nt overlap explains the exact 10D_gRNA_019 tie. Across 4,953 20-nt core nodes harvested with zero mRNA prefilter, strict nonbranching unitigs stall at <= 45 nt. Controlled unseeded beam search at minimum overlap 12 assembles 192-nt cox1 (190 of 192 = 98.96%; 192 best-forward and 189 reference-frame stop-free nt; 398 nt max) vs. 20-nt matched scrambles. Only relaxed unseeded overlap 10 yields 3 qualifying local >= 97% spans against 20 to 30 nt matched scrambles, and only cox1 (572 of 585 = 97.78%) clears 97% end-to-end. By contrast, cob (158 of 164) qualifies locally on [5, 164) at 155 of 159 (151 of 155 on guide boundaries; fixed 150 nt = 147 of 150), while nad7_5p (351 of 437) qualifies locally on [0, 321) at 312 of 321 (310 of 319 on guide boundaries; fixed 150 nt = 150 of 150). On nad7_5p, the first 301 nt match 300 of 301 vs. 12 of 20 over [301, 321), and of the remaining 116 bases, 39 match on the same diagonal while [369, 437) matches 10D_nad7_3p [0, 68) at 64 of 68 with exact seed [417, 437) (physical linkage unresolved). First-guide-seeded 356-nt cob and 213-nt nad7_5p stay separate (4 unseeded + 2 seeded paths across 360 exported cores with 0 internal stops in aligned complete-codon frames verify sequence compatibility locally in dna_chaining_paths_exact.json, while guide pool, search execution, wobble scoring, and scramble generation stay upstream; full 1,602-nt blind assembly unachieved). Mitochondrial Code-4 (TGA = tryptophan) core purifying selection (62-substitution multi-gene translated core table: 15 of 62 nonsynonymous across 61 codons; cob:426 TGA to TGG synonymous; distinct from the separate 52-change cox1 pos 1 to 29 accounting table) survives callable-site nulls and 45-cluster independence, while unlinked Tonga ERR8527769 and Indian Ocean SRR12338021 (> 7,000 km apart) leave Anthropic's 6 of 9 discordance unconfirmed. Cultured 10D RNA confirms 879 flank-positive spots (847 RF: 840 sense, 7 antisense, plus 32 ambiguous), 289 clusters and 106 nearly complete guides vs. Config A 288 and 105 (62 exact-mRNA in both). Exact-mRNA counts (62 of 106, 62 of 105, 71 of 124; G:U wobble 72 of 105, 85 of 124) stay separated from non-overlapping wild-cassette biological confirmations (98 of 105 and 116 of 124, not reconciling Fig. 4's 113 of 128), alongside 0 U-editing intermediates, 0 sibling bleed, and consistent Rule A (14 of 706 vs. 3 of 232) and Rule B R1+R2 deduplicated (13 of 681 vs. 2 of 224) U-deletions. Dense wild-DNA guide maps place nad7_5p:525 at exact 0 bp supported by 5 exact-core inserts (11 reads across 4 ocean runs) plus 1 relaxed insert (1 read), giving 4 of 6 Class-1 exact with upstream circular-shift tails p = 0.079138 (>= 1 read), 0.039737 (>= 2 reads), and 0.008427 (>= 5 reads sensitivity) vs. sparse culture 0 of 6. Spots 297314 and 297954 share identical 151-nt R1s with adapter starting at zero-based offset 125 (125-nt insert; rc(R1[:125]) vs. R2[:125] gives 5 diffs each vs. 85 and 86 at 126) and 4 pre-adapter Q11 R2 differences (offsets 96, 107, 111, 116), counting conservatively as 1 putative fragment family (duplication origin unresolved). Junctions miss preset floors (9 of 20; 13 of 15 <= 25), this check does not replicate pooled 13 of 15, and 3 anoxic Saanich runs yield 8 sister cox1 spots. Coral RNA (679-nt collapse) confirms 8 of 21 exact starts against 11 of 207 matched ordinary starts, emphasizing exact two-sample stratified CMH-Fisher p = 0.0000574198 (fold 6.54x) alongside pooled Fisher p = 0.0000525586 (ratio 7.16883), noting the ordinary-only urn (p = 0.000000205847) assigns zero chance to cox1_5_3 (0 of 53 ordinary vs. 2 of 3 A-run). Exploratory leave-one-transcript-out two-sample conditional sensitivity tails (omitting cob_1_2 0.001979, cox1_2_1 0.000131, cox1_5_3 0.002654) confirm survival even without the zero-control stratum, while interior 18 of 296 gives pooled 0.00006819, CMH-Fisher 0.00005115, and ordinary-urn 8.97e-7. Neither test rules out A-run fragmentation or shared-library artifacts; coral checks report all 5 multi-base denominators (2 of 5, 2 of 2, 2 of 3, 1 of 2, 2 of 6; coral-plus-soil 12 of 13 untested) and keep exact 1-base shifts (4 of 5, p = 0.0427) strictly separate from one-A expansion (p = 0.0020). Full R1+R2 forensics show locus 570 consists of 2 distinct observed sequence pairs (TCATA global score 66 vs. CCATA 61, anchored fold-back 54, mature 51; finite null 0 of 120; distinct pairs alone cannot establish independent native molecules or circular topology). Locus 353 reduces to 1 distinct observed 302-bp sequence pair (identical mates cannot separate PCR from optical origin) carrying unsupported nonsynonymous 356 C to T (score 55 tying anchored fold-back 55). Separately, 52 verified Tier 2 runs across 5 live Lixiviant sequence workflows provide consistent model-conditional bounds (with raw commercial receipts kept private outside the public bundle, distinct from local frozen pair checks: 19 DNA pairs plus 22 coral global Gotoh scores as 7 + 7 + 8, verified alongside 35 of 35 --self-test rejections).",
+      "what_settles_it": "Sequencing purified total and kDNA-enriched genomic DNA from cultured BEAP0071-10D (CCAP 1982/1) using native long-read sequencing (Oxford Nanopore or PacBio with base-modification calling) alongside PCR-free short-read sequencing to test directly whether intact, fragmented (< 22 bp), heavily modified, or AT-skewed mitochondrial DNA templates exist for both Class-1 (cox1, cob, nad7, nad5, nad1) and Class-2 (nad4, cox2, cox3) genes.",
+      "lixiviant_workflows": [
+        "sequence.certified-compare.v1",
+        "sequence.adjudicate-locus.v1",
+        "sequence.paralog-molecule-support.v1",
+        "sequence.fastq-qc.v2",
+        "sequence.evaluate-seed-families.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/sequence/certified-compare/",
+        "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/",
+        "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/",
+        "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+        "https://lixiviant.ai/docs/modules/sequence/evaluate-seed-families/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/marine-kinetoplastid-transcripts/",
+      "verifier_script": "24-marine-kinetoplastid-transcripts/verify_conjecture_24.py",
+      "verifier_runtime_s": 2.0,
+      "accessions": [
+        "ERR13319468",
+        "ERR11547895",
+        "SRR36361187",
+        "SRR36361188",
+        "SRR36361191",
+        "SRR35609890",
+        "GLMS01000000",
+        "PRJNA247822",
+        "SRR3719722",
+        "SRR3720199",
+        "SRR3720200",
+        "SRR31061518",
+        "SRR31061517"
       ],
       "audited_date": "2026-12-26"
     }

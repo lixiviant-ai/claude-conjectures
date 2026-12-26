@@ -1,0 +1,775 @@
+{
+  "purpose": "Root-cause fix for Rev 1 Coral model-conditional scoring: scores extra bases CONDITIONALLY on the fixed downstream coding anchor via verified global affine alignment (+2/-3/-5/-1) and fixed-endpoint global locus adjudication, preventing local-SW soft-clipping of mismatching extra bases.",
+  "scoring_parameters": {
+    "global_affine_model": {
+      "match": 2,
+      "mismatch": -3,
+      "gap_open": 5,
+      "gap_extend": 1,
+      "gap_cost_formula": "gap_open + (L - 1) * gap_extend"
+    },
+    "adjudicate_locus_global_anchored_allele": {
+      "mismatch": 3,
+      "gap_open": 3,
+      "gap_extend": 1
+    }
+  },
+  "root_cause_diagnosis_of_rev1_local_flaw": {
+    "explanation": "Rev 1 used local alignment on unanchored windows. For mismatching sibling 4312400 (CCATA vs guide 163 TCATA), local SW soft-clipped the mismatching 5' C at zero penalty (start_q=1, start_r=1 on the 33-nt window, matching CATA + 28-nt anchor = 32*2 = 64 vs mature 56, +8; or 66 vs 58 on 29-nt anchor). Under fixed-anchor global scoring, soft-clipping is impossible: TCATA vs guide 163 scores 66 (deficit 0), while CCATA vs guide 163 scores 61 (deficit 5; mismatch at pos 0 verified required_at_budget by adjudicate-locus.v1 at budget 5 with cost 3, reject=null).",
+    "local_diagnostic_33nt_30nt": [
+      {
+        "label": "570_TCATA_vs_guide163_local",
+        "local_score": 66,
+        "locked_runs": [
+          {
+            "length": 33,
+            "query_start": 1,
+            "reference_start": 1
+          }
+        ],
+        "uncertain_spans": [],
+        "optimal_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "optimal_start_q_0based": 0,
+        "optimal_start_r_0based": 0
+      },
+      {
+        "label": "570_CCATA_vs_guide163_local",
+        "local_score": 64,
+        "locked_runs": [
+          {
+            "length": 32,
+            "query_start": 2,
+            "reference_start": 2
+          }
+        ],
+        "uncertain_spans": [
+          {
+            "query_span": [
+              1,
+              1
+            ],
+            "reference_span": [
+              1,
+              1
+            ]
+          }
+        ],
+        "optimal_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "optimal_start_q_0based": 1,
+        "optimal_start_r_0based": 1
+      },
+      {
+        "label": "570_TCATA_vs_mature_local",
+        "local_score": 56,
+        "locked_runs": [
+          {
+            "length": 28,
+            "query_start": 6,
+            "reference_start": 6
+          }
+        ],
+        "uncertain_spans": [
+          {
+            "query_span": [
+              1,
+              5
+            ],
+            "reference_span": [
+              1,
+              5
+            ]
+          }
+        ],
+        "optimal_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "optimal_start_q_0based": 5,
+        "optimal_start_r_0based": 5
+      },
+      {
+        "label": "570_CCATA_vs_mature_local",
+        "local_score": 56,
+        "locked_runs": [
+          {
+            "length": 28,
+            "query_start": 6,
+            "reference_start": 6
+          }
+        ],
+        "uncertain_spans": [
+          {
+            "query_span": [
+              1,
+              5
+            ],
+            "reference_span": [
+              1,
+              5
+            ]
+          }
+        ],
+        "optimal_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "optimal_start_q_0based": 5,
+        "optimal_start_r_0based": 5
+      },
+      {
+        "label": "353_CAT_vs_guide083_literal_local",
+        "local_score": 55,
+        "locked_runs": [
+          {
+            "length": 30,
+            "query_start": 1,
+            "reference_start": 1
+          }
+        ],
+        "uncertain_spans": [],
+        "optimal_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "optimal_start_q_0based": 0,
+        "optimal_start_r_0based": 0
+      },
+      {
+        "label": "353_CAT_vs_mature_literal_local",
+        "local_score": 49,
+        "locked_runs": [
+          {
+            "length": 27,
+            "query_start": 4,
+            "reference_start": 4
+          }
+        ],
+        "uncertain_spans": [
+          {
+            "query_span": [
+              1,
+              3
+            ],
+            "reference_span": [
+              1,
+              3
+            ]
+          }
+        ],
+        "optimal_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "optimal_start_q_0based": 3,
+        "optimal_start_r_0based": 3
+      }
+    ]
+  },
+  "locus_570_cox1_5_3": {
+    "transcript": "CORAL_CLEAN_cox1_5_3",
+    "alias_transcript": "CORAL_CLEAN_cox1_5_4 (offset -7: m0=563)",
+    "m0": 570,
+    "extra_len": 5,
+    "fixed_downstream_anchor_28nt": "GAGCACTCCCCATGACACTCGCGGCAAC",
+    "query_580543_TCATA": {
+      "spot": "SRR31061518.sra.580543_R2",
+      "read_offset_0based": [
+        8,
+        41
+      ],
+      "seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC"
+    },
+    "query_4312400_CCATA": {
+      "spot": "SRR31061518.sra.4312400_R2",
+      "read_offset_0based": [
+        7,
+        40
+      ],
+      "seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC"
+    },
+    "conditional_global_results_580543_TCATA": [
+      {
+        "competitor": "guide_163_exact",
+        "source": "CORAL_gRNA_163",
+        "offset_0based": [
+          88,
+          121
+        ],
+        "query_seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 66,
+        "python_gotoh_verified_score": 66,
+        "gauged_deficit": 0,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": 0
+      },
+      {
+        "competitor": "sibling_4312400_CCATA",
+        "source": "SRR31061518.4312400_R2",
+        "offset_0based": [
+          7,
+          40
+        ],
+        "query_seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 61,
+        "python_gotoh_verified_score": 61,
+        "gauged_deficit": 5,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -5
+      },
+      {
+        "competitor": "foldback_anchored_best_3nt_stem_for_TCATA",
+        "source": "rc(CORAL_CLEAN_cox1_5_3) stem 'GAG' at fwd [212, 220] spliced onto fixed anchor",
+        "offset_0based": [
+          212,
+          220
+        ],
+        "query_seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "ATCATGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 54,
+        "python_gotoh_verified_score": 54,
+        "gauged_deficit": 12,
+        "winning_path_ops": "IMMMMDMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -12
+      },
+      {
+        "competitor": "mature_cox1_5_3",
+        "source": "CORAL_CLEAN_cox1_5_3 (alias cox1_5_4[558:591])",
+        "offset_0based": [
+          565,
+          598
+        ],
+        "query_seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "ACAAGGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 51,
+        "python_gotoh_verified_score": 51,
+        "gauged_deficit": 15,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -15
+      },
+      {
+        "competitor": "shifted_arun",
+        "source": "A-run boundary extension onto fixed anchor",
+        "offset_0based": null,
+        "query_seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "AAAAAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 51,
+        "python_gotoh_verified_score": 51,
+        "gauged_deficit": 15,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -15
+      },
+      {
+        "competitor": "foldback_anchored_best_3nt_stem_for_CCATA",
+        "source": "rc(CORAL_CLEAN_cox1_5_3) stem 'GAG' at fwd [339, 347] spliced onto fixed anchor",
+        "offset_0based": [
+          339,
+          347
+        ],
+        "query_seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "CGCAAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 49,
+        "python_gotoh_verified_score": 49,
+        "gauged_deficit": 17,
+        "winning_path_ops": "IMMMDMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -17
+      },
+      {
+        "competitor": "foldback_unanchored_6nt_CCATAG_33nt",
+        "source": "literal rc(CORAL_CLEAN_cox1_5_3)[611:644] (6-nt match CCATAG then diverges from anchor)",
+        "offset_0based": [
+          611,
+          644
+        ],
+        "query_seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "CCATAGCTGAGTCCGAGGAGTTTATGCGCGGTC",
+        "window_len": 33,
+        "model_global_score": -13,
+        "python_gotoh_verified_score": -13,
+        "gauged_deficit": 79,
+        "winning_path_ops": "MMMMMMMMMMMMDMMMMMMMIIIMMMMMMMMMDDMM",
+        "verified": true,
+        "delta_vs_best": -79
+      }
+    ],
+    "conditional_global_results_4312400_CCATA": [
+      {
+        "competitor": "sibling_4312400_CCATA",
+        "source": "SRR31061518.4312400_R2",
+        "offset_0based": [
+          7,
+          40
+        ],
+        "query_seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 66,
+        "python_gotoh_verified_score": 66,
+        "gauged_deficit": 0,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": 0
+      },
+      {
+        "competitor": "guide_163_exact",
+        "source": "CORAL_gRNA_163",
+        "offset_0based": [
+          88,
+          121
+        ],
+        "query_seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 61,
+        "python_gotoh_verified_score": 61,
+        "gauged_deficit": 5,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -5
+      },
+      {
+        "competitor": "foldback_anchored_best_3nt_stem_for_CCATA",
+        "source": "rc(CORAL_CLEAN_cox1_5_3) stem 'GAG' at fwd [339, 347] spliced onto fixed anchor",
+        "offset_0based": [
+          339,
+          347
+        ],
+        "query_seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "CGCAAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 54,
+        "python_gotoh_verified_score": 54,
+        "gauged_deficit": 12,
+        "winning_path_ops": "MIMMDMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -12
+      },
+      {
+        "competitor": "mature_cox1_5_3",
+        "source": "CORAL_CLEAN_cox1_5_3 (alias cox1_5_4[558:591])",
+        "offset_0based": [
+          565,
+          598
+        ],
+        "query_seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "ACAAGGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 51,
+        "python_gotoh_verified_score": 51,
+        "gauged_deficit": 15,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -15
+      },
+      {
+        "competitor": "shifted_arun",
+        "source": "A-run boundary extension onto fixed anchor",
+        "offset_0based": null,
+        "query_seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "AAAAAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 51,
+        "python_gotoh_verified_score": 51,
+        "gauged_deficit": 15,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -15
+      },
+      {
+        "competitor": "foldback_anchored_best_3nt_stem_for_TCATA",
+        "source": "rc(CORAL_CLEAN_cox1_5_3) stem 'GAG' at fwd [212, 220] spliced onto fixed anchor",
+        "offset_0based": [
+          212,
+          220
+        ],
+        "query_seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "ATCATGAGCACTCCCCATGACACTCGCGGCAAC",
+        "window_len": 33,
+        "model_global_score": 49,
+        "python_gotoh_verified_score": 49,
+        "gauged_deficit": 17,
+        "winning_path_ops": "IMMMMDMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -17
+      },
+      {
+        "competitor": "foldback_unanchored_6nt_CCATAG_33nt",
+        "source": "literal rc(CORAL_CLEAN_cox1_5_3)[611:644] (6-nt match CCATAG then diverges from anchor)",
+        "offset_0based": [
+          611,
+          644
+        ],
+        "query_seq": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+        "competitor_seq": "CCATAGCTGAGTCCGAGGAGTTTATGCGCGGTC",
+        "window_len": 33,
+        "model_global_score": -8,
+        "python_gotoh_verified_score": -8,
+        "gauged_deficit": 74,
+        "winning_path_ops": "MMMMMMMMMMMMDMMMMMMMIIIMMMMMMMMMDDMM",
+        "verified": true,
+        "delta_vs_best": -74
+      }
+    ],
+    "unanchored_5nt_TCATA_note": "Exact 5-nt TCATA appears in rc(cox1_5_3) only at pos 679 (fwd 3..8 TATGA), only 8 nt from contig end (TCATATAC), so it cannot prime or match the downstream coding anchor (TCATA followed by TAC, not GAG)."
+  },
+  "locus_353_cox1_2_1": {
+    "transcript": "CORAL_CLEAN_cox1_2_1",
+    "m0": 353,
+    "extra_len": 3,
+    "fixed_downstream_anchor_27nt_ref_356C": "CCACCGCACTCAAACTAACCAACTGGA",
+    "fixed_downstream_anchor_27nt_obs_356T": "CCATCGCACTCAAACTAACCAACTGGA",
+    "query_5589309_5589631_CAT": {
+      "spots": [
+        "SRR31061517.sra.5589309_R2",
+        "SRR31061517.sra.5589631_R2"
+      ],
+      "read_offset_0based": [
+        84,
+        114
+      ],
+      "seq": "CATCCATCGCACTCAAACTAACCAACTGGA"
+    },
+    "conditional_global_results_CAT": [
+      {
+        "competitor": "guide_083_haplotype_356T",
+        "source": "CORAL_gRNA_083 on hypothetical 356=T anchor (0/29 background support; nonsynonymous ACC Thr->ATC Ile)",
+        "offset_0based": [
+          90,
+          120
+        ],
+        "query_seq": "CATCCATCGCACTCAAACTAACCAACTGGA",
+        "competitor_seq": "CATCCATCGCACTCAAACTAACCAACTGGA",
+        "window_len": 30,
+        "model_global_score": 60,
+        "python_gotoh_verified_score": 60,
+        "gauged_deficit": 0,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": 0
+      },
+      {
+        "competitor": "foldback_anchored_best_3nt_stem",
+        "source": "rc(CORAL_CLEAN_cox1_2_1) stem 'CCA' at fwd [704, 710] spliced onto fixed 356T anchor",
+        "offset_0based": [
+          704,
+          710
+        ],
+        "query_seq": "CATCCATCGCACTCAAACTAACCAACTGGA",
+        "competitor_seq": "CAGCCATCGCACTCAAACTAACCAACTGGA",
+        "window_len": 30,
+        "model_global_score": 55,
+        "python_gotoh_verified_score": 55,
+        "gauged_deficit": 5,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -5
+      },
+      {
+        "competitor": "guide_083_literal_356C",
+        "source": "CORAL_gRNA_083 literal (356=C consensus; 3/3 extra match, 1 downstream SNP at 356)",
+        "offset_0based": [
+          90,
+          120
+        ],
+        "query_seq": "CATCCATCGCACTCAAACTAACCAACTGGA",
+        "competitor_seq": "CATCCACCGCACTCAAACTAACCAACTGGA",
+        "window_len": 30,
+        "model_global_score": 55,
+        "python_gotoh_verified_score": 55,
+        "gauged_deficit": 5,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -5
+      },
+      {
+        "competitor": "mature_cox1_2_1_haplotype_356T",
+        "source": "CORAL_CLEAN_cox1_2_1 on hypothetical 356=T anchor (isolates the 3 extra bases; 0/29 background support)",
+        "offset_0based": [
+          350,
+          380
+        ],
+        "query_seq": "CATCCATCGCACTCAAACTAACCAACTGGA",
+        "competitor_seq": "TACCCATCGCACTCAAACTAACCAACTGGA",
+        "window_len": 30,
+        "model_global_score": 50,
+        "python_gotoh_verified_score": 50,
+        "gauged_deficit": 10,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -10
+      },
+      {
+        "competitor": "shifted_arun_haplotype_356T",
+        "source": "A-run extension onto 356=T anchor",
+        "offset_0based": null,
+        "query_seq": "CATCCATCGCACTCAAACTAACCAACTGGA",
+        "competitor_seq": "AAACCATCGCACTCAAACTAACCAACTGGA",
+        "window_len": 30,
+        "model_global_score": 50,
+        "python_gotoh_verified_score": 50,
+        "gauged_deficit": 10,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -10
+      },
+      {
+        "competitor": "mature_cox1_2_1_literal_356C",
+        "source": "CORAL_CLEAN_cox1_2_1 literal (356=C)",
+        "offset_0based": [
+          350,
+          380
+        ],
+        "query_seq": "CATCCATCGCACTCAAACTAACCAACTGGA",
+        "competitor_seq": "TACCCACCGCACTCAAACTAACCAACTGGA",
+        "window_len": 30,
+        "model_global_score": 45,
+        "python_gotoh_verified_score": 45,
+        "gauged_deficit": 15,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -15
+      },
+      {
+        "competitor": "shifted_arun_literal_356C",
+        "source": "A-run extension onto 356=C anchor",
+        "offset_0based": null,
+        "query_seq": "CATCCATCGCACTCAAACTAACCAACTGGA",
+        "competitor_seq": "AAACCACCGCACTCAAACTAACCAACTGGA",
+        "window_len": 30,
+        "model_global_score": 45,
+        "python_gotoh_verified_score": 45,
+        "gauged_deficit": 15,
+        "winning_path_ops": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+        "verified": true,
+        "delta_vs_best": -15
+      },
+      {
+        "competitor": "foldback_unanchored_5nt_CATCC_30nt",
+        "source": "literal rc(CORAL_CLEAN_cox1_2_1)[327:357] (exact 5-nt CATCC match from fwd 661..666 GGATG, then diverges)",
+        "offset_0based": [
+          327,
+          357
+        ],
+        "query_seq": "CATCCATCGCACTCAAACTAACCAACTGGA",
+        "competitor_seq": "CATCCGACGACTGCATGTGACGTTGTGATC",
+        "window_len": 30,
+        "model_global_score": -13,
+        "python_gotoh_verified_score": -13,
+        "gauged_deficit": 73,
+        "winning_path_ops": "MMMMMMMMMDMMMMMMMMMMMMDDMMMMIMMII",
+        "verified": true,
+        "delta_vs_best": -73
+      }
+    ]
+  },
+  "adjudicate_locus_fixed_endpoint_decisions": {
+    "adj_570_ccata_vs_g163_b5": {
+      "workflow": "sequence.adjudicate-locus.v1",
+      "verified": true,
+      "reference": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+      "read": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+      "loci_requested": [
+        {
+          "start": 0,
+          "end": 1,
+          "allele": "C"
+        }
+      ],
+      "scoring": {
+        "mismatch": 3,
+        "gap_open": 3,
+        "gap_extend": 1
+      },
+      "budget": 5,
+      "decisions": [
+        {
+          "accept": {
+            "cost": 3,
+            "path": "X================================"
+          },
+          "reject": null,
+          "status": "required_at_budget"
+        }
+      ]
+    },
+    "adj_570_ccata_vs_g163_b8": {
+      "workflow": "sequence.adjudicate-locus.v1",
+      "verified": true,
+      "reference": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+      "read": "CCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+      "loci_requested": [
+        {
+          "start": 0,
+          "end": 1,
+          "allele": "C"
+        }
+      ],
+      "scoring": {
+        "mismatch": 3,
+        "gap_open": 3,
+        "gap_extend": 1
+      },
+      "budget": 8,
+      "decisions": [
+        {
+          "accept": {
+            "cost": 3,
+            "path": "X================================"
+          },
+          "reject": {
+            "cost": 8,
+            "path": "D=I==============================="
+          },
+          "status": "possible_non_required_at_budget"
+        }
+      ]
+    },
+    "adj_570_tcata_vs_g163_b3": {
+      "workflow": "sequence.adjudicate-locus.v1",
+      "verified": true,
+      "reference": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+      "read": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+      "loci_requested": [
+        {
+          "start": 0,
+          "end": 5,
+          "allele": "TCATA"
+        }
+      ],
+      "scoring": {
+        "mismatch": 3,
+        "gap_open": 3,
+        "gap_extend": 1
+      },
+      "budget": 3,
+      "decisions": [
+        {
+          "accept": {
+            "cost": 0,
+            "path": "================================="
+          },
+          "reject": null,
+          "status": "required_at_budget"
+        }
+      ]
+    },
+    "adj_570_tcata_vs_mature_b14": {
+      "workflow": "sequence.adjudicate-locus.v1",
+      "verified": true,
+      "reference": "ACAAGGAGCACTCCCCATGACACTCGCGGCAAC",
+      "read": "TCATAGAGCACTCCCCATGACACTCGCGGCAAC",
+      "loci_requested": [
+        {
+          "start": 0,
+          "end": 5,
+          "allele": "TCATA"
+        }
+      ],
+      "scoring": {
+        "mismatch": 3,
+        "gap_open": 3,
+        "gap_extend": 1
+      },
+      "budget": 14,
+      "decisions": [
+        {
+          "accept": {
+            "cost": 9,
+            "path": "X==XX============================"
+          },
+          "reject": {
+            "cost": 11,
+            "path": "X==I==D==========================="
+          },
+          "status": "possible_non_required_at_budget"
+        }
+      ]
+    },
+    "adj_353_vs_g083_literal_b5": {
+      "workflow": "sequence.adjudicate-locus.v1",
+      "verified": true,
+      "reference": "CATCCACCGCACTCAAACTAACCAACTGGA",
+      "read": "CATCCATCGCACTCAAACTAACCAACTGGA",
+      "loci_requested": [
+        {
+          "start": 0,
+          "end": 3,
+          "allele": "CAT"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "allele": "T"
+        }
+      ],
+      "scoring": {
+        "mismatch": 3,
+        "gap_open": 3,
+        "gap_extend": 1
+      },
+      "budget": 5,
+      "decisions": [
+        {
+          "accept": {
+            "cost": 3,
+            "path": "======X======================="
+          },
+          "reject": null,
+          "status": "required_at_budget"
+        },
+        {
+          "accept": {
+            "cost": 3,
+            "path": "======X======================="
+          },
+          "reject": null,
+          "status": "required_at_budget"
+        }
+      ]
+    },
+    "adj_353_vs_mature356T_b11": {
+      "workflow": "sequence.adjudicate-locus.v1",
+      "verified": true,
+      "reference": "TACCCATCGCACTCAAACTAACCAACTGGA",
+      "read": "CATCCATCGCACTCAAACTAACCAACTGGA",
+      "loci_requested": [
+        {
+          "start": 0,
+          "end": 3,
+          "allele": "CAT"
+        }
+      ],
+      "scoring": {
+        "mismatch": 3,
+        "gap_open": 3,
+        "gap_extend": 1
+      },
+      "budget": 11,
+      "decisions": [
+        {
+          "accept": {
+            "cost": 6,
+            "path": "X=X==========================="
+          },
+          "reject": {
+            "cost": 10,
+            "path": "DD=II==========================="
+          },
+          "status": "possible_non_required_at_budget"
+        }
+      ]
+    }
+  },
+  "verification_summary": {
+    "total_runs": 10,
+    "all_rc_zero": true,
+    "all_verified_true": true,
+    "global_score_comparisons_by_query": [
+      7,
+      7,
+      8
+    ],
+    "total_global_score_comparisons": 22
+  }
+}

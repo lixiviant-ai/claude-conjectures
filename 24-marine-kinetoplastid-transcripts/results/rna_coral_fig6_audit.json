@@ -1,0 +1,1870 @@
+{
+  "runs_analyzed": [
+    "SRR31061518",
+    "SRR31061517"
+  ],
+  "coral_leader_motif": "AATGTTACCATTGCTGATTTGTTTC",
+  "coral_guide_right_flanks_discovered": {
+    "cassette_A": "TAGGCATCCGGCGGTC",
+    "cassette_B": "CTGAGGCATGGCACTT"
+  },
+  "coral_mrna_lengths": {
+    "CORAL_CLEAN_cob_1_2": 951,
+    "CORAL_CLEAN_cox1_2_1": 993,
+    "CORAL_CLEAN_cox1_5_3": 687,
+    "CORAL_CLEAN_cox1_5_4": 680,
+    "CORAL_CLEAN_nad5_2_5": 365
+  },
+  "guide_harvest": {
+    "distinct_guide_clusters": 391,
+    "match_ge16nt": 169,
+    "rev_ctrl_ge16nt": 1,
+    "match_ge18nt": 159,
+    "rev_ctrl_ge18nt": 0,
+    "match_ge20nt": 151,
+    "rev_ctrl_ge20nt": 0,
+    "guides_by_gene": {
+      "CORAL_CLEAN_cob_1_2": 67,
+      "CORAL_CLEAN_cox1_2_1": 57,
+      "CORAL_CLEAN_cox1_5_3": 45,
+      "CORAL_CLEAN_cox1_5_4": 0,
+      "CORAL_CLEAN_nad5_2_5": 0
+    },
+    "unique_3p_ends_by_gene": {
+      "CORAL_CLEAN_cob_1_2": 56,
+      "CORAL_CLEAN_cox1_2_1": 50,
+      "CORAL_CLEAN_cox1_5_3": 38,
+      "CORAL_CLEAN_cox1_5_4": 0,
+      "CORAL_CLEAN_nad5_2_5": 0
+    }
+  },
+  "start_site_alignment": {
+    "total_unique_arun_sites": 21,
+    "exact_guide_3p_end_matches": 8,
+    "pm1_guide_3p_end_matches": 10,
+    "expected_by_guide_density": 1.123481,
+    "exact_circular_shift_p": 1.807e-05
+  },
+  "extra_bases_ge2_coral_only": {
+    "total_sites": 5,
+    "sites_with_guide_at_exact_m0": 2,
+    "sites_matched_by_any_guide_at_m0": 2,
+    "sites_unanimous_across_guides_at_m0": 1,
+    "other_guide_null_expected_single": 0.0168,
+    "other_guide_null_expected_competing_K": 0.0333,
+    "foldback_ge6nt_count": 1,
+    "sites": [
+      {
+        "gene": "CORAL_CLEAN_cox1_2_1",
+        "m_start": 158,
+        "runs": [
+          "SRR31061517"
+        ],
+        "n_reads": 2,
+        "n_with_coral_leader": 2,
+        "a_run": "AAAAAAA",
+        "extra": "CG",
+        "extra_len": 2,
+        "contains_non_u_ACG": true,
+        "ref_up12": "TCATCATTCTAC",
+        "coding25": "CTGTCTTCGGTATCATAACATCCAC",
+        "n_competing_guides_at_m0": 0,
+        "n_guides_pm1": 0,
+        "n_guides_matching_extra": 0,
+        "n_guides_not_matching_extra": 0,
+        "matching_guides": [],
+        "non_matching_guides": [],
+        "a_shift_matches": [],
+        "foldback_self_copy_exact_len": 5,
+        "foldback_self_copy_seq": "CGCTG",
+        "other_guide_null_hits": 7,
+        "other_guide_null_total": 121,
+        "other_guide_null_p_single": 0.057851,
+        "other_guide_null_p_any_of_K": 0.0,
+        "spot_ids": [
+          "SRR31061517.sra.15489430",
+          "SRR31061517.sra.4954276"
+        ]
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_2_1",
+        "m_start": 196,
+        "runs": [
+          "SRR31061518"
+        ],
+        "n_reads": 1,
+        "n_with_coral_leader": 1,
+        "a_run": "AAAAAAA",
+        "extra": "TC",
+        "extra_len": 2,
+        "contains_non_u_ACG": true,
+        "ref_up12": "CTGCAACTATCA",
+        "coding25": "ACGGGGACGCAACCTTTCAGCCTCG",
+        "n_competing_guides_at_m0": 0,
+        "n_guides_pm1": 0,
+        "n_guides_matching_extra": 0,
+        "n_guides_not_matching_extra": 0,
+        "matching_guides": [],
+        "non_matching_guides": [],
+        "a_shift_matches": [],
+        "foldback_self_copy_exact_len": 4,
+        "foldback_self_copy_seq": "TCAC",
+        "other_guide_null_hits": 14,
+        "other_guide_null_total": 121,
+        "other_guide_null_p_single": 0.115702,
+        "other_guide_null_p_any_of_K": 0.0,
+        "spot_ids": [
+          "SRR31061518.sra.22584974"
+        ]
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_2_1",
+        "m_start": 215,
+        "runs": [
+          "SRR31061518"
+        ],
+        "n_reads": 1,
+        "n_with_coral_leader": 1,
+        "a_run": "AAAAAAA",
+        "extra": "CAC",
+        "extra_len": 3,
+        "contains_non_u_ACG": true,
+        "ref_up12": "CGCAACCTTTCA",
+        "coding25": "GCCTCGCATCCATGTCGTTCTCCGT",
+        "n_competing_guides_at_m0": 0,
+        "n_guides_pm1": 0,
+        "n_guides_matching_extra": 0,
+        "n_guides_not_matching_extra": 0,
+        "matching_guides": [],
+        "non_matching_guides": [],
+        "a_shift_matches": [],
+        "foldback_self_copy_exact_len": 5,
+        "foldback_self_copy_seq": "CACGC",
+        "other_guide_null_hits": 7,
+        "other_guide_null_total": 121,
+        "other_guide_null_p_single": 0.057851,
+        "other_guide_null_p_any_of_K": 0.0,
+        "spot_ids": [
+          "SRR31061518.sra.2579006"
+        ]
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_2_1",
+        "m_start": 353,
+        "runs": [
+          "SRR31061517"
+        ],
+        "n_reads": 2,
+        "n_with_coral_leader": 2,
+        "a_run": "AAAAAA",
+        "extra": "CAT",
+        "extra_len": 3,
+        "contains_non_u_ACG": true,
+        "ref_up12": "TCATCGCGTTAC",
+        "coding25": "CCATCGCACTCAAACTAACCAACTG",
+        "n_competing_guides_at_m0": 2,
+        "n_guides_pm1": 2,
+        "n_guides_matching_extra": 2,
+        "n_guides_not_matching_extra": 0,
+        "matching_guides": [
+          {
+            "cassette": "Cassette_B",
+            "n_reads": 12,
+            "up15": "GTTGGTTAGTCACAT",
+            "ml": 27
+          },
+          {
+            "cassette": "Cassette_B",
+            "n_reads": 1,
+            "up15": "TTTGGTTAGTCACAT",
+            "ml": 19
+          }
+        ],
+        "non_matching_guides": [],
+        "a_shift_matches": [
+          "GTTGGTTAGTCACAT",
+          "TTTGGTTAGTCACAT"
+        ],
+        "foldback_self_copy_exact_len": 5,
+        "foldback_self_copy_seq": "CATCC",
+        "other_guide_null_hits": 2,
+        "other_guide_null_total": 119,
+        "other_guide_null_p_single": 0.016807,
+        "other_guide_null_p_any_of_K": 0.033331,
+        "spot_ids": [
+          "SRR31061517.sra.5589309",
+          "SRR31061517.sra.5589631"
+        ],
+        "n_distinct_fragments": 1,
+        "duplicate_pair_note": "5589309 and 5589631 are 1 distinct observed 302-bp R1+R2 sequence pair (identical mates alone cannot separate PCR vs optical origin); downstream pos 356 C->T (ACC Thr->ATC Ile) is nonsynonymous with 0/29 background fragment support.",
+        "other_guide_null_upper_95_clopper_pearson": 0.051959
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_5_3",
+        "m_start": 570,
+        "runs": [
+          "SRR31061518"
+        ],
+        "n_reads": 1,
+        "n_with_coral_leader": 0,
+        "a_run": "AAAAAAAA",
+        "extra": "TCATA",
+        "extra_len": 5,
+        "contains_non_u_ACG": true,
+        "ref_up12": "CGCATACACAAG",
+        "coding25": "GAGCACTCCCCATGACACTCGCGGC",
+        "n_competing_guides_at_m0": 2,
+        "n_guides_pm1": 3,
+        "n_guides_matching_extra": 1,
+        "n_guides_not_matching_extra": 0,
+        "matching_guides": [
+          {
+            "cassette": "Cassette_A",
+            "n_reads": 12,
+            "up15": "CATGCAAATGTCATA",
+            "ml": 28
+          }
+        ],
+        "non_matching_guides": [],
+        "a_shift_matches": [],
+        "foldback_self_copy_exact_len": 5,
+        "foldback_self_copy_seq": "TCATA",
+        "other_guide_null_hits": 0,
+        "other_guide_null_total": 120,
+        "other_guide_null_p_single": 0.0,
+        "other_guide_null_p_any_of_K": 0.0,
+        "spot_ids": [
+          "SRR31061518.sra.580543"
+        ],
+        "n_informative_guides_at_m0": 1,
+        "other_guide_null_upper_95_clopper_pearson": 0.024655,
+        "other_guide_null_note": "0/120 finite empirical count (95% one-sided Clopper-Pearson upper bound 0.024655; never reported as zero chance)."
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_5_3",
+        "m_start": 570,
+        "runs": [
+          "SRR31061518"
+        ],
+        "n_reads": 1,
+        "n_with_coral_leader": 0,
+        "a_run": "AAAAAAA",
+        "extra": "CCATA",
+        "extra_len": 5,
+        "contains_non_u_ACG": true,
+        "ref_up12": "CGCATACACAAG",
+        "coding25": "GAGCACTCCCCATGACACTCGCGGC",
+        "n_competing_guides_at_m0": 2,
+        "n_guides_pm1": 3,
+        "n_guides_matching_extra": 0,
+        "n_guides_not_matching_extra": 1,
+        "matching_guides": [],
+        "non_matching_guides": [
+          {
+            "cassette": "Cassette_A",
+            "n_reads": 12,
+            "up15": "CATGCAAATGTCATA",
+            "ml": 28
+          }
+        ],
+        "a_shift_matches": [],
+        "foldback_self_copy_exact_len": 6,
+        "foldback_self_copy_seq": "CCATAG",
+        "other_guide_null_hits": 0,
+        "other_guide_null_total": 120,
+        "other_guide_null_p_single": 0.0,
+        "other_guide_null_p_any_of_K": 0.0,
+        "spot_ids": [
+          "SRR31061518.sra.4312400"
+        ],
+        "n_informative_guides_at_m0": 1,
+        "other_guide_null_upper_95_clopper_pearson": 0.024655,
+        "other_guide_null_note": "0/120 finite empirical count (95% one-sided Clopper-Pearson upper bound 0.024655; never reported as zero chance)."
+      }
+    ],
+    "total_loci": 5,
+    "total_allele_rows": 6,
+    "loci_with_guide_at_exact_m0": 2,
+    "allele_rows_with_guide_at_exact_m0": 3,
+    "loci_matched_by_any_guide_at_m0": 2,
+    "allele_rows_matched_by_any_guide_at_m0": 2,
+    "loci_unanimous_across_guides_at_m0": 1,
+    "foldback_ge6nt_exact_matching_rows": 0,
+    "foldback_ge6nt_note": "1 of 6 allele rows (mismatching sibling 570 CCATA) has a 6-nt unanchored self-rc match (CCATAG); 0 of 2 exact-matching rows (353 CAT=5 nt CATCC, 570 TCATA=5 nt TCATA) reach >=6 nt."
+  },
+  "rev2_coral_audits": {
+    "redundant_reference_collapse": {
+      "canonical_contig": "CORAL_CLEAN_cox1_5_3",
+      "canonical_len": 687,
+      "alias_contig": "CORAL_CLEAN_cox1_5_4",
+      "alias_len": 680,
+      "shared_suffix_nt": 679,
+      "exact_slice_equality": "CORAL_CLEAN_cox1_5_3[8:] == CORAL_CLEAN_cox1_5_4[1:]",
+      "guides_equally_exact_on_alias": 45,
+      "total_guides_on_canonical": 45
+    },
+    "start_site_threshold_and_circular_shift_ladder": [
+      {
+        "min_match_nt": 16,
+        "min_guide_reads": 1,
+        "guide_count": 169,
+        "distinct_ends": 144,
+        "total_arun_sites": 21,
+        "observed_exact": 8,
+        "observed_pm1": 10,
+        "expected_uniform": 1.123481,
+        "fold_enrichment": 7.1207,
+        "exact_circular_shift_p": 1.8068213536029527e-05,
+        "exact_circular_shift_p_fmt": "0.00001807"
+      },
+      {
+        "min_match_nt": 18,
+        "min_guide_reads": 1,
+        "guide_count": 159,
+        "distinct_ends": 137,
+        "total_arun_sites": 21,
+        "observed_exact": 8,
+        "observed_pm1": 10,
+        "expected_uniform": 1.052382,
+        "fold_enrichment": 7.6018,
+        "exact_circular_shift_p": 1.3420912408992415e-05,
+        "exact_circular_shift_p_fmt": "0.00001342"
+      },
+      {
+        "min_match_nt": 20,
+        "min_guide_reads": 1,
+        "guide_count": 151,
+        "distinct_ends": 131,
+        "total_arun_sites": 21,
+        "observed_exact": 8,
+        "observed_pm1": 10,
+        "expected_uniform": 1.006861,
+        "fold_enrichment": 7.9455,
+        "exact_circular_shift_p": 1.1856398099227018e-05,
+        "exact_circular_shift_p_fmt": "0.00001186"
+      },
+      {
+        "min_match_nt": 25,
+        "min_guide_reads": 1,
+        "guide_count": 133,
+        "distinct_ends": 115,
+        "total_arun_sites": 21,
+        "observed_exact": 8,
+        "observed_pm1": 10,
+        "expected_uniform": 0.900242,
+        "fold_enrichment": 8.8865,
+        "exact_circular_shift_p": 2.8253741180295276e-06,
+        "exact_circular_shift_p_fmt": "0.00000283"
+      },
+      {
+        "min_match_nt": 16,
+        "min_guide_reads": 2,
+        "guide_count": 93,
+        "distinct_ends": 86,
+        "total_arun_sites": 21,
+        "observed_exact": 6,
+        "observed_pm1": 6,
+        "expected_uniform": 0.651908,
+        "fold_enrichment": 9.2038,
+        "exact_circular_shift_p": 8.982932506848053e-05,
+        "exact_circular_shift_p_fmt": "0.00008983"
+      },
+      {
+        "min_match_nt": 18,
+        "min_guide_reads": 2,
+        "guide_count": 92,
+        "distinct_ends": 85,
+        "total_arun_sites": 21,
+        "observed_exact": 6,
+        "observed_pm1": 6,
+        "expected_uniform": 0.639823,
+        "fold_enrichment": 9.3776,
+        "exact_circular_shift_p": 8.457163215162361e-05,
+        "exact_circular_shift_p_fmt": "0.00008457"
+      },
+      {
+        "min_match_nt": 20,
+        "min_guide_reads": 2,
+        "guide_count": 91,
+        "distinct_ends": 84,
+        "total_arun_sites": 21,
+        "observed_exact": 6,
+        "observed_pm1": 6,
+        "expected_uniform": 0.633514,
+        "fold_enrichment": 9.471,
+        "exact_circular_shift_p": 8.368378954824936e-05,
+        "exact_circular_shift_p_fmt": "0.00008368"
+      },
+      {
+        "min_match_nt": 25,
+        "min_guide_reads": 2,
+        "guide_count": 85,
+        "distinct_ends": 78,
+        "total_arun_sites": 21,
+        "observed_exact": 6,
+        "observed_pm1": 6,
+        "expected_uniform": 0.603428,
+        "fold_enrichment": 9.9432,
+        "exact_circular_shift_p": 6.627375099770735e-05,
+        "exact_circular_shift_p_fmt": "0.00006627"
+      }
+    ],
+    "matched_ordinary_read_start_control": {
+      "all_ordinary_interior_dedup_1bp": {
+        "k16_r1": {
+          "guide_filter": "k>=16,min_reads>=1",
+          "arun_observed_exact": "8/21",
+          "arun_exact_rate": 0.380952,
+          "ordinary_observed_exact": "18/296",
+          "ordinary_exact_rate": 0.060811,
+          "stratified_expected_out_of_21_exact": 1.252872,
+          "fold_enrichment_vs_ordinary_exact": 6.3853,
+          "exact_stratified_hypergeom_p_exact": 8.974718676147783e-07,
+          "exact_stratified_hypergeom_p_exact_fmt": "0.00000090",
+          "pooled_fisher_one_sided_p": 6.819156016437236e-05,
+          "arun_observed_pm1": "10/21",
+          "ordinary_observed_pm1": "54/296",
+          "stratified_expected_out_of_21_pm1": 3.264458,
+          "exact_stratified_hypergeom_p_pm1": 0.00018718,
+          "pooled_raw_rate_ratio": 6.2646,
+          "exact_stratified_cmh_fisher_p_exact": 5.1153877450378465e-05,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 162,
+              "ord_exact": 13,
+              "ord_pm1": 31
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 3,
+              "ord_starts": 66,
+              "ord_exact": 4,
+              "ord_pm1": 8
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 68,
+              "ord_exact": 1,
+              "ord_pm1": 15
+            }
+          }
+        },
+        "k16_r2": {
+          "guide_filter": "k>=16,min_reads>=2",
+          "arun_observed_exact": "6/21",
+          "arun_exact_rate": 0.285714,
+          "ordinary_observed_exact": "10/296",
+          "ordinary_exact_rate": 0.033784,
+          "stratified_expected_out_of_21_exact": 0.37037,
+          "fold_enrichment_vs_ordinary_exact": 16.2,
+          "exact_stratified_hypergeom_p_exact": 9.186224487677463e-09,
+          "exact_stratified_hypergeom_p_exact_fmt": "0.00000001",
+          "pooled_fisher_one_sided_p": 0.00021121798921884744,
+          "arun_observed_pm1": "6/21",
+          "ordinary_observed_pm1": "32/296",
+          "stratified_expected_out_of_21_pm1": 1.379531,
+          "exact_stratified_hypergeom_p_pm1": 0.0006563,
+          "pooled_raw_rate_ratio": 8.4571,
+          "exact_stratified_cmh_fisher_p_exact": 6.900442359481727e-06,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 162,
+              "ord_exact": 10,
+              "ord_pm1": 24
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 1,
+              "ord_starts": 66,
+              "ord_exact": 0,
+              "ord_pm1": 1
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 68,
+              "ord_exact": 0,
+              "ord_pm1": 7
+            }
+          }
+        }
+      },
+      "all_ordinary_full_dedup_1bp": {
+        "k16_r1": {
+          "guide_filter": "k>=16,min_reads>=1",
+          "arun_observed_exact": "8/21",
+          "arun_exact_rate": 0.380952,
+          "ordinary_observed_exact": "18/307",
+          "ordinary_exact_rate": 0.058632,
+          "stratified_expected_out_of_21_exact": 1.22021,
+          "fold_enrichment_vs_ordinary_exact": 6.5562,
+          "exact_stratified_hypergeom_p_exact": 7.049569717173678e-07,
+          "exact_stratified_hypergeom_p_exact_fmt": "0.00000070",
+          "pooled_fisher_one_sided_p": 5.306107128048528e-05,
+          "arun_observed_pm1": "10/21",
+          "ordinary_observed_pm1": "54/307",
+          "stratified_expected_out_of_21_pm1": 3.16723,
+          "exact_stratified_hypergeom_p_pm1": 0.00014225,
+          "pooled_raw_rate_ratio": 6.4974,
+          "exact_stratified_cmh_fisher_p_exact": 4.207645580992062e-05,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 169,
+              "ord_exact": 13,
+              "ord_pm1": 31
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 3,
+              "ord_starts": 67,
+              "ord_exact": 4,
+              "ord_pm1": 8
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 71,
+              "ord_exact": 1,
+              "ord_pm1": 15
+            }
+          }
+        },
+        "k16_r2": {
+          "guide_filter": "k>=16,min_reads>=2",
+          "arun_observed_exact": "6/21",
+          "arun_exact_rate": 0.285714,
+          "ordinary_observed_exact": "10/307",
+          "ordinary_exact_rate": 0.032573,
+          "stratified_expected_out_of_21_exact": 0.35503,
+          "fold_enrichment_vs_ordinary_exact": 16.9,
+          "exact_stratified_hypergeom_p_exact": 7.0991026082132335e-09,
+          "exact_stratified_hypergeom_p_exact_fmt": "0.00000001",
+          "pooled_fisher_one_sided_p": 0.00017444026402633721,
+          "arun_observed_pm1": "6/21",
+          "ordinary_observed_pm1": "32/307",
+          "stratified_expected_out_of_21_pm1": 1.32695,
+          "exact_stratified_hypergeom_p_pm1": 0.00052688,
+          "pooled_raw_rate_ratio": 8.7714,
+          "exact_stratified_cmh_fisher_p_exact": 5.5528215737174105e-06,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 169,
+              "ord_exact": 10,
+              "ord_pm1": 24
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 1,
+              "ord_starts": 67,
+              "ord_exact": 0,
+              "ord_pm1": 1
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 71,
+              "ord_exact": 0,
+              "ord_pm1": 7
+            }
+          }
+        }
+      },
+      "matched_run_mate_strand_dedup_1bp": {
+        "k16_r1": {
+          "guide_filter": "k>=16,min_reads>=1",
+          "arun_observed_exact": "8/21",
+          "arun_exact_rate": 0.380952,
+          "ordinary_observed_exact": "11/207",
+          "ordinary_exact_rate": 0.05314,
+          "stratified_expected_out_of_21_exact": 1.223443,
+          "fold_enrichment_vs_ordinary_exact": 6.5389,
+          "exact_stratified_hypergeom_p_exact": 2.0584690907351888e-07,
+          "exact_stratified_hypergeom_p_exact_fmt": "0.00000021",
+          "pooled_fisher_one_sided_p": 5.2558595843101605e-05,
+          "arun_observed_pm1": "10/21",
+          "ordinary_observed_pm1": "34/207",
+          "stratified_expected_out_of_21_pm1": 3.154123,
+          "exact_stratified_hypergeom_p_pm1": 0.0001172,
+          "pooled_raw_rate_ratio": 7.1688,
+          "exact_stratified_cmh_fisher_p_exact": 5.7419799619823155e-05,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 91,
+              "ord_exact": 7,
+              "ord_pm1": 17
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 3,
+              "ord_starts": 63,
+              "ord_exact": 4,
+              "ord_pm1": 8
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 53,
+              "ord_exact": 0,
+              "ord_pm1": 9
+            }
+          },
+          "leave_one_transcript_out_cmh_fisher": {
+            "omit_CORAL_CLEAN_cob_1_2": 0.001979451035,
+            "omit_CORAL_CLEAN_cox1_2_1": 0.000131104802,
+            "omit_CORAL_CLEAN_cox1_5_3": 0.002654340198
+          },
+          "stratified_emphasis_note": "Emphasize exact two-sample stratified CMH/Fisher p = 0.0000574198 (pooled Fisher p = 0.0000525586, raw ratio 7.16883). The ordinary-only urn (p = 0.000000205847) assigns zero probability to cox1_5_3 (0/53 ordinary vs 2/3 A-run). Exploratory leave-one-transcript-out two-sample conditional tails (omit cob_1_2: 0.001979; omit cox1_2_1: 0.000131; omit cox1_5_3: 0.002654) confirm enrichment survives omitting any single transcript, including the zero-control stratum, while shared-library effects and A-run fragmentation remain open."
+        },
+        "k16_r2": {
+          "guide_filter": "k>=16,min_reads>=2",
+          "arun_observed_exact": "6/21",
+          "arun_exact_rate": 0.285714,
+          "ordinary_observed_exact": "6/207",
+          "ordinary_exact_rate": 0.028986,
+          "stratified_expected_out_of_21_exact": 0.395604,
+          "fold_enrichment_vs_ordinary_exact": 15.1667,
+          "exact_stratified_hypergeom_p_exact": 1.5002312651502169e-09,
+          "exact_stratified_hypergeom_p_exact_fmt": "1.50e-09",
+          "pooled_fisher_one_sided_p": 0.00019151457757484935,
+          "arun_observed_pm1": "6/21",
+          "ordinary_observed_pm1": "19/207",
+          "stratified_expected_out_of_21_pm1": 1.330638,
+          "exact_stratified_hypergeom_p_pm1": 0.00043316,
+          "pooled_raw_rate_ratio": 9.8571,
+          "exact_stratified_cmh_fisher_p_exact": 1.4793321968298552e-05,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 91,
+              "ord_exact": 6,
+              "ord_pm1": 13
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 1,
+              "ord_starts": 63,
+              "ord_exact": 0,
+              "ord_pm1": 1
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 53,
+              "ord_exact": 0,
+              "ord_pm1": 5
+            }
+          }
+        }
+      },
+      "matched_readlen_ge120_dedup_1bp": {
+        "k16_r1": {
+          "guide_filter": "k>=16,min_reads>=1",
+          "arun_observed_exact": "8/21",
+          "arun_exact_rate": 0.380952,
+          "ordinary_observed_exact": "18/279",
+          "ordinary_exact_rate": 0.064516,
+          "stratified_expected_out_of_21_exact": 1.328306,
+          "fold_enrichment_vs_ordinary_exact": 6.0227,
+          "exact_stratified_hypergeom_p_exact": 1.4132952701964164e-06,
+          "exact_stratified_hypergeom_p_exact_fmt": "0.00000141",
+          "pooled_fisher_one_sided_p": 0.0001020863644635402,
+          "arun_observed_pm1": "10/21",
+          "ordinary_observed_pm1": "52/279",
+          "stratified_expected_out_of_21_pm1": 3.375227,
+          "exact_stratified_hypergeom_p_pm1": 0.00024992,
+          "pooled_raw_rate_ratio": 5.9048,
+          "exact_stratified_cmh_fisher_p_exact": 7.616914106462407e-05,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 154,
+              "ord_exact": 13,
+              "ord_pm1": 31
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 3,
+              "ord_starts": 62,
+              "ord_exact": 4,
+              "ord_pm1": 8
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 63,
+              "ord_exact": 1,
+              "ord_pm1": 13
+            }
+          }
+        },
+        "k16_r2": {
+          "guide_filter": "k>=16,min_reads>=2",
+          "arun_observed_exact": "6/21",
+          "arun_exact_rate": 0.285714,
+          "ordinary_observed_exact": "10/279",
+          "ordinary_exact_rate": 0.035842,
+          "stratified_expected_out_of_21_exact": 0.38961,
+          "fold_enrichment_vs_ordinary_exact": 15.4,
+          "exact_stratified_hypergeom_p_exact": 1.2509546817022747e-08,
+          "exact_stratified_hypergeom_p_exact_fmt": "0.00000001",
+          "pooled_fisher_one_sided_p": 0.0002874117871751467,
+          "arun_observed_pm1": "6/21",
+          "ordinary_observed_pm1": "30/279",
+          "stratified_expected_out_of_21_pm1": 1.366709,
+          "exact_stratified_hypergeom_p_pm1": 0.00056548,
+          "pooled_raw_rate_ratio": 7.9714,
+          "exact_stratified_cmh_fisher_p_exact": 9.46470646817033e-06,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 154,
+              "ord_exact": 10,
+              "ord_pm1": 24
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 1,
+              "ord_starts": 62,
+              "ord_exact": 0,
+              "ord_pm1": 1
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 63,
+              "ord_exact": 0,
+              "ord_pm1": 5
+            }
+          }
+        }
+      },
+      "ordinary_ge2_reads_dedup_1bp": {
+        "k16_r1": {
+          "guide_filter": "k>=16,min_reads>=1",
+          "arun_observed_exact": "8/21",
+          "arun_exact_rate": 0.380952,
+          "ordinary_observed_exact": "14/180",
+          "ordinary_exact_rate": 0.077778,
+          "stratified_expected_out_of_21_exact": 1.484736,
+          "fold_enrichment_vs_ordinary_exact": 5.3882,
+          "exact_stratified_hypergeom_p_exact": 7.746468266755905e-07,
+          "exact_stratified_hypergeom_p_exact_fmt": "0.00000077",
+          "pooled_fisher_one_sided_p": 0.00046705142321512897,
+          "arun_observed_pm1": "10/21",
+          "ordinary_observed_pm1": "38/180",
+          "stratified_expected_out_of_21_pm1": 3.708302,
+          "exact_stratified_hypergeom_p_pm1": 0.00040057,
+          "pooled_raw_rate_ratio": 4.898,
+          "exact_stratified_cmh_fisher_p_exact": 0.00022345746188044525,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 94,
+              "ord_exact": 11,
+              "ord_pm1": 23
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 3,
+              "ord_starts": 46,
+              "ord_exact": 3,
+              "ord_pm1": 6
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 40,
+              "ord_exact": 0,
+              "ord_pm1": 9
+            }
+          }
+        },
+        "k16_r2": {
+          "guide_filter": "k>=16,min_reads>=2",
+          "arun_observed_exact": "6/21",
+          "arun_exact_rate": 0.285714,
+          "ordinary_observed_exact": "8/180",
+          "ordinary_exact_rate": 0.044444,
+          "stratified_expected_out_of_21_exact": 0.510638,
+          "fold_enrichment_vs_ordinary_exact": 11.75,
+          "exact_stratified_hypergeom_p_exact": 3.438887669086776e-08,
+          "exact_stratified_hypergeom_p_exact_fmt": "0.00000003",
+          "pooled_fisher_one_sided_p": 0.00110514320120416,
+          "arun_observed_pm1": "6/21",
+          "ordinary_observed_pm1": "22/180",
+          "stratified_expected_out_of_21_pm1": 1.657146,
+          "exact_stratified_hypergeom_p_pm1": 0.00158726,
+          "pooled_raw_rate_ratio": 6.4286,
+          "exact_stratified_cmh_fisher_p_exact": 5.546316828355574e-05,
+          "per_gene_strata": {
+            "CORAL_CLEAN_cob_1_2": {
+              "n_arun": 6,
+              "arun_exact": 3,
+              "ord_starts": 94,
+              "ord_exact": 8,
+              "ord_pm1": 16
+            },
+            "CORAL_CLEAN_cox1_2_1": {
+              "n_arun": 12,
+              "arun_exact": 1,
+              "ord_starts": 46,
+              "ord_exact": 0,
+              "ord_pm1": 1
+            },
+            "CORAL_CLEAN_cox1_5_3": {
+              "n_arun": 3,
+              "arun_exact": 2,
+              "ord_starts": 40,
+              "ord_exact": 0,
+              "ord_pm1": 5
+            }
+          }
+        }
+      },
+      "arun_record_profile_by_gene_run_mate_strand": {
+        "CORAL_CLEAN_cob_1_2|SRR31061517|R2|+|len120=True": 5,
+        "CORAL_CLEAN_cob_1_2|SRR31061518|R2|+|len120=True": 2,
+        "CORAL_CLEAN_cox1_2_1|SRR31061517|R1|-|len120=False": 1,
+        "CORAL_CLEAN_cox1_2_1|SRR31061517|R1|-|len120=True": 2,
+        "CORAL_CLEAN_cox1_2_1|SRR31061517|R2|+|len120=False": 1,
+        "CORAL_CLEAN_cox1_2_1|SRR31061517|R2|+|len120=True": 8,
+        "CORAL_CLEAN_cox1_2_1|SRR31061518|R1|-|len120=False": 1,
+        "CORAL_CLEAN_cox1_2_1|SRR31061518|R1|-|len120=True": 7,
+        "CORAL_CLEAN_cox1_2_1|SRR31061518|R2|+|len120=False": 1,
+        "CORAL_CLEAN_cox1_2_1|SRR31061518|R2|+|len120=True": 6,
+        "CORAL_CLEAN_cox1_5_3|SRR31061517|R2|+|len120=True": 2,
+        "CORAL_CLEAN_cox1_5_3|SRR31061518|R1|-|len120=False": 1,
+        "CORAL_CLEAN_cox1_5_3|SRR31061518|R2|+|len120=False": 1,
+        "CORAL_CLEAN_cox1_5_3|SRR31061518|R2|+|len120=True": 2
+      },
+      "ordinary_mapped_reads_by_run_gene": {
+        "SRR31061517:CORAL_CLEAN_cob_1_2": 159,
+        "SRR31061517:CORAL_CLEAN_cox1_2_1": 40,
+        "SRR31061517:CORAL_CLEAN_cox1_5_3": 79,
+        "SRR31061517:CORAL_CLEAN_nad5_2_5": 16,
+        "SRR31061518:CORAL_CLEAN_cob_1_2": 250,
+        "SRR31061518:CORAL_CLEAN_cox1_2_1": 100,
+        "SRR31061518:CORAL_CLEAN_cox1_5_3": 71,
+        "SRR31061518:CORAL_CLEAN_nad5_2_5": 9
+      },
+      "sampling_rule_and_caveats": {
+        "dedup_and_matching_rule": "Ordinary coding reads from SRR31061518 + SRR31061517 (excluding guide-cassette and A-run reads) are filtered to observed (gene, run, mate, strand) strata for matched_run_mate_strand_dedup_1bp, then collapsed to unique 1-bp start coordinates per gene (repeated sites counted once per gene: cob_1_2=91, cox1_2_1=63, cox1_5_3=53 -> 207 total).",
+        "statistical_models": "Three exact tests are computed directly from per_gene_strata: (1) Reproducible pooled one-sided Fisher exact (8/21 vs 11/207 -> raw ratio 7.1688, p=0.00005256); (2) Exact two-sample gene-stratified CMH/Fisher conditional hypergeometric (N=n_arun+ord_starts, K=arun_exact+ord_exact -> p=0.00005742); (3) Exact ordinary-urn stratified convolution hypergeometric drawing n_arun without replacement from ord_starts per gene (N=ord_starts, K=ord_exact -> strat_exp=1.223443, ratio 6.5389x, p=2.058e-7; note cox1_5_3 has 0/53 ordinary hits so an ordinary-only urn assigns 0 probability to cox1_5_3 hits).",
+        "artifact_and_scope_caveats": "Neither pooled Fisher nor stratified ordinary-start tests rule out all A-run-specific fragmentation, RT template switching, or shared-library artifacts; coral+soil 12/13 (41 coral WGS + soil SRR38667106) was not scanned."
+      }
+    },
+    "five_denominator_multibase_matrix": {
+      "all_multi_base_loci": {
+        "numerator": 2,
+        "denominator": 5,
+        "fraction_str": "2/5",
+        "note": "3 of 5 loci (cox1_2_1:158, 196, 215) lack a recovered coral guide at m0 in RNA-carryover libraries alone (missing evidence, not falsification)."
+      },
+      "testable_loci_ge1_match": {
+        "numerator": 2,
+        "denominator": 2,
+        "fraction_str": "2/2",
+        "note": "Both testable coral loci (cox1_2_1:353 and cox1_5_3:570) have an exact multi-base guide match."
+      },
+      "testable_allele_rows": {
+        "numerator": 2,
+        "denominator": 3,
+        "fraction_str": "2/3",
+        "note": "353 CAT (exact 3/3) and 570 TCATA (exact 5/5) match; 570 CCATA (4/5, T->C at pos -5) does not exact-match guide 163."
+      },
+      "testable_loci_matching_every_observed_allele": {
+        "numerator": 1,
+        "denominator": 2,
+        "fraction_str": "1/2",
+        "note": "353 matches every observed allele (CAT); 570 has both exact TCATA and 1-bp-divergent sibling CCATA."
+      },
+      "all_allele_rows": {
+        "numerator": 2,
+        "denominator": 6,
+        "fraction_str": "2/6",
+        "note": "Counts all 6 observed multi-base (locus, extra) allele rows across the 2 coral RNA runs; 3 untestable rows have no RNA-carryover guide recovered."
+      },
+      "scope_note": "Untestable rows reflect missing coral RNA-carryover guide recovery (Anthropic's 12/13 pools coral RNA + 41 coral WGS runs + unscanned soil SRR38667106). Do NOT declare Anthropic failed their 2/3 preset from coral-RNA-only denominator coverage.",
+      "rows": [
+        {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 158,
+          "extra": "CG",
+          "extra_len": 2,
+          "n_records": 2,
+          "n_unique_seqs": 1,
+          "spot_ids": [
+            "SRR31061517_SRR31061517.sra.15489430_R2",
+            "SRR31061517_SRR31061517.sra.4954276_R2"
+          ],
+          "has_exact_guide": false,
+          "n_guides_at_m0": 0,
+          "n_informative_guides": 0,
+          "n_matching_guides": 0,
+          "exact_match": false,
+          "testable": false,
+          "guides_at_m0": []
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 196,
+          "extra": "TC",
+          "extra_len": 2,
+          "n_records": 1,
+          "n_unique_seqs": 1,
+          "spot_ids": [
+            "SRR31061518_SRR31061518.sra.22584974_R1"
+          ],
+          "has_exact_guide": false,
+          "n_guides_at_m0": 0,
+          "n_informative_guides": 0,
+          "n_matching_guides": 0,
+          "exact_match": false,
+          "testable": false,
+          "guides_at_m0": []
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 215,
+          "extra": "CAC",
+          "extra_len": 3,
+          "n_records": 1,
+          "n_unique_seqs": 1,
+          "spot_ids": [
+            "SRR31061518_SRR31061518.sra.2579006_R1"
+          ],
+          "has_exact_guide": false,
+          "n_guides_at_m0": 0,
+          "n_informative_guides": 0,
+          "n_matching_guides": 0,
+          "exact_match": false,
+          "testable": false,
+          "guides_at_m0": []
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 353,
+          "extra": "CAT",
+          "extra_len": 3,
+          "n_records": 2,
+          "n_unique_seqs": 1,
+          "spot_ids": [
+            "SRR31061517_SRR31061517.sra.5589309_R2",
+            "SRR31061517_SRR31061517.sra.5589631_R2"
+          ],
+          "has_exact_guide": true,
+          "n_guides_at_m0": 2,
+          "n_informative_guides": 2,
+          "n_matching_guides": 2,
+          "exact_match": true,
+          "testable": true,
+          "guides_at_m0": [
+            {
+              "guide_id": "CORAL_gRNA_083",
+              "reads": 12,
+              "upstream_tail15": "GTTGGTTAGTCACAT",
+              "upstream_len": 93
+            },
+            {
+              "guide_id": "CORAL_gRNA_084",
+              "reads": 1,
+              "upstream_tail15": "TTTGGTTAGTCACAT",
+              "upstream_len": 93
+            }
+          ]
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_5_3",
+          "m0": 570,
+          "extra": "CCATA",
+          "extra_len": 5,
+          "n_records": 1,
+          "n_unique_seqs": 1,
+          "spot_ids": [
+            "SRR31061518_SRR31061518.sra.4312400_R2"
+          ],
+          "has_exact_guide": true,
+          "n_guides_at_m0": 2,
+          "n_informative_guides": 1,
+          "n_matching_guides": 0,
+          "exact_match": false,
+          "testable": true,
+          "guides_at_m0": [
+            {
+              "guide_id": "CORAL_gRNA_163",
+              "reads": 12,
+              "upstream_tail15": "CATGCAAATGTCATA",
+              "upstream_len": 93
+            },
+            {
+              "guide_id": "CORAL_gRNA_164",
+              "reads": 1,
+              "upstream_tail15": "CATA",
+              "upstream_len": 4
+            }
+          ]
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_5_3",
+          "m0": 570,
+          "extra": "TCATA",
+          "extra_len": 5,
+          "n_records": 1,
+          "n_unique_seqs": 1,
+          "spot_ids": [
+            "SRR31061518_SRR31061518.sra.580543_R2"
+          ],
+          "has_exact_guide": true,
+          "n_guides_at_m0": 2,
+          "n_informative_guides": 1,
+          "n_matching_guides": 1,
+          "exact_match": true,
+          "testable": true,
+          "guides_at_m0": [
+            {
+              "guide_id": "CORAL_gRNA_163",
+              "reads": 12,
+              "upstream_tail15": "CATGCAAATGTCATA",
+              "upstream_len": 93
+            },
+            {
+              "guide_id": "CORAL_gRNA_164",
+              "reads": 1,
+              "upstream_tail15": "CATA",
+              "upstream_len": 4
+            }
+          ]
+        }
+      ]
+    },
+    "one_base_site_ladder_and_control_shifts": {
+      "total_1base_sites": 10,
+      "sites_with_exact_guide": 5,
+      "sites_matching_1base": 4,
+      "sites_expandable_ge1_A": 4,
+      "sites_expandable_ge2_A": 2,
+      "explicit_mismatch_site": "CORAL_CLEAN_cob_1_2:231 (extra='C' faces CORAL_gRNA_010 upstream '...GTATGT' ending in 'T'; mismatch)",
+      "control_matched_shift_comparison": {
+        "expected_1bp_matches_out_of_5_under_control": 1.6466,
+        "p_ge4_of_5_exact_1bp": 0.042666,
+        "expected_ge1A_expansions_out_of_5_under_control": 0.752,
+        "p_ge4_of_5_ge1A_expansion": 0.002009,
+        "expected_ge2A_expansions_out_of_5_under_control": 0.4274,
+        "p_ge2_of_5_ge2A_expansion": 0.05985,
+        "note": "Identical 0-nt, 1-A, and 2-A boundary shift rules are applied to all other coral guides (control universe). Under matched control rates across the 5 guide-bearing 1-base sites: exact 1-bp match expects 1.6466/5 (observed 4/5, p=0.042666); 1-A expansion (A+extra) expects 0.752/5 (observed 4/5, p=0.002009); 2-A expansion (AA+extra) expects 0.4274/5 (observed 2/5, p=0.05985). Keep exact 1-base comparison (p=0.0427) strictly separate from 1-A expansion (p=0.0020)."
+      },
+      "sites_summary": [
+        {
+          "gene": "CORAL_CLEAN_cob_1_2",
+          "m0": 231,
+          "extra": "C"
+        },
+        {
+          "gene": "CORAL_CLEAN_cob_1_2",
+          "m0": 383,
+          "extra": "C"
+        },
+        {
+          "gene": "CORAL_CLEAN_cob_1_2",
+          "m0": 403,
+          "extra": "C"
+        },
+        {
+          "gene": "CORAL_CLEAN_cob_1_2",
+          "m0": 413,
+          "extra": "T"
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 274,
+          "extra": "C"
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 349,
+          "extra": "C"
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 569,
+          "extra": "T"
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 869,
+          "extra": "T"
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_5_3",
+          "m0": 89,
+          "extra": "C"
+        },
+        {
+          "gene": "CORAL_CLEAN_cox1_5_3",
+          "m0": 477,
+          "extra": "C"
+        }
+      ]
+    },
+    "sensitivity_subsets": [
+      {
+        "label": "primary_exported_panel (mm<=1, any leader)",
+        "max_mm_next25": 1,
+        "require_exported_leader": false,
+        "n_sites": 21,
+        "n_exact_guide_starts": 8,
+        "n_multibase_sites": 5,
+        "n_multibase_with_exact_guide": 2,
+        "multibase_with_exact_guide_loci": [
+          "CORAL_CLEAN_cox1_2_1:353",
+          "CORAL_CLEAN_cox1_5_3:570"
+        ],
+        "framing": "Sensitivity check only — not a replacement inclusion rule (m0=353 carries an unsupported (0/29 background) nonsynonymous pos 356 C->T (Thr->Ile) variant in 1 distinct observed sequence pair (2 identical R1+R2 spots; identical mates alone cannot separate PCR vs optical origin), and m0=570 carries the coral leader downstream at offset 104 rather than upstream of the A-run)."
+      },
+      {
+        "label": "sensitivity_perfect_next25 (mm==0, any leader)",
+        "max_mm_next25": 0,
+        "require_exported_leader": false,
+        "n_sites": 19,
+        "n_exact_guide_starts": 7,
+        "n_multibase_sites": 4,
+        "n_multibase_with_exact_guide": 1,
+        "multibase_with_exact_guide_loci": [
+          "CORAL_CLEAN_cox1_5_3:570"
+        ],
+        "framing": "Sensitivity check only — not a replacement inclusion rule (m0=353 carries an unsupported (0/29 background) nonsynonymous pos 356 C->T (Thr->Ile) variant in 1 distinct observed sequence pair (2 identical R1+R2 spots; identical mates alone cannot separate PCR vs optical origin), and m0=570 carries the coral leader downstream at offset 104 rather than upstream of the A-run)."
+      },
+      {
+        "label": "sensitivity_exported_upstream_leader (mm<=1, lead==True)",
+        "max_mm_next25": 1,
+        "require_exported_leader": true,
+        "n_sites": 11,
+        "n_exact_guide_starts": 3,
+        "n_multibase_sites": 4,
+        "n_multibase_with_exact_guide": 1,
+        "multibase_with_exact_guide_loci": [
+          "CORAL_CLEAN_cox1_2_1:353"
+        ],
+        "framing": "Sensitivity check only — not a replacement inclusion rule (m0=353 carries an unsupported (0/29 background) nonsynonymous pos 356 C->T (Thr->Ile) variant in 1 distinct observed sequence pair (2 identical R1+R2 spots; identical mates alone cannot separate PCR vs optical origin), and m0=570 carries the coral leader downstream at offset 104 rather than upstream of the A-run)."
+      },
+      {
+        "label": "sensitivity_both_perfect_next25_and_leader (mm==0, lead==True)",
+        "max_mm_next25": 0,
+        "require_exported_leader": true,
+        "n_sites": 9,
+        "n_exact_guide_starts": 2,
+        "n_multibase_sites": 3,
+        "n_multibase_with_exact_guide": 0,
+        "multibase_with_exact_guide_loci": [],
+        "framing": "Sensitivity check only — not a replacement inclusion rule (m0=353 carries an unsupported (0/29 background) nonsynonymous pos 356 C->T (Thr->Ile) variant in 1 distinct observed sequence pair (2 identical R1+R2 spots; identical mates alone cannot separate PCR vs optical origin), and m0=570 carries the coral leader downstream at offset 104 rather than upstream of the A-run)."
+      }
+    ],
+    "g083_g084_shared_homology": {
+      "g083_id": "CORAL_gRNA_083",
+      "g083_reads": 12,
+      "g083_upstream_len": 93,
+      "g083_upstream": "GGGAAAATTGGTCAAAATTGAGTGTGGAATGCACTGAAAGTTAAGTCATGAGTCATGATAAAGATTAACGAATGATCAGTTGGTTAGTCACAT",
+      "g083_template": "CCACCGCACTCAAACTAACCAACTGGA",
+      "g084_id": "CORAL_gRNA_084",
+      "g084_reads": 1,
+      "g084_upstream_len": 93,
+      "g084_upstream": "TGGAATATTGGTCAAAATTGAGTGTGGAATTCACTGAAAGTTAAGTCATGAGTCATGATAAAGATTAACTAATGATCATTTGGTTAGTCACAT",
+      "g084_template": "CCACCGCACTCAAACTAAC",
+      "right_aligned_overlap_len": 93,
+      "right_aligned_identities": 88,
+      "right_aligned_identity_pct": 94.62,
+      "tail15_g083": "GTTGGTTAGTCACAT",
+      "tail15_g084": "TTTGGTTAGTCACAT",
+      "note": "CORAL_gRNA_083 (12 reads) and CORAL_gRNA_084 (1 read) are paralogous/variant copies of the same Cassette B locus at cox1_2_1:353 (identical upstream right-tail except a single SNP/sequencing error), NOT two independent loci."
+    },
+    "empirical_null_finite_counts_and_resampling": {
+      "finite_counts_no_zero_overclaim": {
+        "353_CAT": {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 353,
+          "allele": "CAT",
+          "other_guides_ge5_hits": 2,
+          "other_guides_ge5_total": 119,
+          "matching_other_guide_ids": [
+            "CORAL_gRNA_030",
+            "CORAL_gRNA_149"
+          ],
+          "empirical_rate": 0.016807,
+          "laplace_smoothed_rate_k1_n2": 0.024793,
+          "clopper_pearson_95_ci": [
+            0.002042,
+            0.059393
+          ],
+          "exact_one_sided_95_upper_bound": 0.051959,
+          "uniform_4_power_minus_L": 0.015625,
+          "distinct_other_loci_ge5_total": 108,
+          "distinct_other_loci_any_guide_hit": 2,
+          "distinct_other_loci_top_guide_hit": 2,
+          "warning_note": "Empirical finite count across other guides with >=5 upstream bp."
+        },
+        "570_TCATA": {
+          "gene": "CORAL_CLEAN_cox1_5_3",
+          "m0": 570,
+          "allele": "TCATA",
+          "other_guides_ge5_hits": 0,
+          "other_guides_ge5_total": 120,
+          "matching_other_guide_ids": [],
+          "empirical_rate": 0.0,
+          "laplace_smoothed_rate_k1_n2": 0.008197,
+          "clopper_pearson_95_ci": [
+            0.0,
+            0.030273
+          ],
+          "exact_one_sided_95_upper_bound": 0.024655,
+          "uniform_4_power_minus_L": 0.000977,
+          "distinct_other_loci_ge5_total": 108,
+          "distinct_other_loci_any_guide_hit": 0,
+          "distinct_other_loci_top_guide_hit": 0,
+          "warning_note": "0/120 is a finite empirical count, NOT p = 0; exact one-sided 95% upper bound is 0.024655 (2.47%), Laplace (k+1)/(n+2) = 0.008197, uniform 4^-5 = 0.000977."
+        },
+        "570_CCATA": {
+          "gene": "CORAL_CLEAN_cox1_5_3",
+          "m0": 570,
+          "allele": "CCATA",
+          "other_guides_ge5_hits": 0,
+          "other_guides_ge5_total": 120,
+          "matching_other_guide_ids": [],
+          "empirical_rate": 0.0,
+          "laplace_smoothed_rate_k1_n2": 0.008197,
+          "clopper_pearson_95_ci": [
+            0.0,
+            0.030273
+          ],
+          "exact_one_sided_95_upper_bound": 0.024655,
+          "uniform_4_power_minus_L": 0.000977,
+          "distinct_other_loci_ge5_total": 108,
+          "distinct_other_loci_any_guide_hit": 0,
+          "distinct_other_loci_top_guide_hit": 0,
+          "warning_note": "0/120 is a finite empirical count, NOT p = 0; exact one-sided 95% upper bound is 0.024655 (2.47%), Laplace (k+1)/(n+2) = 0.008197, uniform 4^-5 = 0.000977."
+        }
+      },
+      "locus_family_resampling": {
+        "leave_one_locus_out": {
+          "exclude_focal_locus": true,
+          "n_iter": 100000,
+          "n_donor_loci_353_ge3": 108,
+          "n_donor_loci_570_ge5": 108,
+          "analytic_p_353_CAT": 0.018519,
+          "analytic_p_570_TCATA": 0.0,
+          "analytic_p_570_either_TCATA_or_CCATA": 0.0,
+          "analytic_joint_both_loci": 0.0,
+          "mc_hits_353_CAT": 1934,
+          "mc_hits_570_TCATA": 0,
+          "mc_hits_570_either": 0,
+          "mc_hits_both": 0
+        },
+        "full_pool_bootstrap": {
+          "exclude_focal_locus": false,
+          "n_iter": 100000,
+          "n_donor_loci_353_ge3": 109,
+          "n_donor_loci_570_ge5": 109,
+          "analytic_p_353_CAT": 0.027523,
+          "analytic_p_570_TCATA": 0.009174,
+          "analytic_p_570_either_TCATA_or_CCATA": 0.009174,
+          "analytic_joint_both_loci": 0.0002525,
+          "mc_hits_353_CAT": 2846,
+          "mc_hits_570_TCATA": 887,
+          "mc_hits_570_either": 887,
+          "mc_hits_both": 33
+        },
+        "parametric_markov1_and_iid": {
+          "upstream_tail15_base_freqs": {
+            "A": 0.32441,
+            "C": 0.19342,
+            "G": 0.21851,
+            "T": 0.26366
+          },
+          "CAT_iid_p": 0.016544,
+          "CAT_markov1_p": 0.022945,
+          "TCATA_iid_p": 0.001415,
+          "TCATA_markov1_p": 0.001597,
+          "CCATA_iid_p": 0.001038,
+          "CCATA_markov1_p": 0.00034,
+          "either_TCATA_or_CCATA_markov1_p": 0.001937,
+          "joint_353_CAT_and_570_either_markov1_p": 4.445e-05,
+          "joint_353_CAT_and_570_TCATA_markov1_p": 3.664e-05
+        }
+      }
+    },
+    "foldback_cutoff_sweep_4_to_8": [
+      {
+        "gene": "CORAL_CLEAN_cox1_2_1",
+        "m0": 158,
+        "extra": "CG",
+        "obs_extra_plus_10": "CGCTGTCTTCGG",
+        "ref_extra_plus_10": "CGCTGTCTTCGG",
+        "max_exact_len_self_rc": 5,
+        "best_self_rc_hit": {
+          "matched_seq": "CGCTG",
+          "len": 5,
+          "rc_offset": 32,
+          "fwd_gene": "CORAL_CLEAN_cox1_2_1",
+          "fwd_coords_0based": [
+            956,
+            961
+          ],
+          "fwd_seq_on_mrna": "CAGCG"
+        },
+        "cutoff_sweep_4_to_8_self_rc": {
+          "4": {
+            "query_prefix": "CGCT",
+            "n_hits_self_rc": 5,
+            "self_fwd_coords": [
+              "975..979",
+              "957..961",
+              "837..841",
+              "777..781",
+              "588..592"
+            ]
+          },
+          "5": {
+            "query_prefix": "CGCTG",
+            "n_hits_self_rc": 1,
+            "self_fwd_coords": [
+              "956..961"
+            ]
+          },
+          "6": {
+            "query_prefix": "CGCTGT",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "7": {
+            "query_prefix": "CGCTGTC",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "8": {
+            "query_prefix": "CGCTGTCT",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          }
+        },
+        "cutoff_sweep_4_to_8_all_coral_rc": {
+          "4": 11,
+          "5": 3,
+          "6": 1,
+          "7": 0,
+          "8": 0
+        }
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_2_1",
+        "m0": 196,
+        "extra": "TC",
+        "obs_extra_plus_10": "TCACGGGGACGC",
+        "ref_extra_plus_10": "TCACGGGGACGC",
+        "max_exact_len_self_rc": 4,
+        "best_self_rc_hit": {
+          "matched_seq": "TCAC",
+          "len": 4,
+          "rc_offset": 900,
+          "fwd_gene": "CORAL_CLEAN_cox1_2_1",
+          "fwd_coords_0based": [
+            89,
+            93
+          ],
+          "fwd_seq_on_mrna": "GTGA"
+        },
+        "cutoff_sweep_4_to_8_self_rc": {
+          "4": {
+            "query_prefix": "TCAC",
+            "n_hits_self_rc": 1,
+            "self_fwd_coords": [
+              "89..93"
+            ]
+          },
+          "5": {
+            "query_prefix": "TCACG",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "6": {
+            "query_prefix": "TCACGG",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "7": {
+            "query_prefix": "TCACGGG",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "8": {
+            "query_prefix": "TCACGGGG",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          }
+        },
+        "cutoff_sweep_4_to_8_all_coral_rc": {
+          "4": 2,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0
+        }
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_2_1",
+        "m0": 215,
+        "extra": "CAC",
+        "obs_extra_plus_10": "CACGCCTCGCATC",
+        "ref_extra_plus_10": "CACGCCTCGCATC",
+        "max_exact_len_self_rc": 5,
+        "best_self_rc_hit": {
+          "matched_seq": "CACGC",
+          "len": 5,
+          "rc_offset": 169,
+          "fwd_gene": "CORAL_CLEAN_cox1_2_1",
+          "fwd_coords_0based": [
+            819,
+            824
+          ],
+          "fwd_seq_on_mrna": "GCGTG"
+        },
+        "cutoff_sweep_4_to_8_self_rc": {
+          "4": {
+            "query_prefix": "CACG",
+            "n_hits_self_rc": 2,
+            "self_fwd_coords": [
+              "820..824",
+              "3..7"
+            ]
+          },
+          "5": {
+            "query_prefix": "CACGC",
+            "n_hits_self_rc": 1,
+            "self_fwd_coords": [
+              "819..824"
+            ]
+          },
+          "6": {
+            "query_prefix": "CACGCC",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "7": {
+            "query_prefix": "CACGCCT",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "8": {
+            "query_prefix": "CACGCCTC",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          }
+        },
+        "cutoff_sweep_4_to_8_all_coral_rc": {
+          "4": 6,
+          "5": 2,
+          "6": 0,
+          "7": 0,
+          "8": 0
+        }
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_2_1",
+        "m0": 353,
+        "extra": "CAT",
+        "obs_extra_plus_10": "CATCCATCGCACT",
+        "ref_extra_plus_10": "CATCCACCGCACT",
+        "max_exact_len_self_rc": 5,
+        "best_self_rc_hit": {
+          "matched_seq": "CATCC",
+          "len": 5,
+          "rc_offset": 327,
+          "fwd_gene": "CORAL_CLEAN_cox1_2_1",
+          "fwd_coords_0based": [
+            661,
+            666
+          ],
+          "fwd_seq_on_mrna": "GGATG"
+        },
+        "cutoff_sweep_4_to_8_self_rc": {
+          "4": {
+            "query_prefix": "CATC",
+            "n_hits_self_rc": 1,
+            "self_fwd_coords": [
+              "662..666"
+            ]
+          },
+          "5": {
+            "query_prefix": "CATCC",
+            "n_hits_self_rc": 1,
+            "self_fwd_coords": [
+              "661..666"
+            ]
+          },
+          "6": {
+            "query_prefix": "CATCCA",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "7": {
+            "query_prefix": "CATCCAT",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "8": {
+            "query_prefix": "CATCCATC",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          }
+        },
+        "cutoff_sweep_4_to_8_all_coral_rc": {
+          "4": 6,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0
+        }
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_5_3",
+        "m0": 570,
+        "extra": "CCATA",
+        "obs_extra_plus_10": "CCATAGAGCACTCCC",
+        "ref_extra_plus_10": "CCATAGAGCACTCCC",
+        "max_exact_len_self_rc": 6,
+        "best_self_rc_hit": {
+          "matched_seq": "CCATAG",
+          "len": 6,
+          "rc_offset": 611,
+          "fwd_gene": "CORAL_CLEAN_cox1_5_3",
+          "fwd_coords_0based": [
+            70,
+            76
+          ],
+          "fwd_seq_on_mrna": "CTATGG"
+        },
+        "cutoff_sweep_4_to_8_self_rc": {
+          "4": {
+            "query_prefix": "CCAT",
+            "n_hits_self_rc": 1,
+            "self_fwd_coords": [
+              "72..76"
+            ]
+          },
+          "5": {
+            "query_prefix": "CCATA",
+            "n_hits_self_rc": 1,
+            "self_fwd_coords": [
+              "71..76"
+            ]
+          },
+          "6": {
+            "query_prefix": "CCATAG",
+            "n_hits_self_rc": 1,
+            "self_fwd_coords": [
+              "70..76"
+            ]
+          },
+          "7": {
+            "query_prefix": "CCATAGA",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "8": {
+            "query_prefix": "CCATAGAG",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          }
+        },
+        "cutoff_sweep_4_to_8_all_coral_rc": {
+          "4": 8,
+          "5": 2,
+          "6": 2,
+          "7": 0,
+          "8": 0
+        }
+      },
+      {
+        "gene": "CORAL_CLEAN_cox1_5_3",
+        "m0": 570,
+        "extra": "TCATA",
+        "obs_extra_plus_10": "TCATAGAGCACTCCC",
+        "ref_extra_plus_10": "TCATAGAGCACTCCC",
+        "max_exact_len_self_rc": 5,
+        "best_self_rc_hit": {
+          "matched_seq": "TCATA",
+          "len": 5,
+          "rc_offset": 679,
+          "fwd_gene": "CORAL_CLEAN_cox1_5_3",
+          "fwd_coords_0based": [
+            3,
+            8
+          ],
+          "fwd_seq_on_mrna": "TATGA"
+        },
+        "cutoff_sweep_4_to_8_self_rc": {
+          "4": {
+            "query_prefix": "TCAT",
+            "n_hits_self_rc": 5,
+            "self_fwd_coords": [
+              "581..585",
+              "371..375",
+              "296..300",
+              "215..219",
+              "4..8"
+            ]
+          },
+          "5": {
+            "query_prefix": "TCATA",
+            "n_hits_self_rc": 1,
+            "self_fwd_coords": [
+              "3..8"
+            ]
+          },
+          "6": {
+            "query_prefix": "TCATAG",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "7": {
+            "query_prefix": "TCATAGA",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          },
+          "8": {
+            "query_prefix": "TCATAGAG",
+            "n_hits_self_rc": 0,
+            "self_fwd_coords": []
+          }
+        },
+        "cutoff_sweep_4_to_8_all_coral_rc": {
+          "4": 12,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0
+        }
+      }
+    ],
+    "cox1_2_1_pos356_haplotype_and_frame_audit": {
+      "gene": "CORAL_CLEAN_cox1_2_1",
+      "pos0": 356,
+      "ref_base": "C",
+      "context_350_365": "TACCCACCGCACTCA",
+      "orf_frame_check": [
+        {
+          "frame": 0,
+          "n_stops": 2,
+          "first_stops": [
+            393,
+            621
+          ]
+        },
+        {
+          "frame": 1,
+          "n_stops": 0,
+          "first_stops": []
+        },
+        {
+          "frame": 2,
+          "n_stops": 11,
+          "first_stops": [
+            17,
+            38,
+            173,
+            290,
+            368
+          ]
+        }
+      ],
+      "best_code4_frame": 1,
+      "codon_start_0based": 355,
+      "pos_in_codon_1based": 2,
+      "ref_codon_aa": "ACC (T)",
+      "alt_T_codon_aa": "ATC (I)",
+      "is_synonymous_code4": false,
+      "by_run": {
+        "SRR31061517": {
+          "all_mapped_mates": {
+            "C": 10
+          },
+          "q20_mates": {
+            "C": 10
+          },
+          "dedup_distinct_r1_r2_fragments": {
+            "C": 5
+          },
+          "mate_confirmed_q20_pairs": {
+            "C": 2
+          },
+          "by_strand": {
+            "+:C": 4,
+            "-:C": 6
+          }
+        },
+        "SRR31061518": {
+          "all_mapped_mates": {
+            "C": 21
+          },
+          "q20_mates": {
+            "C": 20
+          },
+          "dedup_distinct_r1_r2_fragments": {
+            "C": 14
+          },
+          "mate_confirmed_q20_pairs": {
+            "C": 4
+          },
+          "by_strand": {
+            "+:C": 10,
+            "-:C": 11
+          }
+        }
+      },
+      "pooled": {
+        "all_mapped_mates": {
+          "C": 31
+        },
+        "q20_mates": {
+          "C": 30
+        },
+        "dedup_distinct_r1_r2_fragments": {
+          "C": 17
+        },
+        "T_fraction_dedup": 0.0
+      },
+      "literal_16mer_full_scan": {
+        "pattern_C": "CCACCGCACTCAAACT",
+        "pattern_T": "CCATCGCACTCAAACT",
+        "SRR31061517": {
+          "C_spots": 13,
+          "C_distinct_r1_r2_fragments": 9,
+          "T_spots": 2,
+          "T_distinct_r1_r2_fragments": 1,
+          "T_spot_ids": [
+            "SRR31061517.sra.5589309",
+            "SRR31061517.sra.5589631"
+          ]
+        },
+        "SRR31061518": {
+          "C_spots": 22,
+          "C_distinct_r1_r2_fragments": 20,
+          "T_spots": 0,
+          "T_distinct_r1_r2_fragments": 0,
+          "T_spot_ids": []
+        },
+        "pooled_background_excl_5589309_5589631": {
+          "C_spots": 35,
+          "C_distinct_fragments": 29,
+          "T_spots": 0,
+          "T_distinct_fragments": 0
+        },
+        "verdict": "Zero independent coral RNA haplotype support for 356=T (0/29 background distinct fragments; 0/13 guide reads at m0=353). Moreover, pos 356 is codon position 2 in uninterrupted Code-4 frame 1 (ACC Thr -> ATC Ile, nonsynonymous), ruling out a common synonymous wobble haplotype."
+      }
+    },
+    "spot_353_5589309_vs_5589631_duplicate_check": {
+      "r1_exact_identical": true,
+      "r2_exact_identical": true,
+      "r1_len_pair": [
+        151,
+        151
+      ],
+      "r2_len_pair": [
+        151,
+        151
+      ],
+      "r1_diff_positions": [],
+      "r2_diff_positions": [],
+      "spot_id_delta": 322,
+      "conclusion": "1 DISTINCT OBSERVED SEQUENCE PAIR (both 151-nt R1 and 151-nt R2 are 100% identical across all 302 bp; must be counted as 1 observed sequence pair rather than 2 templates; identical mates alone cannot separate PCR vs optical duplicate origin).",
+      "5589309_R2_junction_quals": {
+        "strand": "+",
+        "offset_in_oriented_raw": 78,
+        "seq": "AAAAAACATCCATCGCACT",
+        "min_q": 37,
+        "quals_csv": "37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37"
+      },
+      "5589631_R2_junction_quals": {
+        "strand": "+",
+        "offset_in_oriented_raw": 78,
+        "seq": "AAAAAACATCCATCGCACT",
+        "min_q": 37,
+        "quals_csv": "37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37"
+      }
+    },
+    "spot_570_580543_vs_4312400_tandem_check": {
+      "580543_R2_tandem_dissection": {
+        "strand": "+",
+        "extra": "TCATA",
+        "extra_offset_in_oriented_raw": 8,
+        "extra_phred_quals": [
+          37,
+          37,
+          37,
+          37,
+          37
+        ],
+        "pre_extra_arun": "AAAAAAAA",
+        "cox1_5_3_span_in_read": [
+          13,
+          68
+        ],
+        "cox1_5_3_len_matched": 55,
+        "downstream_leader_offset": 68,
+        "downstream_leader_seq": "GGTGTTAGCAACATTCAATTGATTTAGCAACGAATAAATGTTACCATTGCTGATTTGTTTC",
+        "downstream_arun": "AAAAAA",
+        "downstream_post_arun_seq": "TGGCATCGACACATGG",
+        "downstream_transcript_match": {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 761,
+          "dn_seq": "TGGCATCGACACATGG",
+          "ref_slice": "TGGCATCGACACATGG"
+        }
+      },
+      "4312400_R2_tandem_dissection": {
+        "strand": "+",
+        "extra": "CCATA",
+        "extra_offset_in_oriented_raw": 7,
+        "extra_phred_quals": [
+          37,
+          37,
+          37,
+          37,
+          37
+        ],
+        "pre_extra_arun": "AAAAAAA",
+        "cox1_5_3_span_in_read": [
+          12,
+          67
+        ],
+        "cox1_5_3_len_matched": 55,
+        "downstream_leader_offset": 67,
+        "downstream_leader_seq": "GGTGTTAGCAACATTCAATTGATTTAGCAACGAATAAATGTTACCATTGCTGATTTGTTC",
+        "downstream_arun": "AAAAAAA",
+        "downstream_post_arun_seq": "CACGGCTGCAGCACTAC",
+        "downstream_transcript_match": {
+          "gene": "CORAL_CLEAN_cox1_2_1",
+          "m0": 907,
+          "dn_seq": "CACGGCTGCAGCACTAC",
+          "ref_slice": "CACGGCTGCAGCACTAC"
+        }
+      },
+      "r1_580543_vs_4312400_identical": false,
+      "r2_580543_vs_4312400_identical": false,
+      "observation_scope_note": "2 DISTINCT OBSERVED SEQUENCE PAIRS (580543 TCATA and 4312400 CCATA have different R1 mates and distinct downstream cox1_2_1 splice coordinates 761 vs 907; different sequence pairs alone cannot establish independent native RNA molecules or circular topology)."
+    }
+  }
+}

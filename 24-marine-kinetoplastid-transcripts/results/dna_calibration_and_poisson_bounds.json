@@ -1,0 +1,854 @@
+{
+  "formula": "k=0 observed long DNA hits (t5_p60_3mm=0); E_nuclear = n60 * target_len / marker_len; E_guide = guide_reads * 29 / mean_read_len; outward conservative bound q95_ceil_4dp = ceil((-ln(0.05) / floor_2dp(E)) * 1e4) / 1e4",
+  "target_lengths_nt": {
+    "cox1_full": 1672,
+    "cox1_orf": 1602,
+    "class1_5targets_nonredundant": 4990,
+    "class2_8mito_guideless": 4711,
+    "class2_7controls_excl_nad4": 3827,
+    "stitched_6targets_nonredundant": 5874
+  },
+  "per_run_marker_counts": {
+    "SRR36361191": {
+      "avg_rl_bp": 151.0,
+      "10D_nuc_RPB1_GLMS01002459.1": {
+        "n40": 2,
+        "n60": 2,
+        "depth40": 0.1678,
+        "depth60": 0.1678
+      },
+      "10D_nuc_EF1A_GLMS01012858.1": {
+        "n40": 0,
+        "n60": 0,
+        "depth40": 0.0,
+        "depth60": 0.0
+      },
+      "10D_nuc_HSP90_GLMS01008306.1": {
+        "n40": 6,
+        "n60": 6,
+        "depth40": 0.5033,
+        "depth60": 0.5033
+      },
+      "10D_nuc_TUBB_GLMS01019284.1": {
+        "n40": 50,
+        "n60": 69,
+        "depth40": 4.3972,
+        "depth60": 6.0681
+      },
+      "REF_10D_18S_PZ229094.1": {
+        "n40": 564,
+        "n60": 1187,
+        "depth40": 39.7963,
+        "depth60": 83.7556
+      }
+    },
+    "SRR36361187": {
+      "avg_rl_bp": 151.0,
+      "10D_nuc_RPB1_GLMS01002459.1": {
+        "n40": 1,
+        "n60": 1,
+        "depth40": 0.0839,
+        "depth60": 0.0839
+      },
+      "10D_nuc_EF1A_GLMS01012858.1": {
+        "n40": 16,
+        "n60": 19,
+        "depth40": 1.3422,
+        "depth60": 1.5939
+      },
+      "10D_nuc_HSP90_GLMS01008306.1": {
+        "n40": 34,
+        "n60": 34,
+        "depth40": 2.8522,
+        "depth60": 2.8522
+      },
+      "10D_nuc_TUBB_GLMS01019284.1": {
+        "n40": 185,
+        "n60": 215,
+        "depth40": 16.2697,
+        "depth60": 18.908
+      },
+      "REF_10D_18S_PZ229094.1": {
+        "n40": 925,
+        "n60": 1632,
+        "depth40": 65.2687,
+        "depth60": 115.1551
+      }
+    },
+    "SRR36361188": {
+      "avg_rl_bp": 151.0,
+      "10D_nuc_RPB1_GLMS01002459.1": {
+        "n40": 0,
+        "n60": 0,
+        "depth40": 0.0,
+        "depth60": 0.0
+      },
+      "10D_nuc_EF1A_GLMS01012858.1": {
+        "n40": 0,
+        "n60": 0,
+        "depth40": 0.0,
+        "depth60": 0.0
+      },
+      "10D_nuc_HSP90_GLMS01008306.1": {
+        "n40": 6,
+        "n60": 6,
+        "depth40": 0.5033,
+        "depth60": 0.5033
+      },
+      "10D_nuc_TUBB_GLMS01019284.1": {
+        "n40": 23,
+        "n60": 31,
+        "depth40": 2.0227,
+        "depth60": 2.7263
+      },
+      "REF_10D_18S_PZ229094.1": {
+        "n40": 187,
+        "n60": 291,
+        "depth40": 13.1949,
+        "depth60": 20.5332
+      }
+    },
+    "ERR11547895": {
+      "avg_rl_bp": 248.6,
+      "10D_nuc_RPB1_GLMS01002459.1": {
+        "n40": 6,
+        "n60": 6,
+        "depth40": 0.8287,
+        "depth60": 0.8287
+      },
+      "10D_nuc_EF1A_GLMS01012858.1": {
+        "n40": 3,
+        "n60": 3,
+        "depth40": 0.4143,
+        "depth60": 0.4143
+      },
+      "10D_nuc_HSP90_GLMS01008306.1": {
+        "n40": 9,
+        "n60": 9,
+        "depth40": 1.243,
+        "depth60": 1.243
+      },
+      "10D_nuc_TUBB_GLMS01019284.1": {
+        "n40": 140,
+        "n60": 339,
+        "depth40": 20.27,
+        "depth60": 49.0823
+      },
+      "REF_10D_18S_PZ229094.1": {
+        "n40": 662,
+        "n60": 1208,
+        "depth40": 76.9024,
+        "depth60": 140.3294
+      }
+    },
+    "ERR13319468": {
+      "avg_rl_bp": 213.25,
+      "10D_nuc_RPB1_GLMS01002459.1": {
+        "n40": 16,
+        "n60": 16,
+        "depth40": 1.8955,
+        "depth60": 1.8955
+      },
+      "10D_nuc_EF1A_GLMS01012858.1": {
+        "n40": 19,
+        "n60": 19,
+        "depth40": 2.2509,
+        "depth60": 2.2509
+      },
+      "10D_nuc_HSP90_GLMS01008306.1": {
+        "n40": 64,
+        "n60": 63,
+        "depth40": 7.5821,
+        "depth60": 7.4636
+      },
+      "10D_nuc_TUBB_GLMS01019284.1": {
+        "n40": 1513,
+        "n60": 2155,
+        "depth40": 187.9102,
+        "depth60": 267.6448
+      },
+      "REF_10D_18S_PZ229094.1": {
+        "n40": 2596,
+        "n60": 5576,
+        "depth40": 258.6859,
+        "depth60": 555.6365
+      }
+    }
+  },
+  "pooled_nuclear_and_18s_bounds": {
+    "10D_nuc_RPB1_GLMS01002459.1": {
+      "label": "RPB1 (single-copy nuc)",
+      "probe_len": 1800,
+      "n40_pool": 25,
+      "n60_pool": 25,
+      "n60_err133": 16,
+      "depth40_pool_x": 2.976,
+      "depth60_pool_x": 2.976,
+      "cox1_err133": {
+        "e_exact": 14.8622,
+        "e_floor_2dp": 14.86,
+        "q95_exact": 0.201567,
+        "q95_ceil_4dp": 0.2016
+      },
+      "cox1_pooled": {
+        "e_exact": 23.2222,
+        "e_floor_2dp": 23.22,
+        "q95_exact": 0.129003,
+        "q95_ceil_4dp": 0.1291
+      },
+      "all6_err133": {
+        "e_exact": 52.2133,
+        "e_floor_2dp": 52.21,
+        "q95_exact": 0.057375,
+        "q95_ceil_4dp": 0.0574
+      },
+      "all6_pooled": {
+        "e_exact": 81.5833,
+        "e_floor_2dp": 81.58,
+        "q95_exact": 0.03672,
+        "q95_ceil_4dp": 0.0368
+      },
+      "class1_5targets_err133": {
+        "e_exact": 44.3556,
+        "e_floor_2dp": 44.35,
+        "q95_exact": 0.067539,
+        "q95_ceil_4dp": 0.0676
+      },
+      "class1_5targets_pooled": {
+        "e_exact": 69.3056,
+        "e_floor_2dp": 69.3,
+        "q95_exact": 0.043225,
+        "q95_ceil_4dp": 0.0433
+      },
+      "class2_8mito_err133": {
+        "e_exact": 41.8756,
+        "e_floor_2dp": 41.87,
+        "q95_exact": 0.071539,
+        "q95_ceil_4dp": 0.0716
+      },
+      "class2_8mito_pooled": {
+        "e_exact": 65.4306,
+        "e_floor_2dp": 65.43,
+        "q95_exact": 0.045785,
+        "q95_ceil_4dp": 0.0458
+      },
+      "class2_7controls_err133": {
+        "e_exact": 34.0178,
+        "e_floor_2dp": 34.01,
+        "q95_exact": 0.088064,
+        "q95_ceil_4dp": 0.0881
+      },
+      "class2_7controls_pooled": {
+        "e_exact": 53.1528,
+        "e_floor_2dp": 53.15,
+        "q95_exact": 0.056361,
+        "q95_ceil_4dp": 0.0564
+      }
+    },
+    "10D_nuc_EF1A_GLMS01012858.1": {
+      "label": "EF1A (low-copy nuc)",
+      "probe_len": 1800,
+      "n40_pool": 38,
+      "n60_pool": 41,
+      "n60_err133": 19,
+      "depth40_pool_x": 4.007,
+      "depth60_pool_x": 4.259,
+      "cox1_err133": {
+        "e_exact": 17.6489,
+        "e_floor_2dp": 17.64,
+        "q95_exact": 0.169741,
+        "q95_ceil_4dp": 0.1699
+      },
+      "cox1_pooled": {
+        "e_exact": 38.0844,
+        "e_floor_2dp": 38.08,
+        "q95_exact": 0.07866,
+        "q95_ceil_4dp": 0.0787
+      },
+      "all6_err133": {
+        "e_exact": 62.0033,
+        "e_floor_2dp": 62.0,
+        "q95_exact": 0.048316,
+        "q95_ceil_4dp": 0.0484
+      },
+      "all6_pooled": {
+        "e_exact": 133.7967,
+        "e_floor_2dp": 133.79,
+        "q95_exact": 0.02239,
+        "q95_ceil_4dp": 0.0224
+      },
+      "class1_5targets_err133": {
+        "e_exact": 52.6722,
+        "e_floor_2dp": 52.67,
+        "q95_exact": 0.056875,
+        "q95_ceil_4dp": 0.0569
+      },
+      "class1_5targets_pooled": {
+        "e_exact": 113.6611,
+        "e_floor_2dp": 113.66,
+        "q95_exact": 0.026357,
+        "q95_ceil_4dp": 0.0264
+      },
+      "class2_8mito_err133": {
+        "e_exact": 49.7272,
+        "e_floor_2dp": 49.72,
+        "q95_exact": 0.060243,
+        "q95_ceil_4dp": 0.0603
+      },
+      "class2_8mito_pooled": {
+        "e_exact": 107.3061,
+        "e_floor_2dp": 107.3,
+        "q95_exact": 0.027918,
+        "q95_ceil_4dp": 0.028
+      },
+      "class2_7controls_err133": {
+        "e_exact": 40.3961,
+        "e_floor_2dp": 40.39,
+        "q95_exact": 0.074159,
+        "q95_ceil_4dp": 0.0742
+      },
+      "class2_7controls_pooled": {
+        "e_exact": 87.1706,
+        "e_floor_2dp": 87.17,
+        "q95_exact": 0.034366,
+        "q95_ceil_4dp": 0.0344
+      }
+    },
+    "10D_nuc_HSP90_GLMS01008306.1": {
+      "label": "HSP90 (nuc)",
+      "probe_len": 1800,
+      "n40_pool": 119,
+      "n60_pool": 118,
+      "n60_err133": 63,
+      "depth40_pool_x": 12.684,
+      "depth60_pool_x": 12.565,
+      "cox1_err133": {
+        "e_exact": 58.52,
+        "e_floor_2dp": 58.52,
+        "q95_exact": 0.051192,
+        "q95_ceil_4dp": 0.0512
+      },
+      "cox1_pooled": {
+        "e_exact": 109.6089,
+        "e_floor_2dp": 109.6,
+        "q95_exact": 0.027331,
+        "q95_ceil_4dp": 0.0274
+      },
+      "all6_err133": {
+        "e_exact": 205.59,
+        "e_floor_2dp": 205.59,
+        "q95_exact": 0.014571,
+        "q95_ceil_4dp": 0.0146
+      },
+      "all6_pooled": {
+        "e_exact": 385.0733,
+        "e_floor_2dp": 385.07,
+        "q95_exact": 0.00778,
+        "q95_ceil_4dp": 0.0078
+      },
+      "class1_5targets_err133": {
+        "e_exact": 174.65,
+        "e_floor_2dp": 174.65,
+        "q95_exact": 0.017153,
+        "q95_ceil_4dp": 0.0172
+      },
+      "class1_5targets_pooled": {
+        "e_exact": 327.1222,
+        "e_floor_2dp": 327.12,
+        "q95_exact": 0.009158,
+        "q95_ceil_4dp": 0.0092
+      },
+      "class2_8mito_err133": {
+        "e_exact": 164.885,
+        "e_floor_2dp": 164.88,
+        "q95_exact": 0.018169,
+        "q95_ceil_4dp": 0.0182
+      },
+      "class2_8mito_pooled": {
+        "e_exact": 308.8322,
+        "e_floor_2dp": 308.83,
+        "q95_exact": 0.0097,
+        "q95_ceil_4dp": 0.0098
+      },
+      "class2_7controls_err133": {
+        "e_exact": 133.945,
+        "e_floor_2dp": 133.94,
+        "q95_exact": 0.022365,
+        "q95_ceil_4dp": 0.0224
+      },
+      "class2_7controls_pooled": {
+        "e_exact": 250.8811,
+        "e_floor_2dp": 250.88,
+        "q95_exact": 0.011941,
+        "q95_ceil_4dp": 0.012
+      }
+    },
+    "10D_nuc_TUBB_GLMS01019284.1": {
+      "label": "TUBB (multi-copy nuc)",
+      "probe_len": 1717,
+      "n40_pool": 1911,
+      "n60_pool": 2809,
+      "n60_err133": 2155,
+      "depth40_pool_x": 230.87,
+      "depth60_pool_x": 344.429,
+      "cox1_err133": {
+        "e_exact": 2098.5207,
+        "e_floor_2dp": 2098.52,
+        "q95_exact": 0.001428,
+        "q95_ceil_4dp": 0.0015
+      },
+      "cox1_pooled": {
+        "e_exact": 2735.3803,
+        "e_floor_2dp": 2735.38,
+        "q95_exact": 0.001095,
+        "q95_ceil_4dp": 0.0011
+      },
+      "all6_err133": {
+        "e_exact": 7372.4345,
+        "e_floor_2dp": 7372.43,
+        "q95_exact": 0.000406,
+        "q95_ceil_4dp": 0.0005
+      },
+      "all6_pooled": {
+        "e_exact": 9609.8229,
+        "e_floor_2dp": 9609.82,
+        "q95_exact": 0.000312,
+        "q95_ceil_4dp": 0.0004
+      },
+      "class1_5targets_err133": {
+        "e_exact": 6262.9295,
+        "e_floor_2dp": 6262.92,
+        "q95_exact": 0.000478,
+        "q95_ceil_4dp": 0.0005
+      },
+      "class1_5targets_pooled": {
+        "e_exact": 8163.6051,
+        "e_floor_2dp": 8163.6,
+        "q95_exact": 0.000367,
+        "q95_ceil_4dp": 0.0004
+      },
+      "class2_8mito_err133": {
+        "e_exact": 5912.7577,
+        "e_floor_2dp": 5912.75,
+        "q95_exact": 0.000507,
+        "q95_ceil_4dp": 0.0006
+      },
+      "class2_8mito_pooled": {
+        "e_exact": 7707.1631,
+        "e_floor_2dp": 7707.16,
+        "q95_exact": 0.000389,
+        "q95_ceil_4dp": 0.0004
+      },
+      "class2_7controls_err133": {
+        "e_exact": 4803.2528,
+        "e_floor_2dp": 4803.25,
+        "q95_exact": 0.000624,
+        "q95_ceil_4dp": 0.0007
+      },
+      "class2_7controls_pooled": {
+        "e_exact": 6260.9453,
+        "e_floor_2dp": 6260.94,
+        "q95_exact": 0.000478,
+        "q95_ceil_4dp": 0.0005
+      }
+    },
+    "REF_10D_18S_PZ229094.1": {
+      "label": "18S rDNA (PZ229094.1)",
+      "probe_len": 2140,
+      "n40_pool": 4934,
+      "n60_pool": 9894,
+      "n60_err133": 5576,
+      "depth40_pool_x": 453.848,
+      "depth60_pool_x": 915.41,
+      "cox1_err133": {
+        "e_exact": 4356.5757,
+        "e_floor_2dp": 4356.57,
+        "q95_exact": 0.000688,
+        "q95_ceil_4dp": 0.0007
+      },
+      "cox1_pooled": {
+        "e_exact": 7730.2654,
+        "e_floor_2dp": 7730.26,
+        "q95_exact": 0.000388,
+        "q95_ceil_4dp": 0.0004
+      },
+      "all6_err133": {
+        "e_exact": 15305.3383,
+        "e_floor_2dp": 15305.33,
+        "q95_exact": 0.000196,
+        "q95_ceil_4dp": 0.0002
+      },
+      "all6_pooled": {
+        "e_exact": 27157.643,
+        "e_floor_2dp": 27157.64,
+        "q95_exact": 0.00011,
+        "q95_ceil_4dp": 0.0002
+      },
+      "class1_5targets_err133": {
+        "e_exact": 13001.9813,
+        "e_floor_2dp": 13001.98,
+        "q95_exact": 0.00023,
+        "q95_ceil_4dp": 0.0003
+      },
+      "class1_5targets_pooled": {
+        "e_exact": 23070.5888,
+        "e_floor_2dp": 23070.58,
+        "q95_exact": 0.00013,
+        "q95_ceil_4dp": 0.0002
+      },
+      "class2_8mito_err133": {
+        "e_exact": 12275.0168,
+        "e_floor_2dp": 12275.01,
+        "q95_exact": 0.000244,
+        "q95_ceil_4dp": 0.0003
+      },
+      "class2_8mito_pooled": {
+        "e_exact": 21780.6701,
+        "e_floor_2dp": 21780.67,
+        "q95_exact": 0.000138,
+        "q95_ceil_4dp": 0.0002
+      },
+      "class2_7controls_err133": {
+        "e_exact": 9971.6598,
+        "e_floor_2dp": 9971.65,
+        "q95_exact": 0.0003,
+        "q95_ceil_4dp": 0.0004
+      },
+      "class2_7controls_pooled": {
+        "e_exact": 17693.6159,
+        "e_floor_2dp": 17693.61,
+        "q95_exact": 0.000169,
+        "q95_ceil_4dp": 0.0002
+      }
+    }
+  },
+  "guide_array_depth_bounds": [
+    {
+      "benchmark": "cox1_at_err133_exact_guide_depth",
+      "guide_reads": 1565,
+      "effective_homol_bp_per_guide": 29,
+      "target_span_nt": 1602,
+      "mean_read_len_bp": 213.246443,
+      "effective_guide_depth_x": 28.3302,
+      "e_exact": 212.8289,
+      "e_floor_2dp": 212.82,
+      "q95_exact": 0.014076,
+      "q95_ceil_4dp": 0.0141
+    },
+    {
+      "benchmark": "cox1_at_pooled_exact_guide_depth",
+      "guide_reads": 2985,
+      "effective_homol_bp_per_guide": 29,
+      "target_span_nt": 1602,
+      "mean_read_len_bp": 202.807149,
+      "effective_guide_depth_x": 54.0356,
+      "e_exact": 426.8341,
+      "e_floor_2dp": 426.83,
+      "q95_exact": 0.007018,
+      "q95_ceil_4dp": 0.0071
+    },
+    {
+      "benchmark": "cox1_at_pooled_relaxed_guide_depth",
+      "guide_reads": 3790,
+      "effective_homol_bp_per_guide": 29,
+      "target_span_nt": 1602,
+      "mean_read_len_bp": 202.807149,
+      "effective_guide_depth_x": 68.608,
+      "e_exact": 541.9434,
+      "e_floor_2dp": 541.94,
+      "q95_exact": 0.005528,
+      "q95_ceil_4dp": 0.0056
+    },
+    {
+      "benchmark": "6targets_at_pooled_all_acgt_guide_depth",
+      "guide_reads": 19298,
+      "effective_homol_bp_per_guide": 29,
+      "target_span_nt": 5874,
+      "mean_read_len_bp": 202.807149,
+      "effective_guide_depth_x": 95.2744,
+      "e_exact": 2759.4787,
+      "e_floor_2dp": 2759.47,
+      "q95_exact": 0.001086,
+      "q95_ceil_4dp": 0.0011
+    }
+  ],
+  "calibration_scope_note": "Nuclear and 18S markers (RPB1, EF1A, HSP90, TUBB, 18S) calibrate nuclear DNA capture, not wild-10D mitochondrial coding DNA capture: all 8 guideless Class-2 mitochondrial genes (4,711 nt, including 10D_nad4) also yield k=0 long DNA hits (RPB1-calibrated q95 <= 0.0458), matching the 5 Class-1 guided targets (4,990 nt, q95 <= 0.0433).",
+  "rpb1_deduplication_and_conditional_bounds": {
+    "formula_fixed_exposure_poisson_q95": "(1800 / L) * (-ln(0.05) / n_marker)",
+    "formula_exact_conditional_binomial_q95": "(1800 / L) * (0.05**(-1 / n_marker) - 1)",
+    "rpb1_probe_len_nt": 1800,
+    "rpb1_per_run_mates": {
+      "ERR11547895": 6,
+      "ERR13319468": 16,
+      "SRR36361187": 1,
+      "SRR36361188": 0,
+      "SRR36361191": 2
+    },
+    "rpb1_per_run_distinct_fragments": {
+      "ERR11547895": 3,
+      "ERR13319468": 9,
+      "SRR36361187": 1,
+      "SRR36361188": 0,
+      "SRR36361191": 1
+    },
+    "rpb1_total_mate_hits": 25,
+    "rpb1_total_distinct_fragments": 14,
+    "rpb1_total_unique_pair_sequences": 14,
+    "rpb1_both_mates_mapped_fragments": 11,
+    "rpb1_single_mate_mapped_fragments": 3,
+    "bounds_by_n_marker": {
+      "mate_hits_n25": [
+        {
+          "target": "class1_5targets_nonredundant",
+          "length_nt": 4990,
+          "n_marker": 25,
+          "fixed_exposure_poisson_q95": 0.043225,
+          "fixed_exposure_poisson_pct": 4.3225,
+          "exact_conditional_binomial_q95": 0.0459214,
+          "exact_conditional_binomial_pct": 4.5921,
+          "exact_conditional_ceil_4dp": 0.046
+        },
+        {
+          "target": "class2_8mito_guideless",
+          "length_nt": 4711,
+          "n_marker": 25,
+          "fixed_exposure_poisson_q95": 0.0457849,
+          "fixed_exposure_poisson_pct": 4.5785,
+          "exact_conditional_binomial_q95": 0.048641,
+          "exact_conditional_binomial_pct": 4.8641,
+          "exact_conditional_ceil_4dp": 0.0487
+        },
+        {
+          "target": "class2_7controls_excl_nad4",
+          "length_nt": 3827,
+          "n_marker": 25,
+          "fixed_exposure_poisson_q95": 0.0563608,
+          "fixed_exposure_poisson_pct": 5.6361,
+          "exact_conditional_binomial_q95": 0.0598766,
+          "exact_conditional_binomial_pct": 5.9877,
+          "exact_conditional_ceil_4dp": 0.0599
+        },
+        {
+          "target": "all6_stitched_targets",
+          "length_nt": 5874,
+          "n_marker": 25,
+          "fixed_exposure_poisson_q95": 0.0367199,
+          "fixed_exposure_poisson_pct": 3.672,
+          "exact_conditional_binomial_q95": 0.0390105,
+          "exact_conditional_binomial_pct": 3.9011,
+          "exact_conditional_ceil_4dp": 0.0391
+        },
+        {
+          "target": "cox1_full",
+          "length_nt": 1672,
+          "n_marker": 25,
+          "fixed_exposure_poisson_q95": 0.1290028,
+          "fixed_exposure_poisson_pct": 12.9003,
+          "exact_conditional_binomial_q95": 0.1370502,
+          "exact_conditional_binomial_pct": 13.705,
+          "exact_conditional_ceil_4dp": 0.1371
+        },
+        {
+          "target": "cox1_orf",
+          "length_nt": 1602,
+          "n_marker": 25,
+          "fixed_exposure_poisson_q95": 0.1346397,
+          "fixed_exposure_poisson_pct": 13.464,
+          "exact_conditional_binomial_q95": 0.1430386,
+          "exact_conditional_binomial_pct": 14.3039,
+          "exact_conditional_ceil_4dp": 0.1431
+        }
+      ],
+      "distinct_fragments_n14": [
+        {
+          "target": "class1_5targets_nonredundant",
+          "length_nt": 4990,
+          "n_marker": 14,
+          "fixed_exposure_poisson_q95": 0.0771875,
+          "fixed_exposure_poisson_pct": 7.7187,
+          "exact_conditional_binomial_q95": 0.0860678,
+          "exact_conditional_binomial_pct": 8.6068,
+          "exact_conditional_ceil_4dp": 0.0861
+        },
+        {
+          "target": "class2_8mito_guideless",
+          "length_nt": 4711,
+          "n_marker": 14,
+          "fixed_exposure_poisson_q95": 0.0817588,
+          "fixed_exposure_poisson_pct": 8.1759,
+          "exact_conditional_binomial_q95": 0.091165,
+          "exact_conditional_binomial_pct": 9.1165,
+          "exact_conditional_ceil_4dp": 0.0912
+        },
+        {
+          "target": "class2_7controls_excl_nad4",
+          "length_nt": 3827,
+          "n_marker": 14,
+          "fixed_exposure_poisson_q95": 0.1006443,
+          "fixed_exposure_poisson_pct": 10.0644,
+          "exact_conditional_binomial_q95": 0.1122232,
+          "exact_conditional_binomial_pct": 11.2223,
+          "exact_conditional_ceil_4dp": 0.1123
+        },
+        {
+          "target": "all6_stitched_targets",
+          "length_nt": 5874,
+          "n_marker": 14,
+          "fixed_exposure_poisson_q95": 0.0655713,
+          "fixed_exposure_poisson_pct": 6.5571,
+          "exact_conditional_binomial_q95": 0.0731151,
+          "exact_conditional_binomial_pct": 7.3115,
+          "exact_conditional_ceil_4dp": 0.0732
+        },
+        {
+          "target": "cox1_full",
+          "length_nt": 1672,
+          "n_marker": 14,
+          "fixed_exposure_poisson_q95": 0.2303622,
+          "fixed_exposure_poisson_pct": 23.0362,
+          "exact_conditional_binomial_q95": 0.2568649,
+          "exact_conditional_binomial_pct": 25.6865,
+          "exact_conditional_ceil_4dp": 0.2569
+        },
+        {
+          "target": "cox1_orf",
+          "length_nt": 1602,
+          "n_marker": 14,
+          "fixed_exposure_poisson_q95": 0.240428,
+          "fixed_exposure_poisson_pct": 24.0428,
+          "exact_conditional_binomial_q95": 0.2680887,
+          "exact_conditional_binomial_pct": 26.8089,
+          "exact_conditional_ceil_4dp": 0.2681
+        }
+      ],
+      "err133_mates_n16": [
+        {
+          "target": "class1_5targets_nonredundant",
+          "length_nt": 4990,
+          "n_marker": 16,
+          "fixed_exposure_poisson_q95": 0.0675391,
+          "fixed_exposure_poisson_pct": 6.7539,
+          "exact_conditional_binomial_q95": 0.0742756,
+          "exact_conditional_binomial_pct": 7.4276,
+          "exact_conditional_ceil_4dp": 0.0743
+        },
+        {
+          "target": "class2_8mito_guideless",
+          "length_nt": 4711,
+          "n_marker": 16,
+          "fixed_exposure_poisson_q95": 0.0715389,
+          "fixed_exposure_poisson_pct": 7.1539,
+          "exact_conditional_binomial_q95": 0.0786745,
+          "exact_conditional_binomial_pct": 7.8674,
+          "exact_conditional_ceil_4dp": 0.0787
+        },
+        {
+          "target": "class2_7controls_excl_nad4",
+          "length_nt": 3827,
+          "n_marker": 16,
+          "fixed_exposure_poisson_q95": 0.0880637,
+          "fixed_exposure_poisson_pct": 8.8064,
+          "exact_conditional_binomial_q95": 0.0968475,
+          "exact_conditional_binomial_pct": 9.6848,
+          "exact_conditional_ceil_4dp": 0.0969
+        },
+        {
+          "target": "all6_stitched_targets",
+          "length_nt": 5874,
+          "n_marker": 16,
+          "fixed_exposure_poisson_q95": 0.0573749,
+          "fixed_exposure_poisson_pct": 5.7375,
+          "exact_conditional_binomial_q95": 0.0630976,
+          "exact_conditional_binomial_pct": 6.3098,
+          "exact_conditional_ceil_4dp": 0.0631
+        },
+        {
+          "target": "cox1_full",
+          "length_nt": 1672,
+          "n_marker": 16,
+          "fixed_exposure_poisson_q95": 0.2015669,
+          "fixed_exposure_poisson_pct": 20.1567,
+          "exact_conditional_binomial_q95": 0.2216719,
+          "exact_conditional_binomial_pct": 22.1672,
+          "exact_conditional_ceil_4dp": 0.2217
+        },
+        {
+          "target": "cox1_orf",
+          "length_nt": 1602,
+          "n_marker": 16,
+          "fixed_exposure_poisson_q95": 0.2103745,
+          "fixed_exposure_poisson_pct": 21.0374,
+          "exact_conditional_binomial_q95": 0.2313579,
+          "exact_conditional_binomial_pct": 23.1358,
+          "exact_conditional_ceil_4dp": 0.2314
+        }
+      ],
+      "err133_fragments_n9": [
+        {
+          "target": "class1_5targets_nonredundant",
+          "length_nt": 4990,
+          "n_marker": 9,
+          "fixed_exposure_poisson_q95": 0.1200694,
+          "fixed_exposure_poisson_pct": 12.0069,
+          "exact_conditional_binomial_q95": 0.1424672,
+          "exact_conditional_binomial_pct": 14.2467,
+          "exact_conditional_ceil_4dp": 0.1425
+        },
+        {
+          "target": "class2_8mito_guideless",
+          "length_nt": 4711,
+          "n_marker": 9,
+          "fixed_exposure_poisson_q95": 0.1271803,
+          "fixed_exposure_poisson_pct": 12.718,
+          "exact_conditional_binomial_q95": 0.1509046,
+          "exact_conditional_binomial_pct": 15.0905,
+          "exact_conditional_ceil_4dp": 0.151
+        },
+        {
+          "target": "class2_7controls_excl_nad4",
+          "length_nt": 3827,
+          "n_marker": 9,
+          "fixed_exposure_poisson_q95": 0.1565577,
+          "fixed_exposure_poisson_pct": 15.6558,
+          "exact_conditional_binomial_q95": 0.1857621,
+          "exact_conditional_binomial_pct": 18.5762,
+          "exact_conditional_ceil_4dp": 0.1858
+        },
+        {
+          "target": "all6_stitched_targets",
+          "length_nt": 5874,
+          "n_marker": 9,
+          "fixed_exposure_poisson_q95": 0.1019997,
+          "fixed_exposure_poisson_pct": 10.2,
+          "exact_conditional_binomial_q95": 0.1210268,
+          "exact_conditional_binomial_pct": 12.1027,
+          "exact_conditional_ceil_4dp": 0.1211
+        },
+        {
+          "target": "cox1_full",
+          "length_nt": 1672,
+          "n_marker": 9,
+          "fixed_exposure_poisson_q95": 0.3583412,
+          "fixed_exposure_poisson_pct": 35.8341,
+          "exact_conditional_binomial_q95": 0.4251863,
+          "exact_conditional_binomial_pct": 42.5186,
+          "exact_conditional_ceil_4dp": 0.4252
+        },
+        {
+          "target": "cox1_orf",
+          "length_nt": 1602,
+          "n_marker": 9,
+          "fixed_exposure_poisson_q95": 0.373999,
+          "fixed_exposure_poisson_pct": 37.3999,
+          "exact_conditional_binomial_q95": 0.4437649,
+          "exact_conditional_binomial_pct": 44.3765,
+          "exact_conditional_ceil_4dp": 0.4438
+        }
+      ]
+    },
+    "mandatory_inference_caveats": {
+      "class1_vs_class2_non_identifiability": "Observing k=0 long DNA hits on Class-1 targets (4,990 nt) and k=0 on Class-2 guideless mitochondrial genes (4,711 nt) yields an undefined 0/0 relative ratio and cannot distinguish relative abundance between the two mitochondrial classes.",
+      "nuclear_vs_mitochondrial_capture": "RPB1 is a single-copy nuclear marker; it calibrates wild-10D nuclear DNA capture, not mitochondrial coding DNA capture, organellar DNA stability, or differential extraction efficiency."
+    }
+  }
+}

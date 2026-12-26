@@ -1,0 +1,1037 @@
+{
+  "run_accession": "SRR35609890",
+  "total_spots_scanned": 18278196,
+  "mapped_fragments_by_gene": {
+    "control:atp6_a": 5,
+    "control:atp6_b": 8,
+    "control:cox2": 50,
+    "control:cox3": 40,
+    "control:cr4_a": 16,
+    "control:cr4_cox1tail": 37,
+    "control:murf1_or_orf": 28,
+    "control:nad3": 6,
+    "control:nad8": 11,
+    "control:rps12": 31,
+    "target:cob": 62,
+    "target:cox1": 260,
+    "target:cox1_alt5p": 18,
+    "target:nad1_5p": 4,
+    "target:nad4": 269,
+    "target:nad5": 13,
+    "target:nad7_3p": 20,
+    "target:nad7_5p": 60
+  },
+  "mapped_fragments_dedup_by_gene": {
+    "control:atp6_a": 4,
+    "control:atp6_b": 8,
+    "control:cox2": 45,
+    "control:cox3": 36,
+    "control:cr4_a": 16,
+    "control:cr4_cox1tail": 34,
+    "control:murf1_or_orf": 25,
+    "control:nad3": 6,
+    "control:nad8": 11,
+    "control:rps12": 29,
+    "target:cob": 58,
+    "target:cox1": 242,
+    "target:cox1_alt5p": 18,
+    "target:nad1_5p": 4,
+    "target:nad4": 251,
+    "target:nad5": 10,
+    "target:nad7_3p": 19,
+    "target:nad7_5p": 56
+  },
+  "target_total_spots": 706,
+  "target_class1_tskew_spots": 437,
+  "control_total_spots": 232,
+  "sibling_bleed_25mer_matches_in_13G_16Ckin_D44": 0,
+  "classification_counts": {
+    "control:mature_isolated_error": 56,
+    "control:u_excess_only": 51,
+    "control:unresolved": 1,
+    "target:mature_isolated_error": 139,
+    "target:u_excess_only": 173,
+    "target:unresolved": 1
+  },
+  "sub_classification_counts": {
+    "control:mature_isolated_error:3p_polyAT_tail": 8,
+    "control:mature_isolated_error:isolated_single_site_hp4_del1": 2,
+    "control:mature_isolated_error:isolated_single_site_hp5_del1": 1,
+    "control:mature_isolated_error:low_base_quality_Q11": 3,
+    "control:mature_isolated_error:overhang_or_chimera_bleed": 30,
+    "control:mature_isolated_error:read_tip_cycle_error": 12,
+    "control:unresolved:mixed_u_ins_del_balanced_net2_sum8": 1,
+    "target:mature_isolated_error:3p_polyAT_tail": 7,
+    "target:mature_isolated_error:isolated_single_site_hp1_del1": 7,
+    "target:mature_isolated_error:isolated_single_site_hp2_del1": 3,
+    "target:mature_isolated_error:isolated_single_site_hp3_del1": 1,
+    "target:mature_isolated_error:isolated_single_site_hp4_del2": 3,
+    "target:mature_isolated_error:low_base_quality_Q11": 4,
+    "target:mature_isolated_error:overhang_or_chimera_bleed": 94,
+    "target:mature_isolated_error:read_tip_cycle_error": 20,
+    "target:unresolved:mixed_u_ins_del_balanced_net1_sum21": 1
+  },
+  "clean_internal_hq_candidates": [
+    {
+      "spot_id": "SRR35609890.sra.7364230",
+      "role": "control",
+      "gene": "rps12",
+      "pid": "10D_rps12",
+      "cat": "unresolved",
+      "sub": "mixed_u_ins_del_balanced_net2_sum8",
+      "n_clean_sites": 2,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 8,
+      "best_net_def": 2,
+      "best_sum_abs_du": 8,
+      "best_non_t_mm": 0,
+      "pref_ex": 70,
+      "suff_ex": 1,
+      "ov_kinds": [
+        "mito_chimera:10D_rps12(36)"
+      ],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 146,
+          "ref_u": 5,
+          "read_u": 0,
+          "delta_u": -5,
+          "min_q": 37,
+          "cycle": 81,
+          "dist_l": 36,
+          "dist_r": 9,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        },
+        {
+          "mate": "R1",
+          "p_raw_pos": 154,
+          "ref_u": 3,
+          "read_u": 0,
+          "delta_u": -3,
+          "min_q": 37,
+          "cycle": 74,
+          "dist_l": 39,
+          "dist_r": 6,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 4
+    },
+    {
+      "spot_id": "SRR35609890.sra.197073",
+      "role": "control",
+      "gene": "cr4_cox1tail",
+      "pid": "10D_cr4_cox1tail",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp5_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 1,
+      "pref_ex": 52,
+      "suff_ex": 25,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 292,
+          "ref_u": 5,
+          "read_u": 4,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 49,
+          "dist_l": 52,
+          "dist_r": 25,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 1
+    },
+    {
+      "spot_id": "SRR35609890.sra.4261780",
+      "role": "control",
+      "gene": "rps12",
+      "pid": "10D_rps12",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp4_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 1,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 0,
+      "pref_ex": 24,
+      "suff_ex": 42,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 55,
+          "ref_u": 4,
+          "read_u": 3,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 81,
+          "dist_l": 24,
+          "dist_r": 42,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": true,
+          "ad_r": false
+        },
+        {
+          "mate": "R2",
+          "p_raw_pos": 55,
+          "ref_u": 4,
+          "read_u": 3,
+          "delta_u": -1,
+          "min_q": 25,
+          "cycle": 51,
+          "dist_l": 24,
+          "dist_r": 42,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": true
+        }
+      ],
+      "all_def_events_n": 2
+    },
+    {
+      "spot_id": "SRR35609890.sra.4261819",
+      "role": "control",
+      "gene": "rps12",
+      "pid": "10D_rps12",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp4_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 1,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 0,
+      "pref_ex": 24,
+      "suff_ex": 42,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 55,
+          "ref_u": 4,
+          "read_u": 3,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 81,
+          "dist_l": 24,
+          "dist_r": 42,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": true,
+          "ad_r": false
+        },
+        {
+          "mate": "R2",
+          "p_raw_pos": 55,
+          "ref_u": 4,
+          "read_u": 3,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 51,
+          "dist_l": 24,
+          "dist_r": 42,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": true
+        }
+      ],
+      "all_def_events_n": 2
+    },
+    {
+      "spot_id": "SRR35609890.sra.4868376",
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "cat": "unresolved",
+      "sub": "mixed_u_ins_del_balanced_net1_sum21",
+      "n_clean_sites": 2,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 6,
+      "best_net_def": 1,
+      "best_sum_abs_du": 21,
+      "best_non_t_mm": 1,
+      "pref_ex": 1,
+      "suff_ex": 52,
+      "ov_kinds": [
+        "mito_chimera:10D_nad7_5p(20)"
+      ],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 321,
+          "ref_u": 2,
+          "read_u": 0,
+          "delta_u": -2,
+          "min_q": 25,
+          "cycle": 102,
+          "dist_l": 6,
+          "dist_r": 55,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        },
+        {
+          "mate": "R1",
+          "p_raw_pos": 326,
+          "ref_u": 4,
+          "read_u": 0,
+          "delta_u": -4,
+          "min_q": 37,
+          "cycle": 99,
+          "dist_l": 8,
+          "dist_r": 53,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 4
+    },
+    {
+      "spot_id": "SRR35609890.sra.10029650",
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp4_del2",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 2,
+      "best_net_def": 2,
+      "best_sum_abs_du": 2,
+      "best_non_t_mm": 0,
+      "pref_ex": 58,
+      "suff_ex": 16,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R2",
+          "p_raw_pos": 800,
+          "ref_u": 4,
+          "read_u": 2,
+          "delta_u": -2,
+          "min_q": 37,
+          "cycle": 112,
+          "dist_l": 58,
+          "dist_r": 16,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 1
+    },
+    {
+      "spot_id": "SRR35609890.sra.13590213",
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp4_del2",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 2,
+      "best_net_def": 2,
+      "best_sum_abs_du": 2,
+      "best_non_t_mm": 0,
+      "pref_ex": 67,
+      "suff_ex": 0,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 1249,
+          "ref_u": 4,
+          "read_u": 2,
+          "delta_u": -2,
+          "min_q": 37,
+          "cycle": 8,
+          "dist_l": 67,
+          "dist_r": 0,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 1
+    },
+    {
+      "spot_id": "SRR35609890.sra.6996765",
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp4_del2",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 2,
+      "best_net_def": 2,
+      "best_sum_abs_du": 2,
+      "best_non_t_mm": 0,
+      "pref_ex": 50,
+      "suff_ex": 21,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 1543,
+          "ref_u": 4,
+          "read_u": 2,
+          "delta_u": -2,
+          "min_q": 37,
+          "cycle": 43,
+          "dist_l": 50,
+          "dist_r": 21,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 1
+    },
+    {
+      "spot_id": "SRR35609890.sra.11232657",
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp1_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": -1,
+      "best_sum_abs_du": 7,
+      "best_non_t_mm": 1,
+      "pref_ex": 0,
+      "suff_ex": 46,
+      "ov_kinds": [
+        "mito_chimera:10D_cox1(21)"
+      ],
+      "clean_events": [
+        {
+          "mate": "R2",
+          "p_raw_pos": 689,
+          "ref_u": 1,
+          "read_u": 0,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 55,
+          "dist_l": 4,
+          "dist_r": 48,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 3
+    },
+    {
+      "spot_id": "SRR35609890.sra.12539045",
+      "role": "target",
+      "gene": "cob",
+      "pid": "10D_cob_stitched_5p_3p",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp1_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 0,
+      "pref_ex": 58,
+      "suff_ex": 0,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 1012,
+          "ref_u": 1,
+          "read_u": 0,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 6,
+          "dist_l": 58,
+          "dist_r": 0,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 1
+    },
+    {
+      "spot_id": "SRR35609890.sra.13796940",
+      "role": "target",
+      "gene": "nad4",
+      "pid": "10D_nad4",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp1_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 0,
+      "pref_ex": 69,
+      "suff_ex": 0,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R2",
+          "p_raw_pos": 121,
+          "ref_u": 1,
+          "read_u": 0,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 118,
+          "dist_l": 69,
+          "dist_r": 0,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": true
+        }
+      ],
+      "all_def_events_n": 2
+    },
+    {
+      "spot_id": "SRR35609890.sra.15298932",
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp3_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 1,
+      "pref_ex": 9,
+      "suff_ex": 44,
+      "ov_kinds": [
+        "non_homologous_overhang"
+      ],
+      "clean_events": [
+        {
+          "mate": "R2",
+          "p_raw_pos": 1206,
+          "ref_u": 3,
+          "read_u": 2,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 23,
+          "dist_l": 9,
+          "dist_r": 44,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 1
+    },
+    {
+      "spot_id": "SRR35609890.sra.15339462",
+      "role": "target",
+      "gene": "nad7_5p",
+      "pid": "10D_nad7_5p",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp1_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 0,
+      "pref_ex": 50,
+      "suff_ex": 0,
+      "ov_kinds": [
+        "mito_chimera:10D_nad7_5p(25)"
+      ],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 547,
+          "ref_u": 1,
+          "read_u": 0,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 6,
+          "dist_l": 50,
+          "dist_r": 0,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": true,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 1
+    },
+    {
+      "spot_id": "SRR35609890.sra.16546590",
+      "role": "target",
+      "gene": "cob",
+      "pid": "10D_cob_stitched_5p_3p",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp2_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 0,
+      "pref_ex": 57,
+      "suff_ex": 0,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R2",
+          "p_raw_pos": 980,
+          "ref_u": 2,
+          "read_u": 1,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 131,
+          "dist_l": 57,
+          "dist_r": 0,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": true
+        }
+      ],
+      "all_def_events_n": 2
+    },
+    {
+      "spot_id": "SRR35609890.sra.3589281",
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp1_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 1,
+      "clean_u_del_total": 1,
+      "best_net_def": 0,
+      "best_sum_abs_du": 2,
+      "best_non_t_mm": 1,
+      "pref_ex": 15,
+      "suff_ex": 60,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 494,
+          "ref_u": 1,
+          "read_u": 0,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 120,
+          "dist_l": 16,
+          "dist_r": 60,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        },
+        {
+          "mate": "R2",
+          "p_raw_pos": 494,
+          "ref_u": 1,
+          "read_u": 0,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 65,
+          "dist_l": 32,
+          "dist_r": 40,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 2
+    },
+    {
+      "spot_id": "SRR35609890.sra.3590228",
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp1_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 1,
+      "clean_u_del_total": 1,
+      "best_net_def": 0,
+      "best_sum_abs_du": 2,
+      "best_non_t_mm": 1,
+      "pref_ex": 15,
+      "suff_ex": 60,
+      "ov_kinds": [],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 494,
+          "ref_u": 1,
+          "read_u": 0,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 120,
+          "dist_l": 16,
+          "dist_r": 60,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        },
+        {
+          "mate": "R2",
+          "p_raw_pos": 494,
+          "ref_u": 1,
+          "read_u": 0,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 65,
+          "dist_l": 32,
+          "dist_r": 40,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 2
+    },
+    {
+      "spot_id": "SRR35609890.sra.610542",
+      "role": "target",
+      "gene": "cox1",
+      "pid": "10D_cox1",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp2_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": 5,
+      "best_sum_abs_du": 7,
+      "best_non_t_mm": 0,
+      "pref_ex": 39,
+      "suff_ex": 0,
+      "ov_kinds": [
+        "mito_chimera:10D_cox1(39)"
+      ],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 1551,
+          "ref_u": 2,
+          "read_u": 1,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 6,
+          "dist_l": 66,
+          "dist_r": 0,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 4
+    },
+    {
+      "spot_id": "SRR35609890.sra.6485182",
+      "role": "target",
+      "gene": "nad7_5p",
+      "pid": "10D_nad7_5p",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp1_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 0,
+      "pref_ex": 68,
+      "suff_ex": 0,
+      "ov_kinds": [
+        "mito_chimera:10D_nad7_5p(26)"
+      ],
+      "clean_events": [
+        {
+          "mate": "R1",
+          "p_raw_pos": 593,
+          "ref_u": 1,
+          "read_u": 0,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 6,
+          "dist_l": 68,
+          "dist_r": 0,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 2
+    },
+    {
+      "spot_id": "SRR35609890.sra.8799269",
+      "role": "target",
+      "gene": "nad4",
+      "pid": "10D_nad4",
+      "cat": "mature_isolated_error",
+      "sub": "isolated_single_site_hp2_del1",
+      "n_clean_sites": 1,
+      "n_clean_mate_conf": 0,
+      "clean_u_del_total": 1,
+      "best_net_def": 1,
+      "best_sum_abs_du": 1,
+      "best_non_t_mm": 0,
+      "pref_ex": 7,
+      "suff_ex": 53,
+      "ov_kinds": [
+        "mito_chimera:10D_nad4(26)"
+      ],
+      "clean_events": [
+        {
+          "mate": "R2",
+          "p_raw_pos": 162,
+          "ref_u": 2,
+          "read_u": 1,
+          "delta_u": -1,
+          "min_q": 37,
+          "cycle": 10,
+          "dist_l": 7,
+          "dist_r": 53,
+          "near_ov": false,
+          "in_3p_tail": false,
+          "at_read_tip": false,
+          "ad_l": false,
+          "ad_r": false
+        }
+      ],
+      "all_def_events_n": 1
+    }
+  ],
+  "consistent_deduplication_rev2": {
+    "per_gene_denominators": {
+      "control:atp6_a": {
+        "mapped_spots": 5,
+        "dedup_40bp_prefix_rev1": 4,
+        "dedup_exact_full_r1_r2": 4,
+        "dedup_trimmed_r1_r2": 4
+      },
+      "control:atp6_b": {
+        "mapped_spots": 8,
+        "dedup_40bp_prefix_rev1": 8,
+        "dedup_exact_full_r1_r2": 8,
+        "dedup_trimmed_r1_r2": 8
+      },
+      "control:cox2": {
+        "mapped_spots": 50,
+        "dedup_40bp_prefix_rev1": 45,
+        "dedup_exact_full_r1_r2": 48,
+        "dedup_trimmed_r1_r2": 48
+      },
+      "control:cox3": {
+        "mapped_spots": 40,
+        "dedup_40bp_prefix_rev1": 36,
+        "dedup_exact_full_r1_r2": 37,
+        "dedup_trimmed_r1_r2": 37
+      },
+      "control:cr4_a": {
+        "mapped_spots": 16,
+        "dedup_40bp_prefix_rev1": 16,
+        "dedup_exact_full_r1_r2": 16,
+        "dedup_trimmed_r1_r2": 16
+      },
+      "control:cr4_cox1tail": {
+        "mapped_spots": 37,
+        "dedup_40bp_prefix_rev1": 34,
+        "dedup_exact_full_r1_r2": 37,
+        "dedup_trimmed_r1_r2": 37
+      },
+      "control:murf1_or_orf": {
+        "mapped_spots": 28,
+        "dedup_40bp_prefix_rev1": 25,
+        "dedup_exact_full_r1_r2": 27,
+        "dedup_trimmed_r1_r2": 27
+      },
+      "control:nad3": {
+        "mapped_spots": 6,
+        "dedup_40bp_prefix_rev1": 6,
+        "dedup_exact_full_r1_r2": 6,
+        "dedup_trimmed_r1_r2": 6
+      },
+      "control:nad8": {
+        "mapped_spots": 11,
+        "dedup_40bp_prefix_rev1": 11,
+        "dedup_exact_full_r1_r2": 11,
+        "dedup_trimmed_r1_r2": 11
+      },
+      "control:rps12": {
+        "mapped_spots": 31,
+        "dedup_40bp_prefix_rev1": 29,
+        "dedup_exact_full_r1_r2": 30,
+        "dedup_trimmed_r1_r2": 30
+      },
+      "target:cob": {
+        "mapped_spots": 62,
+        "dedup_40bp_prefix_rev1": 58,
+        "dedup_exact_full_r1_r2": 60,
+        "dedup_trimmed_r1_r2": 60
+      },
+      "target:cox1": {
+        "mapped_spots": 260,
+        "dedup_40bp_prefix_rev1": 242,
+        "dedup_exact_full_r1_r2": 251,
+        "dedup_trimmed_r1_r2": 251
+      },
+      "target:cox1_alt5p": {
+        "mapped_spots": 18,
+        "dedup_40bp_prefix_rev1": 18,
+        "dedup_exact_full_r1_r2": 18,
+        "dedup_trimmed_r1_r2": 18
+      },
+      "target:nad1_5p": {
+        "mapped_spots": 4,
+        "dedup_40bp_prefix_rev1": 4,
+        "dedup_exact_full_r1_r2": 4,
+        "dedup_trimmed_r1_r2": 4
+      },
+      "target:nad4": {
+        "mapped_spots": 269,
+        "dedup_40bp_prefix_rev1": 251,
+        "dedup_exact_full_r1_r2": 257,
+        "dedup_trimmed_r1_r2": 256
+      },
+      "target:nad5": {
+        "mapped_spots": 13,
+        "dedup_40bp_prefix_rev1": 10,
+        "dedup_exact_full_r1_r2": 12,
+        "dedup_trimmed_r1_r2": 12
+      },
+      "target:nad7_3p": {
+        "mapped_spots": 20,
+        "dedup_40bp_prefix_rev1": 19,
+        "dedup_exact_full_r1_r2": 19,
+        "dedup_trimmed_r1_r2": 19
+      },
+      "target:nad7_5p": {
+        "mapped_spots": 60,
+        "dedup_40bp_prefix_rev1": 56,
+        "dedup_exact_full_r1_r2": 60,
+        "dedup_trimmed_r1_r2": 60
+      }
+    },
+    "rule_a_spot_level_mapped_counts": {
+      "target_denominator": 706,
+      "target_class1_excl_nad4_denominator": 437,
+      "control_denominator": 232,
+      "target_clean_isolated_udel": "14/706",
+      "target_clean_isolated_udel_pct": 1.983,
+      "target_incl_1_unresolved": "15/706",
+      "target_incl_1_unresolved_pct": 2.1246,
+      "target_class1_clean_isolated_udel": "12/437",
+      "target_class1_clean_isolated_udel_pct": 2.746,
+      "control_clean_isolated_udel": "3/232",
+      "control_clean_isolated_udel_pct": 1.2931,
+      "control_incl_1_unresolved": "4/232",
+      "control_incl_1_unresolved_pct": 1.7241
+    },
+    "rule_b_exact_distinct_r1_r2_dedup": {
+      "target_denominator_exact_r1r2": 681,
+      "target_denominator_sum_by_gene": 681,
+      "target_denominator_rev1_40bp_prefix": 658,
+      "target_class1_excl_nad4_denominator_exact_r1r2": 424,
+      "control_denominator_exact_r1r2": 224,
+      "control_denominator_sum_by_gene": 224,
+      "control_denominator_rev1_40bp_prefix": 214,
+      "target_clean_isolated_udel": "13/681",
+      "target_clean_isolated_udel_pct": 1.909,
+      "target_incl_1_unresolved": "14/681",
+      "target_incl_1_unresolved_pct": 2.0558,
+      "target_class1_clean_isolated_udel": "11/424",
+      "target_class1_clean_isolated_udel_pct": 2.5943,
+      "control_clean_isolated_udel": "2/224",
+      "control_clean_isolated_udel_pct": 0.8929,
+      "control_incl_1_unresolved": "3/224",
+      "control_incl_1_unresolved_pct": 1.3393,
+      "exact_duplicate_pairs_in_clean_udels": {
+        "target": [
+          [
+            "SRR35609890.sra.3589281",
+            "SRR35609890.sra.3590228"
+          ]
+        ],
+        "control": [
+          [
+            "SRR35609890.sra.4261780",
+            "SRR35609890.sra.4261819"
+          ]
+        ]
+      }
+    },
+    "methodological_restraint_notes": {
+      "mature_recruitment_blindspot": "Recruitment to mature mitochondrial transcripts cannot calibrate how many deeply unedited (heavily U-deficient) pre-mRNA intermediates would fail recruitment altogether; our 0/706 result bounds only mature-anchored or non-T-backbone-recruitable intermediates.",
+      "species_comparator_restraint": "The 3-6% U-editing intermediate rate is strictly an external comparator from another kinetoplastid species (Trypanosoma/Leishmania pan-editing systems), not a calibrated expectation for strain 10D.",
+      "cohort_restraint_43_vs_33_plus_10": "Yoon Methods p. 38's 43 excluded fragments and Anthropic's 33 U-deficient + 10 contrary-end counts are arithmetically compatible (33+10=43) but unproven identical without shared spot IDs."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+role,gene,pid,ps0,is_canonical_5p,n_spots,adapter_prefix,leader_obs_clean,B_fixed12_s0,B_var_s0,B_s1,B_s2,microhomology_tie_s0,nearest_guide_3p_end,dist_to_nearest_guide,status_var_s0,status_s1,status_s2
+control,atp6_b,10D_atp6_b,5,True,1,,TTTTAAA,[5],[5],"[4, 5, 6]","[3, 4, 5, 6, 7]",False,7,2,excluded,excluded,possible_ambiguous
+control,atp6_b,10D_atp6_b,31,False,1,,TTTTAAA,[31],[31],"[30, 31, 32]","[30, 31, 32]",False,7,24,excluded,excluded,excluded
+control,cox3,10D_cox3,0,True,5,,TTTAAA,[0],[0],"[0, 1]","[0, 1, 2]",False,,,excluded,excluded,excluded
+control,cox3,10D_cox3,540,False,1,,ATTTTAAA,[],[],[540],"[539, 540, 541, 542]",False,,,unresolved,excluded,excluded
+control,cr4_a,10D_cr4_a,0,True,2,,CACATTTTTAA,[1],"[0, 1]","[0, 1, 2]","[0, 1, 2]",True,,,excluded,excluded,excluded
+target,cox1,10D_cox1,1351,False,1,,TTTTAAA,[1351],[1351],"[1350, 1351, 1352]","[1350, 1351, 1352]",False,1447,96,excluded,excluded,excluded
+target,cox1,10D_cox1,1420,False,1,TCCGATCT,TTTAAA,[1420],[1420],"[1419, 1420, 1421]","[1418, 1419, 1420, 1421]",False,1447,27,excluded,excluded,excluded
+target,nad4,10D_nad4,145,False,1,,TTTAAA,[145],[145],"[144, 145, 146]","[144, 145, 146]",False,,,excluded,excluded,excluded
+target,nad4,10D_nad4,613,False,2,,TTTAAA,[613],[613],"[612, 613, 614]","[611, 612, 613, 614]",False,,,excluded,excluded,excluded
+target,nad4,10D_nad4,646,False,1,CCGATCT,TTTTAA,[647],"[646, 647]","[646, 647, 648]","[645, 646, 647, 648, 649]",True,,,excluded,excluded,excluded
+target,nad5,10D_nad5_stitched_5p_mid,241,False,2,,TTTTAAA,[241],[241],"[240, 241, 242]","[240, 241, 242]",False,222,19,excluded,excluded,excluded
+target,nad7_5p,10D_nad7_5p,269,False,1,,TTTTAAA,[269],[269],"[268, 269, 270]","[268, 269, 270]",False,299,30,excluded,excluded,excluded
+target,nad7_5p,10D_nad7_5p,444,False,1,,CATTTTTAAA,[444],[444],"[443, 444, 445]","[443, 444, 445]",False,531,87,excluded,excluded,excluded
+target,nad7_5p,10D_nad7_5p,525,False,2,CGTGTGCTCTTCCGATCT,CACATTTTTAAA,[525],[525],"[524, 525, 526]","[524, 525, 526]",False,531,6,excluded,excluded,excluded

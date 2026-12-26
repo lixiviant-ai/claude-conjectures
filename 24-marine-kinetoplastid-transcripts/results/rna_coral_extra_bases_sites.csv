@@ -1,0 +1,7 @@
+gene,m_start,runs,n_reads,n_distinct_fragments,n_coral_leader,a_run,extra,extra_len,has_ACG,n_guides_at_m0,n_informative_guides_at_m0,n_matching_guides,n_non_matching_guides,foldback_exact_len,null_hits_over_n,null_p_single,null_upper_95_cp,null_p_any_K
+CORAL_CLEAN_cox1_2_1,158,SRR31061517,2,2,2,AAAAAAA,CG,2,True,0,0,0,0,5,7/121,0.057851,0.105675,0.0
+CORAL_CLEAN_cox1_2_1,196,SRR31061518,1,1,1,AAAAAAA,TC,2,True,0,0,0,0,4,14/121,0.115702,0.174979,0.0
+CORAL_CLEAN_cox1_2_1,215,SRR31061518,1,1,1,AAAAAAA,CAC,3,True,0,0,0,0,5,7/121,0.057851,0.105675,0.0
+CORAL_CLEAN_cox1_2_1,353,SRR31061517,2,1,2,AAAAAA,CAT,3,True,2,2,2,0,5,2/119,0.016807,0.052028,0.033331
+CORAL_CLEAN_cox1_5_3,570,SRR31061518,1,1,0,AAAAAAAA,TCATA,5,True,2,1,1,0,5,0/120,0.0,0.024655,0.0
+CORAL_CLEAN_cox1_5_3,570,SRR31061518,1,1,0,AAAAAAA,CCATA,5,True,2,1,0,1,6,0/120,0.0,0.024655,0.0
