@@ -1,0 +1,4221 @@
+{
+  "schema_version": "cc79_paralog_panel_inputs.v2",
+  "description": "Explicit period=1, copies=1 placement panels (13 live-verified budgets including exact flip boundaries) for standalone enumeration and Tier 2 sequence.paralog-molecule-support.v1 cross-check. Panel A costs are integer bit-score margins (note panel_A2 encodes an orthology assumption on 1124839 by changing (Ig,TCR) costs from (0,2) to (25,0)); Panel B costs are integer DNA mismatch/edit counts against assigned vs alternative templates (relabeling PIGR/CD300 or disrupted reads; does not enforce a coherent intact third locus).",
+  "panels": {
+    "panel_A1_blind_vrss_B0": {
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "unjoined_IgV_RSS",
+            "start": 0,
+            "end": 40,
+            "minimum_molecules": 1,
+            "minimum_contiguous_bases": 40
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396892.1124839",
+            "atoms": [
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 2,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.1111238",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3562214",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.1264183",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.1714452",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.5489806",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.1931323",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 39,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 0
+      },
+      "expected_outcome": "required_under_model",
+      "expected_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "description": "Blind single-mate V+RSS panel at budget=0 (sole blind IgV hit 1124839 locked at 0 slack)"
+    },
+    "panel_A1_blind_vrss_B1": {
+      "description": "Blind V+RSS panel at B=1 (last budget locking 1124839 before B=2 flip)",
+      "expected_outcome": "required_under_model",
+      "expected_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "unjoined_IgV_RSS",
+            "start": 0,
+            "end": 40,
+            "minimum_molecules": 1,
+            "minimum_contiguous_bases": 40
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396892.1124839",
+            "atoms": [
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 2,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.1111238",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3562214",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.1264183",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.1714452",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.5489806",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.1931323",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 39,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 1
+      }
+    },
+    "panel_A1_blind_vrss_B2": {
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "unjoined_IgV_RSS",
+            "start": 0,
+            "end": 40,
+            "minimum_molecules": 1,
+            "minimum_contiguous_bases": 40
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396892.1124839",
+            "atoms": [
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 2,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.1111238",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3562214",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.1264183",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.1714452",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.5489806",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.1931323",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 39,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 2
+      },
+      "expected_outcome": "ambiguous_under_model",
+      "expected_ranges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "description": "Blind single-mate V+RSS panel at budget=2 (1124839 flips to TCR at 2-bit margin -> [0,1])"
+    },
+    "panel_A2_orthology_vrss_B0": {
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "unjoined_IgV_RSS",
+            "start": 0,
+            "end": 40,
+            "minimum_molecules": 1,
+            "minimum_contiguous_bases": 40
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396892.1124839",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.1111238",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3562214",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.1264183",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.1714452",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.5489806",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.1931323",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 39,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 0
+      },
+      "expected_outcome": "excluded_under_model",
+      "expected_ranges": [
+        [
+          0,
+          0
+        ]
+      ],
+      "description": "Orthology-informed V+RSS panel at budget=0 (0 unjoined IgV molecules supported)"
+    },
+    "panel_A2_orthology_vrss_B3": {
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "unjoined_IgV_RSS",
+            "start": 0,
+            "end": 40,
+            "minimum_molecules": 1,
+            "minimum_contiguous_bases": 40
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396892.1124839",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.1111238",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3562214",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.1264183",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.1714452",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.5489806",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.1931323",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 39,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 3
+      },
+      "expected_outcome": "excluded_under_model",
+      "expected_ranges": [
+        [
+          0,
+          0
+        ]
+      ],
+      "description": "Orthology-informed V+RSS panel at budget=3 (still 0 unjoined IgV molecules; requires B>=4)"
+    },
+    "panel_A2_orthology_vrss_B4": {
+      "description": "Orthology-assumed V+RSS panel at B=4 (first budget permitting Ig assignment via other borderline reads; 1124839 cost pair (25,0) reflects orthology input)",
+      "expected_outcome": "ambiguous_under_model",
+      "expected_ranges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "unjoined_IgV_RSS",
+            "start": 0,
+            "end": 40,
+            "minimum_molecules": 1,
+            "minimum_contiguous_bases": 40
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396892.1124839",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.1111238",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3562214",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.1264183",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.1714452",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 4,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816073.5489806",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.1931323",
+            "atoms": [
+              {
+                "source": "TCR_V_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              },
+              {
+                "source": "unjoined_IgV_RSS",
+                "period": 1,
+                "copies": 1,
+                "cost": 39,
+                "blocks": [
+                  [
+                    0,
+                    40
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 4
+      }
+    },
+    "panel_B1_joined_junctions_B20": {
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "joined_IGH_junction",
+            "start": 0,
+            "end": 54,
+            "minimum_molecules": 2,
+            "minimum_contiguous_bases": 54
+          },
+          {
+            "source": "joined_IGL_junction",
+            "start": 0,
+            "end": 51,
+            "minimum_molecules": 3,
+            "minimum_contiguous_bases": 51
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396616.5418208",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.8311409",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 26,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4343458",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.448921",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3586556",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.1520112",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4310272",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.4492179",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 21,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816072.3521028",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.4023036",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.3441635",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.2239360",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.4341315",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 20
+      },
+      "expected_outcome": "required_under_model",
+      "expected_ranges": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "description": "Joined IGH (>=2) and IGL (>=3) direct junctions at budget=20 (all 5 molecules locked)"
+    },
+    "panel_B1_joined_junctions_B23": {
+      "description": "Joined junctions panel at B=23 (last budget locking all 5 direct junctions before B=24 flip)",
+      "expected_outcome": "required_under_model",
+      "expected_ranges": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "joined_IGH_junction",
+            "start": 0,
+            "end": 54,
+            "minimum_molecules": 2,
+            "minimum_contiguous_bases": 54
+          },
+          {
+            "source": "joined_IGL_junction",
+            "start": 0,
+            "end": 51,
+            "minimum_molecules": 3,
+            "minimum_contiguous_bases": 51
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396616.5418208",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.8311409",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 26,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4343458",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.448921",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3586556",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.1520112",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4310272",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.4492179",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 21,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816072.3521028",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.4023036",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.3441635",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.2239360",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.4341315",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 23
+      }
+    },
+    "panel_B1_joined_junctions_B24": {
+      "description": "Joined junctions panel at B=24 (first budget losing required joint support on 5 junction molecules)",
+      "expected_outcome": "ambiguous_under_model",
+      "expected_ranges": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "joined_IGH_junction",
+            "start": 0,
+            "end": 54,
+            "minimum_molecules": 2,
+            "minimum_contiguous_bases": 54
+          },
+          {
+            "source": "joined_IGL_junction",
+            "start": 0,
+            "end": 51,
+            "minimum_molecules": 3,
+            "minimum_contiguous_bases": 51
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396616.5418208",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.8311409",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 26,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4343458",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.448921",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3586556",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.1520112",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4310272",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.4492179",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 21,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816072.3521028",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.4023036",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.3441635",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.2239360",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.4341315",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 24
+      }
+    },
+    "panel_B2_third_locus_B20": {
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "putative_3rd_intact_IgV",
+            "start": 0,
+            "end": 54,
+            "minimum_molecules": 3,
+            "minimum_contiguous_bases": 54
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396616.5418208",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.8311409",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 26,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4343458",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.448921",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3586556",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.1520112",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4310272",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.4492179",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 21,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816072.3521028",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.4023036",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.3441635",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.2239360",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.4341315",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 20
+      },
+      "expected_outcome": "excluded_under_model",
+      "expected_ranges": [
+        [
+          0,
+          0
+        ]
+      ],
+      "description": "Putative 3rd intact IgV locus (>=3) vs PIGR/CD300 + disrupted copies at budget=20 (excluded [0,0])"
+    },
+    "panel_B2_third_locus_B64": {
+      "description": "Third-locus stress panel at B=64 (at most 2 of 3 PIGR/CD300 relabelings feasible; >=3 still excluded)",
+      "expected_outcome": "excluded_under_model",
+      "expected_ranges": [
+        [
+          0,
+          2
+        ]
+      ],
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "putative_3rd_intact_IgV",
+            "start": 0,
+            "end": 54,
+            "minimum_molecules": 3,
+            "minimum_contiguous_bases": 54
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396616.5418208",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.8311409",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 26,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4343458",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.448921",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3586556",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.1520112",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4310272",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.4492179",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 21,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816072.3521028",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.4023036",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.3441635",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.2239360",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.4341315",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 64
+      }
+    },
+    "panel_B2_third_locus_B65": {
+      "description": "Third-locus stress panel at B=65 (EXACT minimal 3-molecule threshold: 21+22+22=65 across SRR17816071.4492179, SRR17816072.3521028, SRR22396616.4341315)",
+      "expected_outcome": "ambiguous_under_model",
+      "expected_ranges": [
+        [
+          0,
+          3
+        ]
+      ],
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "putative_3rd_intact_IgV",
+            "start": 0,
+            "end": 54,
+            "minimum_molecules": 3,
+            "minimum_contiguous_bases": 54
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396616.5418208",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.8311409",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 26,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4343458",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.448921",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3586556",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.1520112",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4310272",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.4492179",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 21,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816072.3521028",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.4023036",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.3441635",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.2239360",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.4341315",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 65
+      }
+    },
+    "panel_B2_third_locus_B66": {
+      "request": {
+        "mode": "paralog_panel_support",
+        "targets": [
+          {
+            "source": "putative_3rd_intact_IgV",
+            "start": 0,
+            "end": 54,
+            "minimum_molecules": 3,
+            "minimum_contiguous_bases": 54
+          }
+        ],
+        "molecules": [
+          {
+            "id": "SRR22396616.5418208",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396918.8311409",
+            "atoms": [
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 26,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4343458",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.448921",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.3586556",
+            "atoms": [
+              {
+                "source": "joined_IGL_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    51
+                  ]
+                ]
+              },
+              {
+                "source": "joined_IGH_junction",
+                "period": 1,
+                "copies": 1,
+                "cost": 25,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.1520112",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.4310272",
+            "atoms": [
+              {
+                "source": "disrupted_ab_pseudogene",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 30,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816071.4492179",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 21,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816072.3521028",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.4023036",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR17816074.3441635",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 23,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396776.2239360",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 24,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "SRR22396616.4341315",
+            "atoms": [
+              {
+                "source": "non_ig_PIGR_CD300",
+                "period": 1,
+                "copies": 1,
+                "cost": 0,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              },
+              {
+                "source": "putative_3rd_intact_IgV",
+                "period": 1,
+                "copies": 1,
+                "cost": 22,
+                "blocks": [
+                  [
+                    0,
+                    54
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "budget": 66
+      },
+      "expected_outcome": "ambiguous_under_model",
+      "expected_ranges": [
+        [
+          0,
+          3
+        ]
+      ],
+      "description": "Putative 3rd intact IgV locus at budget=66 (first budget allowing 3 PIGR/CD300 misassignments: 21+22+22=65)"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2026-12-26T20:10:43Z",
-  "audited_count": 5,
+  "updated_utc": "2026-12-29T21:55:00Z",
+  "audited_count": 6,
   "entries": [
     {
       "conjecture_id": 289,
@@ -220,6 +220,46 @@
         "SRR31061517"
       ],
       "audited_date": "2026-12-26"
+    },
+    {
+      "conjecture_id": 79,
+      "folder": "79-cyclothone-germline-antibody",
+      "title": "Cyclothone germline-joined heavy and light antibody genes",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/79",
+      "verdict": "ROBUST_BUT_SCOPE_BOUNDED",
+      "headline_finding": "Auditing 20 public SRA/ENA runs across three NCBI BioProjects (PRJNA720393, PRJNA801405, PRJNA1159332; PRJNA1257902 cited separately as Polyipnus clarus; 130,104,729 pairs, 39,161,394,042 bp = 39.161 decimal Gb) anchored to Borostomias antarcticus (GCF_949987555.1) locks ROBUST_BUT_SCOPE_BOUNDED. Ten primary shotgun Cyclothone runs span 6 lineages (61,095,717 pairs, 18,433,162,718 bp = 18.433 Gb, 4.0419x strict-14 and 10.3126x 20-gene nuclear host depth; 46-row V-pair ledger), alongside 7 host-rich controls, 2 excluded vials, and external hybrid-capture SRR30622723 outside the denominator. Canonical depths weight per-gene depths by Borostomias callable exons >= 75 bp (67,068 and 36,722 bp, reproducing 40/40 depths to 0.0001x), with full-CDS (68,526 and 37,395 bp) and leave-one-strict-marker-out sensitivity checks preserving every qualitative conclusion. Five junction-spanning fragments (2 heavy: SRR22396616.5418208, SRR22396918.8311409; 3 light: SRR22396776.4343458, SRR22396616.448921, SRR22396776.3586556; collapsing conservative duplicate-family reads 448933 and 449047) span FR3-CDR3-FR4 with zero stops and zero RSSs. The three strict light-chain fragments share the same 27-mer, and only SRR22396616 carries both heavy and light fragments. Re-merged 269-bp single fragment SRR22396918.8311409 (33-bp overlap) shows local IGH V-D-J to IGHM Cmu1 linkage across a 108-bp [123, 231) phase-1 intron (not heavy-to-light linkage). Fifteen mates across 4 C. acclinidens runs form a 680-bp IGL 4-run composite (501/680 = 73.68% multi-run; 572/680 = 84.12% best single run SRR22396776; 3-bp FR2 QPWTTLLL vs QAPKVLL/QPPKLLL difference) retaining the L-V intron and the beginning of the 3' J-C intron. Intron retention disfavors a spliced retrocopy yet remains compatible with somatic V(D)J in lymphoid DNA, leaving germline origin plausible yet unconfirmed pending non-lymphoid phasing. Symmetric true V-only BLASTX 2.17.0+ (657 sequences) recovers 111 TCRV across 10/10 Cyclothone while TCR-associated segments remain detectable, against 0 confirmed unjoined IgV and 1 unresolved IgV/TCR candidate (SRR22396892.1124839), vs 133 IgV and 105 TCRV across 7 controls (per-run ratio <= 0.200 vs >= 0.733; mixed DB <= 0.400 vs >= 0.533). The eligibility ledger tracks primary 119-to-118-to-117 drops (1375844, 858129) and 3119954 tcr-to-nitr_igsf, while local verification checks the exported 240-control summary transition table (6 broad and 13 detailed counts reconciling 107+26 = 133 IgV and 103+2 = 105 TCRV, 0 swaps, without per-spot ID replay; DB totals 891/889/657 do not enumerate every accession). Spot 1124839 stays unresolved_igv_tcr_candidate (44-nt flank with Q11 at offset 22, +1.5 to +2.3 bit IGHV edge, 34/39 RSS, 18/23 spacer, and 37/51 = 72.55% max post-RSS DP identity to 1931323). Predicted ncRNA XR_007883909.1 leads the 3-entry nt panel (50.9/57.2 bits) over XM_037796537.1 (46.4/54.5 bits) and XR_013493407.1 (53.6 bits), with no Ig reference. Zero deduplicated IgJ+23-RSS reads across 10 Cyclothone (vs 6 TCRJ+12-RSS) reject equal recovery at comparator rates under declared screens. Exact conditional Poisson P_cond spans 1.37e-7 (Gonostoma SRR22396889; full-CDS 1.32e-7; LOO 8.18e-8 to 1.87e-7; 2.78e-6 same-project PRJNA720393), 1.31e-33 (Sigmops SRR33529926, subset of pooled; full-CDS 9.82e-34), 2.18e-32 (pooled Sigmops; full-CDS 1.61e-32), and 3.86e-20 (Stenobrachius; full-CDS 6.56e-20), with q_05 = 2.2%-7.3%. Across the three all-ten Stomiiformes comparisons, IgHJ-only P_cond spans 0.139-0.411 at >= 15/16 and 0.00448-0.139 at >= 13/16 (0.00448 and 0.0117 in overlapping Sigmops, remaining 0.139 in Gonostoma; 6-fish same-project 0.202 separate). At the 1.9496x Sigmops ratio, RAG1/RAG2/DNTT/PAX5/IGHD_C are classified as detected from normalized spot counts (without independently establishing full-length integrity), IGKC shows a 61.4-fold normalized spot deficit, and CD79B (6.80e-6), APRIL (7.82e-7), IGLC (2.46e-22), C1Q (1.46e-26), and C1R_C1S (4.43e-34) show steep zero-detection normalized deficits. CD79A has zero detections in Ex1-2/4, an 89-nt Ex3 remnant on 2272297 (2+25 nt restoring frame), and a complex net -7 nt acceptor change on 4270832 (edit distance 8, tied 13 vs 13). Exon 5 retains partial unphased evidence across 3 fish (4379528 and 1839469 acceptor reads ending before the second Tyr; 2444554 spanning both halves without the acceptor). On AICDA Ex2 (Borostomias XP_084301200.1 aa 7-62, catalytic His60-Val61 = CACGTT), recurring Cyclothone IFDFGHLHN agrees at 7/9 residues with Borostomias TFDFGHLRN at aa 47-55 (T47I, R54H). Reads separate R28* (1701469 native NRPFSQQ, CAGCAG), Y32* (1961240 complete Gln60 CAG plus only the first C of codon 61), Q* in 3 reads (3137246 Q >= 32; 2022004 and 2232361 each with one Q11 base in TAG), and double stop ** in 2347814 at Q >= 32 on both mates (1 fragment). BAFF yields 10 Ex4 high-bitscore spots (9 distinct paired sequences across 5 runs; 9/10 survive -seg yes) plus 5 C-term TNF and 18 marginal hits across 33 audited spots. Shared IGHM Cmu1-Cmu3 exons (Salinas et al. 2021, PMC8177558) plus underpowered IGHM_TM (0 vs 1, P_cond = 0.339) leave exclusive secretion unresolved. Descriptive counts (unused by dN/dS) show 0 stops across 1,600 pre-selected intact codons, 5/108 disrupted, and 9/156 pathway remnants (4 AICDA Ex2 events grouping the 3'-Ex2 terminal stop region as one affected region, 3 CD79A Ex3 changes, 2 BAFF Ex4 features). Pooled Nei-Gojobori dN/dS stays < 1.0 across the 341-codon baseline (0.3705/0.4312), all 5 LOO pools, and both restored 360-codon IGL pools (gap_55 0.4063/0.4717, gap_57 0.4232/0.4913); single-domain IGH_VDJ, IGKC, and IGL gap_57 (kappa = 2.2) cross 1.0. Binomial hit-level retention over preclassified Sigmops 926 hits (m = 63 mixed IgV, m = 70 IgJ; not raw FASTQ resampling) gives >= 99.997% analytical (100.0% simulated, min >= 2) on 8 host-rich runs >= 0.32x, dropping to 63.83%/67.70% at 0.0332x and 84.72%/87.59% at 0.0609x. Shallow per-fish depth (0.0332x-0.8046x) leaves a modeled pooled 1-locus miss of 13.80%-14.95% nominal (37.14%-38.66% half-rate; combinatorial P(zero) 1/4 to 1), direct junction overlap occurs in 1/10 fish (SRR22396616), and adult expression stays unmeasured. Separated Tier 2 checks cover 53 unique live verified calls across 4 sequence.* workflows (63 summary rows via the 11-pair batch; exported 63-vs-63 = 9 live call plus standalone 63-vs-62 = 8 slice check; Panel B2 exact 3-molecule flip at budget 65; mapping-candidates excluded after rc = 1). Thirty locus specs pair preserved historical CAGCAG calls (synthetic NWPFSQQ on C. acclinidens flanks matching two codons in C. atraria 1701469, native NRPFSQQ) with 2 exported live Borostomias CACGTT calls both at budget 14 (_req ambiguous; _excl excluded). An additional standalone budget-15 check yields TAGTA/TAGTAG at cost 14; the literal 75-nt read lacks CACGTT, and this single-read exclusion cannot establish fish-level allele loss.",
+      "what_settles_it": "Generate a contiguous >= 30x PacBio HiFi or Oxford Nanopore genome assembly from non-lymphoid tissue (muscle or fin) of one Cyclothone species (C. acclinidens or C. pallida) to phase full IGH and IGL chromosomal scaffolds with unique flanks. That assembly tests germline inheritance, exact copy number, 3' IGHM_TM status, and contiguous CD79A and zero-detection pathway loci. Pair it with adult lymphoid (head kidney, spleen, mucosal) RNA-seq and serum/mucosal tryptic LC-MS/MS proteomics to test active transcription, intron splicing, and secreted IgM/IgL protein production.",
+      "lixiviant_workflows": [
+        "sequence.fastq-qc.v2",
+        "sequence.certified-compare.v1",
+        "sequence.paralog-molecule-support.v1",
+        "sequence.adjudicate-locus.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+        "https://lixiviant.ai/docs/modules/sequence/certified-compare/",
+        "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/",
+        "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/cyclothone-germline-antibody/",
+      "verifier_script": "79-cyclothone-germline-antibody/verify_conjecture_79.py",
+      "verifier_runtime_s": 12.8,
+      "accessions": [
+        "PRJNA720393",
+        "PRJNA801405",
+        "PRJNA1159332",
+        "PRJNA1257902",
+        "GCF_949987555.1",
+        "SRR22396616",
+        "SRR22396776",
+        "SRR22396918",
+        "SRR22396892",
+        "SRR17816072",
+        "SRR33529926",
+        "SRR22396889",
+        "SRR30622723"
+      ],
+      "audited_date": "2026-12-29"
     }
   ]
 }

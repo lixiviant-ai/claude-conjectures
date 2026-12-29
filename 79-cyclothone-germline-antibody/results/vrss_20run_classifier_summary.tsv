@@ -1,0 +1,41 @@
+run_accession	cohort_group	window	total_vrss	TCR_vrss	IG_vrss	tie_vrss	NITR_vrss	IG_12bp_rss	IG_23bp_rss	TCR_12bp_rss	TCR_23bp_rss	tcr_subclasses_json	ig_subclasses_json
+SRR22396776	primary_cyclothone	full	28	26	2	0	0	0	2	5	21	{"TRAV": 11, "TRBV": 15}	{"IGHD": 2}
+SRR22396616	primary_cyclothone	full	14	13	0	0	1	0	0	1	12	{"TRAV": 5, "TRBV": 6, "TRBC": 2}	{}
+SRR22396918	primary_cyclothone	full	16	15	0	0	1	0	0	5	10	{"TRAV": 7, "TRGV": 4, "TRBV": 4}	{}
+SRR22396892	primary_cyclothone	full	7	5	2	0	0	0	2	1	4	{"TRAV": 4, "TRBV": 1}	{"IGHV": 1, "IGHD": 1}
+SRR22396769	primary_cyclothone	full	2	1	0	0	1	0	0	0	1	{"TRAV": 1}	{}
+SRR22396850	primary_cyclothone	full	2	2	0	0	0	0	0	0	2	{"TRAV": 1, "TRBV": 1}	{}
+SRR17816071	primary_cyclothone	full	1	1	0	0	0	0	0	0	1	{"TRAV": 1}	{}
+SRR17816072	primary_cyclothone	full	15	15	0	0	0	0	0	0	15	{"TRBV": 13, "TRBC": 2}	{}
+SRR17816073	primary_cyclothone	full	9	8	1	0	0	0	1	2	6	{"TRBC": 2, "TRBV": 3, "TRAV": 3}	{"IGHD": 1}
+SRR17816074	primary_cyclothone	full	25	23	0	1	1	0	0	0	23	{"TRAV": 4, "TRBV": 19}	{}
+SRR30622723	hybrid_capture_external	first_5m	1	0	0	0	1	0	0	0	0	{}	{}
+SRR30622723	hybrid_capture_external	uniform_5m	1	0	0	0	1	0	0	0	0	{}	{}
+SRR30622723	hybrid_capture_external	full	1	0	0	0	1	0	0	0	0	{}	{}
+SRR22396889	stomiiformes_control	first_5m	14	8	6	0	0	4	2	0	8	{"TRBV": 4, "TRAV": 4}	{"IGKV": 2, "IGLV": 4}
+SRR22396889	stomiiformes_control	uniform_5m	17	8	9	0	0	7	2	0	8	{"TRBV": 4, "TRAV": 4}	{"IGKV": 4, "IGLV": 5}
+SRR22396889	stomiiformes_control	full	18	9	9	0	0	7	2	0	9	{"TRBV": 4, "TRAV": 5}	{"IGKV": 4, "IGLV": 5}
+SRR33529926	stomiiformes_control	first_5m	74	31	43	0	0	21	22	5	26	{"TRBV": 16, "TRAV": 13, "TRGV": 2}	{"IGLV": 4, "IGKV": 18, "IGHV": 12, "IGHM": 6, "IGHD": 3}
+SRR33529926	stomiiformes_control	uniform_5m	57	22	35	0	0	15	20	3	19	{"TRBV": 9, "TRGV": 1, "TRAV": 11, "TRBC": 1}	{"IGLV": 5, "IGHV": 7, "IGKV": 9, "IGHM": 10, "IGHD": 3, "IGLC": 1}
+SRR33529926	stomiiformes_control	full	154	68	85	1	0	50	35	12	56	{"TRBV": 29, "TRAV": 34, "TRGV": 3, "TRBC": 2}	{"IGLV": 11, "IGKV": 39, "IGHV": 13, "IGHM": 17, "IGHD": 4, "IGLC": 1}
+SRR38094779	stomiiformes_control	first_5m	20	11	8	0	1	5	3	1	10	{"TRAV": 9, "TRBV": 2}	{"IGKV": 5, "IGHM": 2, "IGHV": 1}
+SRR38094779	stomiiformes_control	uniform_5m	16	9	6	0	1	4	2	2	7	{"TRBV": 3, "TRAV": 6}	{"IGKV": 4, "IGHM": 1, "IGHV": 1}
+SRR38094779	stomiiformes_control	full	27	15	11	0	1	6	5	2	13	{"TRAV": 12, "TRBV": 3}	{"IGKV": 6, "IGHM": 3, "IGHV": 2}
+SRR25465041	stomiiformes_control	first_5m	10	3	7	0	0	5	2	0	3	{"TRAV": 3}	{"IGKV": 4, "IGLV": 1, "IGHV": 2}
+SRR25465041	stomiiformes_control	uniform_5m	10	3	7	0	0	5	2	0	3	{"TRAV": 3}	{"IGKV": 4, "IGLV": 1, "IGHV": 2}
+SRR25465041	stomiiformes_control	full	10	3	7	0	0	5	2	0	3	{"TRAV": 3}	{"IGKV": 4, "IGLV": 1, "IGHV": 2}
+SRR17816090	myctophid_gut_control	first_5m	12	3	9	0	0	5	4	0	3	{"TRAV": 3}	{"IGHV": 4, "IGKV": 4, "IGLV": 1}
+SRR17816090	myctophid_gut_control	uniform_5m	13	3	10	0	0	5	5	0	3	{"TRAV": 3}	{"IGHV": 5, "IGKV": 4, "IGLV": 1}
+SRR17816090	myctophid_gut_control	full	15	3	12	0	0	7	5	0	3	{"TRAV": 3}	{"IGHV": 5, "IGKV": 6, "IGLV": 1}
+SRR17816091	myctophid_gut_control	first_5m	4	2	2	0	0	2	0	0	2	{"TRBV": 1, "TRAV": 1}	{"IGKV": 2}
+SRR17816091	myctophid_gut_control	uniform_5m	5	1	4	0	0	3	1	0	1	{"TRAV": 1}	{"IGKV": 2, "IGHV": 1, "IGLV": 1}
+SRR17816091	myctophid_gut_control	full	8	3	5	0	0	3	2	0	3	{"TRBV": 1, "TRAV": 2}	{"IGKV": 2, "IGHV": 2, "IGLV": 1}
+SRR17816093	myctophid_gut_control	first_5m	3	2	1	0	0	1	0	0	2	{"TRAV": 1, "TRBV": 1}	{"IGKV": 1}
+SRR17816093	myctophid_gut_control	uniform_5m	7	3	4	0	0	3	1	0	3	{"TRAV": 3}	{"IGKV": 2, "IGLC": 1, "IGLV": 1}
+SRR17816093	myctophid_gut_control	full	8	4	4	0	0	3	1	0	4	{"TRAV": 3, "TRBV": 1}	{"IGKV": 2, "IGLC": 1, "IGLV": 1}
+SRR38094819	low_fish_dna_excluded	first_5m	0	0	0	0	0	0	0	0	0	{}	{}
+SRR38094819	low_fish_dna_excluded	uniform_5m	0	0	0	0	0	0	0	0	0	{}	{}
+SRR38094819	low_fish_dna_excluded	full	0	0	0	0	0	0	0	0	0	{}	{}
+SRR38094823	low_fish_dna_excluded	first_5m	1	1	0	0	0	0	0	0	1	{"TRAV": 1}	{}
+SRR38094823	low_fish_dna_excluded	uniform_5m	1	1	0	0	0	0	0	0	1	{"TRAV": 1}	{}
+SRR38094823	low_fish_dna_excluded	full	1	1	0	0	0	0	0	0	1	{"TRAV": 1}	{}

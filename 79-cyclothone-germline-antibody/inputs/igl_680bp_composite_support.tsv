@@ -1,0 +1,18 @@
+record_type	run_accession	spot_id	mate	strand	composite_start_0based	composite_end_0based_excl	aligned_len_bp	matches_bp	pident	mate_sha256	notes
+contributing_mate	SRR17816072	SRR17816072.2268856	m2	+	0	77	77	73	94.81	f90944d15af5c73e9c429e132aca321c9f7907a3f82094a9bdc2a2e336f56a9e	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR22396776	SRR22396776.1923439	m1	+	0	151	151	147	97.35	34f96f07cc5d70c05361763d1ec7147d34fd5b62c5afd2d782b9945bc454e283	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR22396776	SRR22396776.4028932	m1	+	0	34	34	34	100.00	7f3dd5dc5ca0a8591a73e4476a3e6131b2f04beed6ca41b196695b97f0d57a00	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR17816074	SRR17816074.1387242	m1	-	64	215	151	148	98.01	dd14371d1581664b74db1915412c1bbe85c81789e0efc1c2ef126b066abb258d	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR17816073	SRR17816073.352247	m1	+	141	292	151	149	98.68	d22dd76206977f0e69f20bb3c7debbe74a7449734b55bc468aa0464ef700747d	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR17816073	SRR17816073.352247	m2	-	148	298	150	148	98.67	12cf49b8c66324a6df78ff8dfc4b9882a44175fcf0b0c46e3d445ae8f115bf85	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR17816072	SRR17816072.2268856	m1	-	216	363	147	145	98.64	168a355044347d031816e182a6db8afb988ff0bcee45da93ecf7990734202fa5	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR22396776	SRR22396776.4343458	m1	+	249	400	151	146	96.69	365e0c4efda7cf1fbcd269d5346fa5c724d2bc628d3f53600d12f0d84aeb3c7e	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR17816074	SRR17816074.266252	m2	+	269	419	150	148	98.67	0e5e8984fd01585fd7aaafed70364b5ebf7f9da29c93d925755d937c50b07503	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR22396776	SRR22396776.1923439	m2	-	271	422	151	149	98.68	de4c8280c91f0e14ba1ae5df27d213cfb2f19989d1e3f69ffb2d3609694196a3	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR17816074	SRR17816074.266252	m1	-	361	512	151	151	100.00	aba4c4b6a0d73e0af0ddf90241826c5583e4e584a14a1ad7b25d38e0383b066d	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR22396776	SRR22396776.4343458	m2	-	432	583	151	150	99.34	7664b88f01290075188ec4db0bfde0ba5110b0972a787f65211923fce2b1caa1	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR22396776	SRR22396776.3586556	m2	+	529	680	151	151	100.00	004120fca36ffa89383903ed5477be8550935e1002da7ed5f2ad3dd0e95c46f7	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR22396776	SRR22396776.1956508	m2	+	553	680	127	126	99.21	27ee459e3aed984926f00174875ede9c3f064907c8627a09738406d4cdaf9870	single_mate_alignment_to_680bp_4run_composite
+contributing_mate	SRR22396776	SRR22396776.491503	m1	+	576	680	104	104	100.00	731aaee9d0eb22713742e580580d8c490deea96367c9cb46584496187b32760a	single_mate_alignment_to_680bp_4run_composite
+composite_multirun_coverage_summary	4run_composite_SRR22396776_SRR17816072_73_74	summary_multirun_ge2_runs	all	both	0	680	680	501	73.68	1cff8fcebc2a21eede073d6aa0fc27db2cf643aeb82a5165de27c8f0a7c592b8	4-run composite multi-run coverage: 501/680 = 73.68% covered by >=2 runs and 179/680 = 26.32% covered by 1 run only (min_depth_all=1, max_depth_all=6); treat as 4-run composite until phased in one animal.
+composite_best_single_run_summary	SRR22396776	summary_best_single_run	all	both	0	680	680	572	84.12	1cff8fcebc2a21eede073d6aa0fc27db2cf643aeb82a5165de27c8f0a7c592b8	Best single-run coverage (SRR22396776 alone): 572/680 = 84.12% covered, leaving 108 uncovered bp across intervals [(151, 249), (422, 432)] spanned by SRR17816072/73/74.

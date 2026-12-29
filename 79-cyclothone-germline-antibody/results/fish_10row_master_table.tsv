@@ -1,0 +1,12 @@
+fish_run	in_10fish_denominator	study_accession	voucher_or_sample_alias	resolved_species	total_gb	strict14_host_depth_x	H_V_pairs_probe_raw	H_V_pairs_probe_distinct	H_V_pairs_broad_distinct	L_V_pairs_probe_raw	L_V_pairs_probe_distinct	L_V_pairs_broad_distinct	L_V_plus_leader_broad_distinct	disrupted_ab_pairs	H_C_IGHM_pairs_distinct	L_C_IGKC_pairs_distinct	H_junc_pairs_strict	L_junc_pairs_strict	other_divergent_intact_IgV_pairs	non_antibody_Vset_IgSF_pairs_excluded	has_both_H_and_L_V_broad	has_both_H_and_L_any_exon
+SRR22396776	1	PRJNA720393	SIO:d5984a44_987e_47b6_80aa_5ca7dcf20b14.1	Cyclothone acclinidens (voucher SIO; COI 99.85% C. pacifica/acclinidens)	2.435	0.8046	0	0	0	3	3	4	5	1	8	0	0	2	0	2	0	1
+SRR22396616	1	PRJNA720393	SIO:07815de3_0060_468c_9607_07ab1ede2064.1	Cyclothone atraria (voucher SIO; 12S 99.87%, COI 99.67%)	1.923	0.6051	4	3	4	4	2	2	3	0	4	1	1	1	0	1	1	1
+SRR22396918	1	PRJNA720393	SIO:7e648ef4_6879_421b_b009_680fef06dc2a.1	Cyclothone pallida (voucher SIO; COI 99.85%)	2.655	0.6594	2	2	2	2	2	2	3	0	6	3	1	0	0	0	1	1
+SRR22396892	1	PRJNA720393	SIO:a2facb01_03ad_4dfb_9835_3f902a34bae0.1	Cyclothone sp. divergent (ENA C. signata; 12S 89.97% C. atraria, COI 86.00% C. alba)	2.373	0.4070	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+SRR22396769	1	PRJNA720393	SIO:e42815f5_802a_44ea_8457_f9d84764e900.1	Cyclothone pseudopallida (voucher SIO; ultra-low host depth 0.0332x)	0.973	0.0332	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+SRR22396850	1	PRJNA720393	USNM:Biorepository:AL2IU59	Cyclothone microdon (voucher USNM; COI 100.00%; ultra-low host depth 0.0609x)	1.353	0.0609	2	1	1	1	1	1	1	0	0	0	0	0	0	0	1	1
+SRR17816071	1	PRJNA801405	Cyclothone4	Cyclothone signata (Breusing Cyclothone4; 12S 100.00%, COI OM753079 100.00%)	2.014	0.3199	0	0	1	0	0	0	0	1	0	0	0	0	0	2	0	0
+SRR17816072	1	PRJNA801405	Cyclothone3	Cyclothone acclinidens (Breusing Cyclothone3; COI OM753078 100.00%, 12S matches SRR22396776)	1.760	0.4130	1	1	1	0	0	1	2	0	5	2	0	0	0	1	1	1
+SRR17816073	1	PRJNA801405	Cyclothone2	Cyclothone acclinidens (Breusing Cyclothone2; COI OM753077 100.00%, 12S matches SRR22396776)	1.672	0.3716	0	0	0	0	0	1	1	0	3	0	0	0	0	2	0	1
+SRR17816074	1	PRJNA801405	Cyclothone1	Cyclothone acclinidens (Breusing Cyclothone1; COI OM753076 100.00%, 12S matches SRR22396776)	1.274	0.3672	1	1	1	1	1	1	2	0	3	0	0	0	0	3	1	1
+SRR30622723	0	PRJNA1159332	MCZ_159020_KUIT_3327	Cyclothone microdon (MCZ 159020 / KUIT 3327; external hybrid capture outside 10-fish denominator; strict14 depth 0.8602x reflects targeted-capture skew)	0.308	0.8602	0	0	0	1	1	1	1	0	0	0	0	0	1	0	0	0

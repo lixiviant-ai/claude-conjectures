@@ -1,0 +1,146 @@
+{
+  "schema_version": "cc79_sha256_manifest.v1",
+  "file_count": 28,
+  "files": [
+    {
+      "relative_path": "baselines/reproduce_raw_vs_host_depth_baseline.py",
+      "bytes": 10971,
+      "sha256": "8f117b3ab961beda3d2cec10355535d074f8dbc21688f4daa353850385d87401"
+    },
+    {
+      "relative_path": "inputs/baff_audited_spots.tsv",
+      "bytes": 33299,
+      "sha256": "efe39a80701b8d08424288e6fb97f62787354c45ae7d81dd2e321fa3415f8196"
+    },
+    {
+      "relative_path": "inputs/cyclothone_v_pair_membership.tsv",
+      "bytes": 10064,
+      "sha256": "43baf48744814d2292cb6e80e7181ba91ce8a98914d16734f61460bd58a0087e"
+    },
+    {
+      "relative_path": "inputs/hk20_per_exon_depth_matrix.tsv",
+      "bytes": 5038,
+      "sha256": "5d1cb781883c470635966614f92fc8dd7377b280210815eafa05d8f7c8db129e"
+    },
+    {
+      "relative_path": "inputs/igl_680bp_composite_support.tsv",
+      "bytes": 3691,
+      "sha256": "34f83534a040f71989e093b4d9c816450da24f67067ae438b5fa8a3f86f3f921"
+    },
+    {
+      "relative_path": "inputs/joined_igh_igl_consensus.fa",
+      "bytes": 16979,
+      "sha256": "6bd3a9e765797ebb8a392bb1e29da668ac3334d1524b3e1a21136276ee4679ba"
+    },
+    {
+      "relative_path": "inputs/junction_fragments_exact.tsv",
+      "bytes": 13497,
+      "sha256": "676e5cdd7ffe95cc5bcab51c09053ced9e4785392002800f8c9d50e7a9d9b1fa"
+    },
+    {
+      "relative_path": "inputs/non_ig_vset_divergence_reads.tsv",
+      "bytes": 3384,
+      "sha256": "8c870ecf079a1e0aa972a27445a6ec1b56697252bca7f32f03ec3cebe154a445"
+    },
+    {
+      "relative_path": "inputs/panel_support_inputs.json",
+      "bytes": 102616,
+      "sha256": "6e59bcf00dcc3eac2081a1b88d832a60dd099cb1cc6083240b76a11b30c40c1a"
+    },
+    {
+      "relative_path": "inputs/pathway_forensic_reads.tsv",
+      "bytes": 35325,
+      "sha256": "8e08d31cc2b2d18fd071a4f3a3bffc70d677714763edb78610c83a57e6034d53"
+    },
+    {
+      "relative_path": "inputs/runs_20_cohort_metadata.tsv",
+      "bytes": 7840,
+      "sha256": "62ed5fe22d8a0081b7f3ebcedd33f06834861273def811b56b5e85ee8b590c78"
+    },
+    {
+      "relative_path": "inputs/tier2_adjudicate_locus_specs.tsv",
+      "bytes": 15338,
+      "sha256": "951dffcfda6ed233abdfb6b010a2a269092f754f41aece9892d5649cd5314fda"
+    },
+    {
+      "relative_path": "inputs/vrss_1124839_orthology_hsps.tsv",
+      "bytes": 39830,
+      "sha256": "7cc753655fa38a9a28c481d4aa650066ec3dc595108e85b471aa4883742c9602"
+    },
+    {
+      "relative_path": "inputs/vrss_77_borderline_qc_crosswalk.tsv",
+      "bytes": 21200,
+      "sha256": "36b3e52c85975921158b77958c7ed70f9f7e37dfd6a50f1e53b5615db84ff682"
+    },
+    {
+      "relative_path": "inputs/vrss_borderline_forensics.tsv",
+      "bytes": 22143,
+      "sha256": "e2bb3101dfff4ffe5f43b1e91622cc2a1b24b1185dd264ec0639cccb53ff3be9"
+    },
+    {
+      "relative_path": "inputs/vrss_eligibility_attrition_crosswalk.tsv",
+      "bytes": 15180,
+      "sha256": "0bca450b5faf300ac6724260a5231e6fa460e607d64794fd39ef375ef04d49c4"
+    },
+    {
+      "relative_path": "results/citations_verified.json",
+      "bytes": 19529,
+      "sha256": "efc7d98204d76543a11f970449e9df8ab477a2f317e7149766978823beb4938b"
+    },
+    {
+      "relative_path": "results/counts_combinatorial_bounds.tsv",
+      "bytes": 9592,
+      "sha256": "ccd110e75e8bf3fa378b069b4dea640c76896ba96ff3f08f132cd49856bd456b"
+    },
+    {
+      "relative_path": "results/dnds_and_coding_lesions.tsv",
+      "bytes": 13552,
+      "sha256": "d11c63eabf74a48257e937696ccd63074911d044094e4e9868a3643be144372e"
+    },
+    {
+      "relative_path": "results/dnds_sensitivity_matrix.tsv",
+      "bytes": 3031,
+      "sha256": "5fa1437aaa26c1993c77ce8cb4557c65e87fb268c414a10a9a05f675a8534c54"
+    },
+    {
+      "relative_path": "results/fish_10row_master_table.tsv",
+      "bytes": 2528,
+      "sha256": "b016f78d140a1ae008940bb48129fe60a348b80cfead5390a8eb7a17e7240e96"
+    },
+    {
+      "relative_path": "results/immune_pathway_decay_summary.tsv",
+      "bytes": 9550,
+      "sha256": "cc9aa7d918f2e09db65edf591054e0a42f0665cf124ec111e7edc0da8401c497"
+    },
+    {
+      "relative_path": "results/jrss_host_depth_denominators.tsv",
+      "bytes": 37016,
+      "sha256": "a3e0d63614922160be48dd87c6d25e1433489aa1dd1662d79b7ea0a5d3fb5279"
+    },
+    {
+      "relative_path": "results/sensitivity_depth_matched.tsv",
+      "bytes": 13307,
+      "sha256": "781276d67ea23d142a4250a6fd98101bbca0b799d6b8e86d83e740b4b510cad1"
+    },
+    {
+      "relative_path": "results/tier2_sequence_workflow_summary.tsv",
+      "bytes": 26709,
+      "sha256": "c796b2801a6e3e1333c358bd3bda26a57d7900c2288365ac7f943819352aa19a"
+    },
+    {
+      "relative_path": "results/vrss_20run_classifier_summary.tsv",
+      "bytes": 4150,
+      "sha256": "46598b8494104af3fd4eeece8b6ab317e8cd76302d61b3783696217757588698"
+    },
+    {
+      "relative_path": "results/vrss_symmetric_vonly_and_mixed.tsv",
+      "bytes": 13483,
+      "sha256": "a4b2ab4f5bb6d6f6163fb4bc40404b824029196e13c08a0da977c189652abfa1"
+    },
+    {
+      "relative_path": "verify_conjecture_79.py",
+      "bytes": 129130,
+      "sha256": "01e955e06e130ac2b1f96ba0e81b0937a15685934b87c7918c5c9ddc08e55905"
+    }
+  ]
+}
