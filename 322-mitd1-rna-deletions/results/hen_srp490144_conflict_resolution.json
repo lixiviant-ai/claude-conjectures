@@ -1,0 +1,1574 @@
+{
+  "root_cause_finding": {
+    "species": "Gallus gallus",
+    "gene": "MITD1 (GeneID 418698, NC_052532.1 Chr 1 minus strand)",
+    "refseq_accessions": [
+      "XM_416894.7 (GRCg7b Asp213=GAT)",
+      "XM_040661298.2 (GRCg7w Asn213=AAT)"
+    ],
+    "structural_equivalence": "Chicken Asp213 (XP_416894.3 GLDYF) aligns 1:1 to human Asp212 (NP_620153.1 / UniProt Q8WV92, 249 aa, GLDYF 210-214, PDB 4A5Z His129-Asp212 2.81 A pocket).",
+    "exact_allelic_dropout_mechanism": "11/11 observed CG reads across 6 SRP490144 runs carry exact 21-mer AAGAGGTCTCGATTATTTTAA (and 0/28 reads carry TG), demonstrating that an exact TG-only reference probe misses all 11 observed CG reads and challenging any flock-wide Asn-only extrapolation. However, because Pond's EvoMeter post did not publish his exact oligo sequences or 45-bird sample list, we do NOT claim to have identified Pond's actual failure mode or contradicted his 45-bird sample count. Furthermore, RNA co-occurrence in 28 reads from 18 selected prefixes does not establish complete linkage across all chromosomes in the flock.",
+    "probes_21mer_0based_685_706": {
+      "TG_Asp213_ref": "AAGAGGTCTTGATTATTTTAA",
+      "CG_Asp213_synC": "AAGAGGTCTCGATTATTTTAA",
+      "TA_Asn213": "AAGAGGTCTTAATTATTTTAA",
+      "CA_Asn213_synC": "AAGAGGTCTCAATTATTTTAA"
+    },
+    "evometer_fig4b_cut_direction_note": "EvoMeter Fig 4B plotted cut-before-A fraction (|A) rather than Anthropic's cut-after-A fraction (A|[AC]).",
+    "linked_cis_variant_caveat": "Within-flock Asp213Asn association in SRP490144 cannot by itself separate MITD1 Asp213Asn from cis-linked variants in adjacent MRPL30 without fine-mapping or genome editing.",
+    "srp490144_tissue_and_sex": "adult female duodenum; verified across 655/655 ENA run records.",
+    "srp529646_study_identity": "Separate Ross 308 male broiler study (Illumina NovaSeq X RNA-seq).",
+    "logan_survey_unit": "168 run records across 4 studies (120 SRP490144, 24 SRP529646, 12 SRP643172, 12 SRP692925) — run records, NOT reconciled unique individual birds.",
+    "additional_scope_caveats": [
+      "Average MITD1 RNA expression differences across genotype groups do not exclude expression-related mechanisms.",
+      "Pond's cut-before-A (`|A`) metric and Claude's cut-after-A (`A|[AC]`) metric are distinct quantities.",
+      "The 18 non-randomly selected 192 MB prefixes are exploratory (only 9/18 have >= 1 read at pos 696; primary ratio bird-level exact permutations yield p = 0.1147-0.1212 [4-way exclusive] and p = 0.1190 [descriptive] on the repaired paired panel) and are insufficient to establish the hen phenotype association on their own.",
+      "Middle-stratum labels ('Asp/Asn_both_contigs' / mixed RNA evidence) reflect RNA contig or read detection only; RNA alone does not establish a DNA heterozygote."
+    ]
+  },
+  "logan_168_bird_4study_4haplotype_survey": {
+    "SRP490144": {
+      "total": 120,
+      "calls": {
+        "Asn_contig_only": 62,
+        "Asp/Asn_both_contigs": 18,
+        "Asp_contig_only": 33,
+        "no_coverage": 7
+      },
+      "haplotype_birds": {
+        "TG_Asp213_ref": 0,
+        "CG_Asp213_synC": 51,
+        "TA_Asn213": 80,
+        "CA_Asn213_synC": 0
+      }
+    },
+    "SRP529646": {
+      "total": 24,
+      "calls": {
+        "Asp_contig_only": 22,
+        "Asn_contig_only": 2
+      },
+      "haplotype_birds": {
+        "TG_Asp213_ref": 14,
+        "CG_Asp213_synC": 8,
+        "TA_Asn213": 2,
+        "CA_Asn213_synC": 0
+      }
+    },
+    "SRP643172": {
+      "total": 12,
+      "calls": {
+        "Asp_contig_only": 12
+      },
+      "haplotype_birds": {
+        "TG_Asp213_ref": 9,
+        "CG_Asp213_synC": 3,
+        "TA_Asn213": 0,
+        "CA_Asn213_synC": 0
+      }
+    },
+    "SRP692925": {
+      "total": 12,
+      "calls": {
+        "Asn_contig_only": 7,
+        "Asp_contig_only": 4,
+        "no_coverage": 1
+      },
+      "haplotype_birds": {
+        "TG_Asp213_ref": 3,
+        "CG_Asp213_synC": 1,
+        "TA_Asn213": 7,
+        "CA_Asn213_synC": 0
+      }
+    }
+  },
+  "primary_read_22_bird_summary": {
+    "n_birds_total": 22,
+    "srp490144_n_birds": 18,
+    "srp529646_n_birds": 4,
+    "srp490144_diplotype_695_696_reads": {
+      "CG": 11,
+      "TA": 17,
+      "TG": 0,
+      "CA": 0
+    },
+    "srp529646_diplotype_695_696_reads": {
+      "TG": 19,
+      "CG": 1,
+      "TA": 2,
+      "CA": 0
+    },
+    "logan_mixed_rna_collapse_examples": [
+      {
+        "run_id": "SRR27998826",
+        "logan_call": "Asn_contig_only",
+        "raw_read_counts": {
+          "CG_Asp": 3,
+          "TA_Asn": 7
+        }
+      },
+      {
+        "run_id": "SRR27998370",
+        "logan_call": "Asp_contig_only",
+        "raw_read_counts": {
+          "CG_Asp": 1,
+          "TA_Asn": 2
+        }
+      }
+    ],
+    "mixed_rna_evidence_note": "Detection of both CG (Asp213) and TA (Asn213) RNA reads or both Logan contigs indicates mixed RNA evidence rather than proving DNA heterozygosity from RNA alone."
+  },
+  "srp490144_within_study_phenotype_by_stratum": {
+    "Asp_contig_only": {
+      "n_birds": 6,
+      "runs": [
+        "SRR27998370",
+        "SRR27998386",
+        "SRR27998441",
+        "SRR27998612",
+        "SRR27998716",
+        "SRR27998898"
+      ],
+      "total_reads": 17365645,
+      "ord_mapped_reads": 5402084,
+      "raw_Asp_G": 3,
+      "raw_Asn_A": 2,
+      "diplotype_695_696_reads": {
+        "TA": 2,
+        "CG": 3
+      },
+      "h0_sites_tot": 452,
+      "h0_sites_gtac": 5,
+      "h0_sites_aac": 0,
+      "h0_sites_hyb": 7,
+      "h0_sites_acgt": 3,
+      "h0_gtac_per_M_ord": 0.926,
+      "h0_acgt_per_M_ord": 0.555,
+      "h0_tot_per_M_ord": 83.671,
+      "h012_sites_tot": 1941,
+      "h012_sites_gtac": 272,
+      "h012_sites_aac": 96,
+      "h012_sites_hyb": 210,
+      "h012_sites_acgt": 420,
+      "h012_gtac_per_M_ord": 50.351,
+      "h012_aac_per_M_ord": 17.771,
+      "h012_acgt_per_M_ord": 77.748,
+      "h012_gtac_over_acgt": 0.6476,
+      "mean_after_A_given_AC": 0.1303,
+      "mean_after_GT_given_AC": 0.5757,
+      "mean_before_A_of_AC_given_GT": 0.5233,
+      "mean_mitd1_rpm": 7.643,
+      "mean_mrpl30_rpm": 20.092,
+      "panel_basis": "harmonized_dist_gt_5_paired_r1r2_primary",
+      "h012_sites_target_only": 212,
+      "h012_sites_reverse_only": 360,
+      "h012_sites_both_overlap": 60,
+      "h012_sites_neither": 1309,
+      "h012_target_only_over_reverse_only": 0.5889
+    },
+    "Asp/Asn_both_contigs": {
+      "n_birds": 6,
+      "runs": [
+        "SRR27998342",
+        "SRR27998678",
+        "SRR27998744",
+        "SRR27998832",
+        "SRR27998958",
+        "SRR27998964"
+      ],
+      "total_reads": 19056826,
+      "ord_mapped_reads": 6109160,
+      "raw_Asp_G": 5,
+      "raw_Asn_A": 4,
+      "diplotype_695_696_reads": {
+        "TA": 4,
+        "CG": 5
+      },
+      "h0_sites_tot": 487,
+      "h0_sites_gtac": 4,
+      "h0_sites_aac": 0,
+      "h0_sites_hyb": 9,
+      "h0_sites_acgt": 4,
+      "h0_gtac_per_M_ord": 0.655,
+      "h0_acgt_per_M_ord": 0.655,
+      "h0_tot_per_M_ord": 79.716,
+      "h012_sites_tot": 2122,
+      "h012_sites_gtac": 265,
+      "h012_sites_aac": 110,
+      "h012_sites_hyb": 237,
+      "h012_sites_acgt": 477,
+      "h012_gtac_per_M_ord": 43.377,
+      "h012_aac_per_M_ord": 18.006,
+      "h012_acgt_per_M_ord": 78.079,
+      "h012_gtac_over_acgt": 0.5556,
+      "mean_after_A_given_AC": 0.1306,
+      "mean_after_GT_given_AC": 0.5681,
+      "mean_before_A_of_AC_given_GT": 0.4874,
+      "mean_mitd1_rpm": 8.43,
+      "mean_mrpl30_rpm": 15.607,
+      "panel_basis": "harmonized_dist_gt_5_paired_r1r2_primary",
+      "h012_sites_target_only": 188,
+      "h012_sites_reverse_only": 400,
+      "h012_sites_both_overlap": 77,
+      "h012_sites_neither": 1457,
+      "h012_target_only_over_reverse_only": 0.47
+    },
+    "Asn_contig_only": {
+      "n_birds": 6,
+      "runs": [
+        "SRR27998518",
+        "SRR27998562",
+        "SRR27998584",
+        "SRR27998722",
+        "SRR27998826",
+        "SRR27998925"
+      ],
+      "total_reads": 17385351,
+      "ord_mapped_reads": 5230790,
+      "raw_Asp_G": 3,
+      "raw_Asn_A": 13,
+      "diplotype_695_696_reads": {
+        "TA": 11,
+        "CG": 3
+      },
+      "h0_sites_tot": 353,
+      "h0_sites_gtac": 1,
+      "h0_sites_aac": 0,
+      "h0_sites_hyb": 5,
+      "h0_sites_acgt": 1,
+      "h0_gtac_per_M_ord": 0.191,
+      "h0_acgt_per_M_ord": 0.191,
+      "h0_tot_per_M_ord": 67.485,
+      "h012_sites_tot": 1730,
+      "h012_sites_gtac": 202,
+      "h012_sites_aac": 84,
+      "h012_sites_hyb": 220,
+      "h012_sites_acgt": 416,
+      "h012_gtac_per_M_ord": 38.617,
+      "h012_aac_per_M_ord": 16.059,
+      "h012_acgt_per_M_ord": 79.529,
+      "h012_gtac_over_acgt": 0.4856,
+      "mean_after_A_given_AC": 0.1687,
+      "mean_after_GT_given_AC": 0.5725,
+      "mean_before_A_of_AC_given_GT": 0.557,
+      "mean_mitd1_rpm": 8.985,
+      "mean_mrpl30_rpm": 14.852,
+      "panel_basis": "harmonized_dist_gt_5_paired_r1r2_primary",
+      "h012_sites_target_only": 134,
+      "h012_sites_reverse_only": 348,
+      "h012_sites_both_overlap": 68,
+      "h012_sites_neither": 1180,
+      "h012_target_only_over_reverse_only": 0.3851
+    }
+  },
+  "per_bird_primary_results": [
+    {
+      "run_id": "SRR27998342",
+      "study": "SRP490144",
+      "logan_stratum": "Asp/Asn_both_contigs",
+      "ord_mapped_reads": 909369,
+      "raw_asp_g": 0,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 1,
+      "h012_gtac_per_M_ord": 39.588,
+      "h012_acgt_ctrl_per_M_ord": 98.97,
+      "mitd1_rpm": 4.13,
+      "mrpl30_rpm": 11.617
+    },
+    {
+      "run_id": "SRR27998370",
+      "study": "SRP490144",
+      "logan_stratum": "Asp_contig_only",
+      "ord_mapped_reads": 1124590,
+      "raw_asp_g": 1,
+      "raw_asn_a": 2,
+      "diplotype_695_696": {
+        "TA": 2,
+        "CG": 1
+      },
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 41.793,
+      "h012_acgt_ctrl_per_M_ord": 72.026,
+      "mitd1_rpm": 10.286,
+      "mrpl30_rpm": 29.794
+    },
+    {
+      "run_id": "SRR27998386",
+      "study": "SRP490144",
+      "logan_stratum": "Asp_contig_only",
+      "ord_mapped_reads": 541255,
+      "raw_asp_g": 2,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {
+        "CG": 2
+      },
+      "h0_gtac_sites": 4,
+      "h012_gtac_per_M_ord": 92.378,
+      "h012_acgt_ctrl_per_M_ord": 94.225,
+      "mitd1_rpm": 15.705,
+      "mrpl30_rpm": 16.346
+    },
+    {
+      "run_id": "SRR27998441",
+      "study": "SRP490144",
+      "logan_stratum": "Asp_contig_only",
+      "ord_mapped_reads": 945671,
+      "raw_asp_g": 0,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 46.528,
+      "h012_acgt_ctrl_per_M_ord": 85.653,
+      "mitd1_rpm": 2.843,
+      "mrpl30_rpm": 19.545
+    },
+    {
+      "run_id": "SRR27998518",
+      "study": "SRP490144",
+      "logan_stratum": "Asn_contig_only",
+      "ord_mapped_reads": 498678,
+      "raw_asp_g": 0,
+      "raw_asn_a": 3,
+      "diplotype_695_696": {
+        "TA": 3
+      },
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 40.106,
+      "h012_acgt_ctrl_per_M_ord": 86.228,
+      "mitd1_rpm": 6.374,
+      "mrpl30_rpm": 8.051
+    },
+    {
+      "run_id": "SRR27998562",
+      "study": "SRP490144",
+      "logan_stratum": "Asn_contig_only",
+      "ord_mapped_reads": 613378,
+      "raw_asp_g": 0,
+      "raw_asn_a": 1,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 37.497,
+      "h012_acgt_ctrl_per_M_ord": 94.558,
+      "mitd1_rpm": 6.986,
+      "mrpl30_rpm": 10.979
+    },
+    {
+      "run_id": "SRR27998584",
+      "study": "SRP490144",
+      "logan_stratum": "Asn_contig_only",
+      "ord_mapped_reads": 948821,
+      "raw_asp_g": 0,
+      "raw_asn_a": 2,
+      "diplotype_695_696": {
+        "TA": 1
+      },
+      "h0_gtac_sites": 1,
+      "h012_gtac_per_M_ord": 40.05,
+      "h012_acgt_ctrl_per_M_ord": 107.502,
+      "mitd1_rpm": 9.847,
+      "mrpl30_rpm": 20.045
+    },
+    {
+      "run_id": "SRR27998612",
+      "study": "SRP490144",
+      "logan_stratum": "Asp_contig_only",
+      "ord_mapped_reads": 840500,
+      "raw_asp_g": 0,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 47.591,
+      "h012_acgt_ctrl_per_M_ord": 88.043,
+      "mitd1_rpm": 4.235,
+      "mrpl30_rpm": 16.938
+    },
+    {
+      "run_id": "SRR27998678",
+      "study": "SRP490144",
+      "logan_stratum": "Asp/Asn_both_contigs",
+      "ord_mapped_reads": 1310728,
+      "raw_asp_g": 1,
+      "raw_asn_a": 1,
+      "diplotype_695_696": {
+        "TA": 1,
+        "CG": 1
+      },
+      "h0_gtac_sites": 1,
+      "h012_gtac_per_M_ord": 35.858,
+      "h012_acgt_ctrl_per_M_ord": 70.19,
+      "mitd1_rpm": 10.709,
+      "mrpl30_rpm": 14.091
+    },
+    {
+      "run_id": "SRR27998716",
+      "study": "SRP490144",
+      "logan_stratum": "Asp_contig_only",
+      "ord_mapped_reads": 940731,
+      "raw_asp_g": 0,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 1,
+      "h012_gtac_per_M_ord": 63.78,
+      "h012_acgt_ctrl_per_M_ord": 72.284,
+      "mitd1_rpm": 6.089,
+      "mrpl30_rpm": 16.834
+    },
+    {
+      "run_id": "SRR27998722",
+      "study": "SRP490144",
+      "logan_stratum": "Asn_contig_only",
+      "ord_mapped_reads": 1058348,
+      "raw_asp_g": 0,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 43.464,
+      "h012_acgt_ctrl_per_M_ord": 58.582,
+      "mitd1_rpm": 11.185,
+      "mrpl30_rpm": 11.185
+    },
+    {
+      "run_id": "SRR27998744",
+      "study": "SRP490144",
+      "logan_stratum": "Asp/Asn_both_contigs",
+      "ord_mapped_reads": 984681,
+      "raw_asp_g": 1,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {
+        "CG": 1
+      },
+      "h0_gtac_sites": 2,
+      "h012_gtac_per_M_ord": 46.716,
+      "h012_acgt_ctrl_per_M_ord": 73.12,
+      "mitd1_rpm": 8.202,
+      "mrpl30_rpm": 14.977
+    },
+    {
+      "run_id": "SRR27998826",
+      "study": "SRP490144",
+      "logan_stratum": "Asn_contig_only",
+      "ord_mapped_reads": 1057766,
+      "raw_asp_g": 3,
+      "raw_asn_a": 7,
+      "diplotype_695_696": {
+        "TA": 7,
+        "CG": 3
+      },
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 35.925,
+      "h012_acgt_ctrl_per_M_ord": 68.068,
+      "mitd1_rpm": 13.418,
+      "mrpl30_rpm": 22.708
+    },
+    {
+      "run_id": "SRR27998832",
+      "study": "SRP490144",
+      "logan_stratum": "Asp/Asn_both_contigs",
+      "ord_mapped_reads": 937902,
+      "raw_asp_g": 0,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 51.178,
+      "h012_acgt_ctrl_per_M_ord": 75.701,
+      "mitd1_rpm": 5.78,
+      "mrpl30_rpm": 12.92
+    },
+    {
+      "run_id": "SRR27998898",
+      "study": "SRP490144",
+      "logan_stratum": "Asp_contig_only",
+      "ord_mapped_reads": 1009337,
+      "raw_asp_g": 0,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 30.713,
+      "h012_acgt_ctrl_per_M_ord": 64.399,
+      "mitd1_rpm": 6.697,
+      "mrpl30_rpm": 21.095
+    },
+    {
+      "run_id": "SRR27998925",
+      "study": "SRP490144",
+      "logan_stratum": "Asn_contig_only",
+      "ord_mapped_reads": 1053799,
+      "raw_asp_g": 0,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 35.111,
+      "h012_acgt_ctrl_per_M_ord": 74.967,
+      "mitd1_rpm": 6.099,
+      "mrpl30_rpm": 16.144
+    },
+    {
+      "run_id": "SRR27998958",
+      "study": "SRP490144",
+      "logan_stratum": "Asp/Asn_both_contigs",
+      "ord_mapped_reads": 894886,
+      "raw_asp_g": 3,
+      "raw_asn_a": 3,
+      "diplotype_695_696": {
+        "TA": 3,
+        "CG": 3
+      },
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 49.168,
+      "h012_acgt_ctrl_per_M_ord": 89.397,
+      "mitd1_rpm": 14.985,
+      "mrpl30_rpm": 14.304
+    },
+    {
+      "run_id": "SRR27998964",
+      "study": "SRP490144",
+      "logan_stratum": "Asp/Asn_both_contigs",
+      "ord_mapped_reads": 1071594,
+      "raw_asp_g": 0,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {},
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 41.06,
+      "h012_acgt_ctrl_per_M_ord": 67.19,
+      "mitd1_rpm": 6.773,
+      "mrpl30_rpm": 25.736
+    },
+    {
+      "run_id": "SRR34627707",
+      "study": "SRP529646",
+      "logan_stratum": "Asp_contig_only",
+      "ord_mapped_reads": 830636,
+      "raw_asp_g": 9,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {
+        "TG": 9
+      },
+      "h0_gtac_sites": 2,
+      "h012_gtac_per_M_ord": 57.787,
+      "h012_acgt_ctrl_per_M_ord": 79.457,
+      "mitd1_rpm": 69.93,
+      "mrpl30_rpm": 24.365
+    },
+    {
+      "run_id": "SRR34627719",
+      "study": "SRP529646",
+      "logan_stratum": "Asp_contig_only",
+      "ord_mapped_reads": 789017,
+      "raw_asp_g": 10,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {
+        "TG": 10
+      },
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 44.359,
+      "h012_acgt_ctrl_per_M_ord": 84.916,
+      "mitd1_rpm": 42.403,
+      "mrpl30_rpm": 21.523
+    },
+    {
+      "run_id": "SRR34627769",
+      "study": "SRP529646",
+      "logan_stratum": "Asp_contig_only",
+      "ord_mapped_reads": 702903,
+      "raw_asp_g": 1,
+      "raw_asn_a": 0,
+      "diplotype_695_696": {
+        "CG": 1
+      },
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 22.763,
+      "h012_acgt_ctrl_per_M_ord": 59.752,
+      "mitd1_rpm": 17.412,
+      "mrpl30_rpm": 18.362
+    },
+    {
+      "run_id": "SRR34627782",
+      "study": "SRP529646",
+      "logan_stratum": "Asn_contig_only",
+      "ord_mapped_reads": 741664,
+      "raw_asp_g": 0,
+      "raw_asn_a": 2,
+      "diplotype_695_696": {
+        "TA": 2
+      },
+      "h0_gtac_sites": 0,
+      "h012_gtac_per_M_ord": 14.832,
+      "h012_acgt_ctrl_per_M_ord": 160.45,
+      "mitd1_rpm": 7.85,
+      "mrpl30_rpm": 12.874
+    }
+  ],
+  "withdrawn_pooled_fisher_notice": {
+    "withdrawn_pooled_fisher_pvalues": [
+      0.00975,
+      0.00748,
+      0.0725,
+      0.0394
+    ],
+    "status": "withdrawn_not_valid_inference",
+    "reason": "Pooled site-level 2x2 Fisher exact tests violate both independence across birds (bird-level clustering/overdispersion) and mutual exclusivity of rows/columns at h=1..2 where a single site can simultaneously satisfy any_gt_ac and any_ac_gt across different shifts. All pooled Fisher p-values are withdrawn and replaced by exact 4-way mutually exclusive per-bird counts plus bird-level exact two-sided permutation sensitivity checks (924 allocations for 6 vs 6; 252 allocations for 5 vs 5 excluding the two mixed-allele birds SRR27998370 & SRR27998826)."
+  },
+  "mitd1_pos695_696_reconciliation": {
+    "total_runs_scanned": 18,
+    "zero_coverage_runs_count": 9,
+    "zero_coverage_runs": [
+      "SRR27998342",
+      "SRR27998441",
+      "SRR27998612",
+      "SRR27998716",
+      "SRR27998722",
+      "SRR27998832",
+      "SRR27998898",
+      "SRR27998925",
+      "SRR27998964"
+    ],
+    "total_pos696_reads": 30,
+    "full_codon_2base_reads": 28,
+    "partial_pos696_reads": 2,
+    "partial_read_ids": [
+      "SRR27998562.698867 (mate=1, +, start0=546, TA Q37/37, partial codon 213)",
+      "SRR27998584.744738 (mate=2, +, start0=695, ?A Q37)"
+    ],
+    "cg_reads_summary": {
+      "n_reads": 11,
+      "n_runs": 6,
+      "n_distinct_start_families": 7,
+      "runs": [
+        "SRR27998370",
+        "SRR27998386",
+        "SRR27998678",
+        "SRR27998744",
+        "SRR27998826",
+        "SRR27998958"
+      ],
+      "min_phred_at_695_696": 30,
+      "n_ge_q30_at_both_bases": 11,
+      "n_exact_21mer_probe": 11
+    },
+    "ta_reads_summary": {
+      "n_reads": 17,
+      "n_runs": 6,
+      "n_distinct_start_families": 10,
+      "runs": [
+        "SRR27998370",
+        "SRR27998518",
+        "SRR27998584",
+        "SRR27998678",
+        "SRR27998826",
+        "SRR27998958"
+      ],
+      "min_phred_at_695_696": 25,
+      "n_ge_q30_at_both_bases": 16,
+      "n_exact_21mer_probe": 17
+    },
+    "blast_locus_specificity": {
+      "blastn_params": "blastn -task blastn -dust no -soft_masking false",
+      "grcg7b_transcripts_searched": 84106,
+      "total_pos696_reads_tested": 30,
+      "unique_mitd1_locus_matches": 30,
+      "min_bitscore_margin_over_non_mitd1": 218.4,
+      "full_codon_unique_haplotype_preference": "28/28"
+    }
+  },
+  "rev2_four_way_exclusive_and_permutations": {
+    "inference_status": "exploratory_insufficient_for_phenotype_association",
+    "primary_panel_basis": "harmonized_dist_gt_5_repaired_paired_r1r2_srr27998441_N945671",
+    "endpoint_hierarchy_note": "Primary ratio endpoints are the 4-way mutually exclusive pooled/mean target_only/reverse_only ratios (6v6 p = 0.1147 / 0.1212; descriptive pooled p = 0.1190; 5v5 excluding mixed-RNA-evidence birds SRR27998370 & SRR27998826 p = 0.1190 / 0.1349). Target-only rate per M mapped reads (34/924 = 0.0368, unadjusted across multiple metrics) and after-A fraction (76/924 = 0.0823) are exploratory secondary endpoints and are kept strictly separate from the primary ratio endpoints.",
+    "harmonized_dist_gt_5_primary": {
+      "by_group": {
+        "Asp": {
+          "n_birds": 6,
+          "ord_mapped_reads": 5402084,
+          "h0_target_sites": 5,
+          "h02_target_only": 212,
+          "h02_reverse_only": 360,
+          "h02_both_overlap": 60,
+          "h02_neither": 1309,
+          "h02_total": 1941,
+          "h02_any_t": 272,
+          "h02_any_r": 420,
+          "h02_t_only_over_r_only": 0.588889,
+          "h02_any_t_over_any_r": 0.647619
+        },
+        "Asp/Asn": {
+          "n_birds": 6,
+          "ord_mapped_reads": 6109160,
+          "h0_target_sites": 4,
+          "h02_target_only": 188,
+          "h02_reverse_only": 400,
+          "h02_both_overlap": 77,
+          "h02_neither": 1457,
+          "h02_total": 2122,
+          "h02_any_t": 265,
+          "h02_any_r": 477,
+          "h02_t_only_over_r_only": 0.47,
+          "h02_any_t_over_any_r": 0.555556
+        },
+        "Asn": {
+          "n_birds": 6,
+          "ord_mapped_reads": 5230790,
+          "h0_target_sites": 1,
+          "h02_target_only": 134,
+          "h02_reverse_only": 348,
+          "h02_both_overlap": 68,
+          "h02_neither": 1180,
+          "h02_total": 1730,
+          "h02_any_t": 202,
+          "h02_any_r": 416,
+          "h02_t_only_over_r_only": 0.385057,
+          "h02_any_t_over_any_r": 0.485577
+        }
+      },
+      "pooled_exclusive_ratio_asp_over_asn": 1.529353,
+      "h0_rate_ratio_asp_over_asn": 4.841456,
+      "permutations_6v6_924_descriptive": {
+        "pooled_t_over_r_fold": {
+          "observed_stat": 1.3337105139085337,
+          "extreme_count": 110,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.119048,
+          "exact_fraction": "110/924"
+        },
+        "mean_t_over_r_diff": {
+          "observed_stat": 0.17189679846370934,
+          "extreme_count": 124,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.134199,
+          "exact_fraction": "124/924"
+        },
+        "mean_h02_t_per_M_diff": {
+          "observed_stat": 15.105008067433461,
+          "extreme_count": 88,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.095238,
+          "exact_fraction": "88/924"
+        },
+        "mean_h0_t_per_M_diff": {
+          "observed_stat": 1.233215920024568,
+          "extreme_count": 420,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.454545,
+          "exact_fraction": "420/924"
+        },
+        "mean_afterA_fraction_diff": {
+          "observed_stat": 0.0384661652754244,
+          "extreme_count": 76,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.082251,
+          "exact_fraction": "76/924"
+        },
+        "mean_h02_t_share_diff": {
+          "observed_stat": 0.024030021986922275,
+          "extreme_count": 170,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.183983,
+          "exact_fraction": "170/924"
+        }
+      },
+      "permutations_5v5_252_excl_mixed_descriptive": {
+        "pooled_t_over_r_fold": {
+          "observed_stat": 1.3921864882365638,
+          "extreme_count": 34,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.134921,
+          "exact_fraction": "34/252"
+        },
+        "mean_t_over_r_diff": {
+          "observed_stat": 0.19578233099595738,
+          "extreme_count": 42,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.166667,
+          "exact_fraction": "42/252"
+        },
+        "mean_h02_t_per_M_diff": {
+          "observed_stat": 16.952361829492215,
+          "extreme_count": 36,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.142857,
+          "exact_fraction": "36/252"
+        },
+        "mean_h0_t_per_M_diff": {
+          "observed_stat": 1.4798591040294815,
+          "extreme_count": 112,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.444444,
+          "exact_fraction": "112/252"
+        },
+        "mean_afterA_fraction_diff": {
+          "observed_stat": 0.037198882617374716,
+          "extreme_count": 48,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.190476,
+          "exact_fraction": "48/252"
+        },
+        "mean_h02_t_share_diff": {
+          "observed_stat": 0.02227631530329135,
+          "extreme_count": 76,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.301587,
+          "exact_fraction": "76/252"
+        }
+      },
+      "permutations_6v6_924_4way_exclusive": {
+        "pooled_t_over_r_fold": {
+          "observed_stat": 1.5293532338308458,
+          "extreme_count": 106,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.114719,
+          "exact_fraction": "106/924"
+        },
+        "mean_t_over_r_diff": {
+          "observed_stat": 0.21193289161510925,
+          "extreme_count": 112,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.121212,
+          "exact_fraction": "112/924"
+        },
+        "mean_h02_t_per_M_diff": {
+          "observed_stat": 17.632945589504924,
+          "extreme_count": 34,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.036797,
+          "exact_fraction": "34/924"
+        },
+        "mean_h0_t_per_M_diff": {
+          "observed_stat": 1.233215920024568,
+          "extreme_count": 420,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.454545,
+          "exact_fraction": "420/924"
+        },
+        "mean_afterA_fraction_diff": {
+          "observed_stat": 0.0384661652754244,
+          "extreme_count": 76,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.082251,
+          "exact_fraction": "76/924"
+        },
+        "mean_h02_t_share_diff": {
+          "observed_stat": 0.03380618053972069,
+          "extreme_count": 92,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.099567,
+          "exact_fraction": "92/924"
+        }
+      },
+      "permutations_5v5_252_excl_mixed_4way_exclusive": {
+        "pooled_t_over_r_fold": {
+          "observed_stat": 1.652695176059662,
+          "extreme_count": 30,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.119048,
+          "exact_fraction": "30/252"
+        },
+        "mean_t_over_r_diff": {
+          "observed_stat": 0.25078056803857346,
+          "extreme_count": 34,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.134921,
+          "exact_fraction": "34/252"
+        },
+        "mean_h02_t_per_M_diff": {
+          "observed_stat": 21.107198412554865,
+          "extreme_count": 10,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.039683,
+          "exact_fraction": "10/252"
+        },
+        "mean_h0_t_per_M_diff": {
+          "observed_stat": 1.4798591040294815,
+          "extreme_count": 112,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.444444,
+          "exact_fraction": "112/252"
+        },
+        "mean_afterA_fraction_diff": {
+          "observed_stat": 0.037198882617374716,
+          "extreme_count": 48,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.190476,
+          "exact_fraction": "48/252"
+        },
+        "mean_h02_t_share_diff": {
+          "observed_stat": 0.03856199941670327,
+          "extreme_count": 30,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.119048,
+          "exact_fraction": "30/252"
+        }
+      }
+    },
+    "original_dist_ge_5_sensitivity": {
+      "by_group": {
+        "Asp": {
+          "n_birds": 6,
+          "ord_mapped_reads": 5402084,
+          "h0_target_sites": 5,
+          "h02_target_only": 213,
+          "h02_reverse_only": 363,
+          "h02_both_overlap": 60,
+          "h02_neither": 1324,
+          "h02_total": 1960,
+          "h02_any_t": 273,
+          "h02_any_r": 423,
+          "h02_t_only_over_r_only": 0.586777,
+          "h02_any_t_over_any_r": 0.64539
+        },
+        "Asp/Asn": {
+          "n_birds": 6,
+          "ord_mapped_reads": 6109160,
+          "h0_target_sites": 4,
+          "h02_target_only": 193,
+          "h02_reverse_only": 403,
+          "h02_both_overlap": 79,
+          "h02_neither": 1468,
+          "h02_total": 2143,
+          "h02_any_t": 272,
+          "h02_any_r": 482,
+          "h02_t_only_over_r_only": 0.478908,
+          "h02_any_t_over_any_r": 0.564315
+        },
+        "Asn": {
+          "n_birds": 6,
+          "ord_mapped_reads": 5230790,
+          "h0_target_sites": 1,
+          "h02_target_only": 134,
+          "h02_reverse_only": 348,
+          "h02_both_overlap": 68,
+          "h02_neither": 1191,
+          "h02_total": 1741,
+          "h02_any_t": 202,
+          "h02_any_r": 416,
+          "h02_t_only_over_r_only": 0.385057,
+          "h02_any_t_over_any_r": 0.485577
+        }
+      },
+      "h0_rate_ratio_asp_over_asn": 4.841456,
+      "permutations_6v6_924_descriptive": {
+        "pooled_t_over_r_fold": {
+          "observed_stat": 1.329120146057159,
+          "extreme_count": 114,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.123377,
+          "exact_fraction": "114/924"
+        },
+        "mean_t_over_r_diff": {
+          "observed_stat": 0.16872427170233734,
+          "extreme_count": 126,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.136364,
+          "exact_fraction": "126/924"
+        },
+        "mean_h02_t_per_M_diff": {
+          "observed_stat": 15.412934399137864,
+          "extreme_count": 88,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.095238,
+          "exact_fraction": "88/924"
+        },
+        "mean_h0_t_per_M_diff": {
+          "observed_stat": 1.233215920024568,
+          "extreme_count": 420,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.454545,
+          "exact_fraction": "420/924"
+        },
+        "mean_afterA_fraction_diff": {
+          "observed_stat": 0.035404020385076125,
+          "extreme_count": 174,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.188312,
+          "exact_fraction": "174/924"
+        },
+        "mean_h02_t_share_diff": {
+          "observed_stat": 0.024011177469640918,
+          "extreme_count": 172,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.186147,
+          "exact_fraction": "172/924"
+        }
+      },
+      "permutations_5v5_252_excl_mixed_descriptive": {
+        "pooled_t_over_r_fold": {
+          "observed_stat": 1.3861075452859792,
+          "extreme_count": 34,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.134921,
+          "exact_fraction": "34/252"
+        },
+        "mean_t_over_r_diff": {
+          "observed_stat": 0.191975298882311,
+          "extreme_count": 42,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.166667,
+          "exact_fraction": "42/252"
+        },
+        "mean_h02_t_per_M_diff": {
+          "observed_stat": 17.321873427537497,
+          "extreme_count": 36,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.142857,
+          "exact_fraction": "36/252"
+        },
+        "mean_h0_t_per_M_diff": {
+          "observed_stat": 1.4798591040294815,
+          "extreme_count": 112,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.444444,
+          "exact_fraction": "112/252"
+        },
+        "mean_afterA_fraction_diff": {
+          "observed_stat": 0.03368532729050116,
+          "extreme_count": 90,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.357143,
+          "exact_fraction": "90/252"
+        },
+        "mean_h02_t_share_diff": {
+          "observed_stat": 0.022551508201664343,
+          "extreme_count": 76,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.301587,
+          "exact_fraction": "76/252"
+        }
+      },
+      "permutations_6v6_924_4way_exclusive": {
+        "pooled_t_over_r_fold": {
+          "observed_stat": 1.5238682619958062,
+          "extreme_count": 110,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.119048,
+          "exact_fraction": "110/924"
+        },
+        "mean_t_over_r_diff": {
+          "observed_stat": 0.20847409171029838,
+          "extreme_count": 118,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.127706,
+          "exact_fraction": "118/924"
+        },
+        "mean_h02_t_per_M_diff": {
+          "observed_stat": 17.94087192120933,
+          "extreme_count": 34,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.036797,
+          "exact_fraction": "34/924"
+        },
+        "mean_h0_t_per_M_diff": {
+          "observed_stat": 1.233215920024568,
+          "extreme_count": 420,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.454545,
+          "exact_fraction": "420/924"
+        },
+        "mean_afterA_fraction_diff": {
+          "observed_stat": 0.035404020385076125,
+          "extreme_count": 174,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.188312,
+          "exact_fraction": "174/924"
+        },
+        "mean_h02_t_share_diff": {
+          "observed_stat": 0.033776950755626825,
+          "extreme_count": 94,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.101732,
+          "exact_fraction": "94/924"
+        }
+      },
+      "permutations_5v5_252_excl_mixed_4way_exclusive": {
+        "pooled_t_over_r_fold": {
+          "observed_stat": 1.6451090342679127,
+          "extreme_count": 32,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.126984,
+          "exact_fraction": "32/252"
+        },
+        "mean_t_over_r_diff": {
+          "observed_stat": 0.24663000815280042,
+          "extreme_count": 34,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.134921,
+          "exact_fraction": "34/252"
+        },
+        "mean_h02_t_per_M_diff": {
+          "observed_stat": 21.47671001060015,
+          "extreme_count": 10,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.039683,
+          "exact_fraction": "10/252"
+        },
+        "mean_h0_t_per_M_diff": {
+          "observed_stat": 1.4798591040294815,
+          "extreme_count": 112,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.444444,
+          "exact_fraction": "112/252"
+        },
+        "mean_afterA_fraction_diff": {
+          "observed_stat": 0.03368532729050116,
+          "extreme_count": 90,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.357143,
+          "exact_fraction": "90/252"
+        },
+        "mean_h02_t_share_diff": {
+          "observed_stat": 0.038699007573418855,
+          "extreme_count": 30,
+          "total_allocations": 252,
+          "two_sided_exact_p": 0.119048,
+          "exact_fraction": "30/252"
+        }
+      }
+    },
+    "stale_r1_only_sensitivity": {
+      "status": "superseded_truncated_r1_only_srr27998441_N508677_preserved_for_traceability",
+      "dist_gt_5_stale_r1_only": {
+        "by_group": {
+          "Asp": {
+            "n_birds": 6,
+            "ord_mapped_reads": 4965090,
+            "h0_target_sites": 5,
+            "h02_target_only": 199,
+            "h02_reverse_only": 328,
+            "h02_both_overlap": 53,
+            "h02_neither": 1215,
+            "h02_total": 1795,
+            "h02_any_t": 252,
+            "h02_any_r": 381,
+            "h02_t_only_over_r_only": 0.606707,
+            "h02_any_t_over_any_r": 0.661417
+          },
+          "Asp/Asn": {
+            "n_birds": 6,
+            "ord_mapped_reads": 6109160,
+            "h0_target_sites": 4,
+            "h02_target_only": 188,
+            "h02_reverse_only": 400,
+            "h02_both_overlap": 77,
+            "h02_neither": 1457,
+            "h02_total": 2122,
+            "h02_any_t": 265,
+            "h02_any_r": 477,
+            "h02_t_only_over_r_only": 0.47,
+            "h02_any_t_over_any_r": 0.555556
+          },
+          "Asn": {
+            "n_birds": 6,
+            "ord_mapped_reads": 5230790,
+            "h0_target_sites": 1,
+            "h02_target_only": 134,
+            "h02_reverse_only": 348,
+            "h02_both_overlap": 68,
+            "h02_neither": 1180,
+            "h02_total": 1730,
+            "h02_any_t": 202,
+            "h02_any_r": 416,
+            "h02_t_only_over_r_only": 0.385057,
+            "h02_any_t_over_any_r": 0.485577
+          }
+        },
+        "h0_rate_ratio_asp_over_asn": 5.267568,
+        "h0_ratio_dropping_srr27998386": 1.182411,
+        "permutations_6v6_924_4way_exclusive": {
+          "pooled_t_over_r_fold": {
+            "observed_stat": 1.575627957772115,
+            "extreme_count": 98,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.106061,
+            "exact_fraction": "98/924"
+          },
+          "mean_t_over_r_diff": {
+            "observed_stat": 0.2182584068958484,
+            "extreme_count": 96,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.103896,
+            "exact_fraction": "96/924"
+          },
+          "mean_h02_t_per_M_diff": {
+            "observed_stat": 17.915699329813123,
+            "extreme_count": 22,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.02381,
+            "exact_fraction": "22/924"
+          },
+          "mean_h0_t_per_M_diff": {
+            "observed_stat": 1.233215920024568,
+            "extreme_count": 420,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.454545,
+            "exact_fraction": "420/924"
+          },
+          "mean_afterA_fraction_diff": {
+            "observed_stat": 0.03291750246869708,
+            "extreme_count": 178,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.192641,
+            "exact_fraction": "178/924"
+          },
+          "mean_h02_t_share_diff": {
+            "observed_stat": 0.0329414765500167,
+            "extreme_count": 112,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.121212,
+            "exact_fraction": "112/924"
+          }
+        },
+        "permutations_6v6_924_descriptive": {
+          "pooled_t_over_r_fold": {
+            "observed_stat": 1.362126763857488,
+            "extreme_count": 102,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.11039,
+            "exact_fraction": "102/924"
+          },
+          "mean_t_over_r_diff": {
+            "observed_stat": 0.17659991427793625,
+            "extreme_count": 110,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.119048,
+            "exact_fraction": "110/924"
+          },
+          "mean_h02_t_per_M_diff": {
+            "observed_stat": 15.213909367939053,
+            "extreme_count": 80,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.08658,
+            "exact_fraction": "80/924"
+          },
+          "mean_h0_t_per_M_diff": {
+            "observed_stat": 1.233215920024568,
+            "extreme_count": 420,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.454545,
+            "exact_fraction": "420/924"
+          },
+          "mean_afterA_fraction_diff": {
+            "observed_stat": 0.03291750246869708,
+            "extreme_count": 178,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.192641,
+            "exact_fraction": "178/924"
+          },
+          "mean_h02_t_share_diff": {
+            "observed_stat": 0.022067345024245313,
+            "extreme_count": 224,
+            "total_allocations": 924,
+            "two_sided_exact_p": 0.242424,
+            "exact_fraction": "224/924"
+          }
+        },
+        "permutations_5v5_252_excl_mixed_4way_exclusive": {
+          "pooled_t_over_r_fold": {
+            "observed_stat": 1.72068418268383,
+            "extreme_count": 30,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.119048,
+            "exact_fraction": "30/252"
+          },
+          "mean_t_over_r_diff": {
+            "observed_stat": 0.25837118637546047,
+            "extreme_count": 30,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.119048,
+            "exact_fraction": "30/252"
+          },
+          "mean_h02_t_per_M_diff": {
+            "observed_stat": 21.446502900924703,
+            "extreme_count": 6,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.02381,
+            "exact_fraction": "6/252"
+          },
+          "mean_h0_t_per_M_diff": {
+            "observed_stat": 1.4798591040294815,
+            "extreme_count": 112,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.444444,
+            "exact_fraction": "112/252"
+          },
+          "mean_afterA_fraction_diff": {
+            "observed_stat": 0.030540487249301928,
+            "extreme_count": 88,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.349206,
+            "exact_fraction": "88/252"
+          },
+          "mean_h02_t_share_diff": {
+            "observed_stat": 0.03752435462905848,
+            "extreme_count": 38,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.150794,
+            "exact_fraction": "38/252"
+          }
+        },
+        "permutations_5v5_252_excl_mixed_descriptive": {
+          "pooled_t_over_r_fold": {
+            "observed_stat": 1.4333333333333333,
+            "extreme_count": 34,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.134921,
+            "exact_fraction": "34/252"
+          },
+          "mean_t_over_r_diff": {
+            "observed_stat": 0.20142606997302967,
+            "extreme_count": 38,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.150794,
+            "exact_fraction": "38/252"
+          },
+          "mean_h02_t_per_M_diff": {
+            "observed_stat": 17.083043390098922,
+            "extreme_count": 32,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.126984,
+            "exact_fraction": "32/252"
+          },
+          "mean_h0_t_per_M_diff": {
+            "observed_stat": 1.4798591040294815,
+            "extreme_count": 112,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.444444,
+            "exact_fraction": "112/252"
+          },
+          "mean_afterA_fraction_diff": {
+            "observed_stat": 0.030540487249301928,
+            "extreme_count": 88,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.349206,
+            "exact_fraction": "88/252"
+          },
+          "mean_h02_t_share_diff": {
+            "observed_stat": 0.019921102948078993,
+            "extreme_count": 94,
+            "total_allocations": 252,
+            "two_sided_exact_p": 0.373016,
+            "exact_fraction": "94/252"
+          }
+        }
+      },
+      "dist_ge_5_stale_r1_only": {
+        "by_group": {
+          "Asp": {
+            "n_birds": 6,
+            "ord_mapped_reads": 4965090,
+            "h0_target_sites": 5,
+            "h02_target_only": 200,
+            "h02_reverse_only": 330,
+            "h02_both_overlap": 53,
+            "h02_neither": 1229,
+            "h02_total": 1812,
+            "h02_any_t": 253,
+            "h02_any_r": 383,
+            "h02_t_only_over_r_only": 0.606061,
+            "h02_any_t_over_any_r": 0.660574
+          },
+          "Asp/Asn": {
+            "n_birds": 6,
+            "ord_mapped_reads": 6109160,
+            "h0_target_sites": 4,
+            "h02_target_only": 193,
+            "h02_reverse_only": 403,
+            "h02_both_overlap": 79,
+            "h02_neither": 1468,
+            "h02_total": 2143,
+            "h02_any_t": 272,
+            "h02_any_r": 482,
+            "h02_t_only_over_r_only": 0.478908,
+            "h02_any_t_over_any_r": 0.564315
+          },
+          "Asn": {
+            "n_birds": 6,
+            "ord_mapped_reads": 5230790,
+            "h0_target_sites": 1,
+            "h02_target_only": 134,
+            "h02_reverse_only": 348,
+            "h02_both_overlap": 68,
+            "h02_neither": 1191,
+            "h02_total": 1741,
+            "h02_any_t": 202,
+            "h02_any_r": 416,
+            "h02_t_only_over_r_only": 0.385057,
+            "h02_any_t_over_any_r": 0.485577
+          }
+        },
+        "h0_rate_ratio_asp_over_asn": 5.267568,
+        "permutations_6v6_924_4way_exclusive_pooled": {
+          "observed_stat": 1.5739484396200814,
+          "extreme_count": 98,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.106061,
+          "exact_fraction": "98/924"
+        },
+        "permutations_6v6_924_descriptive_pooled": {
+          "observed_stat": 1.3603908693741438,
+          "extreme_count": 102,
+          "total_allocations": 924,
+          "two_sided_exact_p": 0.11039,
+          "exact_fraction": "102/924"
+        }
+      }
+    },
+    "single_bird_leverage": {
+      "srr27998386_h0_sites_of_5_asp": 4,
+      "h0_ratio_all_6v6": 4.841456,
+      "h0_ratio_dropping_srr27998386": 1.076111,
+      "h02_desc_ratio_dropping_srr27998386": 1.238992,
+      "h02_4way_ratio_dropping_srr27998386": 1.377331,
+      "srr27998584_leverage_note": "SRR27998584 contributes the sole Asn-only h=0 site (1/1); dropping it makes the Asn h=0 denominator zero (h0_rate_ratio = inf).",
+      "srr27998584_h02_desc_ratio_dropped": 1.239954
+    },
+    "dual_motif_overlap_exhibit": "SRR27998370.52200 (OXR1 XM_046928754.1 gap_start_0=6505, gap_len=92, h=2, min_splice_dist=466; [GT]|[AC] at shift 0 and [AC]|[GT] at shift 2)",
+    "srr27998441_promotion_note": "Clean paired R1+R2 SRR27998441 (N=945,671 mapped reads; Asp total 5,402,084) is promoted to the primary harmonized dist>5 panel; the earlier truncated R1-only scan (N=508,677; Asp total 4,965,090) is retained solely under stale_r1_only_sensitivity."
+  },
+  "tier2_local_workflow_bounds": {
+    "pairwise_compare_hen_unit_edit": {
+      "workflow_id": "sequence.certified-compare.v1",
+      "docs_path": "/docs/modules/sequence/certified-compare/",
+      "pairs_evaluated": 27,
+      "results": [
+        {
+          "pair": "SRR27998370.611629_vs_TG_XM416894",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR27998370.611629_vs_CG_synC_Asp213",
+          "unit_edit_distance": 2
+        },
+        {
+          "pair": "SRR27998370.611629_vs_TA_XM040661298",
+          "unit_edit_distance": 0
+        },
+        {
+          "pair": "SRR27998370.845878_vs_TG_XM416894",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR27998370.845878_vs_CG_synC_Asp213",
+          "unit_edit_distance": 0
+        },
+        {
+          "pair": "SRR27998370.845878_vs_TA_XM040661298",
+          "unit_edit_distance": 2
+        },
+        {
+          "pair": "SRR27998386.649421_vs_TG_XM416894",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR27998386.649421_vs_CG_synC_Asp213",
+          "unit_edit_distance": 0
+        },
+        {
+          "pair": "SRR27998386.649421_vs_TA_XM040661298",
+          "unit_edit_distance": 2
+        },
+        {
+          "pair": "SRR27998386.1286934_vs_TG_XM416894",
+          "unit_edit_distance": 2
+        },
+        {
+          "pair": "SRR27998386.1286934_vs_CG_synC_Asp213",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR27998386.1286934_vs_TA_XM040661298",
+          "unit_edit_distance": 3
+        },
+        {
+          "pair": "SRR27998826.530230_vs_TG_XM416894",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR27998826.530230_vs_CG_synC_Asp213",
+          "unit_edit_distance": 2
+        },
+        {
+          "pair": "SRR27998826.530230_vs_TA_XM040661298",
+          "unit_edit_distance": 0
+        },
+        {
+          "pair": "SRR34627719.466975_vs_TG_XM416894",
+          "unit_edit_distance": 0
+        },
+        {
+          "pair": "SRR34627719.466975_vs_CG_synC_Asp213",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR34627719.466975_vs_TA_XM040661298",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR34627769.347485_vs_TG_XM416894",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR34627769.347485_vs_CG_synC_Asp213",
+          "unit_edit_distance": 0
+        },
+        {
+          "pair": "SRR34627769.347485_vs_TA_XM040661298",
+          "unit_edit_distance": 2
+        },
+        {
+          "pair": "SRR34627782.1550614_vs_TG_XM416894",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR34627782.1550614_vs_CG_synC_Asp213",
+          "unit_edit_distance": 2
+        },
+        {
+          "pair": "SRR34627782.1550614_vs_TA_XM040661298",
+          "unit_edit_distance": 0
+        },
+        {
+          "pair": "SRR27998826.1307440_vs_TG_XM416894",
+          "unit_edit_distance": 1
+        },
+        {
+          "pair": "SRR27998826.1307440_vs_CG_synC_Asp213",
+          "unit_edit_distance": 0
+        },
+        {
+          "pair": "SRR27998826.1307440_vs_TA_XM040661298",
+          "unit_edit_distance": 2
+        }
+      ]
+    },
+    "paralog_molecule_support_4haplotype_srp490144": {
+      "workflow_id": "sequence.paralog-molecule-support.v1",
+      "docs_path": "/docs/modules/sequence/paralog-molecule-support/",
+      "molecules_evaluated": 28,
+      "cg11_ta17_tg1_budget0_outcome": "impossible_in_model",
+      "cg11_ta17_tg1_budget0_envelopes": [
+        {
+          "maximum_molecules": 11,
+          "minimum_molecules": 11
+        },
+        {
+          "maximum_molecules": 17,
+          "minimum_molecules": 17
+        },
+        {
+          "maximum_molecules": 0,
+          "minimum_molecules": 0
+        }
+      ],
+      "cg11_ta17_budget0_outcome": "necessary",
+      "cg11_ta17_budget0_envelopes": [
+        {
+          "maximum_molecules": 11,
+          "minimum_molecules": 11
+        },
+        {
+          "maximum_molecules": 17,
+          "minimum_molecules": 17
+        }
+      ]
+    },
+    "execution_mode": "local_model_conditional"
+  }
+}

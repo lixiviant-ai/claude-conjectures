@@ -1,0 +1,1054 @@
+{
+  "verified_at_utc": "2026-12-29T22:51:42.405158+00:00",
+  "total_targets": 25,
+  "verified_count": 25,
+  "citations": [
+    {
+      "key": "chen_2020_t24_mitd1",
+      "role": "Primary T24 MITD1 siRNA RNA-seq (SRP278535)",
+      "verified": true,
+      "pmcid_requested": "PMC7709834",
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "33200223",
+        "pmcid": "PMC7709834",
+        "doi": "10.3892/or.2020.7853",
+        "title": "Evaluating the biological functions of the prognostic genes identified by the Pathology Atlas in bladder cancer.",
+        "authors": [
+          "Chen Y",
+          "Xu T",
+          "Xie F",
+          "Wang L",
+          "Liang Z",
+          "Li D"
+        ],
+        "author_count": 11,
+        "journal": "Oncology reports",
+        "pubdate": "2021 Jan",
+        "volume": "45",
+        "issue": "1",
+        "pages": "191-201"
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.3892/or.2020.7853",
+        "title": "Evaluating the biological functions of the prognostic genes identified by the Pathology Atlas in bladder cancer",
+        "authors": [
+          "Chen Yuanbin",
+          "Xu Ting",
+          "Xie Fei",
+          "Wang Liping",
+          "Liang Zhijuan",
+          "Li Dan",
+          "... (44 authors total)"
+        ],
+        "container_title": "Oncology Reports",
+        "year": 2020,
+        "volume": "45",
+        "issue": "1",
+        "page": "191-201",
+        "type": "journal-article",
+        "url": "https://doi.org/10.3892/or.2020.7853"
+      }
+    },
+    {
+      "key": "replogle_2022_perturbseq",
+      "role": "K562 Genome-wide CRISPRi Perturb-seq (PRJNA831566)",
+      "verified": true,
+      "pmcid_requested": "PMC9380471",
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "35688146",
+        "pmcid": "PMC9380471",
+        "doi": "10.1016/j.cell.2022.05.013",
+        "title": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.",
+        "authors": [
+          "Replogle JM",
+          "Saunders RA",
+          "Pogson AN",
+          "Hussmann JA",
+          "Lenail A",
+          "Guna A"
+        ],
+        "author_count": 17,
+        "journal": "Cell",
+        "pubdate": "2022 Jul 7",
+        "volume": "185",
+        "issue": "14",
+        "pages": "2559-2575.e28"
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1016/j.cell.2022.05.013",
+        "title": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq",
+        "authors": [
+          "Replogle Joseph M.",
+          "Saunders Reuben A.",
+          "Pogson Angela N.",
+          "Hussmann Jeffrey A.",
+          "Lenail Alexander",
+          "Guna Alina",
+          "... (17 authors total)"
+        ],
+        "container_title": "Cell",
+        "year": 2022,
+        "volume": "185",
+        "issue": "14",
+        "page": "2559-2575.e28",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1016/j.cell.2022.05.013"
+      }
+    },
+    {
+      "key": "eastr_2023",
+      "role": "EASTR spurious alignment/template-switching filter",
+      "verified": true,
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "37940654",
+        "pmcid": "PMC10632439",
+        "doi": "10.1038/s41467-023-43017-4",
+        "title": "EASTR: Identifying and eliminating systematic alignment errors in multi-exon genes.",
+        "authors": [
+          "Shinder I",
+          "Hu R",
+          "Ji HJ",
+          "Chao KH",
+          "Pertea M"
+        ],
+        "author_count": 5,
+        "journal": "Nature communications",
+        "pubdate": "2023 Nov 9",
+        "volume": "14",
+        "issue": "1",
+        "pages": "7223"
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1038/s41467-023-43017-4",
+        "title": "EASTR: Identifying and eliminating systematic alignment errors in multi-exon genes",
+        "authors": [
+          "Shinder Ida",
+          "Hu Richard",
+          "Ji Hyun Joo",
+          "Chao Kuan-Hao",
+          "Pertea Mihaela"
+        ],
+        "container_title": "Nature Communications",
+        "year": 2023,
+        "volume": "14",
+        "issue": "1",
+        "page": null,
+        "type": "journal-article",
+        "url": "https://doi.org/10.1038/s41467-023-43017-4"
+      }
+    },
+    {
+      "key": "cocquet_2006_rt_switching",
+      "role": "Reverse transcriptase template switching false deletions",
+      "verified": true,
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "16457984",
+        "pmcid": null,
+        "doi": "10.1016/j.ygeno.2005.12.013",
+        "title": "Reverse transcriptase template switching and false alternative transcripts.",
+        "authors": [
+          "Cocquet J",
+          "Chong A",
+          "Zhang G",
+          "Veitia RA"
+        ],
+        "author_count": 4,
+        "journal": "Genomics",
+        "pubdate": "2006 Jul",
+        "volume": "88",
+        "issue": "1",
+        "pages": "127-31"
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1016/j.ygeno.2005.12.013",
+        "title": "Reverse transcriptase template switching and false alternative transcripts",
+        "authors": [
+          "Cocquet Julie",
+          "Chong Allen",
+          "Zhang Guanglan",
+          "Veitia Reiner A."
+        ],
+        "container_title": "Genomics",
+        "year": 2006,
+        "volume": "88",
+        "issue": "1",
+        "page": "127-131",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1016/j.ygeno.2005.12.013"
+      }
+    },
+    {
+      "key": "hadders_2012_mitd1_4a5z",
+      "role": "MITD1 crystal structure (PDB 4A5Z, Hadders et al. 2012 PNAS)",
+      "verified": true,
+      "pdb": {
+        "source": "rcsb_pdb",
+        "pdb_id": "4A5Z",
+        "title": "Structures of MITD1",
+        "deposition_date": "2011-10-30T00:00:00.000+00:00",
+        "release_date": "2012-11-14T00:00:00.000+00:00",
+        "method": "X-RAY DIFFRACTION",
+        "resolution_angstrom": 2.3,
+        "primary_citation_title": "Escrt-III Binding Protein Mitd1 is Involved in Cytokinesis and Has an Unanticipated Pld Fold that Binds Membranes.",
+        "primary_citation_authors": [
+          "Hadders, M.A.",
+          "Agromayor, M.",
+          "Obita, T.",
+          "Perisic, O.",
+          "Caballe, A.",
+          "Kloc, M."
+        ],
+        "primary_citation_journal": "Proc.Natl.Acad.Sci.USA",
+        "primary_citation_year": 2012,
+        "primary_citation_pmid": null,
+        "primary_citation_doi": null
+      }
+    },
+    {
+      "key": "hadders_2012_mitd1_2ymb",
+      "role": "MITD1 PLD crystal structure (PDB 2YMB, Hadders et al. 2012 PNAS)",
+      "verified": true,
+      "pdb": {
+        "source": "rcsb_pdb",
+        "pdb_id": "2YMB",
+        "title": "Structures of MITD1",
+        "deposition_date": "2012-10-08T00:00:00.000+00:00",
+        "release_date": "2012-10-24T00:00:00.000+00:00",
+        "method": "X-RAY DIFFRACTION",
+        "resolution_angstrom": 3.404,
+        "primary_citation_title": "Escrt-III Binding Protein Mitd1 is Involved in Cytokinesis and Has an Unanticipated Pld Fold that Binds Membranes.",
+        "primary_citation_authors": [
+          "Hadders, M.A.",
+          "Agromayor, M.",
+          "Obita, T.",
+          "Perisic, O.",
+          "Caballe, A.",
+          "Kloc, M."
+        ],
+        "primary_citation_journal": "Proc.Natl.Acad.Sci.USA",
+        "primary_citation_year": 2012,
+        "primary_citation_pmid": null,
+        "primary_citation_doi": null
+      }
+    },
+    {
+      "key": "hadders_2012_mitd1_pld",
+      "role": "Conjecture #322 Ref [6] MITD1 PLD fold & membrane binding",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1073/pnas.1206839109",
+        "title": "ESCRT-III binding protein MITD1 is involved in cytokinesis and has an unanticipated PLD fold that binds membranes",
+        "authors": [
+          "Hadders Michael A.",
+          "Agromayor Monica",
+          "Obita Takayuki",
+          "Perisic Olga",
+          "Caballe Anna",
+          "Kloc Magdalena",
+          "... (9 authors total)"
+        ],
+        "container_title": "Proceedings of the National Academy of Sciences",
+        "year": 2012,
+        "volume": "109",
+        "issue": "43",
+        "page": "17424-17429",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1073/pnas.1206839109"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "23045692",
+        "pmcid": "PMC3491508",
+        "doi": "10.1073/pnas.1206839109",
+        "title": "ESCRT-III binding protein MITD1 is involved in cytokinesis and has an unanticipated PLD fold that binds membranes.",
+        "authors": [
+          "Hadders MA",
+          "Agromayor M",
+          "Obita T",
+          "Perisic O",
+          "Caballe A",
+          "Kloc M"
+        ],
+        "author_count": 9,
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "pubdate": "2012 Oct 23",
+        "volume": "109",
+        "issue": "43",
+        "pages": "17424-9"
+      }
+    },
+    {
+      "key": "lee_2012_mitd1_mboc",
+      "role": "Companion MITD1 ESCRT-III cytokinesis paper (Lee et al. 2012 Mol Biol Cell)",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1091/mbc.e12-04-0292",
+        "title": "MITD1 is recruited to midbodies by ESCRT-III and participates in cytokinesis",
+        "authors": [
+          "Lee Seongju",
+          "Chang Jaerak",
+          "Renvoisé Benoît",
+          "Tipirneni Anita",
+          "Yang Sarah",
+          "Blackstone Craig"
+        ],
+        "container_title": "Molecular Biology of the Cell",
+        "year": 2012,
+        "volume": "23",
+        "issue": "22",
+        "page": "4347-4361",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1091/mbc.e12-04-0292"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "23015756",
+        "pmcid": "PMC3496609",
+        "doi": "10.1091/mbc.E12-04-0292",
+        "title": "MITD1 is recruited to midbodies by ESCRT-III and participates in cytokinesis.",
+        "authors": [
+          "Lee S",
+          "Chang J",
+          "Renvoisé B",
+          "Tipirneni A",
+          "Yang S",
+          "Blackstone C"
+        ],
+        "author_count": 6,
+        "journal": "Molecular biology of the cell",
+        "pubdate": "2012 Nov",
+        "volume": "23",
+        "issue": "22",
+        "pages": "4347-61"
+      }
+    },
+    {
+      "key": "sgnex_chen_2025",
+      "role": "SG-NEx Nanopore direct-RNA & direct-cDNA benchmark (ERR6053084-3092)",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1038/s41592-025-02623-4",
+        "title": "A systematic benchmark of Nanopore long-read RNA sequencing for transcript-level analysis in human cell lines",
+        "authors": [
+          "Chen Ying",
+          "Davidson Nadia M.",
+          "Wan Yuk Kei",
+          "Yao Fei",
+          "Su Yan",
+          "Gamaarachchi Hasindu",
+          "... (52 authors total)"
+        ],
+        "consortium_authors": [
+          "SG-NEx consortium"
+        ],
+        "container_title": "Nature Methods",
+        "year": 2025,
+        "volume": "22",
+        "issue": "4",
+        "page": "801-812",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1038/s41592-025-02623-4"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "40082608",
+        "pmcid": "PMC11978509",
+        "doi": "10.1038/s41592-025-02623-4",
+        "title": "A systematic benchmark of Nanopore long-read RNA sequencing for transcript-level analysis in human cell lines.",
+        "authors": [
+          "Chen Y",
+          "Davidson NM",
+          "Wan YK",
+          "Yao F",
+          "Su Y",
+          "Gamaarachchi H"
+        ],
+        "author_count": 50,
+        "journal": "Nature methods",
+        "pubdate": "2025 Apr",
+        "volume": "22",
+        "issue": "4",
+        "pages": "801-812"
+      }
+    },
+    {
+      "key": "gencode_v47_mudge_2025",
+      "role": "GENCODE 2025 (v47) reference annotation",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1093/nar/gkae1078",
+        "title": "GENCODE 2025: reference gene annotation for human and mouse",
+        "authors": [
+          "Mudge Jonathan M",
+          "Carbonell-Sala Sílvia",
+          "Diekhans Mark",
+          "Martinez Jose Gonzalez",
+          "Hunt Toby",
+          "Jungreis Irwin",
+          "... (56 authors total)"
+        ],
+        "container_title": "Nucleic Acids Research",
+        "year": 2025,
+        "volume": "53",
+        "issue": "D1",
+        "page": "D966-D975",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1093/nar/gkae1078"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "39565199",
+        "pmcid": "PMC11701607",
+        "doi": "10.1093/nar/gkae1078",
+        "title": "GENCODE 2025: reference gene annotation for human and mouse.",
+        "authors": [
+          "Mudge JM",
+          "Carbonell-Sala S",
+          "Diekhans M",
+          "Martinez JG",
+          "Hunt T",
+          "Jungreis I"
+        ],
+        "author_count": 56,
+        "journal": "Nucleic acids research",
+        "pubdate": "2025 Jan 6",
+        "volume": "53",
+        "issue": "D1",
+        "pages": "D966-D975"
+      }
+    },
+    {
+      "key": "jiang_2011_ercc",
+      "role": "ERCC92 synthetic RNA spike-in standards",
+      "verified": true,
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "21816910",
+        "pmcid": "PMC3166838",
+        "doi": "10.1101/gr.121095.111",
+        "title": "Synthetic spike-in standards for RNA-seq experiments.",
+        "authors": [
+          "Jiang L",
+          "Schlesinger F",
+          "Davis CA",
+          "Zhang Y",
+          "Li R",
+          "Salit M"
+        ],
+        "author_count": 8,
+        "journal": "Genome research",
+        "pubdate": "2011 Sep",
+        "volume": "21",
+        "issue": "9",
+        "pages": "1543-51"
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1101/gr.121095.111",
+        "title": "Synthetic spike-in standards for RNA-seq experiments",
+        "authors": [
+          "Jiang Lichun",
+          "Schlesinger Felix",
+          "Davis Carrie A.",
+          "Zhang Yu",
+          "Li Renhua",
+          "Salit Marc",
+          "... (8 authors total)"
+        ],
+        "container_title": "Genome Research",
+        "year": 2011,
+        "volume": "21",
+        "issue": "9",
+        "page": "1543-1551",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1101/gr.121095.111"
+      }
+    },
+    {
+      "key": "nemudraia_2024_ref1",
+      "role": "Conjecture #322 Ref [1]",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1126/science.adk5518",
+        "title": "Repair of CRISPR-guided RNA breaks enables site-specific RNA excision in human cells",
+        "authors": [
+          "Nemudraia Anna",
+          "Nemudryi Artem",
+          "Wiedenheft Blake"
+        ],
+        "container_title": "Science",
+        "year": 2024,
+        "volume": "384",
+        "issue": "6697",
+        "page": "808-814",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1126/science.adk5518"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "38662916",
+        "pmcid": "PMC11175973",
+        "doi": "10.1126/science.adk5518",
+        "title": "Repair of CRISPR-guided RNA breaks enables site-specific RNA excision in human cells.",
+        "authors": [
+          "Nemudraia A",
+          "Nemudryi A",
+          "Wiedenheft B"
+        ],
+        "author_count": 3,
+        "journal": "Science (New York, N.Y.)",
+        "pubdate": "2024 May 17",
+        "volume": "384",
+        "issue": "6697",
+        "pages": "808-814"
+      }
+    },
+    {
+      "key": "asanovic_2026_ref2",
+      "role": "Conjecture #322 Ref [2]",
+      "verified": true,
+      "pmcid_requested": "PMC13247085",
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "41964657",
+        "pmcid": "PMC13247085",
+        "doi": "10.1007/s00018-026-06133-0",
+        "title": "Enzymology of the metazoan tRNA ligase complex: a lifetime in cycles.",
+        "authors": [
+          "Asanović I",
+          "Martinez J"
+        ],
+        "author_count": 2,
+        "journal": "Cellular and molecular life sciences : CMLS",
+        "pubdate": "2026 Apr 11",
+        "volume": "83",
+        "issue": "1",
+        "pages": ""
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1007/s00018-026-06133-0",
+        "title": "Enzymology of the metazoan tRNA ligase complex: a lifetime in cycles",
+        "authors": [
+          "Asanović Igor",
+          "Martinez Javier"
+        ],
+        "container_title": "Cellular and Molecular Life Sciences",
+        "year": 2026,
+        "volume": "83",
+        "issue": "1",
+        "page": null,
+        "type": "journal-article",
+        "url": "https://doi.org/10.1007/s00018-026-06133-0"
+      }
+    },
+    {
+      "key": "le_thomas_2021_ref3",
+      "role": "Conjecture #322 Ref [3]",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1038/s41467-021-27597-7",
+        "title": "Decoding non-canonical mRNA decay by the endoplasmic-reticulum stress sensor IRE1α",
+        "authors": [
+          "Le Thomas Adrien",
+          "Ferri Elena",
+          "Marsters Scot",
+          "Harnoss Jonathan M.",
+          "Lawrence David A.",
+          "Zuazo-Gaztelu Iratxe",
+          "... (17 authors total)"
+        ],
+        "container_title": "Nature Communications",
+        "year": 2021,
+        "volume": "12",
+        "issue": "1",
+        "page": null,
+        "type": "journal-article",
+        "url": "https://doi.org/10.1038/s41467-021-27597-7"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "34911951",
+        "pmcid": "PMC8674358",
+        "doi": "10.1038/s41467-021-27597-7",
+        "title": "Decoding non-canonical mRNA decay by the endoplasmic-reticulum stress sensor IRE1α.",
+        "authors": [
+          "Le Thomas A",
+          "Ferri E",
+          "Marsters S",
+          "Harnoss JM",
+          "Lawrence DA",
+          "Zuazo-Gaztelu I"
+        ],
+        "author_count": 17,
+        "journal": "Nature communications",
+        "pubdate": "2021 Dec 15",
+        "volume": "12",
+        "issue": "1",
+        "pages": "7310"
+      }
+    },
+    {
+      "key": "abebrese_2017_ref4",
+      "role": "Conjecture #322 Ref [4]",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1371/journal.pone.0175393",
+        "title": "Identification of human short introns",
+        "authors": [
+          "Abebrese Emmanuel L.",
+          "Ali Syed H.",
+          "Arnold Zachary R.",
+          "Andrews Victoria M.",
+          "Armstrong Katharine",
+          "Burns Lindsay",
+          "... (15 authors total)"
+        ],
+        "container_title": "PLOS ONE",
+        "year": 2017,
+        "volume": "12",
+        "issue": "5",
+        "page": "e0175393",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1371/journal.pone.0175393"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "28520720",
+        "pmcid": "PMC5435141",
+        "doi": "10.1371/journal.pone.0175393",
+        "title": "Identification of human short introns.",
+        "authors": [
+          "Abebrese EL",
+          "Ali SH",
+          "Arnold ZR",
+          "Andrews VM",
+          "Armstrong K",
+          "Burns L"
+        ],
+        "author_count": 15,
+        "journal": "PloS one",
+        "pubdate": "2017",
+        "volume": "12",
+        "issue": "5",
+        "pages": "e0175393"
+      }
+    },
+    {
+      "key": "panteleev_2020_ref5",
+      "role": "Conjecture #322 Ref [5] (bioRxiv preprint)",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1101/2020.02.07.938738",
+        "title": "Translate the untranslated: excising as a novel post-splicing event",
+        "authors": [
+          "Panteleev Dmitry Y.",
+          "Reshetnikov Roman V.",
+          "Samoylenkova Nadezhda S.",
+          "Pustogarov Nikolay A.",
+          "Pavlova Galina V."
+        ],
+        "container_title": "",
+        "year": 2020,
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "type": "posted-content",
+        "url": "https://doi.org/10.1101/2020.02.07.938738"
+      }
+    },
+    {
+      "key": "dong_2022_ref7",
+      "role": "Conjecture #322 Ref [7]",
+      "verified": true,
+      "pmcid_requested": "PMC9600621",
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "36291174",
+        "pmcid": "PMC9600621",
+        "doi": "10.3390/cells11203308",
+        "title": "Pan-Cancer Analysis of the Prognostic and Immunotherapeutic Value of MITD1.",
+        "authors": [
+          "Dong S",
+          "Hou D",
+          "Peng Y",
+          "Chen X",
+          "Li H",
+          "Wang H"
+        ],
+        "author_count": 6,
+        "journal": "Cells",
+        "pubdate": "2022 Oct 21",
+        "volume": "11",
+        "issue": "20",
+        "pages": ""
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.3390/cells11203308",
+        "title": "Pan-Cancer Analysis of the Prognostic and Immunotherapeutic Value of MITD1",
+        "authors": [
+          "Dong Shiqiang",
+          "Hou Dingkun",
+          "Peng Yun",
+          "Chen Xiaoxu",
+          "Li Hongzheng",
+          "Wang Haitao"
+        ],
+        "container_title": "Cells",
+        "year": 2022,
+        "volume": "11",
+        "issue": "20",
+        "page": "3308",
+        "type": "journal-article",
+        "url": "https://doi.org/10.3390/cells11203308"
+      }
+    },
+    {
+      "key": "li_2025_ref8",
+      "role": "Conjecture #322 Ref [8]",
+      "verified": true,
+      "pmcid_requested": "PMC12065111",
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "40347139",
+        "pmcid": "PMC12065111",
+        "doi": "10.1093/nar/gkaf357",
+        "title": "Unveiling the multifaceted domain polymorphism of the Menshen antiphage system.",
+        "authors": [
+          "Li H",
+          "Tan Y",
+          "Basu D",
+          "Corbett KD",
+          "Zhang D"
+        ],
+        "author_count": 5,
+        "journal": "Nucleic acids research",
+        "pubdate": "2025 May 10",
+        "volume": "53",
+        "issue": "9",
+        "pages": ""
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1093/nar/gkaf357",
+        "title": "Unveiling the multifaceted domain polymorphism of the Menshen antiphage system",
+        "authors": [
+          "Li Huan",
+          "Tan Yongjun",
+          "Basu Dwaipayan",
+          "Corbett Kevin D",
+          "Zhang Dapeng"
+        ],
+        "container_title": "Nucleic Acids Research",
+        "year": 2025,
+        "volume": "53",
+        "issue": "9",
+        "page": null,
+        "type": "journal-article",
+        "url": "https://doi.org/10.1093/nar/gkaf357"
+      }
+    },
+    {
+      "key": "tabata_2016_ref9",
+      "role": "Conjecture #322 Ref [9]",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1016/j.celrep.2016.07.068",
+        "title": "Unique Requirement for ESCRT Factors in Flavivirus Particle Formation on the Endoplasmic Reticulum",
+        "authors": [
+          "Tabata Keisuke",
+          "Arimoto Masaru",
+          "Arakawa Masashi",
+          "Nara Atsuki",
+          "Saito Kazunobu",
+          "Omori Hiroko",
+          "... (12 authors total)"
+        ],
+        "container_title": "Cell Reports",
+        "year": 2016,
+        "volume": "16",
+        "issue": "9",
+        "page": "2339-2347",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1016/j.celrep.2016.07.068"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "27545892",
+        "pmcid": null,
+        "doi": "10.1016/j.celrep.2016.07.068",
+        "title": "Unique Requirement for ESCRT Factors in Flavivirus Particle Formation on the Endoplasmic Reticulum.",
+        "authors": [
+          "Tabata K",
+          "Arimoto M",
+          "Arakawa M",
+          "Nara A",
+          "Saito K",
+          "Omori H"
+        ],
+        "author_count": 12,
+        "journal": "Cell reports",
+        "pubdate": "2016 Aug 30",
+        "volume": "16",
+        "issue": "9",
+        "pages": "2339-47"
+      }
+    },
+    {
+      "key": "zoladek_2025_ref10",
+      "role": "Conjecture #322 Ref [10]",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1073/pnas.2502064122",
+        "title": "MITD1 is a brain-specific interferon-inducible factor that inhibits flavivirus replication",
+        "authors": [
+          "Zoladek Jim",
+          "Cannac Marion",
+          "Seite Maël",
+          "Davies Emma",
+          "Quellec Jordan",
+          "Barthelemy Jonathan",
+          "... (16 authors total)"
+        ],
+        "container_title": "Proceedings of the National Academy of Sciences",
+        "year": 2025,
+        "volume": "122",
+        "issue": "12",
+        "page": null,
+        "type": "journal-article",
+        "url": "https://doi.org/10.1073/pnas.2502064122"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "40112111",
+        "pmcid": "PMC11962514",
+        "doi": "10.1073/pnas.2502064122",
+        "title": "MITD1 is a brain-specific interferon-inducible factor that inhibits flavivirus replication.",
+        "authors": [
+          "Zoladek J",
+          "Cannac M",
+          "Seite M",
+          "Davies E",
+          "Quellec J",
+          "Barthelemy J"
+        ],
+        "author_count": 16,
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "pubdate": "2025 Mar 25",
+        "volume": "122",
+        "issue": "12",
+        "pages": "e2502064122"
+      }
+    },
+    {
+      "key": "moncan_2023_ref11",
+      "role": "Conjecture #322 Ref [11]",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1007/s00018-023-05001-5",
+        "title": "Insights into the structure and function of the RNA ligase RtcB",
+        "authors": [
+          "Moncan Matthieu",
+          "Rakhsh-Khorshid Hassan",
+          "Eriksson Leif A.",
+          "Samali Afshin",
+          "Gorman Adrienne M."
+        ],
+        "container_title": "Cellular and Molecular Life Sciences",
+        "year": 2023,
+        "volume": "80",
+        "issue": "12",
+        "page": null,
+        "type": "journal-article",
+        "url": "https://doi.org/10.1007/s00018-023-05001-5"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "37935993",
+        "pmcid": "PMC10630183",
+        "doi": "10.1007/s00018-023-05001-5",
+        "title": "Insights into the structure and function of the RNA ligase RtcB.",
+        "authors": [
+          "Moncan M",
+          "Rakhsh-Khorshid H",
+          "Eriksson LA",
+          "Samali A",
+          "Gorman AM"
+        ],
+        "author_count": 5,
+        "journal": "Cellular and molecular life sciences : CMLS",
+        "pubdate": "2023 Nov 7",
+        "volume": "80",
+        "issue": "12",
+        "pages": "352"
+      }
+    },
+    {
+      "key": "schlor_2025_ref12",
+      "role": "Conjecture #322 Ref [12]",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1039/d4sc06542e",
+        "title": "Potent inhibitors of the human RNA ligase Rlig1 highlights its role in RNA integrity maintenance under oxidative cellular stress",
+        "authors": [
+          "Schlor Lisa A.",
+          "Peußner Maya",
+          "Müller Silke",
+          "Marx Andreas"
+        ],
+        "container_title": "Chemical Science",
+        "year": 2025,
+        "volume": "16",
+        "issue": "7",
+        "page": "3313-3322",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1039/d4sc06542e"
+      },
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "39845873",
+        "pmcid": "PMC11747885",
+        "doi": "10.1039/d4sc06542e",
+        "title": "Potent inhibitors of the human RNA ligase Rlig1 highlights its role in RNA integrity maintenance under oxidative cellular stress.",
+        "authors": [
+          "Schlor LA",
+          "Peußner M",
+          "Müller S",
+          "Marx A"
+        ],
+        "author_count": 4,
+        "journal": "Chemical science",
+        "pubdate": "2025 Feb 12",
+        "volume": "16",
+        "issue": "7",
+        "pages": "3313-3322"
+      }
+    },
+    {
+      "key": "liu_2026_preprints",
+      "role": "Prior-art commentary (Preprints.org)",
+      "verified": true,
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.20944/preprints202612.2314.v1",
+        "title": "From 270 Claude Conjectures to Eight Questions for Cancer Genetics",
+        "authors": [
+          "Liu Hengrui"
+        ],
+        "container_title": "",
+        "year": 2026,
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "type": "posted-content",
+        "url": "https://doi.org/10.20944/preprints202612.2314.v1"
+      }
+    },
+    {
+      "key": "garalde_2018_ont_direct_rna",
+      "role": "ONT direct-RNA sequencing protocol (optional RT companion cDNA synthesis while sequencing native RNA strand)",
+      "verified": true,
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "29334379",
+        "pmcid": null,
+        "doi": "10.1038/nmeth.4577",
+        "title": "Highly parallel direct RNA sequencing on an array of nanopores.",
+        "authors": [
+          "Garalde DR",
+          "Snell EA",
+          "Jachimowicz D",
+          "Sipos B",
+          "Lloyd JH",
+          "Bruce M"
+        ],
+        "author_count": 26,
+        "journal": "Nature methods",
+        "pubdate": "2018 Mar",
+        "volume": "15",
+        "issue": "3",
+        "pages": "201-206"
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1038/nmeth.4577",
+        "title": "Highly parallel direct RNA sequencing on an array of nanopores",
+        "authors": [
+          "Garalde Daniel R",
+          "Snell Elizabeth A",
+          "Jachimowicz Daniel",
+          "Sipos Botond",
+          "Lloyd Joseph H",
+          "Bruce Mark",
+          "... (26 authors total)"
+        ],
+        "container_title": "Nature Methods",
+        "year": 2018,
+        "volume": "15",
+        "issue": "3",
+        "page": "201-206",
+        "type": "journal-article",
+        "url": "https://doi.org/10.1038/nmeth.4577"
+      }
+    },
+    {
+      "key": "stoler_2021_illumina_error_profiles",
+      "role": "Cross-instrument Illumina sequencing error and binned quality-score profiles (including NovaSeq)",
+      "verified": true,
+      "pubmed": {
+        "source": "pubmed_esummary",
+        "pmid": "33817639",
+        "pmcid": "PMC8002175",
+        "doi": "10.1093/nargab/lqab019",
+        "title": "Sequencing error profiles of Illumina sequencing instruments.",
+        "authors": [
+          "Stoler N",
+          "Nekrutenko A"
+        ],
+        "author_count": 2,
+        "journal": "NAR genomics and bioinformatics",
+        "pubdate": "2021 Mar",
+        "volume": "3",
+        "issue": "1",
+        "pages": "lqab019"
+      },
+      "crossref": {
+        "source": "crossref",
+        "doi": "10.1093/nargab/lqab019",
+        "title": "Sequencing error profiles of Illumina sequencing instruments",
+        "authors": [
+          "Stoler Nicholas",
+          "Nekrutenko Anton"
+        ],
+        "container_title": "NAR Genomics and Bioinformatics",
+        "year": 2021,
+        "volume": "3",
+        "issue": "1",
+        "page": null,
+        "type": "journal-article",
+        "url": "https://doi.org/10.1093/nargab/lqab019"
+      }
+    }
+  ]
+}

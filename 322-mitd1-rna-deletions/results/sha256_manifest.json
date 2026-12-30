@@ -1,0 +1,102 @@
+{
+  "schema_version": "conjecture_322_manifest_v3",
+  "newline_policy": "lf_only",
+  "file_count": 19,
+  "files": [
+    {
+      "path": "inputs/hen_srp490144_dual_motif_and_per_bird.json",
+      "bytes": 37839,
+      "sha256": "6067329d6d01abe2f78b9a53a7f2895f78e5701b833fca96f585dd26b59bce7f"
+    },
+    {
+      "path": "inputs/hen_srp490144_frozen_reads.jsonl",
+      "bytes": 36687,
+      "sha256": "1a8edbc8b6dde8c7635c5fbe0107ade043632d482a08a5e47f6f36855f299ecb"
+    },
+    {
+      "path": "inputs/runs_provenance.tsv",
+      "bytes": 15707,
+      "sha256": "c7bf8034629b4b915c4ba6bf49aef5e295154f3e8f0d8279af1f585f7a6a2f48"
+    },
+    {
+      "path": "inputs/sgnex_and_ercc_frozen_reads.jsonl",
+      "bytes": 50723,
+      "sha256": "388a52fb839ff02ab92cadbe5c413c83da23d134be04d8f61c2c6bbef3e59921"
+    },
+    {
+      "path": "inputs/t24_bounds_m1_m2_h02_patterns.tsv",
+      "bytes": 6124,
+      "sha256": "315a7e6bd2c640ef9ff344307e01bbf42e0058787e8cc065da9a4214878ea45a"
+    },
+    {
+      "path": "inputs/t24_bounds_m3_h0_design.tsv",
+      "bytes": 246,
+      "sha256": "d6d900017ad26557e412f15b13ae4f7e90bf6e1ff18e73c1a6fbf651c0e7c7eb"
+    },
+    {
+      "path": "inputs/t24_bounds_m3_h0_shared.tsv",
+      "bytes": 35196,
+      "sha256": "63c048629f52eee816799bd707f3ea22e9c25e8f56f38df95e4d4ae62113eb3c"
+    },
+    {
+      "path": "inputs/t24_bounds_m3_h0_sites.tsv",
+      "bytes": 35196,
+      "sha256": "cbc62cab1d0617d5bed9ffa096c323c6e81621a1db8dcf8ec50a4bd569cc9c07"
+    },
+    {
+      "path": "inputs/t24_frozen_read_cases.jsonl",
+      "bytes": 61216,
+      "sha256": "c32110d8e6b10a26f6f29ad25989e040cb5ba6eddc8146ac43d50f90a40d47f6"
+    },
+    {
+      "path": "inputs/t24_r2_common_rule_and_context_strata.tsv",
+      "bytes": 46423,
+      "sha256": "68af127a99dfeee37cfcc04e7a4dd5750049eb3a8b5666c20710ff926a4dd055"
+    },
+    {
+      "path": "inputs/t24_r2_h0_site_reconciliation.tsv",
+      "bytes": 63559,
+      "sha256": "39940f7533b7dacf252ff74190279fb035b3e524cce6a2ad9e635ec0fb97d5e4"
+    },
+    {
+      "path": "inputs/t24_r2_l3c_simultaneous_reversal_assignment.tsv",
+      "bytes": 9591,
+      "sha256": "eedb9cf9ee22531d37353933b07ca6293fc2571ef77c1d033009137a0f205ddb"
+    },
+    {
+      "path": "results/citations_verified.json",
+      "bytes": 32305,
+      "sha256": "940fa1a35ade3407bd0b94f2feb8678dc6089123642ee4d9f690533852698412"
+    },
+    {
+      "path": "results/hen_srp490144_conflict_resolution.json",
+      "bytes": 51193,
+      "sha256": "8cdc1fbb927d1f878cdc5ff2f5754c69246c207a0e49ab90df40b56cf3c40452"
+    },
+    {
+      "path": "results/sgnex_ercc_k562_orthogonal.json",
+      "bytes": 36639,
+      "sha256": "f792389a9cc64f4d76c96aba79e83a5b2ae87dc9f86dcf539cb77fb518b1d10c"
+    },
+    {
+      "path": "results/t24_bounds_rarefaction_and_sensitivity.json",
+      "bytes": 59267,
+      "sha256": "e1b21b2a8c239e4edfc499a5cf51d78a722ab07ff67ec4028679e48fe6dd927b"
+    },
+    {
+      "path": "results/t24_primary_census_and_specificity.json",
+      "bytes": 64661,
+      "sha256": "9f66e279770b0805330ec6873c01fee45b71d67675313664f7cef0ab3ba2c90b"
+    },
+    {
+      "path": "results/t24_qc_exposure_and_confounders.json",
+      "bytes": 18841,
+      "sha256": "83d891f79994541eea5c2e6f020b91e930c6c5cd70cdf9b33ba24bd81223831a"
+    },
+    {
+      "path": "baselines/reproduce_conjecture_322_bounds.py",
+      "bytes": 19479,
+      "sha256": "3001cb43ba2c78c0b860fc8d6fe34fd0b4d79cae7ef5d9b6ae5e5b9313008df4"
+    }
+  ]
+}

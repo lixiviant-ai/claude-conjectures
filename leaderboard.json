@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2026-12-29T21:55:00Z",
-  "audited_count": 6,
+  "updated_utc": "2026-12-30T02:05:00Z",
+  "audited_count": 7,
   "entries": [
     {
       "conjecture_id": 289,
@@ -258,6 +258,47 @@
         "SRR33529926",
         "SRR22396889",
         "SRR30622723"
+      ],
+      "audited_date": "2026-12-29"
+    },
+    {
+      "conjecture_id": 322,
+      "folder": "322-mitd1-rna-deletions",
+      "title": "Human MITD1 and motif-specific [GT]|[AC] mRNA deletions",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/322",
+      "verdict": "DATA_SUPPORTS_WITH_BOUNDS",
+      "headline_finding": "Full read-by-read audit of 108,057,159 T24 paired spots (SRP278535; ENA HiSeq X Ten metadata, 4-bin Phred 2, 11, 25, 37 caveat; index combining 385,659 official GENCODE v47 transcripts plus 2 45S rRNA decoys NR_145819.1 and U13369.1) confirms h = 0 [GT]|[AC] depletion across 3,752 Cohort 1 protein-coding genes. Same-spot joint strict two-edit filtering gives the strict-filter point estimate of 196, 105, 13, 10, and 24 sites (min fold 4.9152x; 10 to 200 nt xs0 5.8582x; Q_opp 0.0626 to 0.2587; Cohort 2 4.7369x), contrasted with conservative M3 lower bounds allowing uncertain calls (105 vs 40, 2.9491x; 10 to 200 nt xs0 4.3165x; exact M3 3.6513x to 5.3809x). All 201 exclusions from 549 to 348 reconcile row by row (114, 50, 12, 9, and 16; overlapping 115 non-unique, 118 no exact mate-on-product, 0 0-edit, 10 1- to 2-edit; waterfall 2 + 113 + 84 + 2; 0 of 549 marginal_pass_joint_fail; 2x2 BLAST+ 348 both, 184 BLAST-only, 0 strict-only, 17 neither; AHNAK spot 20862556 classified upstream). Upstream BLAST+ 2.17.0+ retains 532 of 549 sites (9.01x to 21.46x vs NC, 4.44x to 10.56x vs BLANK), single-spot calibration yields 0 of 4,500 FPs, and exact ALT2 overlap repair shifts Q_opp <= 0.00059. Residual h = 0 rates match spliced MITD1 (21.3% < 29.4% < 38.5%; 1 in 6 chance), M. hyorhinis peaks in MITD1si3, IFIT1 peaks overall in NC (64.16 RPM) and among knockdowns in MITD1si3 (59.73 RPM), and NC exceeds BLANK 2.06x in an unreplicated n = 1 per arm design that cannot identify lipid transfection as its cause. Across h = 0 to 2, all 36 fixed common-rule contrasts stay positive across four filtering pipelines (marginal 1.43716x fixed, M3 1.3503x, any-shift 1.34326x; strict exact 1.34469x, 1.25264x; strict 2-edit 1.35740x, 1.26905x; allow-isoform 2-edit 1.43564x, M3 1.3896x, 1.32263x). Within a non-nested context sensitivity set, all 6 contrasts stay positive through Level 3B (16 ordered 2-base flanking categories per length bin, +0.858 per M), whereas Level 3C gene-level flexibility (-41.805 per M pairwise) admits an outcome-selected simultaneous 6-contrast reversal (309, 196, 703, 564, and 680; lowest knockdown exceeding highest control by +19.6754 per M). In chicken SRP490144 adult female duodenum (168 Logan runs; 66.42M raw reads across 22 runs), raw reads confirm the linked -1 bp Leu212 CTT to CTC CG RNA haplotype (30 pos-696 reads: 11 CG across 7 start families, 17 TA across 10 start families, 2 partial, 9 of 18 zero-coverage; 30 of 30 BLAST+ MITD1 >= 218.4 bits; Asp213 maps to human Asp212 in PDB 4A5Z). Promoting paired SRR27998441 (945,671 mapped; Asp 5,402,084 mapped, 212, 360, 60, and 1,309 = 1,941, ratio 1.5294; both contigs mixed RNA evidence 188, 400, 77, and 1,457; Asn 134, 348, 68, and 1,180; truncated R1-only 508,677 kept under stale_r1_only_sensitivity) leaves primary bird-level permutations non-significant. Exact 6 vs 6 permutations give 106 of 924 (p = 0.1147) exclusive pooled, 112 of 924 (p = 0.1212) mean, and 110 of 924 (p = 0.1190) descriptive, while 5 vs 5 yields 30 of 252 and 34 of 252 (exploratory target-only per M 34 of 924 p = 0.0368 and after-A 76 of 924 p = 0.0823 kept distinct; dropping SRR27998386 collapses h = 0 from 4.8415x to 1.0761x). In SG-NEx K562 direct RNA (6 of 9 runs MD5-verified from ENA; ERR6053088 +405,115 reconciles to barcode08; ERR6053084 +95,601 documented without redownload; 25 frozen candidates: 21 retained plus 4 ordinary_better), side-by-side full-read BLAST+ retains S3 126 vs 8 (15.75x; disjoint 37 vs 7, 21 vs 1, 22 vs 0, 46 vs 0) and ENA 103 vs 79 (1.30x; disjoint 48 vs 63, 19 vs 12, 18 vs 3, 18 vs 1) as alternative processings of shared molecules. ERCC92 yields 0 of 994,842 scars (3.01 per M upper 95% bound; 121.33 expected and 3.43 per M dropping SRR33003641), disfavoring the human-rate transfer model under assay filters without excluding sequence-dependent artifacts, while K562 Perturb-seq (7 vs 9.0; 14.55 TiB unscanned) stays open under NB overdispersion or hypothetical 50% sensitivity (mu = 5.625, P = 0.334; GWPS Z = -0.493 is an expression Z-score). Separately, 22 verified local model-conditional executions across four public unrestricted Lixiviant sequence workflows provide consistent bounds, keeping the 5 curated h = 0 locus exhibits separate from the 548- and 549-site Cohort 1 census.",
+      "what_settles_it": "Replicated (n >= 3 per arm), mycoplasma-negative T24 MITD1 knockdown paired with siRNA-resistant wild-type MITD1 versus catalytic-pocket mutant Asp212Ala and Asp212Asn rescue, assayed jointly by bulk poly-A RNA-seq and unamplified Nanopore direct-RNA sequencing, to test MITD1 dependence and pocket specificity (with separate biochemical assays required to test direct endoribonuclease catalysis).",
+      "lixiviant_workflows": [
+        "sequence.adjudicate-locus.v1",
+        "sequence.fastq-qc.v2",
+        "sequence.certified-compare.v1",
+        "sequence.paralog-molecule-support.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/",
+        "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+        "https://lixiviant.ai/docs/modules/sequence/certified-compare/",
+        "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/mitd1-rna-deletions/",
+      "verifier_script": "322-mitd1-rna-deletions/verify_conjecture_322.py",
+      "verifier_runtime_s": 0.5,
+      "accessions": [
+        "SRP278535",
+        "PRJNA658813",
+        "SRR12504982",
+        "SRR12504981",
+        "SRR12504980",
+        "SRR12504979",
+        "SRR12504978",
+        "PRJEB44348",
+        "ERR6053084",
+        "ERR6053089",
+        "SRP576915",
+        "SRP490144",
+        "SRP529646",
+        "PRJNA831566"
       ],
       "audited_date": "2026-12-29"
     }

@@ -1,0 +1,650 @@
+{
+  "study_accession": "SRP278535",
+  "bioproject": "PRJNA658813",
+  "total_paired_spots": 108057159,
+  "total_reads": 216114318,
+  "total_bases": 32417147700,
+  "platform_forensics_summary": {
+    "ena_metadata_instrument_model": "Illumina HiSeq X Ten",
+    "phred_alphabet_across_all_32_42b_bases": [
+      2,
+      11,
+      25,
+      37
+    ],
+    "phred_binning_scope_note": "ENA run metadata for SRP278535 lists Illumina HiSeq X Ten across all 5 runs. The observed 4-bin Phred alphabet [2, 11, 25, 37] is consistent with HiSeq X Ten RTA 2.7.x binning, but 4-bin [2, 11, 25, 37] quality scores also occur in published NovaSeq runs and therefore do NOT independently identify the sequencer model or RTA version beyond ENA metadata.",
+    "resolved_library_prep": "Unstranded TruSeq poly-A bulk mRNA-seq (TruSeq adapters present; Smart-seq2 ISPCR/TSO and Nextera absent)"
+  },
+  "frozen_cohorts": {
+    "gencode_v47_genes_total": 78725,
+    "gencode_v47_transcripts_total": 385659,
+    "gencode_v47_gtf_exact_len_matches": 385659,
+    "gencode_v47_gtf_len_mismatches": 0,
+    "added_non_gencode_rrna_decoy_records": 2,
+    "added_non_gencode_rrna_decoy_ids": [
+      "NR_145819.1",
+      "U13369.1"
+    ],
+    "combined_transcript_plus_rrna_index_records": 385661,
+    "additional_microbial_genome_decoy_id": "NC_014448.1",
+    "reference_record_reconciliation_note": "Official GENCODE v47 comprehensive FASTA/GTF contains 385,659 transcripts (0 exon-length mismatches); the 2 additional records in the 385,661-record transcript index are the non-GENCODE human 45S rRNA decoys NR_145819.1 and U13369.1 (human_45S_rRNA_decoys.fa). M. hyorhinis HUB-1 genome NC_014448.1 (1 record) is added separately during ordinary competition and BLAST+.",
+    "cohort1_high_support_protein_coding_genes": 3752,
+    "cohort1_rule": "protein_coding genes with >= 1,000 eligible mapped fragments in every masked library",
+    "cohort2_all_common_genes": 23058,
+    "cohort2_protein_coding_genes": 14184,
+    "cohort2_rule": "all genes with >= 1 eligible mapped fragment in every masked library"
+  },
+  "mitd1_whole_gene_knockdown_summary": {
+    "MITD1si1": {
+      "residual_pct_vs_NC": 39.92,
+      "knockdown_pct_vs_NC": 60.08,
+      "residual_pct_vs_BLANK": 43.51,
+      "knockdown_pct_vs_BLANK": 56.49
+    },
+    "MITD1si2": {
+      "residual_pct_vs_NC": 35.48,
+      "knockdown_pct_vs_NC": 64.52,
+      "residual_pct_vs_BLANK": 38.67,
+      "knockdown_pct_vs_BLANK": 61.33
+    },
+    "MITD1si3": {
+      "residual_pct_vs_NC": 52.14,
+      "knockdown_pct_vs_NC": 47.86,
+      "residual_pct_vs_BLANK": 56.83,
+      "knockdown_pct_vs_BLANK": 43.17
+    }
+  },
+  "runs": [
+    {
+      "condition": "BLANK",
+      "opaque_id": "L5",
+      "run_accession": "SRR12504982",
+      "experiment_accession": "SRX8996157",
+      "total_paired_spots": 20623758,
+      "total_reads": 41247516,
+      "total_bases": 6187127400,
+      "read_length_bp": 150,
+      "mate_sync_mismatches": 0,
+      "r1_gc_pct": 50.28,
+      "r2_gc_pct": 50.4,
+      "r1_mean_q_c1_c75_c150": [
+        36.25,
+        36.02,
+        35.39
+      ],
+      "r2_mean_q_c1_c75_c150": [
+        36.02,
+        35.63,
+        34.9
+      ],
+      "phred_alphabet_nonzero_bins": [
+        2,
+        11,
+        25,
+        37
+      ],
+      "phred_score_histogram": {
+        "2": 42353,
+        "11": 162173045,
+        "25": 276431590,
+        "37": 5748480412
+      },
+      "adapter_truseq_reads": 327049,
+      "primer_smartseq2_ispcr_reads": 1,
+      "primer_smartseq2_tso_reads": 0,
+      "adapter_nextera_reads": 0,
+      "insert_size_p01_median_p99": [
+        158,
+        289,
+        559
+      ],
+      "canon_duplication_rate": 0.231,
+      "strand_fr_fraction": 0.4965,
+      "mycoplasma_hyorhinis": {
+        "pairs_ge2_probes": 3795,
+        "pair_rpm": 184.01,
+        "reads_ge2_probes": 7487,
+        "read_rpm": 181.51,
+        "both_mates_pair_rpm": 179.02
+      },
+      "mitd1_expression": {
+        "whole_gene_unique_frags": 666,
+        "whole_gene_rpm": 41.36,
+        "spliced_exons_1_to_7_hits": 3426,
+        "spliced_exons_1_to_7_rpm": 212.76,
+        "spliced_exons_residual_pct_vs_nc": 88.3,
+        "spliced_exons_residual_pct_vs_blank": 100.0
+      },
+      "confounder_marker_rpm": {
+        "ACTB": 4762.51,
+        "CHMP2A": 51.54,
+        "CHMP4B": 201.33,
+        "GAPDH": 4046.05,
+        "IFIT1": 30.12,
+        "IFIT2": 48.69,
+        "IFIT3": 73.59,
+        "ISG15": 47.63,
+        "IST1": 143.45,
+        "MITD1": 41.36,
+        "MKI67": 314.23,
+        "MRPL30": 48.19,
+        "MX1": 4.47,
+        "OAS1": 7.51,
+        "RLIG1": 29.13,
+        "RTCB": 123.08,
+        "STAT1": 136.81,
+        "VPS4A": 64.65
+      },
+      "exposure": {
+        "unique_gene_frags": 16102857,
+        "cohort1_high_support_frags": 12577692,
+        "cohort1_high_support_reads": 25941689,
+        "cohort1_pct_of_unique_frags": 78.11,
+        "cohort2_all_common_frags": 16086760,
+        "cohort2_all_common_reads": 33239209,
+        "cohort2_pct_of_unique_frags": 99.9
+      }
+    },
+    {
+      "condition": "NC",
+      "opaque_id": "L2",
+      "run_accession": "SRR12504981",
+      "experiment_accession": "SRX8996158",
+      "total_paired_spots": 19895280,
+      "total_reads": 39790560,
+      "total_bases": 5968584000,
+      "read_length_bp": 150,
+      "mate_sync_mismatches": 0,
+      "r1_gc_pct": 49.76,
+      "r2_gc_pct": 49.87,
+      "r1_mean_q_c1_c75_c150": [
+        36.28,
+        36.04,
+        35.42
+      ],
+      "r2_mean_q_c1_c75_c150": [
+        35.97,
+        35.57,
+        34.78
+      ],
+      "phred_alphabet_nonzero_bins": [
+        2,
+        11,
+        25,
+        37
+      ],
+      "phred_score_histogram": {
+        "2": 40084,
+        "11": 158771204,
+        "25": 271821538,
+        "37": 5537951174
+      },
+      "adapter_truseq_reads": 320383,
+      "primer_smartseq2_ispcr_reads": 0,
+      "primer_smartseq2_tso_reads": 0,
+      "adapter_nextera_reads": 0,
+      "insert_size_p01_median_p99": [
+        158,
+        298,
+        561
+      ],
+      "canon_duplication_rate": 0.2198,
+      "strand_fr_fraction": 0.4957,
+      "mycoplasma_hyorhinis": {
+        "pairs_ge2_probes": 7174,
+        "pair_rpm": 360.59,
+        "reads_ge2_probes": 14196,
+        "read_rpm": 356.77,
+        "both_mates_pair_rpm": 352.95
+      },
+      "mitd1_expression": {
+        "whole_gene_unique_frags": 702,
+        "whole_gene_rpm": 45.08,
+        "spliced_exons_1_to_7_hits": 3753,
+        "spliced_exons_1_to_7_rpm": 241.02,
+        "spliced_exons_residual_pct_vs_nc": 100.0,
+        "spliced_exons_residual_pct_vs_blank": 113.3
+      },
+      "confounder_marker_rpm": {
+        "ACTB": 4995.68,
+        "CHMP2A": 54.14,
+        "CHMP4B": 183.54,
+        "GAPDH": 4077.61,
+        "IFIT1": 64.16,
+        "IFIT2": 63.96,
+        "IFIT3": 102.37,
+        "ISG15": 59.72,
+        "IST1": 162.73,
+        "MITD1": 45.08,
+        "MKI67": 321.74,
+        "MRPL30": 38.21,
+        "MX1": 9.31,
+        "OAS1": 15.28,
+        "RLIG1": 28.38,
+        "RTCB": 116.81,
+        "STAT1": 185.53,
+        "VPS4A": 56.58
+      },
+      "exposure": {
+        "unique_gene_frags": 15571640,
+        "cohort1_high_support_frags": 12180349,
+        "cohort1_high_support_reads": 25098240,
+        "cohort1_pct_of_unique_frags": 78.22,
+        "cohort2_all_common_frags": 15555832,
+        "cohort2_all_common_reads": 32103120,
+        "cohort2_pct_of_unique_frags": 99.9
+      }
+    },
+    {
+      "condition": "MITD1si1",
+      "opaque_id": "L1",
+      "run_accession": "SRR12504980",
+      "experiment_accession": "SRX8996159",
+      "total_paired_spots": 23992782,
+      "total_reads": 47985564,
+      "total_bases": 7197834600,
+      "read_length_bp": 150,
+      "mate_sync_mismatches": 0,
+      "r1_gc_pct": 50.43,
+      "r2_gc_pct": 50.5,
+      "r1_mean_q_c1_c75_c150": [
+        36.28,
+        36.05,
+        35.43
+      ],
+      "r2_mean_q_c1_c75_c150": [
+        36.14,
+        35.75,
+        35.03
+      ],
+      "phred_alphabet_nonzero_bins": [
+        2,
+        11,
+        25,
+        37
+      ],
+      "phred_score_histogram": {
+        "2": 50310,
+        "11": 174709693,
+        "25": 307100499,
+        "37": 6715974098
+      },
+      "adapter_truseq_reads": 309863,
+      "primer_smartseq2_ispcr_reads": 1,
+      "primer_smartseq2_tso_reads": 0,
+      "adapter_nextera_reads": 1,
+      "insert_size_p01_median_p99": [
+        162,
+        301,
+        564
+      ],
+      "canon_duplication_rate": 0.2414,
+      "strand_fr_fraction": 0.4963,
+      "mycoplasma_hyorhinis": {
+        "pairs_ge2_probes": 5824,
+        "pair_rpm": 242.74,
+        "reads_ge2_probes": 11530,
+        "read_rpm": 240.28,
+        "both_mates_pair_rpm": 237.82
+      },
+      "mitd1_expression": {
+        "whole_gene_unique_frags": 337,
+        "whole_gene_rpm": 18.0,
+        "spliced_exons_1_to_7_hits": 1325,
+        "spliced_exons_1_to_7_rpm": 70.76,
+        "spliced_exons_residual_pct_vs_nc": 29.4,
+        "spliced_exons_residual_pct_vs_blank": 33.3
+      },
+      "confounder_marker_rpm": {
+        "ACTB": 5312.24,
+        "CHMP2A": 48.76,
+        "CHMP4B": 193.22,
+        "GAPDH": 4309.72,
+        "IFIT1": 41.01,
+        "IFIT2": 49.24,
+        "IFIT3": 80.05,
+        "ISG15": 55.75,
+        "IST1": 154.82,
+        "MITD1": 18.0,
+        "MKI67": 287.64,
+        "MRPL30": 39.63,
+        "MX1": 6.89,
+        "OAS1": 12.44,
+        "RLIG1": 29.21,
+        "RTCB": 110.12,
+        "STAT1": 148.73,
+        "VPS4A": 59.97
+      },
+      "exposure": {
+        "unique_gene_frags": 18724886,
+        "cohort1_high_support_frags": 14665936,
+        "cohort1_high_support_reads": 30296355,
+        "cohort1_pct_of_unique_frags": 78.32,
+        "cohort2_all_common_frags": 18706122,
+        "cohort2_all_common_reads": 38712678,
+        "cohort2_pct_of_unique_frags": 99.9
+      }
+    },
+    {
+      "condition": "MITD1si2",
+      "opaque_id": "L3",
+      "run_accession": "SRR12504979",
+      "experiment_accession": "SRX8996160",
+      "total_paired_spots": 20425719,
+      "total_reads": 40851438,
+      "total_bases": 6127715700,
+      "read_length_bp": 150,
+      "mate_sync_mismatches": 0,
+      "r1_gc_pct": 50.32,
+      "r2_gc_pct": 50.42,
+      "r1_mean_q_c1_c75_c150": [
+        36.28,
+        36.05,
+        35.43
+      ],
+      "r2_mean_q_c1_c75_c150": [
+        35.51,
+        35.27,
+        34.46
+      ],
+      "phred_alphabet_nonzero_bins": [
+        2,
+        11,
+        25,
+        37
+      ],
+      "phred_score_histogram": {
+        "2": 42666,
+        "11": 186055718,
+        "25": 303442778,
+        "37": 5638174538
+      },
+      "adapter_truseq_reads": 205239,
+      "primer_smartseq2_ispcr_reads": 0,
+      "primer_smartseq2_tso_reads": 0,
+      "adapter_nextera_reads": 0,
+      "insert_size_p01_median_p99": [
+        161,
+        297,
+        552
+      ],
+      "canon_duplication_rate": 0.2168,
+      "strand_fr_fraction": 0.4946,
+      "mycoplasma_hyorhinis": {
+        "pairs_ge2_probes": 6459,
+        "pair_rpm": 316.22,
+        "reads_ge2_probes": 12719,
+        "read_rpm": 311.35,
+        "both_mates_pair_rpm": 306.48
+      },
+      "mitd1_expression": {
+        "whole_gene_unique_frags": 255,
+        "whole_gene_rpm": 15.99,
+        "spliced_exons_1_to_7_hits": 820,
+        "spliced_exons_1_to_7_rpm": 51.43,
+        "spliced_exons_residual_pct_vs_nc": 21.3,
+        "spliced_exons_residual_pct_vs_blank": 24.2
+      },
+      "confounder_marker_rpm": {
+        "ACTB": 5313.0,
+        "CHMP2A": 49.8,
+        "CHMP4B": 199.53,
+        "GAPDH": 4323.45,
+        "IFIT1": 31.68,
+        "IFIT2": 45.29,
+        "IFIT3": 78.41,
+        "ISG15": 54.01,
+        "IST1": 152.86,
+        "MITD1": 15.99,
+        "MKI67": 338.03,
+        "MRPL30": 35.0,
+        "MX1": 6.08,
+        "OAS1": 11.04,
+        "RLIG1": 26.53,
+        "RTCB": 106.57,
+        "STAT1": 148.78,
+        "VPS4A": 56.08
+      },
+      "exposure": {
+        "unique_gene_frags": 15942590,
+        "cohort1_high_support_frags": 12521053,
+        "cohort1_high_support_reads": 25780359,
+        "cohort1_pct_of_unique_frags": 78.54,
+        "cohort2_all_common_frags": 15926382,
+        "cohort2_all_common_reads": 32850806,
+        "cohort2_pct_of_unique_frags": 99.9
+      }
+    },
+    {
+      "condition": "MITD1si3",
+      "opaque_id": "L4",
+      "run_accession": "SRR12504978",
+      "experiment_accession": "SRX8996161",
+      "total_paired_spots": 23119620,
+      "total_reads": 46239240,
+      "total_bases": 6935886000,
+      "read_length_bp": 150,
+      "mate_sync_mismatches": 0,
+      "r1_gc_pct": 49.43,
+      "r2_gc_pct": 49.58,
+      "r1_mean_q_c1_c75_c150": [
+        36.29,
+        36.06,
+        35.43
+      ],
+      "r2_mean_q_c1_c75_c150": [
+        35.93,
+        35.53,
+        34.76
+      ],
+      "phred_alphabet_nonzero_bins": [
+        2,
+        11,
+        25,
+        37
+      ],
+      "phred_score_histogram": {
+        "2": 49393,
+        "11": 187243895,
+        "25": 316738098,
+        "37": 6431854614
+      },
+      "adapter_truseq_reads": 212547,
+      "primer_smartseq2_ispcr_reads": 1,
+      "primer_smartseq2_tso_reads": 1,
+      "adapter_nextera_reads": 0,
+      "insert_size_p01_median_p99": [
+        162,
+        299,
+        555
+      ],
+      "canon_duplication_rate": 0.2536,
+      "strand_fr_fraction": 0.4951,
+      "mycoplasma_hyorhinis": {
+        "pairs_ge2_probes": 9906,
+        "pair_rpm": 428.47,
+        "reads_ge2_probes": 19540,
+        "read_rpm": 422.58,
+        "both_mates_pair_rpm": 416.7
+      },
+      "mitd1_expression": {
+        "whole_gene_unique_frags": 425,
+        "whole_gene_rpm": 23.5,
+        "spliced_exons_1_to_7_hits": 1678,
+        "spliced_exons_1_to_7_rpm": 92.8,
+        "spliced_exons_residual_pct_vs_nc": 38.5,
+        "spliced_exons_residual_pct_vs_blank": 43.6
+      },
+      "confounder_marker_rpm": {
+        "ACTB": 4897.53,
+        "CHMP2A": 49.61,
+        "CHMP4B": 196.17,
+        "GAPDH": 3953.58,
+        "IFIT1": 59.73,
+        "IFIT2": 51.05,
+        "IFIT3": 93.08,
+        "ISG15": 60.5,
+        "IST1": 146.34,
+        "MITD1": 23.5,
+        "MKI67": 265.36,
+        "MRPL30": 42.25,
+        "MX1": 9.9,
+        "OAS1": 20.13,
+        "RLIG1": 28.92,
+        "RTCB": 108.68,
+        "STAT1": 210.71,
+        "VPS4A": 55.97
+      },
+      "exposure": {
+        "unique_gene_frags": 18081351,
+        "cohort1_high_support_frags": 14130815,
+        "cohort1_high_support_reads": 29131073,
+        "cohort1_pct_of_unique_frags": 78.15,
+        "cohort2_all_common_frags": 18062649,
+        "cohort2_all_common_reads": 37294300,
+        "cohort2_pct_of_unique_frags": 99.9
+      }
+    }
+  ],
+  "commercial_fastq_qc_100k_pair_preflight": {
+    "workflow_id": "sequence.fastq-qc.v2",
+    "docs_path": "/docs/modules/sequence/fastq-qc/",
+    "runs_verified": 5,
+    "samples": [
+      {
+        "job_name": "fastq_qc_BLANK_SRR12504982",
+        "pairs_sampled": 100000,
+        "reads_sampled": 200000,
+        "bases_sampled": 30000000,
+        "r1_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r2_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r1_effective_phred": 26.987,
+        "r2_effective_phred": 25.825,
+        "r1_mean_phred": 35.991,
+        "r2_mean_phred": 35.691,
+        "bases_lt_q20": 748351,
+        "bases_lt_q30": 2023193,
+        "reads_with_homopolymer_ge6": 37014,
+        "adapter_panel_exact_k19_matched_pairs": 116,
+        "adapter_panel_exact_k19_ambiguous_pairs": 561
+      },
+      {
+        "job_name": "fastq_qc_NC_SRR12504981",
+        "pairs_sampled": 100000,
+        "reads_sampled": 200000,
+        "bases_sampled": 30000000,
+        "r1_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r2_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r1_effective_phred": 27.026,
+        "r2_effective_phred": 25.591,
+        "r1_mean_phred": 36.0,
+        "r2_mean_phred": 35.613,
+        "bases_lt_q20": 771623,
+        "bases_lt_q30": 2083026,
+        "reads_with_homopolymer_ge6": 37558,
+        "adapter_panel_exact_k19_matched_pairs": 111,
+        "adapter_panel_exact_k19_ambiguous_pairs": 538
+      },
+      {
+        "job_name": "fastq_qc_MITD1si1_SRR12504980",
+        "pairs_sampled": 100000,
+        "reads_sampled": 200000,
+        "bases_sampled": 30000000,
+        "r1_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r2_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r1_effective_phred": 27.059,
+        "r2_effective_phred": 26.264,
+        "r1_mean_phred": 36.008,
+        "r2_mean_phred": 35.816,
+        "bases_lt_q20": 696208,
+        "bases_lt_q30": 1906750,
+        "reads_with_homopolymer_ge6": 36778,
+        "adapter_panel_exact_k19_matched_pairs": 91,
+        "adapter_panel_exact_k19_ambiguous_pairs": 442
+      },
+      {
+        "job_name": "fastq_qc_MITD1si2_SRR12504979",
+        "pairs_sampled": 100000,
+        "reads_sampled": 200000,
+        "bases_sampled": 30000000,
+        "r1_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r2_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r1_effective_phred": 27.1,
+        "r2_effective_phred": 24.687,
+        "r1_mean_phred": 36.019,
+        "r2_mean_phred": 35.3,
+        "bases_lt_q20": 881005,
+        "bases_lt_q30": 2323698,
+        "reads_with_homopolymer_ge6": 36233,
+        "adapter_panel_exact_k19_matched_pairs": 90,
+        "adapter_panel_exact_k19_ambiguous_pairs": 313
+      },
+      {
+        "job_name": "fastq_qc_MITD1si3_SRR12504978",
+        "pairs_sampled": 100000,
+        "reads_sampled": 200000,
+        "bases_sampled": 30000000,
+        "r1_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r2_length_bp_min_max": [
+          150,
+          150
+        ],
+        "r1_effective_phred": 27.109,
+        "r2_effective_phred": 25.449,
+        "r1_mean_phred": 36.022,
+        "r2_mean_phred": 35.572,
+        "bases_lt_q20": 780764,
+        "bases_lt_q30": 2096633,
+        "reads_with_homopolymer_ge6": 38254,
+        "adapter_panel_exact_k19_matched_pairs": 80,
+        "adapter_panel_exact_k19_ambiguous_pairs": 261
+      }
+    ],
+    "execution_mode": "local_model_conditional"
+  },
+  "ifit1_ranking_summary": {
+    "ifit1_rpm_by_condition": {
+      "BLANK": 30.12,
+      "NC": 64.16,
+      "MITD1si1": 41.01,
+      "MITD1si2": 31.68,
+      "MITD1si3": 59.73
+    },
+    "overall_leader": {
+      "condition": "NC",
+      "rpm": 64.16
+    },
+    "knockdown_leader": {
+      "condition": "MITD1si3",
+      "rpm": 59.73
+    },
+    "note": "IFIT1 is highest overall in NC (64.16 RPM), whereas MITD1si3 (59.73 RPM) is highest among the three MITD1 knockdowns (si1=41.01, si2=31.68, si3=59.73 RPM; BLANK=30.12 RPM)."
+  }
+}

@@ -1,0 +1,1033 @@
+{
+  "sgnex_k562_long_reads": {
+    "scope_note": "SG-NEx K562 direct-RNA (ERR6053089-3092; ONT SQK-RNA002 native RNA strand with optional companion cDNA synthesis step) vs direct-cDNA (ERR6053084-3088) tests whether [GT]|[AC] deletions occur on sequenced native RNA molecules; it does NOT test MITD1 dependence or T24 siRNA perturbation.",
+    "total_runs": 9,
+    "total_reads": 10439559,
+    "total_mapped_reads": 7996680,
+    "by_protocol": {
+      "directcDNA": {
+        "runs": 5,
+        "total_reads": 5880080,
+        "mapped_reads": 4422031,
+        "mapped_bases": 6089319187,
+        "raw_candidate_hits": 187965,
+        "ord_tx_dropped": 111952,
+        "grch38_exact_dropped": 292,
+        "grch38_mm1_dropped": 2551,
+        "surviving_h0_reads": 19716,
+        "surviving_h01_reads": 38213,
+        "h0_reads": {
+          "gtac": 404,
+          "acgt": 378,
+          "agct": 585,
+          "ctag": 972,
+          "nonmotif_gtac": 19312,
+          "gtac_per_M": 91.361,
+          "acgt_per_M": 85.481,
+          "nonmotif_per_M": 4367.224,
+          "gtac_share": 0.0205
+        },
+        "h0_distinct_sites_pooled": {
+          "all": 15382,
+          "gtac": 385,
+          "acgt": 355,
+          "agct": 546,
+          "ctag": 919,
+          "gtac_per_M": 87.064,
+          "acgt_per_M": 80.28,
+          "gtac_share": 0.025,
+          "gtac_over_acgt_ratio": 1.085
+        },
+        "h01_distinct_sites_pooled": {
+          "all": 28961,
+          "gtac": 2036,
+          "acgt": 1845,
+          "agct": 2538,
+          "ctag": 3357,
+          "gtac_per_M": 460.422,
+          "acgt_per_M": 417.229,
+          "gtac_over_acgt_ratio": 1.104
+        },
+        "per_run_site_sums_anthropic_style": {
+          "h0_sites_gtac_sum": 397,
+          "h0_sites_acgt_sum": 365,
+          "h0_sites_all_sum": 16065,
+          "h01_sites_gtac_sum": 2079,
+          "h01_sites_acgt_sum": 1916,
+          "h01_sites_agct_sum": 2613,
+          "h01_sites_ctag_sum": 3465,
+          "h01_sites_all_sum": 30325
+        },
+        "stringent_hp_le3_q_ge15_sites": {
+          "h0_all": 10432,
+          "h0_gtac": 327,
+          "h0_acgt": 261,
+          "h01_all": 20073,
+          "h01_gtac": 1678,
+          "h01_acgt": 1462
+        },
+        "gap_10_200_h0": {
+          "reads_gtac": 387,
+          "reads_nonmotif": 17298,
+          "reads_gtac_per_M": 87.516,
+          "reads_nonmotif_per_M": 3911.777,
+          "sites_gtac": 368,
+          "sites_nonmotif": 14067,
+          "sites_gtac_per_M": 83.22,
+          "sites_nonmotif_per_M": 3181.117
+        }
+      },
+      "directRNA": {
+        "runs": 4,
+        "total_reads": 4559479,
+        "mapped_reads": 3574649,
+        "mapped_bases": 3184273033,
+        "raw_candidate_hits": 49710,
+        "ord_tx_dropped": 30039,
+        "grch38_exact_dropped": 106,
+        "grch38_mm1_dropped": 698,
+        "surviving_h0_reads": 6247,
+        "surviving_h01_reads": 11336,
+        "h0_reads": {
+          "gtac": 156,
+          "acgt": 66,
+          "agct": 35,
+          "ctag": 86,
+          "nonmotif_gtac": 6091,
+          "gtac_per_M": 43.641,
+          "acgt_per_M": 18.463,
+          "nonmotif_per_M": 1703.944,
+          "gtac_share": 0.025
+        },
+        "h0_distinct_sites_pooled": {
+          "all": 2953,
+          "gtac": 152,
+          "acgt": 28,
+          "agct": 27,
+          "ctag": 68,
+          "gtac_per_M": 42.522,
+          "acgt_per_M": 7.833,
+          "gtac_share": 0.0515,
+          "gtac_over_acgt_ratio": 5.429
+        },
+        "h01_distinct_sites_pooled": {
+          "all": 5089,
+          "gtac": 451,
+          "acgt": 164,
+          "agct": 183,
+          "ctag": 251,
+          "gtac_per_M": 126.166,
+          "acgt_per_M": 45.879,
+          "gtac_over_acgt_ratio": 2.75
+        },
+        "per_run_site_sums_anthropic_style": {
+          "h0_sites_gtac_sum": 155,
+          "h0_sites_acgt_sum": 38,
+          "h0_sites_all_sum": 3450,
+          "h01_sites_gtac_sum": 478,
+          "h01_sites_acgt_sum": 197,
+          "h01_sites_agct_sum": 198,
+          "h01_sites_ctag_sum": 276,
+          "h01_sites_all_sum": 6028
+        },
+        "stringent_hp_le3_q_ge15_sites": {
+          "h0_all": 1676,
+          "h0_gtac": 134,
+          "h0_acgt": 23,
+          "h01_all": 2895,
+          "h01_gtac": 389,
+          "h01_acgt": 127
+        },
+        "gap_10_200_h0": {
+          "reads_gtac": 143,
+          "reads_nonmotif": 4809,
+          "reads_gtac_per_M": 40.004,
+          "reads_nonmotif_per_M": 1345.307,
+          "sites_gtac": 141,
+          "sites_nonmotif": 2496,
+          "sites_gtac_per_M": 39.444,
+          "sites_nonmotif_per_M": 698.25
+        }
+      }
+    },
+    "rt_inflation_dcDNA_over_dRNA": {
+      "h0_reads_gtac_dcDNA_over_dRNA": 2.093,
+      "h0_reads_nonmotif_dcDNA_over_dRNA": 2.563,
+      "h0_sites_gtac_dcDNA_over_dRNA": 2.048,
+      "h0_sites_acgt_dcDNA_over_dRNA": 10.249,
+      "h01_sites_gtac_dcDNA_over_dRNA": 3.649,
+      "gap10_200_h0_sites_gtac_dcDNA_over_dRNA": 2.11,
+      "gap10_200_h0_sites_nonmotif_dcDNA_over_dRNA": 4.556
+    },
+    "per_run_summary": [
+      {
+        "run_id": "ERR6053084",
+        "protocol": "directcDNA",
+        "total_reads": 2403750,
+        "mapped_reads": 1797115,
+        "h0_gtac_sites": 103,
+        "h0_acgt_sites": 190,
+        "h01_gtac_sites": 903,
+        "h01_acgt_sites": 1062
+      },
+      {
+        "run_id": "ERR6053085",
+        "protocol": "directcDNA",
+        "total_reads": 326683,
+        "mapped_reads": 206987,
+        "h0_gtac_sites": 15,
+        "h0_acgt_sites": 30,
+        "h01_gtac_sites": 109,
+        "h01_acgt_sites": 131
+      },
+      {
+        "run_id": "ERR6053086",
+        "protocol": "directcDNA",
+        "total_reads": 280202,
+        "mapped_reads": 182014,
+        "h0_gtac_sites": 7,
+        "h0_acgt_sites": 10,
+        "h01_gtac_sites": 43,
+        "h01_acgt_sites": 53
+      },
+      {
+        "run_id": "ERR6053087",
+        "protocol": "directcDNA",
+        "total_reads": 543425,
+        "mapped_reads": 429544,
+        "h0_gtac_sites": 36,
+        "h0_acgt_sites": 17,
+        "h01_gtac_sites": 155,
+        "h01_acgt_sites": 101
+      },
+      {
+        "run_id": "ERR6053088",
+        "protocol": "directcDNA",
+        "total_reads": 2326020,
+        "mapped_reads": 1806371,
+        "h0_gtac_sites": 236,
+        "h0_acgt_sites": 118,
+        "h01_gtac_sites": 869,
+        "h01_acgt_sites": 569
+      },
+      {
+        "run_id": "ERR6053089",
+        "protocol": "directRNA",
+        "total_reads": 695205,
+        "mapped_reads": 561940,
+        "h0_gtac_sites": 8,
+        "h0_acgt_sites": 8,
+        "h01_gtac_sites": 53,
+        "h01_acgt_sites": 34
+      },
+      {
+        "run_id": "ERR6053090",
+        "protocol": "directRNA",
+        "total_reads": 1165595,
+        "mapped_reads": 909247,
+        "h0_gtac_sites": 58,
+        "h0_acgt_sites": 9,
+        "h01_gtac_sites": 163,
+        "h01_acgt_sites": 58
+      },
+      {
+        "run_id": "ERR6053091",
+        "protocol": "directRNA",
+        "total_reads": 1073887,
+        "mapped_reads": 843025,
+        "h0_gtac_sites": 49,
+        "h0_acgt_sites": 9,
+        "h01_gtac_sites": 137,
+        "h01_acgt_sites": 46
+      },
+      {
+        "run_id": "ERR6053092",
+        "protocol": "directRNA",
+        "total_reads": 1624792,
+        "mapped_reads": 1260437,
+        "h0_gtac_sites": 40,
+        "h0_acgt_sites": 12,
+        "h01_gtac_sites": 125,
+        "h01_acgt_sites": 59
+      }
+    ],
+    "methodology_clarifications": {
+      "protocol_clarification": "ONT SQK-RNA002 direct-RNA sequencing optionally includes a reverse-transcription step that synthesizes a complementary cDNA strand to improve RNA secondary-structure threading, while ONLY the native RNA strand passes through the nanopore and is sequenced. We therefore describe direct-RNA strictly as sequencing native unamplified RNA molecules rather than claiming an absence of companion reverse transcription.",
+      "anthropic_comparison_clarification": "Our stringent direct-RNA h=0-1 count (389 vs 127 at dist>=5) is independent supporting evidence from SG-NEx K562 direct-RNA, NOT established as identical sites or identical control definitions to Anthropic's 388 vs 111.",
+      "rt_fold_clarification": "The 10.25x (at dist>=5) direct-cDNA vs direct-RNA reverse-control ([AC]|[GT]) per-M-read fold difference is reported strictly as a descriptive cross-protocol comparison."
+    },
+    "rev2_harmonized_dist_gt_5_s3": {
+      "dropped_at_min_splice_dist_eq_5": {
+        "pre_grch38_total_h0": 386,
+        "total_h0": 385,
+        "directcDNA_h0": 319,
+        "pre_grch38_total_h1": 461,
+        "total_h1": 461,
+        "directcDNA_h1": 422,
+        "directcDNA_h1_gtac": 32,
+        "directcDNA_h1_acgt": 22,
+        "directcDNA_h0_acgt": 6,
+        "directcDNA_h0_gtac": 11,
+        "directRNA_h0": 66,
+        "directRNA_h1": 39,
+        "directRNA_h1_gtac": 4,
+        "directRNA_h1_acgt": 2,
+        "directRNA_h0_gtac": 5,
+        "directRNA_h0_acgt": 4
+      },
+      "directRNA_pooled_union": {
+        "h0_t": 147,
+        "h0_r": 25,
+        "h0_t_over_r": 5.88,
+        "h01_t": 442,
+        "h01_r": 159,
+        "h01_t_over_r": 2.7799,
+        "strict01_t": 381,
+        "strict01_r": 122
+      },
+      "directRNA_within_run_summed": {
+        "dist_ge_5_h0_t": 155,
+        "dist_ge_5_h0_r": 38,
+        "dist_ge_5_h0_t_over_r": 4.0789,
+        "dist_gt_5_h0_t": 150,
+        "dist_gt_5_h0_r": 34,
+        "dist_gt_5_h0_t_over_r": 4.4118,
+        "dist_gt_5_h01_t": 469,
+        "dist_gt_5_h01_r": 191
+      },
+      "directRNA_recurrence_ge2_runs": {
+        "dist_ge_5_target": "2/152",
+        "dist_ge_5_reverse": "6/28",
+        "dist_gt_5_target": "2/147",
+        "dist_gt_5_reverse": "5/25",
+        "dist_gt_5_target_genes": [
+          "FTH1",
+          "RPL7"
+        ],
+        "dist_ge_5_reverse_genes": [
+          "MT-CO1",
+          "HMGA1",
+          "S100A6 (sp=5)",
+          "KRT18",
+          "BLVRB (19 reads)",
+          "RPSA"
+        ]
+      },
+      "directcDNA_rep2_technical_split_grouped": {
+        "replicate2_runs": [
+          "ERR6053085",
+          "ERR6053086"
+        ],
+        "bio_replicates": {
+          "directRNA_replicate1": {
+            "n_runs": 1,
+            "total_reads": 695205,
+            "mapped_reads": 561940,
+            "h0_all": 550,
+            "h0_t": 8,
+            "h0_r": 8,
+            "h0_t_over_r": 1.0,
+            "h0_t_per_M": 14.236,
+            "h0_r_per_M": 14.236,
+            "h01_t": 53,
+            "h01_r": 34,
+            "h01_t_over_r": 1.5588
+          },
+          "directRNA_replicate4": {
+            "n_runs": 1,
+            "total_reads": 1165595,
+            "mapped_reads": 909247,
+            "h0_all": 963,
+            "h0_t": 56,
+            "h0_r": 8,
+            "h0_t_over_r": 7.0,
+            "h0_t_per_M": 61.589,
+            "h0_r_per_M": 8.798,
+            "h01_t": 158,
+            "h01_r": 55,
+            "h01_t_over_r": 2.8727
+          },
+          "directRNA_replicate5": {
+            "n_runs": 1,
+            "total_reads": 1073887,
+            "mapped_reads": 843025,
+            "h0_all": 847,
+            "h0_t": 48,
+            "h0_r": 7,
+            "h0_t_over_r": 6.8571,
+            "h0_t_per_M": 56.938,
+            "h0_r_per_M": 8.303,
+            "h01_t": 135,
+            "h01_r": 44,
+            "h01_t_over_r": 3.0682
+          },
+          "directRNA_replicate6": {
+            "n_runs": 1,
+            "total_reads": 1624792,
+            "mapped_reads": 1260437,
+            "h0_all": 1030,
+            "h0_t": 38,
+            "h0_r": 11,
+            "h0_t_over_r": 3.4545,
+            "h0_t_per_M": 30.148,
+            "h0_r_per_M": 8.727,
+            "h01_t": 123,
+            "h01_r": 58,
+            "h01_t_over_r": 2.1207
+          },
+          "directcDNA_replicate1": {
+            "n_runs": 1,
+            "total_reads": 2403750,
+            "mapped_reads": 1797115,
+            "h0_all": 8448,
+            "h0_t": 102,
+            "h0_r": 188,
+            "h0_t_over_r": 0.5426,
+            "h0_t_per_M": 56.758,
+            "h0_r_per_M": 104.612,
+            "h01_t": 888,
+            "h01_r": 1047,
+            "h01_t_over_r": 0.8481
+          },
+          "directcDNA_replicate2": {
+            "n_runs": 2,
+            "total_reads": 606885,
+            "mapped_reads": 389001,
+            "h0_all": 1324,
+            "h0_t": 22,
+            "h0_r": 40,
+            "h0_t_over_r": 0.55,
+            "h0_t_per_M": 56.555,
+            "h0_r_per_M": 102.827,
+            "h01_t": 148,
+            "h01_r": 178,
+            "h01_t_over_r": 0.8315
+          },
+          "directcDNA_replicate3": {
+            "n_runs": 1,
+            "total_reads": 543425,
+            "mapped_reads": 429544,
+            "h0_all": 884,
+            "h0_t": 36,
+            "h0_r": 15,
+            "h0_t_over_r": 2.4,
+            "h0_t_per_M": 83.81,
+            "h0_r_per_M": 34.921,
+            "h01_t": 155,
+            "h01_r": 99,
+            "h01_t_over_r": 1.5657
+          },
+          "directcDNA_replicate4": {
+            "n_runs": 1,
+            "total_reads": 2326020,
+            "mapped_reads": 1806371,
+            "h0_all": 5086,
+            "h0_t": 226,
+            "h0_r": 116,
+            "h0_t_over_r": 1.9483,
+            "h0_t_per_M": 125.113,
+            "h0_r_per_M": 64.217,
+            "h01_t": 846,
+            "h01_r": 560,
+            "h01_t_over_r": 1.5107
+          }
+        },
+        "dist_gt_5_pooled_h0_t": 374,
+        "dist_gt_5_pooled_h0_r": 349,
+        "dist_gt_5_pooled_h0_t_over_r": 1.0716
+      }
+    },
+    "rev2_official_ena_verification_and_s3_diagnosis": {
+      "ena_runs_md5_verified_directly": [
+        "ERR6053087",
+        "ERR6053088",
+        "ERR6053089",
+        "ERR6053090",
+        "ERR6053091",
+        "ERR6053092"
+      ],
+      "s3_exact_ena_read_count_match": [
+        "ERR6053085",
+        "ERR6053086"
+      ],
+      "err6053084_documented_delta": {
+        "ena_read_count": 2308149,
+        "s3_read_count": 2403750,
+        "s3_minus_ena": 95601,
+        "status": "not_redownloaded_documented_delta"
+      },
+      "root_cause": "0.0% exact sequence-hash overlap on shared Nanopore UUIDs; AWS S3 (2024-10-16) holds newer Guppy re-basecalls (2020-09-07_rna_r9.4.1_minion_256_8f8fc47b for dRNA; 2021-05-17_dna_r9.4.1_minion_384_d37a2ab9 for dcDNA) whereas official ENA (2021-06-21) holds the original June 2021 older-Guppy basecalls.",
+      "err6053088_reconciliation": {
+        "ena_unique_uuids": 1920905,
+        "s3_unique_uuids": 2326020,
+        "shared_uuids": 1876388,
+        "shared_exact_seq_pct": 0.0,
+        "s3_only_barcode08_added": 449632,
+        "ena_only_dropped_or_reassigned": 44517,
+        "net_delta_exact": 405115,
+        "mean_q_lift_ena_to_s3": [
+          9.62,
+          16.663
+        ]
+      },
+      "err6053090_err6053091_delta": {
+        "err6053090_s3_only_reads": 29,
+        "err6053091_s3_only_reads": 40,
+        "s3_only_candidate_hits": 0,
+        "mean_q_lift_3090": [
+          7.012,
+          11.197
+        ],
+        "mean_q_lift_3091": [
+          6.975,
+          10.882
+        ]
+      },
+      "official_ena_pre_blast_dist_gt_5": {
+        "directRNA_total_reads": 4559410,
+        "directRNA_mapped_reads": 3214158,
+        "directRNA_pooled_h0_t": 122,
+        "directRNA_pooled_h0_r": 93,
+        "directRNA_pooled_h0_ratio": 1.3118,
+        "directRNA_per_run_h0_t_r": {
+          "ERR6053089": [
+            4,
+            5
+          ],
+          "ERR6053090": [
+            19,
+            10
+          ],
+          "ERR6053091": [
+            18,
+            6
+          ],
+          "ERR6053092": [
+            82,
+            81
+          ]
+        },
+        "directcDNA_pooled_h0_t": 237,
+        "directcDNA_pooled_h0_r": 308,
+        "directcDNA_pooled_h0_ratio": 0.7695
+      },
+      "reconciliation_scope_note": "ERR6053088 reconciles arithmetically (449,632 S3-only barcode08 reads minus 44,517 ENA-only reads = +405,115), whereas ERR6053084 retains a documented +95,601 read-count difference (S3 2,403,750 vs ENA 2,308,149) without direct ENA redownload; archive discrepancies are therefore not described as completely resolved."
+    },
+    "rev2_fullread_canonical_blast_dist_gt_5": {
+      "blastn_command": "blastn -task blastn -dust no -soft_masking false -num_threads 4 (T_del, GENCODE_v47, GRCh38_loci +/-50kb); blastn -task megablast -word_size 28 -reward 2 -penalty -3 -gapopen 5 -gapextend 2 -dust yes -num_threads 4 (supplementary genome-wide GRCh38_full on identical +2/-3/5/2 scoring scale)",
+      "parsimony_rule": "Penalizes the candidate >=10 nt deletion model T_del by the exact BLAST affine gap cost of a minimal 10-bp deletion (gapopen=5 + 10*gapextend=20 = 25 raw score points), so any intact annotated GENCODE v47 isoform or GRCh38 genomic/paralog sequence that spans the read junction contiguously (no >=10 nt gap) with S_ord > S_del - 25 (e.g. an annotated splice isoform plus a 1-4 bp Nanopore basecall indel) is reclassified as ordinary_better. Both parsimony-adjusted AND unpenalized (S_ord vs S_del) tables are reported.",
+      "s3_directRNA": {
+        "parsimony_pooled_target_sites": {
+          "retained": 126,
+          "unresolved": 14,
+          "ordinary_better": 7
+        },
+        "parsimony_pooled_reverse_sites": {
+          "ordinary_better": 13,
+          "unresolved": 4,
+          "retained": 8
+        },
+        "parsimony_pooled_target_reads": {
+          "retained": 128,
+          "unresolved": 14,
+          "ordinary_better": 9
+        },
+        "parsimony_pooled_reverse_reads": {
+          "ordinary_better": 47,
+          "unresolved": 5,
+          "retained": 10
+        },
+        "parsimony_reverse_reads_demoted_ordinary_pct": 75.8,
+        "parsimony_retained_t_over_r": 15.75,
+        "unpenalized_retained_t_r": [
+          126,
+          16
+        ],
+        "unpenalized_t_over_r": 7.875,
+        "per_run_parsimony_retained_t_r": {
+          "ERR6053089": [
+            7,
+            0
+          ],
+          "ERR6053090": [
+            45,
+            3
+          ],
+          "ERR6053091": [
+            43,
+            3
+          ],
+          "ERR6053092": [
+            32,
+            3
+          ]
+        },
+        "parsimony_gap_len_ladder": {
+          "gap_ge_10": {
+            "target_retained_sites": 126,
+            "reverse_retained_sites": 8,
+            "ratio": 15.75
+          },
+          "gap_ge_21": {
+            "target_retained_sites": 89,
+            "reverse_retained_sites": 1,
+            "ratio": 89.0
+          },
+          "gap_ge_31": {
+            "target_retained_sites": 68,
+            "reverse_retained_sites": 0,
+            "ratio": null
+          },
+          "gap_ge_51": {
+            "target_retained_sites": 46,
+            "reverse_retained_sites": 0,
+            "ratio": null
+          }
+        },
+        "parsimony_disjoint_gap_len_bins": {
+          "10_20_nt": {
+            "target": 37,
+            "reverse": 7
+          },
+          "21_30_nt": {
+            "target": 21,
+            "reverse": 1
+          },
+          "31_50_nt": {
+            "target": 22,
+            "reverse": 0
+          },
+          "ge_51_nt": {
+            "target": 46,
+            "reverse": 0
+          }
+        }
+      },
+      "official_ena_directRNA": {
+        "parsimony_pooled_target_sites": {
+          "retained": 103,
+          "ordinary_better": 6,
+          "unresolved": 12,
+          "tied": 1
+        },
+        "parsimony_pooled_reverse_sites": {
+          "retained": 79,
+          "ordinary_better": 10,
+          "unresolved": 4
+        },
+        "parsimony_retained_t_over_r": 1.3038,
+        "unpenalized_retained_t_r": [
+          106,
+          82
+        ],
+        "unpenalized_t_over_r": 1.2927,
+        "per_run_parsimony_retained_t_r": {
+          "ERR6053089": [
+            3,
+            2
+          ],
+          "ERR6053090": [
+            14,
+            3
+          ],
+          "ERR6053091": [
+            16,
+            2
+          ],
+          "ERR6053092": [
+            70,
+            72
+          ]
+        },
+        "err6053089_to_3091_pooled_retained_t_r": [
+          33,
+          7
+        ],
+        "err6053089_to_3091_ratio": 4.7143,
+        "err6053092_older_guppy_note": "Under the June-2021 ENA basecall, ERR6053092 yields 70/72 retained gap>=10 calls (and pooled ENA dRNA yields 48/63 in the disjoint 10-20 nt bin), compared with 32/3 on the October-2024 S3 re-basecall (37/7 in the disjoint 10-20 nt bin). Attributing individual short-gap calls to basecalling requires matched read-level comparison on shared UUIDs.",
+        "parsimony_gap_len_ladder": {
+          "gap_ge_10": {
+            "target_retained_sites": 103,
+            "reverse_retained_sites": 79,
+            "ratio": 1.3038
+          },
+          "gap_ge_21": {
+            "target_retained_sites": 55,
+            "reverse_retained_sites": 16,
+            "ratio": 3.4375
+          },
+          "gap_ge_31": {
+            "target_retained_sites": 36,
+            "reverse_retained_sites": 4,
+            "ratio": 9.0
+          },
+          "gap_ge_51": {
+            "target_retained_sites": 18,
+            "reverse_retained_sites": 1,
+            "ratio": 18.0
+          }
+        },
+        "parsimony_disjoint_gap_len_bins": {
+          "10_20_nt": {
+            "target": 48,
+            "reverse": 63
+          },
+          "21_30_nt": {
+            "target": 19,
+            "reverse": 12
+          },
+          "31_50_nt": {
+            "target": 18,
+            "reverse": 3
+          },
+          "ge_51_nt": {
+            "target": 18,
+            "reverse": 1
+          }
+        }
+      },
+      "processing_comparison_note": "AWS S3 newer-Guppy (126/8 = 15.75x) and official ENA older-Guppy (103/79 = 1.30x) are alternative basecall processings of substantially shared Nanopore molecules (not independent biological replication) and are presented side by side.",
+      "frozen_candidates_summary": {
+        "total_frozen_full_length_drna_candidates": 25,
+        "retained_candidates": 21,
+        "ordinary_better_controls": 4,
+        "breakdown_by_archive_motif_class": {
+          "s3_target_retained": 8,
+          "s3_reverse_retained": 3,
+          "s3_reverse_ordinary_better": 2,
+          "ena_target_retained": 8,
+          "ena_reverse_retained": 2,
+          "ena_reverse_ordinary_better": 2
+        },
+        "label_note": "The 25 frozen direct-RNA records in inputs/sgnex_and_ercc_frozen_reads.jsonl are 25 frozen candidates (21 retained + 4 ordinary_better controls), NOT 25 retained scars."
+      }
+    }
+  },
+  "ercc92_srp576915_control": {
+    "runs_audited": 4,
+    "pooled_counts": {
+      "ord_ercc": 994842,
+      "ord_human": 24997807,
+      "ercc_h0_gtac_r": 0,
+      "ercc_h0_tot_r": 11,
+      "ercc_h0_acgt_r": 0,
+      "ercc_h01_gtac_r": 0,
+      "ercc_h01_tot_r": 13,
+      "ercc_h01_acgt_r": 0,
+      "ercc_h012_gtac_r": 0,
+      "ercc_h012_tot_r": 31,
+      "ercc_h012_acgt_r": 9,
+      "hum_h0_gtac_r": 103600,
+      "hum_h0_tot_r": 169027,
+      "hum_h0_acgt_r": 31,
+      "hum_h01_gtac_r": 242720,
+      "hum_h01_tot_r": 352420,
+      "hum_h01_acgt_r": 8242,
+      "hum_h012_gtac_r": 339039,
+      "hum_h012_tot_r": 465704,
+      "hum_h012_acgt_r": 33350,
+      "expected_ercc_h0_gtac_from_human": 654.4857496824437,
+      "expected_ercc_h01_gtac_from_human": 1538.1290325678383,
+      "expected_ercc_h012_gtac_from_human": 2135.892381151579
+    },
+    "pooled_distinct_sites_h0_sum": {
+      "ercc_h0_gtac_sites": 0,
+      "human_h0_gtac_sites": 57192,
+      "human_h0_acgt_sites": 17,
+      "human_gtac_over_acgt_site_enrichment": 3364.2
+    },
+    "pooled_rates_and_tests": {
+      "ercc_h0_gtac_per_M": 0.0,
+      "human_h0_gtac_per_M": 4144.364,
+      "ercc_h01_gtac_per_M": 0.0,
+      "human_h01_gtac_per_M": 9709.652,
+      "ercc_h012_gtac_per_M": 0.0,
+      "human_h012_gtac_per_M": 13562.75,
+      "ercc_h01_acgt_per_M": 0.0,
+      "human_h01_acgt_per_M": 329.709,
+      "fold_human_over_ercc_h0_gtac": 4144363543.57,
+      "fold_human_over_ercc_h01_gtac": 9709651730.65,
+      "poisson_p_ercc_h01_vs_expected": 0.0,
+      "ercc_h01_gtac_share": 0.0,
+      "human_h01_gtac_share": 0.6887
+    },
+    "exact_poisson_log10_p_zero_given_expected_h0": -284.24,
+    "per_run": [
+      {
+        "run_id": "SRR33003641",
+        "ord_ercc_reads": 120995,
+        "ord_human_reads": 23471047,
+        "ercc_h0_gtac_sites": 0,
+        "ercc_h0_gtac_reads": 0,
+        "ercc_h012_gtac_reads": 0,
+        "human_h0_gtac_sites": 57137,
+        "human_h0_acgt_sites": 16,
+        "human_h0_gtac_reads": 103423,
+        "human_h01_gtac_reads": 242303
+      },
+      {
+        "run_id": "SRR33003665",
+        "ord_ercc_reads": 626507,
+        "ord_human_reads": 872493,
+        "ercc_h0_gtac_sites": 0,
+        "ercc_h0_gtac_reads": 0,
+        "ercc_h012_gtac_reads": 0,
+        "human_h0_gtac_sites": 49,
+        "human_h0_acgt_sites": 0,
+        "human_h0_gtac_reads": 156,
+        "human_h01_gtac_reads": 377
+      },
+      {
+        "run_id": "SRR33003773",
+        "ord_ercc_reads": 181829,
+        "ord_human_reads": 217815,
+        "ercc_h0_gtac_sites": 0,
+        "ercc_h0_gtac_reads": 0,
+        "ercc_h012_gtac_reads": 0,
+        "human_h0_gtac_sites": 2,
+        "human_h0_acgt_sites": 0,
+        "human_h0_gtac_reads": 9,
+        "human_h01_gtac_reads": 18
+      },
+      {
+        "run_id": "SRR33003788",
+        "ord_ercc_reads": 65511,
+        "ord_human_reads": 436452,
+        "ercc_h0_gtac_sites": 0,
+        "ercc_h0_gtac_reads": 0,
+        "ercc_h012_gtac_reads": 0,
+        "human_h0_gtac_sites": 4,
+        "human_h0_acgt_sites": 1,
+        "human_h0_gtac_reads": 12,
+        "human_h01_gtac_reads": 22
+      }
+    ],
+    "total_frozen_ercc_deletion_reads_all_h": 126,
+    "scope_note": "Under the assay filters, ERCC92 synthetic spike-ins (0/994,842 h=0-2 [GT]|[AC] scars; 3.01/M one-sided 95% upper bound; 121.33 expected and 3.43/M upper bound after dropping SRR33003641) disfavor the specified human-rate transfer model, without excluding sequence-, structure-, or modification-dependent artifacts or identifying the cause of every longer-repeat deletion.",
+    "rev2_upper95_and_srr33003641_leverage": {
+      "one_sided_95pct_poisson_upper_bound_per_M_ord": 3.011264,
+      "one_sided_95pct_poisson_upper_bound_rounded": 3.01,
+      "srr33003641_human_h0_share_pct": 99.8292,
+      "srr33003641_expected_h0_share_pct": 81.4614,
+      "dropping_srr33003641": {
+        "remaining_libraries": [
+          "SRR33003665",
+          "SRR33003773",
+          "SRR33003788"
+        ],
+        "remaining_ord_ercc_reads": 873847,
+        "remaining_human_h0_gtac_reads": 177,
+        "remaining_expected_ercc_h0": 121.332462,
+        "remaining_expected_ercc_h01": 289.038973,
+        "remaining_expected_ercc_h012": 391.033635,
+        "remaining_one_sided_95pct_upper_bound_per_M_ord": 3.428211,
+        "remaining_log10_poisson_p_zero_h0": -52.694
+      },
+      "ercc92_splice_junctions": 0,
+      "ercc92_invariant_under_dist_gt_5": true,
+      "scope_qualification": "Our ERCC92 audit covers 4 SRP576915 libraries (994,842 exact ordinary ERCC92 reads) under exact ordinary-read denominators, which is narrower in library breadth than Anthropic's 51-library ERCC survey and heavily weighted by SRR33003641 (PABPC1-POND-293T poly-A, 103,423/103,600 human h=0 hits and 533.15/654.49 expected ERCC h=0 hits). Even after excluding SRR33003641, the remaining 3 cell-free libraries still carry 121.33 expected ERCC h=0 hits under the transferred-rate model vs 0 observed across 873,847 ordinary ERCC reads (upper 95% bound 3.43/M; pooled 3.01/M)."
+    }
+  },
+  "k562_perturbseq_sensitivity": {
+    "dataset": {
+      "bioproject": "PRJNA831566",
+      "study": "Replogle et al. 2022 (Cell 185:2559-2575, PMC9380471)",
+      "total_ena_runs": 7883,
+      "total_compressed_fastq_tib": 14.545,
+      "total_compressed_fastq_tb_decimal": 15.99,
+      "raw_rescan_status": "infeasible_locally_14_55_tib_raw_archive",
+      "library_architecture": "10x Genomics 3' scRNA-seq (Perturb-seq) with Replogle dual-sgRNA direct-capture constructs (dCas9-BFP-KRAB CRISPRi). Notice two critical structural dependencies: (1) 3'-biased short reads sample only the 3' end of poly-A transcripts, giving low scar exposure (E=9.0 total expected scars across MITD1-targeted K562 cells); (2) knockdown strength depends on dual-guide construct efficacy and target engagement in K562 (EvoMeter reported Replogle GWPS processed MITD1 self-expression Z = -0.493 with 0 DEGs; Anthropic did not disclose K562 MITD1 residual mRNA % in #322)."
+    },
+    "observed_counts": {
+      "k_obs": 7,
+      "E_nominal": 9.0,
+      "observed_rate_ratio": 0.777778
+    },
+    "nominal_poisson": {
+      "null_E9_p_le_7": 0.32389696431289616,
+      "null_E9_p_ge_7": 0.793219160140013,
+      "null_E9_p_eq_7": 0.1171161244529091,
+      "drop_4x_lam2.25_p_ge_7": 0.008372071558560578,
+      "drop_4x_lam2.25_p_le_7": 0.9977329121036775,
+      "garwood_95ci_lambda": [
+        2.814363,
+        14.422675
+      ],
+      "garwood_95ci_rate_ratio": [
+        0.312707,
+        1.602519
+      ],
+      "exact_one_sided_0.05_min_lambda": 3.285316,
+      "exact_one_sided_0.05_max_fold_drop_consistent": 2.7395,
+      "exact_one_sided_0.01_min_lambda": 2.330213,
+      "exact_one_sided_0.01_max_fold_drop_consistent": 3.8623,
+      "strict_alpha_0.05_rejection_threshold_k": 3,
+      "strict_alpha_0.05_actual_size": 0.021226
+    },
+    "power_at_e9": {
+      "1.5": {
+        "lambda": 6.0,
+        "power_at_k_le_3_alpha_0.0212": 0.15120388277664784,
+        "prob_obs_ge_7": 0.3936972175874088
+      },
+      "2.0": {
+        "lambda": 4.5,
+        "power_at_k_le_3_alpha_0.0212": 0.34229595583459105,
+        "prob_obs_ge_7": 0.1689494212745884
+      },
+      "3.0": {
+        "lambda": 3.0,
+        "power_at_k_le_3_alpha_0.0212": 0.6472318887822313,
+        "prob_obs_ge_7": 0.033508535308841216
+      },
+      "4.0": {
+        "lambda": 2.25,
+        "power_at_k_le_3_alpha_0.0212": 0.8094331073774425,
+        "prob_obs_ge_7": 0.008372071558560578
+      },
+      "5.0": {
+        "lambda": 1.8,
+        "power_at_k_le_3_alpha_0.0212": 0.8912916052907945,
+        "prob_obs_ge_7": 0.002569449625682362
+      },
+      "6.0": {
+        "lambda": 1.5,
+        "power_at_k_le_3_alpha_0.0212": 0.9343575456215499,
+        "prob_obs_ge_7": 0.0009259919135246427
+      },
+      "8.0": {
+        "lambda": 1.125,
+        "power_at_k_le_3_alpha_0.0212": 0.972372184949276,
+        "prob_obs_ge_7": 0.00017047665572886124
+      }
+    },
+    "nb_overdispersion_at_e9_4x_drop": {
+      "phi=0.0": {
+        "p_le": 0.9977329121036775,
+        "p_ge": 0.008372071558560578,
+        "p_eq": 0.00610498366223817
+      },
+      "phi=0.05": {
+        "p_le": 0.9958515220198371,
+        "p_ge": 0.012583010085004537,
+        "p_eq": 0.008434532104841597
+      },
+      "phi=0.1": {
+        "p_le": 0.9935520356219032,
+        "p_ge": 0.01705002158624622,
+        "p_eq": 0.010602057208149386
+      },
+      "phi=0.25": {
+        "p_le": 0.9852391404845369,
+        "p_ge": 0.03053764960783957,
+        "p_eq": 0.01577679009237643
+      },
+      "phi=0.5": {
+        "p_le": 0.9705974632146465,
+        "p_ge": 0.05005287812156887,
+        "p_eq": 0.020650341336215385
+      },
+      "phi=1.0": {
+        "p_le": 0.9472292511587289,
+        "p_ge": 0.07622441499294712,
+        "p_eq": 0.02345366615167604
+      }
+    },
+    "nb_overdispersion_at_e9_3x_drop": {
+      "phi=0.0": {
+        "p_le": 0.9880954961436426,
+        "p_ge": 0.033508535308841216,
+        "p_eq": 0.02160403145248382
+      },
+      "phi=0.05": {
+        "p_le": 0.9813531485048641,
+        "p_ge": 0.04446297279548833,
+        "p_eq": 0.025816121300352456
+      },
+      "phi=0.1": {
+        "p_le": 0.974406576349086,
+        "p_ge": 0.054516056080580286,
+        "p_eq": 0.02892263242966624
+      },
+      "phi=0.25": {
+        "p_le": 0.9547973023090802,
+        "p_ge": 0.07918020810382581,
+        "p_eq": 0.03397751041290599
+      },
+      "phi=0.5": {
+        "p_le": 0.929456128,
+        "p_ge": 0.10637568,
+        "p_eq": 0.03583180799999999
+      },
+      "phi=1.0": {
+        "p_le": 0.8998870849609375,
+        "p_ge": 0.13348388671875,
+        "p_eq": 0.0333709716796875
+      }
+    },
+    "partial_knockdown_attenuation_grid": [
+      {
+        "f_full_ko": 4.0,
+        "residual_activity_frac": 0.1,
+        "effective_rate_ratio": 0.325,
+        "effective_fold_drop": 3.0769,
+        "mu": 2.925,
+        "poisson_p_ge_7": 0.02986838821254408,
+        "nb_phi0.25_p_ge_7": 0.07333113451166606
+      },
+      {
+        "f_full_ko": 4.0,
+        "residual_activity_frac": 0.25,
+        "effective_rate_ratio": 0.4375,
+        "effective_fold_drop": 2.2857,
+        "mu": 3.9375,
+        "poisson_p_ge_7": 0.1042640180685908,
+        "nb_phi0.25_p_ge_7": 0.16549212939517227
+      },
+      {
+        "f_full_ko": 4.0,
+        "residual_activity_frac": 0.4,
+        "effective_rate_ratio": 0.55,
+        "effective_fold_drop": 1.8182,
+        "mu": 4.95,
+        "poisson_p_ge_7": 0.23054256000870632,
+        "nb_phi0.25_p_ge_7": 0.27259052821524815
+      },
+      {
+        "f_full_ko": 4.0,
+        "residual_activity_frac": 0.5,
+        "effective_rate_ratio": 0.625,
+        "effective_fold_drop": 1.6,
+        "mu": 5.625,
+        "poisson_p_ge_7": 0.3337055824162931,
+        "nb_phi0.25_p_ge_7": 0.3439971892825524
+      },
+      {
+        "f_full_ko": 4.0,
+        "residual_activity_frac": 0.7,
+        "effective_rate_ratio": 0.775,
+        "effective_fold_drop": 1.2903,
+        "mu": 6.975,
+        "poisson_p_ge_7": 0.5465572625494344,
+        "nb_phi0.25_p_ge_7": 0.4747767288310265
+      }
+    ],
+    "interpretation": "Under exact Poisson sampling at E=9.0, k=7 is consistent with no effect (P(X<=7|9)=0.32390) and rejects an unattenuated 4x drop (P(X>=7|2.25)=0.00837; Garwood 95% RR CI [0.3127, 1.6025]; max one-sided 0.05 fold-drop 2.74x). Under NB overdispersion, P(X>=7|2.25) rises to 0.05005 (phi=0.50) and 0.07622 (phi=1.00). In a strictly hypothetical 50% residual-activity sensitivity illustration (noting Replogle GWPS Z=-0.493 is a standardized expression Z-score and NOT % residual protein activity), a 4x full-KO effect attenuates to mu=5.625 (P(X>=7)=0.333706). Comparing non-MITD1 knockdowns with similarly large drops remains a priority comparator.",
+    "hypothetical_sensitivity_framing": {
+      "status": "hypothetical_sensitivity_analysis_only",
+      "example_50pct_residual_activity_for_4x_full_effect": {
+        "effective_fold_drop": 1.6,
+        "mu": 5.625,
+        "poisson_p_ge_7": 0.333706
+      },
+      "z_score_caveat": "EvoMeter's reported Replogle GWPS processed MITD1 self-expression Z-score (-0.493) is a standardized expression Z-score across perturbations and CANNOT be read as a direct percentage of residual MITD1 protein or enzymatic activity. The 50% residual-activity scenario is strictly a hypothetical sensitivity illustration, not an empirical measurement of K562 protein knockdown.",
+      "priority_comparator_note": "Anthropic did not report K562 residual MITD1 mRNA/protein depletion or benchmark against non-MITD1 CRISPRi knockdowns in Replogle 2022 that show similarly large drops or low counts; comparing non-MITD1 knockdowns with similarly large expression/scar shifts is a priority control before treating K562 Perturb-seq (7 vs 9.0) as decisive either way."
+    },
+    "mechanism_scope_note": "Genetic rescue (siRNA-resistant WT vs pocket-mutant MITD1) tests MITD1 dependence and specificity; establishing direct endoribonuclease catalysis requires separate biochemical evidence."
+  },
+  "bounded_secondary_scope_notes": {
+    "cattle_lys247gln": "Not raw-rescanned locally; Anthropic disclosed 1/4 cattle study non-replication and MRPL30 linkage; EvoMeter reported flat scar CPM (211-269), disordered C-tail neutrality (ESM-FEL omega_e=1.019), and LD r=+0.756 with MRPL30:665:C>T.",
+    "drosophila_412_and_dgrp": "Not raw-rescanned locally; Anthropic disclosed shared 412 haplotype linkage and 40x wild-type CR34335 variance; EvoMeter confirmed both the 3L linkage confound and independent DGRP pocket-adjacent Tyr178Cys/Ser replication (p=2.54e-4).",
+    "amniote_his127": "Anthropic already disclosed that the 29-species independent subset failed null (147/200 random evolutionary histories >= score); EvoMeter corroborated with HyPhy RELAX (K=0.881, p=0.1245)."
+  }
+}

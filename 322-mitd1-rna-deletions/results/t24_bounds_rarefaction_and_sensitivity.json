@@ -1,0 +1,2308 @@
+{
+  "exact_bounds_cohort1_frags": {
+    "M3_h0_ordinary_only": [
+      {
+        "pair": "MITD1si1_vs_BLANK",
+        "c_l_u_d": [
+          130,
+          155,
+          12577692
+        ],
+        "k_l_u_d": [
+          14,
+          25,
+          14665936
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "24877021562500/2882244154683",
+          "1057022375000/92975617893"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "24877021562500/2882244154683",
+          "1057022375000/92975617893"
+        ]
+      },
+      {
+        "pair": "MITD1si1_vs_NC",
+        "c_l_u_d": [
+          243,
+          309,
+          12180349
+        ],
+        "k_l_u_d": [
+          14,
+          25,
+          14665936
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "203707107687500/11164763680729",
+          "272578083625000/11164763680729"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "203707107687500/11164763680729",
+          "272578083625000/11164763680729"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_BLANK",
+        "c_l_u_d": [
+          130,
+          155,
+          12577692
+        ],
+        "k_l_u_d": [
+          15,
+          19,
+          12521053
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "347190185500000/39371487037419",
+          "14129821250000/1270047968949"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "347190185500000/39371487037419",
+          "14129821250000/1270047968949"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_NC",
+        "c_l_u_d": [
+          243,
+          309,
+          12180349
+        ],
+        "k_l_u_d": [
+          15,
+          19,
+          12521053
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "2811189248000000/152510795387497",
+          "3686300142000000/152510795387497"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "2811189248000000/152510795387497",
+          "3686300142000000/152510795387497"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_BLANK",
+        "c_l_u_d": [
+          130,
+          155,
+          12577692
+        ],
+        "k_l_u_d": [
+          31,
+          40,
+          14130815
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "66694913500000/8886651938949",
+          "2903819150000/286666191579"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "66694913500000/8886651938949",
+          "2903819150000/286666191579"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_NC",
+        "c_l_u_d": [
+          243,
+          309,
+          12180349
+        ],
+        "k_l_u_d": [
+          31,
+          40,
+          14130815
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "589314817000000/34423651670887",
+          "797766203200000/34423651670887"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "589314817000000/34423651670887",
+          "797766203200000/34423651670887"
+        ]
+      }
+    ],
+    "M2_h02_shift_only_clean_pair": [
+      {
+        "pair": "MITD1si1_vs_BLANK",
+        "c_l_u_d": [
+          155,
+          1670,
+          12577692
+        ],
+        "k_l_u_d": [
+          25,
+          1456,
+          14665936
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-8084626750000/92975617893",
+          "377776106562500/2882244154683"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-7216106687500/92975617893",
+          "350851984625000/2882244154683"
+        ]
+      },
+      {
+        "pair": "MITD1si1_vs_NC",
+        "c_l_u_d": [
+          309,
+          2002,
+          12180349
+        ],
+        "k_l_u_d": [
+          25,
+          1456,
+          14665936
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-825175870000000/11164763680729",
+          "1816043446687500/11164763680729"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-730016893437500/11164763680729",
+          "1720884470125000/11164763680729"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_BLANK",
+        "c_l_u_d": [
+          155,
+          1670,
+          12577692
+        ],
+        "k_l_u_d": [
+          19,
+          1154,
+          12521053
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-101402365750000/1270047968949",
+          "5167795590500000/39371487037419"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-909049442000000/13123829012473",
+          "4751470578250000/39371487037419"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_NC",
+        "c_l_u_d": [
+          309,
+          2002,
+          12180349
+        ],
+        "k_l_u_d": [
+          19,
+          1154,
+          12521053
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-10187117369000000/152510795387497",
+          "24835721475000000/152510795387497"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-8701114791000000/152510795387497",
+          "23349718897000000/152510795387497"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_BLANK",
+        "c_l_u_d": [
+          155,
+          1670,
+          12577692
+        ],
+        "k_l_u_d": [
+          40,
+          1345,
+          14130815
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-23752773250000/286666191579",
+          "1154767668500000/8886651938949"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-21257521450000/286666191579",
+          "1077414862700000/8886651938949"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_NC",
+        "c_l_u_d": [
+          309,
+          2002,
+          12180349
+        ],
+        "k_l_u_d": [
+          40,
+          1345,
+          14130815
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-2403229514000000/34423651670887",
+          "5560535534000000/34423651670887"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-2120645417200000/34423651670887",
+          "5277951437200000/34423651670887"
+        ]
+      }
+    ],
+    "M1_h02_shift_plus_ordinary": [
+      {
+        "pair": "MITD1si1_vs_BLANK",
+        "c_l_u_d": [
+          130,
+          1672,
+          12577692
+        ],
+        "k_l_u_d": [
+          14,
+          1457,
+          14665936
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-256548836937500/2882244154683",
+          "380396207875000/2882244154683"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-229428188562500/2882244154683",
+          "353275559500000/2882244154683"
+        ]
+      },
+      {
+        "pair": "MITD1si1_vs_NC",
+        "c_l_u_d": [
+          243,
+          2003,
+          12180349
+        ],
+        "k_l_u_d": [
+          14,
+          1457,
+          14665936
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-886434127812500/11164763680729",
+          "1825334057625000/11164763680729"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-790513879437500/11164763680729",
+          "1729413809250000/11164763680729"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_BLANK",
+        "c_l_u_d": [
+          130,
+          1672,
+          12577692
+        ],
+        "k_l_u_d": [
+          15,
+          1154,
+          12521053
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-3221729919500000/39371487037419",
+          "5186633809000000/39371487037419"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-2805404907250000/39371487037419",
+          "1590102932250000/13123829012473"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_NC",
+        "c_l_u_d": [
+          243,
+          2003,
+          12180349
+        ],
+        "k_l_u_d": [
+          15,
+          1154,
+          12521053
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-11013506867000000/152510795387497",
+          "24896963924000000/152510795387497"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-9527504289000000/152510795387497",
+          "23410961346000000/152510795387497"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_BLANK",
+        "c_l_u_d": [
+          130,
+          1672,
+          12577692
+        ],
+        "k_l_u_d": [
+          31,
+          1346,
+          14130815
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-754628374100000/8886651938949",
+          "1161840711400000/8886651938949"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-677275568300000/8886651938949",
+          "1084487905600000/8886651938949"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_NC",
+        "c_l_u_d": [
+          243,
+          2003,
+          12180349
+        ],
+        "k_l_u_d": [
+          31,
+          1346,
+          14130815
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-2592192341800000/34423651670887",
+          "5585286325200000/34423651670887"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-2307172175200000/34423651670887",
+          "5300266158600000/34423651670887"
+        ]
+      }
+    ]
+  },
+  "exact_bounds_cohort1_reads": {
+    "M3_h0_ordinary_only": [
+      {
+        "pair": "MITD1si1_vs_BLANK",
+        "c_l_u_d": [
+          130,
+          155,
+          25941689
+        ],
+        "k_l_u_d": [
+          14,
+          25,
+          30296355
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "657996785000000/157187723848719",
+          "866550275800000/157187723848719"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "657996785000000/157187723848719",
+          "866550275800000/157187723848719"
+        ]
+      },
+      {
+        "pair": "MITD1si1_vs_NC",
+        "c_l_u_d": [
+          243,
+          309,
+          25098240
+        ],
+        "k_l_u_d": [
+          14,
+          25,
+          30296355
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "73843840625/8337556896",
+          "98796034375/8337556896"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "73843840625/8337556896",
+          "98796034375/8337556896"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_BLANK",
+        "c_l_u_d": [
+          130,
+          155,
+          25941689
+        ],
+        "k_l_u_d": [
+          15,
+          19,
+          25780359
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "150450241000000/35199266078229",
+          "1202276770000000/222928685162117"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "150450241000000/35199266078229",
+          "1202276770000000/222928685162117"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_NC",
+        "c_l_u_d": [
+          243,
+          309,
+          25098240
+        ],
+        "k_l_u_d": [
+          15,
+          19,
+          25780359
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "317311440625/35473773984",
+          "138699878125/11824591328"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "317311440625/35473773984",
+          "138699878125/11824591328"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_BLANK",
+        "c_l_u_d": [
+          130,
+          155,
+          25941689
+        ],
+        "k_l_u_d": [
+          31,
+          40,
+          29131073
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "2749371930000000/755709236002297",
+          "3711123956000000/755709236002297"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "2749371930000000/755709236002297",
+          "3711123956000000/755709236002297"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_NC",
+        "c_l_u_d": [
+          243,
+          309,
+          25098240
+        ],
+        "k_l_u_d": [
+          31,
+          40,
+          29131073
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "6328042853125/761602772512",
+          "8566100121875/761602772512"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "6328042853125/761602772512",
+          "8566100121875/761602772512"
+        ]
+      }
+    ],
+    "M1_M2_h02_status": "6/6 undecided across all contrasts (range [-43.08, +79.34] / M reads)"
+  },
+  "exact_bounds_cohort2_frags": {
+    "M3_h0_ordinary_only": [
+      {
+        "pair": "MITD1si1_vs_BLANK",
+        "c_l_u_d": [
+          174,
+          239,
+          16086760
+        ],
+        "k_l_u_d": [
+          22,
+          41,
+          18706122
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "32441350850000/3761511189309",
+          "51460680475000/3761511189309"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "10947839950000/1253837063103",
+          "17019503825000/1253837063103"
+        ]
+      },
+      {
+        "pair": "MITD1si1_vs_NC",
+        "c_l_u_d": [
+          309,
+          526,
+          15555832
+        ],
+        "k_l_u_d": [
+          22,
+          41,
+          18706122
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "321400161625000/18186830700219",
+          "593574491750000/18186830700219"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "321400161625000/18186830700219",
+          "593574491750000/18186830700219"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_BLANK",
+        "c_l_u_d": [
+          174,
+          239,
+          16086760
+        ],
+        "k_l_u_d": [
+          26,
+          31,
+          15926382
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "1670956550000/188385209487",
+          "2491286425000/188385209487"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "1670956550000/188385209487",
+          "2491286425000/188385209487"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_NC",
+        "c_l_u_d": [
+          309,
+          526,
+          15555832
+        ],
+        "k_l_u_d": [
+          26,
+          31,
+          15926382
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "277438827875000/15484257672489",
+          "498301581250000/15484257672489"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "277438827875000/15484257672489",
+          "498301581250000/15484257672489"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_BLANK",
+        "c_l_u_d": [
+          174,
+          239,
+          16086760
+        ],
+        "k_l_u_d": [
+          43,
+          58,
+          18062649
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "55246721150000/7264237485681",
+          "90631060775000/7264237485681"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "56051059150000/7264237485681",
+          "9980746975000/807137498409"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_NC",
+        "c_l_u_d": [
+          309,
+          526,
+          15555832
+        ],
+        "k_l_u_d": [
+          43,
+          58,
+          18062649
+        ],
+        "outer": "strictly_lower",
+        "outer_exact_per_M": [
+          "584890035625000/35122441664871",
+          "1104006574750000/35122441664871"
+        ],
+        "shared": "strictly_lower",
+        "shared_exact_per_M": [
+          "584890035625000/35122441664871",
+          "1104006574750000/35122441664871"
+        ]
+      }
+    ],
+    "M2_h02_shift_only_clean_pair": [
+      {
+        "pair": "MITD1si1_vs_BLANK",
+        "c_l_u_d": [
+          239,
+          4157,
+          16086760
+        ],
+        "k_l_u_d": [
+          39,
+          2939,
+          18706122
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-535102806025000/3761511189309",
+          "321391522975000/1253837063103"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-455473344025000/3761511189309",
+          "294848368975000/1253837063103"
+        ]
+      },
+      {
+        "pair": "MITD1si1_vs_NC",
+        "c_l_u_d": [
+          526,
+          3712,
+          15555832
+        ],
+        "k_l_u_d": [
+          39,
+          2939,
+          18706122
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-2242448129750000/18186830700219",
+          "49447160500000/209044031037"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-2014944086750000/18186830700219",
+          "46832171500000/209044031037"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_BLANK",
+        "c_l_u_d": [
+          239,
+          4157,
+          16086760
+        ],
+        "k_l_u_d": [
+          31,
+          3019,
+          15926382
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-32911414075000/188385209487",
+          "48314176775000/188385209487"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-25978753675000/188385209487",
+          "41381516375000/188385209487"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_NC",
+        "c_l_u_d": [
+          526,
+          3712,
+          15555832
+        ],
+        "k_l_u_d": [
+          31,
+          3019,
+          15926382
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-2411611242250000/15484257672489",
+          "126371765500000/533939919741"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-2195774073250000/15484257672489",
+          "118929104500000/533939919741"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_BLANK",
+        "c_l_u_d": [
+          239,
+          4157,
+          16086760
+        ],
+        "k_l_u_d": [
+          57,
+          2719,
+          18062649
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-985573183225000/7264237485681",
+          "618079054775000/2421412495227"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-258815101075000/2421412495227",
+          "1645109284325000/7264237485681"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_NC",
+        "c_l_u_d": [
+          526,
+          3712,
+          15555832
+        ],
+        "k_l_u_d": [
+          57,
+          2719,
+          18062649
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-4099419229250000/35122441664871",
+          "95060159000000/403706226033"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-373606854250000/3902493518319",
+          "259768148000000/1211118678099"
+        ]
+      }
+    ],
+    "M1_h02_shift_plus_ordinary": [
+      {
+        "pair": "MITD1si1_vs_BLANK",
+        "c_l_u_d": [
+          174,
+          4177,
+          16086760
+        ],
+        "k_l_u_d": [
+          22,
+          2957,
+          18706122
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-553921051150000/3761511189309",
+          "972269535925000/3761511189309"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-471074237150000/3761511189309",
+          "889422721925000/3761511189309"
+        ]
+      },
+      {
+        "pair": "MITD1si1_vs_NC",
+        "c_l_u_d": [
+          309,
+          3720,
+          15555832
+        ],
+        "k_l_u_d": [
+          22,
+          2957,
+          18706122
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-2513650220375000/18186830700219",
+          "4327784096000000/18186830700219"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-2283229458875000/18186830700219",
+          "4097363334500000/18186830700219"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_BLANK",
+        "c_l_u_d": [
+          174,
+          4177,
+          16086760
+        ],
+        "k_l_u_d": [
+          26,
+          3034,
+          15926382
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-33850028950000/188385209487",
+          "48607530775000/188385209487"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-26788552225000/188385209487",
+          "41546054050000/188385209487"
+        ]
+      },
+      {
+        "pair": "MITD1si2_vs_NC",
+        "c_l_u_d": [
+          309,
+          3720,
+          15555832
+        ],
+        "k_l_u_d": [
+          26,
+          3034,
+          15926382
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-2642196390625000/15484257672489",
+          "3677605588000000/15484257672489"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-47442226375000/303612895539",
+          "67744367500000/303612895539"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_BLANK",
+        "c_l_u_d": [
+          174,
+          4177,
+          16086760
+        ],
+        "k_l_u_d": [
+          43,
+          2733,
+          18062649
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-340185117950000/2421412495227",
+          "1868898854825000/7264237485681"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-268599035950000/2421412495227",
+          "1654140608825000/7264237485681"
+        ]
+      },
+      {
+        "pair": "MITD1si3_vs_NC",
+        "c_l_u_d": [
+          309,
+          3720,
+          15555832
+        ],
+        "k_l_u_d": [
+          43,
+          2733,
+          18062649
+        ],
+        "outer": "undecided",
+        "outer_exact_per_M": [
+          "-1538863763125000/11707480554957",
+          "8315519188000000/35122441664871"
+        ],
+        "shared": "undecided",
+        "shared_exact_per_M": [
+          "-3866022395375000/35122441664871",
+          "229240918000000/1064316414087"
+        ]
+      }
+    ]
+  },
+  "m3_h0_ambiguity_decomposition_note": "In Rev 1 exact 0-edit M3, 0/548 Cohort 1 h=0 [GT]|[AC] sites had an exact 0-edit ordinary transcriptome/genome/Mycoplasma fit; under Rev 2 <=2-edit same-spot joint and BLAST+ adjudication (549 sites), 17/549 sites are non-retained (all already j2=0, including 8/25 MITD1si1 AHNAK 1-edit tandem-repeat sites) and the 115 non-unique [0,1] sites split into 113 isoform_only (98.3%) plus 2 multi_locus.",
+  "rarefaction_and_gene_robustness": {
+    "common_depth_min_frags": 12180349,
+    "whole_cohort_rarefaction_h0_per_M": {
+      "BLANK": {
+        "N_frags": 12577692,
+        "n_target": 12180349,
+        "raw_sites": 155,
+        "rarefied_sites": 150.841,
+        "rarefied_per_M_frags": 12.3839
+      },
+      "NC": {
+        "N_frags": 12180349,
+        "n_target": 12180349,
+        "raw_sites": 309,
+        "rarefied_sites": 309.0,
+        "rarefied_per_M_frags": 25.3687
+      },
+      "MITD1si1": {
+        "N_frags": 14665936,
+        "n_target": 12180349,
+        "raw_sites": 25,
+        "rarefied_sites": 21.755,
+        "rarefied_per_M_frags": 1.786
+      },
+      "MITD1si2": {
+        "N_frags": 12521053,
+        "n_target": 12180349,
+        "raw_sites": 19,
+        "rarefied_sites": 18.563,
+        "rarefied_per_M_frags": 1.524
+      },
+      "MITD1si3": {
+        "N_frags": 14130815,
+        "n_target": 12180349,
+        "raw_sites": 40,
+        "rarefied_sites": 34.955,
+        "rarefied_per_M_frags": 2.8698
+      }
+    },
+    "within_gene_rarefaction_h0_per_M": {
+      "BLANK": {
+        "within_gene_rarefied_sites": 141.334,
+        "within_gene_rarefied_per_M": 12.1414
+      },
+      "NC": {
+        "within_gene_rarefied_sites": 300.706,
+        "within_gene_rarefied_per_M": 25.8324
+      },
+      "MITD1si1": {
+        "within_gene_rarefied_sites": 20.863,
+        "within_gene_rarefied_per_M": 1.7923
+      },
+      "MITD1si2": {
+        "within_gene_rarefied_sites": 18.392,
+        "within_gene_rarefied_per_M": 1.5799
+      },
+      "MITD1si3": {
+        "within_gene_rarefied_sites": 34.448,
+        "within_gene_rarefied_per_M": 2.9593
+      }
+    },
+    "common_gene_weight_standardized_h0_per_M": {
+      "BLANK": 11.9784,
+      "NC": 25.6969,
+      "MITD1si1": 1.6971,
+      "MITD1si2": 1.5617,
+      "MITD1si3": 2.916
+    },
+    "drop_top_genes_min_f_h0": {},
+    "nc_vs_blank_baseline_gap": {
+      "h0_target_clean": {
+        "NC_raw_per_M": 25.3687,
+        "BLANK_raw_per_M": 12.3234,
+        "NC_over_BLANK_raw": 2.0586,
+        "NC_over_BLANK_rarefied": 2.0485
+      },
+      "h02_target_any_clean": {
+        "NC_raw_per_M": 164.3631,
+        "BLANK_raw_per_M": 132.7748,
+        "NC_over_BLANK_raw": 1.2379,
+        "NC_over_BLANK_rarefied": 1.2291
+      },
+      "h02_target_left_clean": {
+        "NC_raw_per_M": 82.5921,
+        "BLANK_raw_per_M": 64.3997,
+        "NC_over_BLANK_raw": 1.2825,
+        "NC_over_BLANK_rarefied": 1.2737
+      },
+      "h02_target_right_clean": {
+        "NC_raw_per_M": 62.5598,
+        "BLANK_raw_per_M": 39.7529,
+        "NC_over_BLANK_raw": 1.5737,
+        "NC_over_BLANK_rarefied": 1.5635
+      },
+      "h0_nonmotif_clean": {
+        "NC_raw_per_M": 96.549,
+        "BLANK_raw_per_M": 89.0465,
+        "NC_over_BLANK_raw": 1.0843,
+        "NC_over_BLANK_rarefied": 1.0749
+      },
+      "h02_nonmotif_clean": {
+        "NC_raw_per_M": 462.9588,
+        "BLANK_raw_per_M": 452.7858,
+        "NC_over_BLANK_raw": 1.0225,
+        "NC_over_BLANK_rarefied": 1.014
+      },
+      "h02_alt2_clean": {
+        "NC_raw_per_M": 90.5557,
+        "BLANK_raw_per_M": 86.9794,
+        "NC_over_BLANK_raw": 1.0411,
+        "NC_over_BLANK_rarefied": 1.0329
+      },
+      "design_caveat": "The ~2.06x motif-specific NC vs BLANK baseline spread is an observed unreplicated (n=1/arm) difference; n=1/arm cannot identify lipid transfection or any specific cellular factor as its cause."
+    }
+  },
+  "sensitivity_grid_order": [
+    "BLANK",
+    "NC",
+    "MITD1si1",
+    "MITD1si2",
+    "MITD1si3"
+  ],
+  "sensitivity_grid": [
+    {
+      "regime": "primary_c1_L150_a15_sp5_d2plus",
+      "h0_clean": [
+        155,
+        309,
+        25,
+        19,
+        40
+      ],
+      "h0_per_M": [
+        12.3234,
+        25.3687,
+        1.7046,
+        1.5174,
+        2.8307
+      ],
+      "h02_clean": [
+        1670,
+        2002,
+        1456,
+        1154,
+        1345
+      ],
+      "min_f_h0": 4.3535,
+      "min_f_h02": 1.3374
+    },
+    {
+      "regime": "c2_all_common_L150_a15_sp5_d2+",
+      "h0_clean": [
+        239,
+        526,
+        39,
+        31,
+        57
+      ],
+      "h0_per_M": [
+        14.8569,
+        33.8137,
+        2.0849,
+        1.9465,
+        3.1557
+      ],
+      "h02_clean": [
+        4157,
+        3712,
+        2939,
+        3019,
+        2719
+      ],
+      "min_f_h0": 4.708,
+      "min_f_h02": 1.2588
+    },
+    {
+      "regime": "L125_3prime_trim_a15_sp5_d2+",
+      "h0_clean": [
+        148,
+        286,
+        13,
+        15,
+        39
+      ],
+      "h0_per_M": [
+        11.7669,
+        23.4804,
+        0.8864,
+        1.198,
+        2.7599
+      ],
+      "h02_clean": [
+        1504,
+        1822,
+        1284,
+        1030,
+        1234
+      ],
+      "min_f_h0": 4.2635,
+      "min_f_h02": 1.3658
+    },
+    {
+      "regime": "L100_3prime_trim_a15_sp5_d2+",
+      "h0_clean": [
+        115,
+        236,
+        14,
+        19,
+        25
+      ],
+      "h0_per_M": [
+        9.1432,
+        19.3755,
+        0.9546,
+        1.5174,
+        1.7692
+      ],
+      "h02_clean": [
+        1304,
+        1514,
+        1033,
+        860,
+        987
+      ],
+      "min_f_h0": 5.168,
+      "min_f_h02": 1.4719
+    },
+    {
+      "regime": "anchor12_L150_sp5_d2+",
+      "h0_clean": [
+        158,
+        324,
+        28,
+        22,
+        42
+      ],
+      "h0_per_M": [
+        12.5619,
+        26.6002,
+        1.9092,
+        1.757,
+        2.9722
+      ],
+      "h02_clean": [
+        1771,
+        2128,
+        1534,
+        1242,
+        1412
+      ],
+      "min_f_h0": 4.2265,
+      "min_f_h02": 1.3462
+    },
+    {
+      "regime": "anchor20_L150_sp5_d2+",
+      "h0_clean": [
+        146,
+        291,
+        15,
+        18,
+        38
+      ],
+      "h0_per_M": [
+        11.6079,
+        23.8909,
+        1.0228,
+        1.4376,
+        2.6892
+      ],
+      "h02_clean": [
+        1534,
+        1860,
+        1347,
+        1068,
+        1245
+      ],
+      "min_f_h0": 4.3165,
+      "min_f_h02": 1.3279
+    },
+    {
+      "regime": "splice_buf0_L150_a15_d2+",
+      "h0_clean": [
+        226,
+        388,
+        61,
+        34,
+        62
+      ],
+      "h0_per_M": [
+        17.9683,
+        31.8546,
+        4.1593,
+        2.7154,
+        4.3876
+      ],
+      "h02_clean": [
+        1966,
+        2342,
+        1652,
+        1344,
+        1579
+      ],
+      "min_f_h0": 4.0952,
+      "min_f_h02": 1.3877
+    },
+    {
+      "regime": "splice_buf10_L150_a15_d2+",
+      "h0_clean": [
+        140,
+        273,
+        22,
+        16,
+        35
+      ],
+      "h0_per_M": [
+        11.1308,
+        22.4132,
+        1.5001,
+        1.2778,
+        2.4769
+      ],
+      "h02_clean": [
+        1534,
+        1801,
+        1349,
+        1074,
+        1254
+      ],
+      "min_f_h0": 4.4938,
+      "min_f_h02": 1.3259
+    },
+    {
+      "regime": "pond_window_d10_200_L150_a15_sp5",
+      "h0_clean": [
+        119,
+        234,
+        14,
+        13,
+        24
+      ],
+      "h0_per_M": [
+        9.4612,
+        19.2113,
+        0.9546,
+        1.0383,
+        1.6984
+      ],
+      "h02_clean": [
+        565,
+        929,
+        293,
+        233,
+        281
+      ],
+      "min_f_h0": 5.5707,
+      "min_f_h02": 2.2485
+    },
+    {
+      "regime": "excl_canon_intron_dinuc_L150_a15_sp5",
+      "h0_clean": [
+        155,
+        309,
+        25,
+        19,
+        40
+      ],
+      "h0_per_M": [
+        12.3234,
+        25.3687,
+        1.7046,
+        1.5174,
+        2.8307
+      ],
+      "h02_clean": [
+        1655,
+        1983,
+        1432,
+        1143,
+        1325
+      ],
+      "min_f_h0": 4.3535,
+      "min_f_h02": 1.3476
+    },
+    {
+      "regime": "excl_all_ord_read_hits_L150_a15_sp5",
+      "h0_clean": [
+        155,
+        309,
+        25,
+        19,
+        40
+      ],
+      "h0_per_M": [
+        12.3234,
+        25.3687,
+        1.7046,
+        1.5174,
+        2.8307
+      ],
+      "h02_clean": [
+        1669,
+        2001,
+        1455,
+        1153,
+        1344
+      ],
+      "min_f_h0": 4.3535,
+      "min_f_h02": 1.3375
+    },
+    {
+      "regime": "allow_any_shift_anchor_splice_L150_a15_sp5",
+      "h0_clean": [
+        155,
+        309,
+        25,
+        19,
+        40
+      ],
+      "h0_per_M": [
+        12.3234,
+        25.3687,
+        1.7046,
+        1.5174,
+        2.8307
+      ],
+      "h02_clean": [
+        1754,
+        2126,
+        1542,
+        1239,
+        1416
+      ],
+      "min_f_h0": 4.3535,
+      "min_f_h02": 1.3263
+    },
+    {
+      "regime": "negative_control_1nt_dels_L150_a15_sp5",
+      "h0_clean": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "h0_per_M": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "h02_clean": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "min_f_h0": null,
+      "min_f_h02": null
+    }
+  ],
+  "approx_1edit_sensitivity_top200_genes": [
+    {
+      "condition": "BLANK",
+      "target_genes_count": 200,
+      "h0_target_01edit_sites": 65,
+      "h0_target_0edit_sites": 54,
+      "h0_target_1edit_only_sites": 13,
+      "h0_nonmotif_01edit_sites": 543,
+      "h1_target_01edit_sites": 146,
+      "h2_target_01edit_sites": 383
+    },
+    {
+      "condition": "NC",
+      "target_genes_count": 200,
+      "h0_target_01edit_sites": 136,
+      "h0_target_0edit_sites": 125,
+      "h0_target_1edit_only_sites": 15,
+      "h0_nonmotif_01edit_sites": 618,
+      "h1_target_01edit_sites": 236,
+      "h2_target_01edit_sites": 364
+    },
+    {
+      "condition": "MITD1si1",
+      "target_genes_count": 200,
+      "h0_target_01edit_sites": 26,
+      "h0_target_0edit_sites": 17,
+      "h0_target_1edit_only_sites": 9,
+      "h0_nonmotif_01edit_sites": 592,
+      "h1_target_01edit_sites": 70,
+      "h2_target_01edit_sites": 342
+    },
+    {
+      "condition": "MITD1si2",
+      "target_genes_count": 200,
+      "h0_target_01edit_sites": 10,
+      "h0_target_0edit_sites": 10,
+      "h0_target_1edit_only_sites": 0,
+      "h0_nonmotif_01edit_sites": 503,
+      "h1_target_01edit_sites": 52,
+      "h2_target_01edit_sites": 299
+    },
+    {
+      "condition": "MITD1si3",
+      "target_genes_count": 200,
+      "h0_target_01edit_sites": 24,
+      "h0_target_0edit_sites": 19,
+      "h0_target_1edit_only_sites": 6,
+      "h0_nonmotif_01edit_sites": 504,
+      "h1_target_01edit_sites": 75,
+      "h2_target_01edit_sites": 330
+    }
+  ],
+  "synthetic_recovery_calibration": {
+    "reads_per_site": 6,
+    "strata_count": 10,
+    "injected_per_stratum": 150,
+    "ordinary_negative_sites_per_run": 300,
+    "runs": {
+      "BLANK": {
+        "min_clean_recovery_across_10_strata": 1.0,
+        "max_clean_recovery_across_10_strata": 1.0,
+        "ordinary_negative_summary": {}
+      },
+      "NC": {
+        "min_clean_recovery_across_10_strata": 1.0,
+        "max_clean_recovery_across_10_strata": 1.0,
+        "ordinary_negative_summary": {}
+      },
+      "MITD1si1": {
+        "min_clean_recovery_across_10_strata": 1.0,
+        "max_clean_recovery_across_10_strata": 1.0,
+        "ordinary_negative_summary": {}
+      },
+      "MITD1si2": {
+        "min_clean_recovery_across_10_strata": 1.0,
+        "max_clean_recovery_across_10_strata": 1.0,
+        "ordinary_negative_summary": {}
+      },
+      "MITD1si3": {
+        "min_clean_recovery_across_10_strata": 1.0,
+        "max_clean_recovery_across_10_strata": 1.0,
+        "ordinary_negative_summary": {}
+      }
+    },
+    "control_scope_note": "Older Rev 1 6-read/site sanity check using 300 random ordinary transcriptome negative sites per run (NOT a paralog benchmark); superseded by rev2_hardened_single_spot_calibration (1 read/site, 3,500 synthetic hard negatives + 1,000 empirical negatives).",
+    "provenance_tier": "upstream_full_archive_or_external_tool"
+  },
+  "tier2_local_workflow_bounds": {
+    "execution_mode": "local_model_conditional",
+    "verified_local_executions_total": 22,
+    "workflow_breakdown_5_3_10_4": {
+      "sequence.fastq-qc.v2": 5,
+      "sequence.certified-compare.v1": 3,
+      "sequence.adjudicate-locus.v1": 10,
+      "sequence.paralog-molecule-support.v1": 4
+    },
+    "scope_separation_note": "The 5 h=0 locus adjudication examples (1 per arm: TPT1, SERINC3, RPS11, RPL4, SRRM2) are illustrative model-conditional cases kept strictly separate from the full 548/549-site Cohort 1 h=0 primary census.",
+    "pairwise_compare_t24_local": {
+      "workflow_id": "sequence.certified-compare.v1",
+      "docs_path": "/docs/modules/sequence/certified-compare/",
+      "pairs_evaluated": 16,
+      "summary": "h=0 short scars 150/150 locked (scores 273-293); h=1 (GIGYF2) and h=2 (CGGBP1, EEF1A1) expose 1- and 2-base uncertain query spans; PDXDC1/PDXDC2P-NPIPB14P read+mate pairs score 300 fully locked on paralog vs 292 on PDXDC1."
+    },
+    "adjudicate_locus_splice_vs_deletion": {
+      "workflow_id": "sequence.adjudicate-locus.v1",
+      "docs_path": "/docs/modules/sequence/adjudicate-locus/",
+      "cases_evaluated": 10,
+      "h0_examples_5": [
+        "pos_h0_NC_01 (TPT1, score=296, count=1)",
+        "pos_h0_BLANK_01 (SERINC3, 296, 1)",
+        "pos_h0_MITD1si1_01 (RPS11, 296, 1)",
+        "pos_h0_MITD1si2_01 (RPL4, 296, 1)",
+        "pos_h0_MITD1si3_01 (SRRM2, 296, 1)"
+      ],
+      "paralog_examples_2": [
+        "ord_pair_h2_NC_02 (PDXDC2P-NPIPB14P zero-jump 300 vs PDXDC1 1-jump 296 count=3)",
+        "ord_pair_h2_MITD1si1_01 (300 vs 296 count=3)"
+      ],
+      "mixed_shift_examples_3": [
+        "mixed_h1_NC_01 (GIGYF2 count=2)",
+        "mixed_h2_1m_NC_01 (CGGBP1 count=3)",
+        "mixed_h2_2m_NC_01 (EEF1A1 count=3)"
+      ]
+    },
+    "paralog_molecule_support_pdxdc1": {
+      "workflow_id": "sequence.paralog-molecule-support.v1",
+      "docs_path": "/docs/modules/sequence/paralog-molecule-support/",
+      "budget_0_pdxdc1_interval": [
+        0,
+        0
+      ],
+      "budget_0_paralog_interval": [
+        2,
+        2
+      ],
+      "budget_4_pdxdc1_interval": [
+        0,
+        1
+      ]
+    }
+  },
+  "rev2_restricted_h0_bounds": {
+    "post_hoc_window_note": "10-200 nt xs0 is a post-hoc length and non-exon-spanning restriction evaluated alongside the primary all-h=0 and 10-200 nt regimes.",
+    "rev1_m3_reproduction": {
+      "all": {
+        "lo_hi": {
+          "BLANK": [
+            130,
+            155
+          ],
+          "NC": [
+            243,
+            309
+          ],
+          "MITD1si1": [
+            14,
+            25
+          ],
+          "MITD1si2": [
+            15,
+            19
+          ],
+          "MITD1si3": [
+            31,
+            40
+          ]
+        },
+        "all_6_strictly_lower": true,
+        "min_lower_fold_BL_vs_si3": 3.651318,
+        "NC_vs_si1_lower_fold": 11.703515,
+        "point_fold_BL_vs_si3": 4.353494
+      },
+      "10_200": {
+        "lo_hi": {
+          "BLANK": [
+            105,
+            119
+          ],
+          "NC": [
+            203,
+            234
+          ],
+          "MITD1si1": [
+            11,
+            14
+          ],
+          "MITD1si2": [
+            10,
+            13
+          ],
+          "MITD1si3": [
+            19,
+            24
+          ]
+        },
+        "all_6_strictly_lower": true,
+        "min_lower_fold_BL_vs_si3": 4.915235,
+        "NC_vs_si1_lower_fold": 17.458947,
+        "point_fold_BL_vs_si3": 5.5706
+      },
+      "10_200_xs0": {
+        "lo_hi": {
+          "BLANK": [
+            91,
+            93
+          ],
+          "NC": [
+            178,
+            186
+          ],
+          "MITD1si1": [
+            8,
+            8
+          ],
+          "MITD1si2": [
+            10,
+            10
+          ],
+          "MITD1si3": [
+            18,
+            19
+          ]
+        },
+        "all_6_strictly_lower": true,
+        "min_lower_fold_BL_vs_si3": 5.380889,
+        "NC_vs_si1_lower_fold": 26.790454,
+        "point_fold_BL_vs_si3": 5.49915
+      },
+      "estimate_role": "rev1_exact_0edit_m3_lower_bound"
+    },
+    "rev2_m3_joint_ed2": {
+      "all": {
+        "lo_hi": {
+          "BLANK": [
+            105,
+            155
+          ],
+          "NC": [
+            196,
+            310
+          ],
+          "MITD1si1": [
+            13,
+            25
+          ],
+          "MITD1si2": [
+            10,
+            19
+          ],
+          "MITD1si3": [
+            24,
+            40
+          ]
+        },
+        "all_6_strictly_lower": true,
+        "min_lower_fold_BL_vs_si3": 2.949141,
+        "NC_vs_si1_lower_fold": 9.439872,
+        "point_fold_BL_vs_si3": 4.353494
+      },
+      "10_200": {
+        "lo_hi": {
+          "BLANK": [
+            86,
+            119
+          ],
+          "NC": [
+            165,
+            235
+          ],
+          "MITD1si1": [
+            10,
+            14
+          ],
+          "MITD1si2": [
+            8,
+            13
+          ],
+          "MITD1si3": [
+            15,
+            24
+          ]
+        },
+        "all_6_strictly_lower": true,
+        "min_lower_fold_BL_vs_si3": 4.025812,
+        "NC_vs_si1_lower_fold": 14.19077,
+        "point_fold_BL_vs_si3": 5.5706
+      },
+      "10_200_xs0": {
+        "lo_hi": {
+          "BLANK": [
+            73,
+            93
+          ],
+          "NC": [
+            146,
+            187
+          ],
+          "MITD1si1": [
+            7,
+            8
+          ],
+          "MITD1si2": [
+            8,
+            10
+          ],
+          "MITD1si3": [
+            14,
+            19
+          ]
+        },
+        "all_6_strictly_lower": true,
+        "min_lower_fold_BL_vs_si3": 4.316537,
+        "NC_vs_si1_lower_fold": 21.974192,
+        "point_fold_BL_vs_si3": 5.49915
+      },
+      "estimate_role": "conservative_m3_lower_bound_allowing_uncertain_calls"
+    },
+    "rev2_strict_ed2_point": {
+      "all": {
+        "lo_hi": {
+          "BLANK": [
+            105,
+            105
+          ],
+          "NC": [
+            196,
+            196
+          ],
+          "MITD1si1": [
+            13,
+            13
+          ],
+          "MITD1si2": [
+            10,
+            10
+          ],
+          "MITD1si3": [
+            24,
+            24
+          ]
+        },
+        "all_6_strictly_lower": true,
+        "min_lower_fold_BL_vs_si3": 4.915235,
+        "NC_vs_si1_lower_fold": 18.1536,
+        "point_fold_BL_vs_si3": 4.915235
+      },
+      "10_200": {
+        "lo_hi": {
+          "BLANK": [
+            86,
+            86
+          ],
+          "NC": [
+            165,
+            165
+          ],
+          "MITD1si1": [
+            10,
+            10
+          ],
+          "MITD1si2": [
+            8,
+            8
+          ],
+          "MITD1si3": [
+            15,
+            15
+          ]
+        },
+        "all_6_strictly_lower": true,
+        "min_lower_fold_BL_vs_si3": 6.441299,
+        "NC_vs_si1_lower_fold": 19.867078,
+        "point_fold_BL_vs_si3": 6.441299
+      },
+      "10_200_xs0": {
+        "lo_hi": {
+          "BLANK": [
+            73,
+            73
+          ],
+          "NC": [
+            146,
+            146
+          ],
+          "MITD1si1": [
+            7,
+            7
+          ],
+          "MITD1si2": [
+            8,
+            8
+          ],
+          "MITD1si3": [
+            14,
+            14
+          ]
+        },
+        "all_6_strictly_lower": true,
+        "min_lower_fold_BL_vs_si3": 5.858158,
+        "NC_vs_si1_lower_fold": 25.113363,
+        "point_fold_BL_vs_si3": 5.858158
+      },
+      "estimate_role": "strict_filter_point_estimate"
+    }
+  },
+  "rev2_common_rule_h02_and_context_ladder": {
+    "common_rule_36_summary_by_rule": {
+      "marginal_clean_pair_exact": {
+        "common_rule_positive_of_36": 36,
+        "common_rule_min_fold": 1.437156,
+        "common_rule_m3_positive_of_36": 36,
+        "common_rule_m3_min_fold": 1.350324,
+        "first_level_allowing_sign_reversal": "Level3C_common_by_h_gene",
+        "any_shift_min_fold": 1.343257,
+        "any_shift_min_contrast": "MITD1si1_vs_BLANK",
+        "any_shift_counts_nc_bl_s1_s2_s3": [
+          2000,
+          1675,
+          1454,
+          1151,
+          1345
+        ],
+        "m3_penalty_attribution_note": "Revised marginal M3 penalty minimum is 1.350324x (NOT 1.389555x, which belongs to joint_allow_iso_ed2)."
+      },
+      "joint_strict_exact": {
+        "common_rule_positive_of_36": 36,
+        "common_rule_min_fold": 1.344693,
+        "common_rule_m3_positive_of_36": 36,
+        "common_rule_m3_min_fold": 1.344693,
+        "first_level_allowing_sign_reversal": "Level3C_common_by_h_gene",
+        "any_shift_min_fold": 1.252641,
+        "any_shift_min_contrast": "MITD1si1_vs_BLANK",
+        "any_shift_counts_nc_bl_s1_s2_s3": [
+          1356,
+          1157,
+          1077,
+          784,
+          945
+        ]
+      },
+      "joint_strict_ed2": {
+        "common_rule_positive_of_36": 36,
+        "common_rule_min_fold": 1.357399,
+        "common_rule_m3_positive_of_36": 36,
+        "common_rule_m3_min_fold": 1.357399,
+        "first_level_allowing_sign_reversal": "Level3C_common_by_h_gene",
+        "any_shift_min_fold": 1.269046,
+        "any_shift_min_contrast": "MITD1si1_vs_BLANK",
+        "any_shift_counts_nc_bl_s1_s2_s3": [
+          1331,
+          1121,
+          1030,
+          759,
+          912
+        ]
+      },
+      "joint_allow_iso_ed2": {
+        "common_rule_positive_of_36": 36,
+        "common_rule_min_fold": 1.435643,
+        "common_rule_m3_positive_of_36": 36,
+        "common_rule_m3_min_fold": 1.389555,
+        "first_level_allowing_sign_reversal": "Level3C_common_by_h_gene",
+        "any_shift_min_fold": 1.322627,
+        "any_shift_min_contrast": "MITD1si1_vs_BLANK",
+        "any_shift_counts_nc_bl_s1_s2_s3": [
+          1485,
+          1250,
+          1102,
+          843,
+          1008
+        ]
+      }
+    },
+    "context_stratified_ladder_joint_strict_ed2": [
+      {
+        "level": "Level1_common_by_h",
+        "n_strata_h1": 1,
+        "n_strata_h2": 1,
+        "contrasts_strictly_positive": 6,
+        "contrasts_reversed_or_tied": 0,
+        "min_diff_C_minus_K_per_M": 11.806,
+        "allows_sign_reversal": false,
+        "n_strata_h1_nonzero": 1,
+        "n_strata_h1_zero": 0,
+        "n_strata_h2_nonzero": 1,
+        "n_strata_h2_zero": 0
+      },
+      {
+        "level": "Level2_common_by_h_lengthBin",
+        "n_strata_h1": 3,
+        "n_strata_h2": 3,
+        "contrasts_strictly_positive": 6,
+        "contrasts_reversed_or_tied": 0,
+        "min_diff_C_minus_K_per_M": 11.0696,
+        "allows_sign_reversal": false,
+        "n_strata_h1_nonzero": 3,
+        "n_strata_h1_zero": 0,
+        "n_strata_h2_nonzero": 3,
+        "n_strata_h2_zero": 0
+      },
+      {
+        "level": "Level3A_common_by_h_lengthBin_gc3RY",
+        "n_strata_h1": 18,
+        "n_strata_h2": 18,
+        "contrasts_strictly_positive": 6,
+        "contrasts_reversed_or_tied": 0,
+        "min_diff_C_minus_K_per_M": 5.0345,
+        "allows_sign_reversal": false,
+        "n_strata_h1_nonzero": 18,
+        "n_strata_h1_zero": 0,
+        "n_strata_h2_nonzero": 18,
+        "n_strata_h2_zero": 0
+      },
+      {
+        "level": "Level3B_common_by_h_lengthBin_bnd16",
+        "n_strata_h1": 48,
+        "n_strata_h2": 48,
+        "contrasts_strictly_positive": 6,
+        "contrasts_reversed_or_tied": 0,
+        "min_diff_C_minus_K_per_M": 0.8581,
+        "allows_sign_reversal": false,
+        "n_strata_h1_nonzero": 35,
+        "n_strata_h1_zero": 13,
+        "n_strata_h2_nonzero": 47,
+        "n_strata_h2_zero": 1
+      },
+      {
+        "level": "Level3C_common_by_h_gene",
+        "n_strata_h1": 2481,
+        "n_strata_h2": 3203,
+        "contrasts_strictly_positive": 0,
+        "contrasts_reversed_or_tied": 6,
+        "min_diff_C_minus_K_per_M": -41.8046,
+        "allows_sign_reversal": true,
+        "n_strata_h1_nonzero": 542,
+        "n_strata_h1_zero": 1939,
+        "n_strata_h2_nonzero": 1886,
+        "n_strata_h2_zero": 1317
+      },
+      {
+        "level": "Level4_arbitrary_site_specific",
+        "n_strata_h1": 6256,
+        "n_strata_h2": 11569,
+        "contrasts_strictly_positive": 0,
+        "contrasts_reversed_or_tied": 6,
+        "min_diff_C_minus_K_per_M": -56.7006,
+        "allows_sign_reversal": true,
+        "n_strata_h1_nonzero": 787,
+        "n_strata_h1_zero": 5469,
+        "n_strata_h2_nonzero": 3517,
+        "n_strata_h2_zero": 8052
+      }
+    ],
+    "first_level_allowing_sign_reversal": "Level3C_common_by_h_gene",
+    "replay_table": "inputs/t24_r2_common_rule_and_context_strata.tsv",
+    "l3b_encoding_definition": {
+      "key_format": "<length_bin>|<b5>_<b3> (e.g. 10-200|A_G)",
+      "n_categories_per_length_bin": 16,
+      "exact_two_positions": "b5 = tseq[i_min - 1] (the single nucleotide immediately 5' of the leftmost deletion placement i_min in transcript coordinates); b3 = tseq[i_min + del_len] (the single nucleotide immediately 3' of the leftmost deletion placement i_min + del_len, which for h >= 1 also equals the first base of the shared repeat tseq[i_min]).",
+      "category_count_clarification": "16 ordered 2-base boundary categories ({A,C,G,T} x {A,C,G,T}) per length bin (48 total across 3 length bins), NOT a 16-bp window."
+    },
+    "sensitivity_family_framing": "L1, L2, L3A, L3B, L3C, and L4 form a set of non-nested sensitivity analyses rather than a strictly nested hierarchy; Level 3C (h x gene_id) is the first tested model in this displayed order that permits sign reversal, not a universal threshold.",
+    "l3c_simultaneous_6contrast_reversal": {
+      "arm_order": [
+        "NC",
+        "BLANK",
+        "MITD1si1",
+        "MITD1si2",
+        "MITD1si3"
+      ],
+      "h0_fixed_counts_nc_bl_s1_s2_s3": [
+        196,
+        105,
+        13,
+        10,
+        24
+      ],
+      "objective": "minimize mean control rate minus mean knockdown rate across all 6 contrasts (breaking ties toward leftmost placement) using one common shift index per compressed (h, count-pattern) stratum",
+      "assigned_counts_nc_bl_s1_s2_s3": [
+        309,
+        196,
+        703,
+        564,
+        680
+      ],
+      "assigned_rates_per_M_nc_bl_s1_s2_s3": [
+        25.368731,
+        15.583145,
+        47.934206,
+        45.044135,
+        48.121782
+      ],
+      "min_kd_minus_max_ctrl_per_M": 19.675404,
+      "all_6_contrasts_simultaneously_reversed": true,
+      "compressed_pattern_rows": 640,
+      "assignment_table": "inputs/t24_r2_l3c_simultaneous_reversal_assignment.tsv",
+      "scope_note": "Outcome-selected worst-case assignment demonstrating simultaneous sign non-identifiability under gene-level shift flexibility across all 6 contrasts; it is not biological evidence, not a significance test, and not Anthropic's mixture model."
+    }
+  },
+  "rev2_hardened_single_spot_calibration": {
+    "reads_per_site": 1,
+    "prng": "deterministic_salted_sha256",
+    "anchor_range": "15..135 (25% edge stress [15..24])",
+    "splice_dist_min": 6,
+    "positive_sites_per_library": 1500,
+    "positive_near_splice_6_10_nt": 82,
+    "total_synthetic_hard_negatives": 3500,
+    "total_empirical_negatives": 1000,
+    "total_positive_inputs": 7500,
+    "total_fp_synth_neg": 0,
+    "total_fp_empirical_neg": 0,
+    "total_wrong_site_calls": 3,
+    "by_arm_joint_strict_ed2": {
+      "NC": {
+        "recall_h0": 0.92667,
+        "recall_h1": 0.91111,
+        "recall_h2": 0.91333,
+        "recall_overall": 0.918,
+        "recall_edge_15_24": 0.92674,
+        "recall_near_splice_6_10": 0.90244,
+        "recall_mate_ed2_overall": 0.94933,
+        "precision_incl_empirical": 1.0,
+        "wrong_site_calls": 0,
+        "fp_synth_neg": 0,
+        "fp_empirical_neg": 0
+      },
+      "BLANK": {
+        "recall_h0": 0.90167,
+        "recall_h1": 0.89556,
+        "recall_h2": 0.91111,
+        "recall_overall": 0.90267,
+        "recall_edge_15_24": 0.91367,
+        "recall_near_splice_6_10": 0.85366,
+        "recall_mate_ed2_overall": 0.942,
+        "precision_incl_empirical": 0.99926,
+        "wrong_site_calls": 1,
+        "fp_synth_neg": 0,
+        "fp_empirical_neg": 0
+      },
+      "MITD1si1": {
+        "recall_h0": 0.88833,
+        "recall_h1": 0.89556,
+        "recall_h2": 0.87778,
+        "recall_overall": 0.88733,
+        "recall_edge_15_24": 0.88036,
+        "recall_near_splice_6_10": 0.85366,
+        "recall_mate_ed2_overall": 0.934,
+        "precision_incl_empirical": 0.9985,
+        "wrong_site_calls": 2,
+        "fp_synth_neg": 0,
+        "fp_empirical_neg": 0
+      },
+      "MITD1si2": {
+        "recall_h0": 0.91333,
+        "recall_h1": 0.9,
+        "recall_h2": 0.92444,
+        "recall_overall": 0.91267,
+        "recall_edge_15_24": 0.90538,
+        "recall_near_splice_6_10": 0.84146,
+        "recall_mate_ed2_overall": 0.94667,
+        "precision_incl_empirical": 1.0,
+        "wrong_site_calls": 0,
+        "fp_synth_neg": 0,
+        "fp_empirical_neg": 0
+      },
+      "MITD1si3": {
+        "recall_h0": 0.91333,
+        "recall_h1": 0.89778,
+        "recall_h2": 0.90222,
+        "recall_overall": 0.90533,
+        "recall_edge_15_24": 0.89947,
+        "recall_near_splice_6_10": 0.85366,
+        "recall_mate_ed2_overall": 0.944,
+        "precision_incl_empirical": 1.0,
+        "wrong_site_calls": 0,
+        "fp_synth_neg": 0,
+        "fp_empirical_neg": 0
+      }
+    },
+    "provenance_tier": "upstream_full_archive_or_external_tool"
+  },
+  "rev2_canonical_blast_benchmark": {
+    "blastn_version": "BLAST+ 2.17.0+",
+    "blastn_params": "-task blastn -dust no -soft_masking false -max_target_seqs 25",
+    "h0_target_total_sites": 549,
+    "h0_target_retained_total": 532,
+    "h0_target_non_retained_total": 17,
+    "non_retained_already_j2_eq_0": "17/17",
+    "paralog_exhibits_other_locus": "4/4 sites (8/8 spots)",
+    "motif_neg_controls_retained_of_250": 233,
+    "blinded_random_concordant_of_1000": 976,
+    "h0_target_site_reclassification": {
+      "BLANK": {
+        "retained": 154,
+        "ordinary_better": 0,
+        "tied": 0,
+        "mate_incompatible": 0,
+        "other_locus": 1,
+        "unresolved": 0
+      },
+      "NC": {
+        "retained": 303,
+        "ordinary_better": 3,
+        "tied": 0,
+        "mate_incompatible": 2,
+        "other_locus": 2,
+        "unresolved": 0
+      },
+      "MITD1si1": {
+        "retained": 17,
+        "ordinary_better": 8,
+        "tied": 0,
+        "mate_incompatible": 0,
+        "other_locus": 0,
+        "unresolved": 0
+      },
+      "MITD1si2": {
+        "retained": 19,
+        "ordinary_better": 0,
+        "tied": 0,
+        "mate_incompatible": 0,
+        "other_locus": 0,
+        "unresolved": 0
+      },
+      "MITD1si3": {
+        "retained": 39,
+        "ordinary_better": 0,
+        "tied": 0,
+        "mate_incompatible": 0,
+        "other_locus": 1,
+        "unresolved": 0
+      }
+    },
+    "motif_neg_retained_per_50": {
+      "NC": 48,
+      "BLANK": 45,
+      "MITD1si1": 46,
+      "MITD1si2": 46,
+      "MITD1si3": 48
+    },
+    "blinded_random_concordant_per_200": {
+      "NC": 196,
+      "BLANK": 194,
+      "MITD1si1": 191,
+      "MITD1si2": 198,
+      "MITD1si3": 197
+    },
+    "recomputed_h0_fold_drops_strict": {
+      "MITD1si1_vs_NC": 21.460694,
+      "MITD1si2_vs_NC": 16.393442,
+      "MITD1si3_vs_NC": 9.013335,
+      "MITD1si1_vs_BLANK": 10.562838,
+      "MITD1si2_vs_BLANK": 8.068764,
+      "MITD1si3_vs_BLANK": 4.436315
+    },
+    "all_6_strictly_lower_strict_and_conservative": true,
+    "provenance_tier": "upstream_full_archive_or_external_tool",
+    "blast_vs_joint_strict_ed2_2x2_crosstab": {
+      "pass_both_strict_ed2_and_blast": 348,
+      "pass_blast_only_fail_strict_ed2": 184,
+      "pass_strict_ed2_only_fail_blast": 0,
+      "pass_neither_fail_both": 17,
+      "total_h0_sites": 549,
+      "blast_retained_total": 532,
+      "blast_non_retained_total": 17
+    }
+  },
+  "rev3_h0_same_spot_reconciliation_and_blast_crosstab": {
+    "total_marginal_h0_sites": 549,
+    "strict_ed2_passing_sites": 348,
+    "strict_ed2_single_spot_sites": 280,
+    "excluded_sites_total": 201,
+    "excluded_sites_by_arm": {
+      "NC": 114,
+      "BLANK": 50,
+      "MITD1si1": 12,
+      "MITD1si2": 9,
+      "MITD1si3": 16
+    },
+    "marginal_pass_joint_fail_predicate_definition": "A site satisfies marginal_pass_joint_fail iff clean_spots_no_ord_read > 0 AND clean_spots_no_ord_pair > 0 AND spots_mate_on_prod_exact > 0 AND spots_unique_to_site > 0 while n_spots_joint_strict == 0 (all four criteria satisfied on separate spots but never jointly on the same spot). Across all 549 h=0 sites, 0/549 fail solely by cross-spot non-co-occurrence; all 201 excluded sites fail at least one site-level criterion outright.",
+    "excluded_201_overlapping_reason_counts": {
+      "no_unique_spot": 115,
+      "isoform_only_ambiguity": 113,
+      "multi_locus_ambiguity": 2,
+      "no_exact_mate_on_product": 118,
+      "no_exact_mate_on_product_but_recovers_at_ed2": 63,
+      "no_mate_on_product_even_at_ed2": 55,
+      "failed_0_edit_ordinary_read": 0,
+      "failed_1_2_edit_ordinary_competition": 10,
+      "note": "Reasons overlap: 25 sites fail both isoform_only and exact mate-on-product; 8 AHNAK MITD1si1 sites fail all three (isoform_only, exact mate-on-product, and 1-2 edit ordinary competition); 1 site fails both multi_locus and exact mate-on-product."
+    },
+    "excluded_201_fixed_order_waterfall": {
+      "order": [
+        "1a_multi_locus_ambiguity",
+        "1b_isoform_only_ambiguity",
+        "2_exact_mate_on_product_only",
+        "3_ordinary_1_2_edit_competition_only"
+      ],
+      "totals": {
+        "1a_multi_locus_ambiguity": 2,
+        "1b_isoform_only_ambiguity": 113,
+        "2_exact_mate_on_product_only": 84,
+        "3_ordinary_1_2_edit_competition_only": 2,
+        "sum_excluded": 201
+      },
+      "by_arm": {
+        "NC": {
+          "1a_multi_locus_ambiguity": 2,
+          "1b_isoform_only_ambiguity": 64,
+          "2_exact_mate_on_product_only": 48,
+          "3_ordinary_1_2_edit_competition_only": 0,
+          "total_excluded": 114
+        },
+        "BLANK": {
+          "1a_multi_locus_ambiguity": 0,
+          "1b_isoform_only_ambiguity": 25,
+          "2_exact_mate_on_product_only": 24,
+          "3_ordinary_1_2_edit_competition_only": 1,
+          "total_excluded": 50
+        },
+        "MITD1si1": {
+          "1a_multi_locus_ambiguity": 0,
+          "1b_isoform_only_ambiguity": 11,
+          "2_exact_mate_on_product_only": 1,
+          "3_ordinary_1_2_edit_competition_only": 0,
+          "total_excluded": 12
+        },
+        "MITD1si2": {
+          "1a_multi_locus_ambiguity": 0,
+          "1b_isoform_only_ambiguity": 4,
+          "2_exact_mate_on_product_only": 4,
+          "3_ordinary_1_2_edit_competition_only": 1,
+          "total_excluded": 9
+        },
+        "MITD1si3": {
+          "1a_multi_locus_ambiguity": 0,
+          "1b_isoform_only_ambiguity": 9,
+          "2_exact_mate_on_product_only": 7,
+          "3_ordinary_1_2_edit_competition_only": 0,
+          "total_excluded": 16
+        }
+      },
+      "exact_mate_step_recovery_with_mate_ed2": 60
+    },
+    "blast_vs_joint_strict_ed2_2x2_crosstab": {
+      "pass_both_strict_ed2_and_blast": 348,
+      "pass_blast_only_fail_strict_ed2": 184,
+      "pass_strict_ed2_only_fail_blast": 0,
+      "pass_neither_fail_both": 17,
+      "total_h0_sites": 549,
+      "blast_retained_total": 532,
+      "blast_non_retained_total": 17
+    },
+    "site_reconciliation_table": "inputs/t24_r2_h0_site_reconciliation.tsv",
+    "provenance_note": "Per-site flags and BLAST+ verdicts are exported from the upstream full-archive stream and BLAST+ benchmark; verify_conjecture_322.py independently recomputes all totals, waterfall steps, 2x2 cross-tab, and restricted h=0 bounds directly from inputs/t24_r2_h0_site_reconciliation.tsv."
+  }
+}
