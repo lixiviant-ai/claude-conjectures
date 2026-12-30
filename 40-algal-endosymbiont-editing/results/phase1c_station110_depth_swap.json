@@ -1,0 +1,64 @@
+{
+  "station": "TARA_110",
+  "depth_5m": {
+    "biosample": "SAMEA2622391",
+    "rna_run": "ERR1712078",
+    "dna_runs": [
+      "ERR868442"
+    ],
+    "rna_strict_whole_s": 4495,
+    "rna_strict_whole_q": 456,
+    "rna_strict_whole_m": 66607,
+    "rna_high_g_q_reads": 36,
+    "rna_high_g_q_loci": 14,
+    "rna_cal_ms_reads": 92,
+    "rna_cal_sm_reads": 29,
+    "rna_cal_ms_loci": 49,
+    "rna_cal_sm_loci": 12,
+    "dna_std0_s_reads": 50,
+    "dna_std0_m_reads": 0,
+    "dna_std0_s_loci": 28,
+    "dna_focal_strict_s_reads": 38,
+    "dna_focal_strict_m_reads": 0,
+    "logan_rna_strict_loci": 478
+  },
+  "depth_50m": {
+    "biosample": "SAMEA2622417",
+    "rna_run": "ERR1712224",
+    "dna_runs": [
+      "ERR868364",
+      "ERR868438"
+    ],
+    "rna_strict_whole_s": 15292,
+    "rna_strict_whole_q": 1303,
+    "rna_strict_whole_m": 220219,
+    "rna_high_g_q_reads": 74,
+    "rna_high_g_q_loci": 19,
+    "rna_cal_ms_reads": 148,
+    "rna_cal_sm_reads": 49,
+    "rna_cal_ms_loci": 52,
+    "rna_cal_sm_loci": 21,
+    "dna_std0_s_reads": 172,
+    "dna_std0_m_reads": 0,
+    "dna_std0_s_loci": 54,
+    "dna_focal_strict_s_reads": 138,
+    "dna_focal_strict_m_reads": 0,
+    "logan_rna_strict_loci": 561
+  },
+  "reciprocal_overlap": {
+    "logan_rna_strict_loci_shared": 468,
+    "logan_rna_jaccard": 0.8196,
+    "rna_cal_ms_loci_shared": 22,
+    "rna_cal_ms_10bp_cut_bins_5m": 76,
+    "rna_cal_ms_10bp_cut_bins_50m": 85,
+    "rna_cal_ms_10bp_cut_bins_shared": 6,
+    "rna_high_g_q_loci_shared": 11,
+    "dna_std0_s_loci_shared": 20,
+    "dna_std0_jaccard": 0.3226,
+    "rna_5m_ms_loci_with_dna_s_at_5m_same_depth": 6,
+    "rna_5m_ms_loci_with_dna_s_at_50m_swapped_depth": 12,
+    "rna_50m_ms_loci_with_dna_s_at_50m_same_depth": 11,
+    "rna_50m_ms_loci_with_dna_s_at_5m_swapped_depth": 5,
+    "interpretation": "Same endosymbiont lineages persist across 5m and 50m at Station 110 (high locus overlap in both RNA and DNA; MS>SM polarity and 100% S / 0 M DNA hold identically at both depths and under reciprocal depth swap)."
+  }
+}

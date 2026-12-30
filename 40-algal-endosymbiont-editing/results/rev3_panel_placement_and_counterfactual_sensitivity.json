@@ -1,0 +1,299 @@
+{
+  "schema": "cc40_rev3_panel_placement_and_counterfactual_sensitivity.v1",
+  "placement_objective_definition": {
+    "supplied_two_stage": "Stage 1 selects ungapped placement maximizing (ov - 2*mis, -mis, ov) over ov >= min(len(read), len(ref), 30), '+' then '-'; Stage 2 scores eff_mis = mis + (len(read) - ov), then normalizes by subtracting row minimum.",
+    "exhaustive_ungapped_alternative": "Minimizes eff_mis = mis + (len(read) - ov) directly over both strands and all offsets with ov >= min(len(read), len(ref), 30), then normalizes by subtracting row minimum.",
+    "note": "Supplied results are explicitly conditional on the two-stage placement rule; exhaustive ungapped sensitivity tests alternative placement assumptions on fixed rows without altering required spots or flip-to-zero thresholds."
+  },
+  "panels_placement_sensitivity": {
+    "panel1_psbo_CC40R_00012_Q_stage1": {
+      "n_molecules": 54,
+      "n_comparisons_retested": 324,
+      "n_supplied_two_stage_exact_match": 324,
+      "n_lower_under_exhaustive_ungapped": 83,
+      "templates_not_in_frozen_seq_exports": [],
+      "B0_supplied": [
+        13,
+        13
+      ],
+      "B0_exhaustive_ungapped": [
+        13,
+        13
+      ],
+      "B_flip_zero_supplied": 230,
+      "B_flip_zero_exhaustive_ungapped": 230,
+      "B0_required_identity_changes": [],
+      "sweep_differences": [
+        {
+          "budget": 229,
+          "supplied": [
+            1,
+            25
+          ],
+          "exhaustive_ungapped": [
+            1,
+            26
+          ]
+        },
+        {
+          "budget": 230,
+          "supplied": [
+            0,
+            25
+          ],
+          "exhaustive_ungapped": [
+            0,
+            26
+          ]
+        }
+      ]
+    },
+    "panel2_truseq_ERR1740118_Q_support": {
+      "n_molecules": 34,
+      "n_comparisons_retested": 272,
+      "n_supplied_two_stage_exact_match": 272,
+      "n_lower_under_exhaustive_ungapped": 56,
+      "templates_not_in_frozen_seq_exports": [
+        "SIB_ERR1739848_1504076",
+        "SIB_ERR1739848_2801523",
+        "SIB_ERR1739848_3172930",
+        "SIB_ERR1739848_4553235",
+        "SIB_ERR1740118_5584049",
+        "SIB_ERR1740118_6363840"
+      ],
+      "B0_supplied": [
+        20,
+        23
+      ],
+      "B0_exhaustive_ungapped": [
+        20,
+        23
+      ],
+      "B_flip_zero_supplied": 322,
+      "B_flip_zero_exhaustive_ungapped": 322,
+      "B0_required_identity_changes": [],
+      "sweep_differences": []
+    }
+  },
+  "spot_128543156_r1_placement_example": {
+    "molecule_id": "ERR1711937.128543156",
+    "mate": "R1",
+    "read_len_bp": 101,
+    "template_source": "CC40R_00012_Q_205814",
+    "template_full_len_bp": 346,
+    "row_min_raw_eff_mis": 24,
+    "supplied_two_stage": {
+      "eff_mis": 88,
+      "mis": 18,
+      "overhang": 70,
+      "strand": "-",
+      "q0": 70,
+      "q1": 101,
+      "t0": 0,
+      "t1": 31,
+      "ov": 31,
+      "normalized_cost": 64,
+      "local_net_match_score": -5
+    },
+    "exhaustive_ungapped_alternative": {
+      "eff_mis": 57,
+      "mis": 57,
+      "overhang": 0,
+      "strand": "-",
+      "q0": 0,
+      "q1": 101,
+      "t0": 197,
+      "t1": 298,
+      "ov": 101,
+      "normalized_cost": 33,
+      "local_net_match_score": -13
+    },
+    "target_loses_under_both": true
+  },
+  "panel3b_same_library_counterfactual_B0": {
+    "panel_id": "panel3b_paralog_collapse_CC40R_00324_with_sib",
+    "n_selected_spots": 25,
+    "target_source": "CC40R_00324_MS_SWITCH",
+    "scope_note": "Fixed-panel sensitivity on 25 selected ERR1712224 CC40R_00324 spots; cannot estimate a population false-positive rate or establish biological editing.",
+    "rules": [
+      {
+        "rule_id": "all_exported_competitors",
+        "omitted_prefixes": [],
+        "B0_switch_support": [
+          0,
+          0
+        ],
+        "remaining_sources_per_spot_range": [
+          13,
+          18
+        ],
+        "strictly_favored_spots_and_advantages": {},
+        "tied_spots": []
+      },
+      {
+        "rule_id": "omit_only_ERR1712224_4209724",
+        "omitted_prefixes": [
+          "SIB_ERR1712224_4209724"
+        ],
+        "B0_switch_support": [
+          3,
+          3
+        ],
+        "remaining_sources_per_spot_range": [
+          12,
+          17
+        ],
+        "strictly_favored_spots_and_advantages": {
+          "ERR1712224.113907210": 18,
+          "ERR1712224.119969515": 19,
+          "ERR1712224.131183477": 18
+        },
+        "tied_spots": []
+      },
+      {
+        "rule_id": "omit_same_library_ERR1712224_and_repeat_ERR1712124",
+        "omitted_prefixes": [
+          "SIB_ERR1712224_",
+          "SIB_ERR1712124_"
+        ],
+        "B0_switch_support": [
+          6,
+          9
+        ],
+        "remaining_sources_per_spot_range": [
+          10,
+          14
+        ],
+        "strictly_favored_spots_and_advantages": {
+          "ERR1712224.113907210": 18,
+          "ERR1712224.119969515": 19,
+          "ERR1712224.131183477": 18,
+          "ERR1712224.20388982": 15,
+          "ERR1712224.50307607": 10,
+          "ERR1712224.80585247": 9
+        },
+        "tied_spots": [
+          "ERR1712224.104214660",
+          "ERR1712224.40424662",
+          "ERR1712224.62990892"
+        ]
+      },
+      {
+        "rule_id": "omit_same_library_and_SIB_FOCAL",
+        "omitted_prefixes": [
+          "SIB_ERR1712224_",
+          "SIB_ERR1712124_",
+          "SIB_FOCAL_"
+        ],
+        "B0_switch_support": [
+          6,
+          9
+        ],
+        "remaining_sources_per_spot_range": [
+          10,
+          12
+        ],
+        "strictly_favored_spots_and_advantages": {
+          "ERR1712224.113907210": 18,
+          "ERR1712224.119969515": 19,
+          "ERR1712224.131183477": 18,
+          "ERR1712224.20388982": 15,
+          "ERR1712224.50307607": 10,
+          "ERR1712224.80585247": 9
+        },
+        "tied_spots": [
+          "ERR1712224.104214660",
+          "ERR1712224.40424662",
+          "ERR1712224.62990892"
+        ]
+      },
+      {
+        "rule_id": "omit_all_siblings",
+        "omitted_prefixes": [
+          "SIB_"
+        ],
+        "B0_switch_support": [
+          13,
+          23
+        ],
+        "remaining_sources_per_spot_range": [
+          3,
+          3
+        ],
+        "strictly_favored_spots_and_advantages": {
+          "ERR1712224.104214660": 4,
+          "ERR1712224.111991613": 1,
+          "ERR1712224.113907210": 18,
+          "ERR1712224.119969515": 19,
+          "ERR1712224.131183477": 18,
+          "ERR1712224.20388982": 17,
+          "ERR1712224.34905546": 1,
+          "ERR1712224.40424662": 3,
+          "ERR1712224.50307607": 12,
+          "ERR1712224.62990892": 3,
+          "ERR1712224.63715273": 4,
+          "ERR1712224.69499324": 1,
+          "ERR1712224.80585247": 11
+        },
+        "tied_spots": [
+          "ERR1712224.16659908",
+          "ERR1712224.175754",
+          "ERR1712224.27037968",
+          "ERR1712224.39981154",
+          "ERR1712224.49728200",
+          "ERR1712224.54044065",
+          "ERR1712224.59258745",
+          "ERR1712224.82188291",
+          "ERR1712224.88615684",
+          "ERR1712224.91485547"
+        ]
+      }
+    ]
+  },
+  "obs_Q_sub_coordinate_crosswalk": {
+    "contig_id": "ERR1711937_205814",
+    "full_oriented_len_bp": 346,
+    "obs_Q_sub_definition": "obs_Q_sub = full_oriented_ERR1711937_205814[78:346]",
+    "obs_Q_sub_offset_in_full_oriented": [
+      78,
+      346
+    ],
+    "obs_Q_sub_len_bp": 268,
+    "reads": [
+      {
+        "molecule_id": "ERR1711937.128543156",
+        "mate": "R2",
+        "local_obs_Q_sub_slice": [
+          144,
+          245
+        ],
+        "full_oriented_slice": [
+          222,
+          323
+        ],
+        "mismatches": 0,
+        "accept_cost": 0,
+        "reject_cost": 8,
+        "budget_tested": 12,
+        "budget_interpretation": "Both accepting (cost 0) and rejecting (cost 8) are feasible at budget 12; literal match and budget requirement answer different questions."
+      },
+      {
+        "molecule_id": "ERR1711937.93436091",
+        "mate": "R1",
+        "local_obs_Q_sub_slice": [
+          12,
+          113
+        ],
+        "full_oriented_slice": [
+          90,
+          191
+        ],
+        "mismatches": 0,
+        "accept_cost": 0,
+        "reject_cost": 8,
+        "budget_tested": 12,
+        "budget_interpretation": "Both accepting (cost 0) and rejecting (cost 8) are feasible at budget 12; literal match and budget requirement answer different questions."
+      }
+    ]
+  }
+}

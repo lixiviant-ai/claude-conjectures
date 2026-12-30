@@ -1,0 +1,86 @@
+workflow_id	case_id	scope	primary_metric	bound_or_outcome
+sequence.fastq-qc.v2	ERR1711937_RNA	2000 paired reads (SMARTer_focal_PsbO)	low_q20=4565/388416; k15_panel_hits=44	required_unique
+sequence.fastq-qc.v2	ERR1740118_RNA	2000 paired reads (TruSeq_discovery_Q_and_MS)	low_q20=10137/382456; k15_panel_hits=43	required_unique
+sequence.fastq-qc.v2	ERR1719161_RNA	2000 paired reads (TruSeq_matched_MS_trG)	low_q20=8728/387037; k15_panel_hits=16	required_unique
+sequence.fastq-qc.v2	ERR868364_DNA	45 paired reads (Logan404_focal_WGS_DNA)	low_q20=38/9009; k15_panel_hits=0	required_unique
+sequence.fastq-qc.v2	ERR868493_DNA	42 paired reads (TruSeq_matched_WGS_DNA)	low_q20=251/8484; k15_panel_hits=0	required_unique
+sequence.paralog-molecule-support.v1	panel1_psbo_CC40R_00012_Q_stage1	54 molecules across 6 templates; target=CC40R_00012_Q_205814	B0=[13,13]; B_flip_zero=230; B_flip_ge1=0	required
+sequence.paralog-molecule-support.v1	panel2_truseq_ERR1740118_Q_support	34 molecules across 14 templates; target=Q_ERR1739847_575504	B0=[20,23]; B_flip_zero=322; B_flip_ge1=0	required
+sequence.paralog-molecule-support.v1	panel3a_paralog_collapse_CC40R_00324_no_sib	25 molecules across 3 templates; target=CC40R_00324_MS_SWITCH	B0=[13,23]; B_flip_zero=112; B_flip_ge1=0	required
+sequence.paralog-molecule-support.v1	panel3b_paralog_collapse_CC40R_00324_with_sib	25 molecules across 19 templates; target=CC40R_00324_MS_SWITCH	B0=[0,0]; B_flip_zero=0; B_flip_ge1=1	excluded_in_model
+sequence.paralog-molecule-support.v1	panel4a_focal_dna_STD0_target_M	39 molecules across 3 templates; target=DNA_STRICT_M	B0=[0,0]; B_flip_zero=0; B_flip_ge1=30	excluded_in_model
+sequence.paralog-molecule-support.v1	panel4b_focal_dna_STD0_target_Q	39 molecules across 3 templates; target=DNA_STRICT_Q	B0=[0,0]; B_flip_zero=0; B_flip_ge1=26	excluded_in_model
+sequence.adjudicate-locus.v1	pileup_psbo_CC40R_00012_G	ERR1711937:CC40R_00012:ac_pos_199 target=G	B0_support=[18,18]; first_optional_contam=9; slip2=required	required
+sequence.adjudicate-locus.v1	pileup_truseq_CC40R_00109_G	ERR1740118:CC40R_00109:ac_pos_107 target=G	B0_support=[27,27]; first_optional_contam=12; slip2=required	required
+sequence.adjudicate-locus.v1	pileup_truseq_CC40R_00238_G	ERR1740118:CC40R_00238:ac_pos_162 target=G	B0_support=[8,8]; first_optional_contam=4; slip2=required	required
+sequence.adjudicate-locus.v1	pileup_dna_STD0_pooled_AC_target_A	DNA_8RUNS:STRICT_CODING_STD0:AC_sites_pooled target=A	B0_support=[3627,3627]; first_optional_contam=1811; slip2=required	required
+sequence.adjudicate-locus.v1	pileup_dna_STD0_pooled_AC_target_G	DNA_8RUNS:STRICT_CODING_STD0:AC_sites_pooled target=G	B0_support=[22,22]; first_optional_contam=0; slip2=excluded_in_model	excluded_in_model
+sequence.adjudicate-locus.v1	pileup_dna_ERR868364_CC40R_00010_target_A	ERR868364:CC40R_00010:AC_sites target=A	B0_support=[36,36]; first_optional_contam=7; slip2=required	required
+sequence.adjudicate-locus.v1	pileup_dna_ERR868364_CC40R_00010_target_G	ERR868364:CC40R_00010:AC_sites target=G	B0_support=[0,0]; first_optional_contam=0; slip2=excluded_in_model	excluded_in_model
+sequence.adjudicate-locus.v1	pileup_dna_ERR868493_CC40R_00052_target_A	ERR868493:CC40R_00052:AC_sites target=A	B0_support=[64,64]; first_optional_contam=28; slip2=required	required
+sequence.adjudicate-locus.v1	pileup_dna_ERR868493_CC40R_00052_target_G	ERR868493:CC40R_00052:AC_sites target=G	B0_support=[7,7]; first_optional_contam=0; slip2=excluded_in_model	excluded_in_model
+sequence.adjudicate-locus.v1	anchored_psbo_Q_ERR1711937_128543156_R1_S_allele	span=[28, 45] budget=12 [ref=Q_synth_290_391]	accept_cost=None; reject_cost=12	excluded_in_model
+sequence.adjudicate-locus.v1	anchored_psbo_Q_ERR1711937_128543156_R1_M_allele	span=[28, 45] budget=12 [ref=Q_synth_290_391]	accept_cost=None; reject_cost=12	excluded_in_model
+sequence.adjudicate-locus.v1	anchored_psbo_Q_ERR1711937_128543156_R1_Q_allele	span=[28, 45] budget=12 [ref=Q_synth_290_391]	accept_cost=12; reject_cost=None	required
+sequence.adjudicate-locus.v1	anchored_truseq_Q_ERR1740118_188494520_R1_S_allele	span=[15, 22] budget=12	accept_cost=None; reject_cost=6	excluded_in_model
+sequence.adjudicate-locus.v1	anchored_truseq_Q_ERR1740118_188494520_R1_M_allele	span=[15, 22] budget=12	accept_cost=None; reject_cost=6	excluded_in_model
+sequence.adjudicate-locus.v1	anchored_truseq_Q_ERR1740118_188494520_R1_Q_allele	span=[15, 22] budget=12	accept_cost=6; reject_cost=None	required
+sequence.adjudicate-locus.v1	anchored_dna_S_ERR868364_55247846_R1_S_allele	span=[16, 25] budget=12	accept_cost=0; reject_cost=8	possible_optional
+sequence.adjudicate-locus.v1	anchored_dna_S_ERR868364_55247846_R1_M_allele	span=[16, 25] budget=12	accept_cost=None; reject_cost=0	excluded_in_model
+sequence.adjudicate-locus.v1	anchored_dna_S_ERR868364_55247846_R1_Q_allele	span=[16, 25] budget=12	accept_cost=None; reject_cost=0	excluded_in_model
+sequence.adjudicate-locus.v1	anchored_psbo_obsQ205814_ERR1711937_128543156_R2_Q_allele	span=[17, 45] budget=12 [ref=obs_Q_sub=full_ERR1711937_205814[78:346], R2 local[144:245]==full[222:323], 0_mis]	accept_cost=0; reject_cost=8	possible_optional
+sequence.adjudicate-locus.v1	anchored_psbo_obsQ205814_ERR1711937_93436091_R1_Q_allele	span=[18, 32] budget=12 [ref=obs_Q_sub=full_ERR1711937_205814[78:346], R1 local[12:113]==full[90:191], 0_mis]	accept_cost=0; reject_cost=8	possible_optional
+sequence.certified-compare.v1	truseq_MS_123233899_vs_S	ERR1740118.123233899 vs S (CC40R_00083, 101 bp)	ed=35; glob=28; loc=64; lock_d0_d4=42->36	verified_exact_alignment
+sequence.certified-compare.v1	truseq_MS_123233899_vs_M	ERR1740118.123233899 vs M (CC40R_00083, 101 bp)	ed=18; glob=113; loc=118; lock_d0_d4=68->60	verified_exact_alignment
+sequence.certified-compare.v1	truseq_MS_123233899_vs_SIB	ERR1740118.123233899 vs SIB_ERR1712078_50034 (CC40R_00083, 101 bp)	ed=31; glob=48; loc=75; lock_d0_d4=65->50	verified_exact_alignment
+sequence.certified-compare.v1	truseq_MS_123233899_vs_MS_mosaic	ERR1740118.123233899 vs MS_mosaic_k59 (CC40R_00083, 101 bp)	ed=6; glob=172; loc=172; lock_d0_d4=101->95	verified_exact_alignment
+sequence.certified-compare.v1	truseq_MS_32740624_vs_S	ERR1719161.32740624 vs S (CC40R_00052, 101 bp)	ed=39; glob=11; loc=42; lock_d0_d4=21->17	verified_exact_alignment
+sequence.certified-compare.v1	truseq_MS_32740624_vs_M	ERR1719161.32740624 vs M (CC40R_00052, 101 bp)	ed=17; glob=117; loc=137; lock_d0_d4=81->77	verified_exact_alignment
+sequence.certified-compare.v1	truseq_MS_32740624_vs_SIB	ERR1719161.32740624 vs SIB_ERR1712224_1850956 (CC40R_00052, 101 bp)	ed=17; glob=117; loc=137; lock_d0_d4=81->77	verified_exact_alignment
+sequence.certified-compare.v1	truseq_MS_32740624_vs_MS_mosaic	ERR1719161.32740624 vs MS_mosaic_k80 (CC40R_00052, 101 bp)	ed=5; glob=177; loc=177; lock_d0_d4=101->97	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_131181928_R1_vs_S	ERR1740118.131181928_R1 vs S (CC40R_00238, 96 bp)	ed=47; glob=-25; loc=23; lock_d0_d4=24->8	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_131181928_R1_vs_M	ERR1740118.131181928_R1 vs M (CC40R_00238, 96 bp)	ed=15; glob=117; loc=117; lock_d0_d4=96->90	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_131181928_R1_vs_Q_575504	ERR1740118.131181928_R1 vs Q_ERR1739847_575504 (CC40R_00238, 96 bp)	ed=0; glob=192; loc=192; lock_d0_d4=96->92	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_131181928_R1_vs_Q_synth	ERR1740118.131181928_R1 vs Q_synth (CC40R_00238, 96 bp)	ed=0; glob=192; loc=192; lock_d0_d4=96->92	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_131181928_R2_vs_S	ERR1740118.131181928_R2 vs S (CC40R_00238, 101 bp)	ed=45; glob=-18; loc=14; lock_d0_d4=0->0	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_131181928_R2_vs_M	ERR1740118.131181928_R2 vs M (CC40R_00238, 101 bp)	ed=13; glob=137; loc=138; lock_d0_d4=99->95	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_131181928_R2_vs_Q_575504	ERR1740118.131181928_R2 vs Q_ERR1739847_575504 (CC40R_00238, 101 bp)	ed=4; glob=182; loc=182; lock_d0_d4=101->97	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_131181928_R2_vs_Q_synth	ERR1740118.131181928_R2 vs Q_synth (CC40R_00238, 101 bp)	ed=3; glob=187; loc=187; lock_d0_d4=101->97	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_188494520_R1_vs_S	ERR1740118.188494520_R1 vs S (CC40R_00109, 101 bp)	ed=49; glob=-25; loc=25; lock_d0_d4=30->9	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_188494520_R1_vs_M	ERR1740118.188494520_R1 vs M (CC40R_00109, 101 bp)	ed=17; glob=117; loc=118; lock_d0_d4=99->95	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_188494520_R1_vs_Q_575504	ERR1740118.188494520_R1 vs Q_ERR1739847_575504 (CC40R_00109, 101 bp)	ed=2; glob=192; loc=193; lock_d0_d4=99->95	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_188494520_R1_vs_SIB_293555	ERR1740118.188494520_R1 vs SIB_ERR1739847_293555 (CC40R_00109, 101 bp)	ed=17; glob=117; loc=118; lock_d0_d4=99->95	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_188494520_R2_vs_S	ERR1740118.188494520_R2 vs S (CC40R_00109, 101 bp)	ed=44; glob=-7; loc=25; lock_d0_d4=30->9	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_188494520_R2_vs_M	ERR1740118.188494520_R2 vs M (CC40R_00109, 101 bp)	ed=11; glob=147; loc=147; lock_d0_d4=101->90	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_188494520_R2_vs_Q_575504	ERR1740118.188494520_R2 vs Q_ERR1739847_575504 (CC40R_00109, 101 bp)	ed=1; glob=197; loc=197; lock_d0_d4=101->97	verified_exact_alignment
+sequence.certified-compare.v1	truseq_Q_188494520_R2_vs_SIB_293555	ERR1740118.188494520_R2 vs SIB_ERR1739847_293555 (CC40R_00109, 101 bp)	ed=11; glob=147; loc=147; lock_d0_d4=101->90	verified_exact_alignment
+sequence.certified-compare.v1	psbo_QS_122553677_vs_S	ERR1711937.122553677 vs S (CC40R_00012, 101 bp)	ed=23; glob=83; loc=94; lock_d0_d4=80->56	verified_exact_alignment
+sequence.certified-compare.v1	psbo_QS_122553677_vs_M	ERR1711937.122553677 vs M (CC40R_00012, 101 bp)	ed=41; glob=-4; loc=50; lock_d0_d4=40->34	verified_exact_alignment
+sequence.certified-compare.v1	psbo_QS_122553677_vs_Q_synth	ERR1711937.122553677 vs Q_synth (CC40R_00012, 101 bp)	ed=29; glob=58; loc=91; lock_d0_d4=48->44	verified_exact_alignment
+sequence.certified-compare.v1	psbo_QS_122553677_vs_QS_mosaic	ERR1711937.122553677 vs QS_mosaic_k41 (CC40R_00012, 101 bp)	ed=6; glob=170; loc=174; lock_d0_d4=100->96	verified_exact_alignment
+sequence.certified-compare.v1	psbo_Q30_128543156_R1_vs_S	ERR1711937.128543156_R1 vs S (CC40R_00012, 101 bp)	ed=50; glob=-48; loc=11; lock_d0_d4=8->0	verified_exact_alignment
+sequence.certified-compare.v1	psbo_Q30_128543156_R1_vs_M	ERR1711937.128543156_R1 vs M (CC40R_00012, 101 bp)	ed=24; glob=82; loc=84; lock_d0_d4=92->76	verified_exact_alignment
+sequence.certified-compare.v1	psbo_Q30_128543156_R1_vs_Q_synth	ERR1711937.128543156_R1 vs Q_synth (CC40R_00012, 101 bp)	ed=4; glob=182; loc=182; lock_d0_d4=101->97	verified_exact_alignment
+sequence.certified-compare.v1	psbo_Q30_128543156_R2_vs_S	ERR1711937.128543156_R2 vs S (CC40R_00012, 101 bp)	ed=40; glob=-1; loc=30; lock_d0_d4=40->36	verified_exact_alignment
+sequence.certified-compare.v1	psbo_Q30_128543156_R2_vs_M	ERR1711937.128543156_R2 vs M (CC40R_00012, 101 bp)	ed=16; glob=122; loc=128; lock_d0_d4=99->95	verified_exact_alignment
+sequence.certified-compare.v1	psbo_Q30_128543156_R2_vs_Q_synth	ERR1711937.128543156_R2 vs Q_synth (CC40R_00012, 101 bp)	ed=1; glob=197; loc=200; lock_d0_d4=100->96	verified_exact_alignment
+sequence.certified-compare.v1	psbo_M15_41262738_R1_vs_S	ERR1711937.41262738_R1 vs S (CC40R_00012, 101 bp)	ed=44; glob=-15; loc=28; lock_d0_d4=39->35	verified_exact_alignment
+sequence.certified-compare.v1	psbo_M15_41262738_R1_vs_M	ERR1711937.41262738_R1 vs M (CC40R_00012, 101 bp)	ed=8; glob=162; loc=165; lock_d0_d4=100->86	verified_exact_alignment
+sequence.certified-compare.v1	psbo_M15_41262738_R1_vs_Q_2689633	ERR1711937.41262738_R1 vs Q_ERR1711937_2689633 (CC40R_00012, 101 bp)	ed=8; glob=162; loc=165; lock_d0_d4=100->86	verified_exact_alignment
+sequence.certified-compare.v1	psbo_M15_41262738_R1_vs_Q_205814	ERR1711937.41262738_R1 vs Q_ERR1711937_205814 (CC40R_00012, 101 bp)	ed=12; glob=142; loc=145; lock_d0_d4=100->96	verified_exact_alignment
+sequence.certified-compare.v1	psbo_M15_41262738_R2_vs_S	ERR1711937.41262738_R2 vs S (CC40R_00012, 101 bp)	ed=49; glob=-42; loc=12; lock_d0_d4=6->0	verified_exact_alignment
+sequence.certified-compare.v1	psbo_M15_41262738_R2_vs_M	ERR1711937.41262738_R2 vs M (CC40R_00012, 101 bp)	ed=8; glob=162; loc=168; lock_d0_d4=99->93	verified_exact_alignment
+sequence.certified-compare.v1	psbo_M15_41262738_R2_vs_Q_205814	ERR1711937.41262738_R2 vs Q_ERR1711937_205814 (CC40R_00012, 101 bp)	ed=14; glob=132; loc=136; lock_d0_d4=98->94	verified_exact_alignment
+sequence.certified-compare.v1	paralog_fp_119969515_vs_S	ERR1712224.119969515 vs S (CC40R_00324, 100 bp)	ed=30; glob=53; loc=75; lock_d0_d4=40->35	verified_exact_alignment
+sequence.certified-compare.v1	paralog_fp_119969515_vs_M	ERR1712224.119969515 vs M (CC40R_00324, 100 bp)	ed=21; glob=93; loc=107; lock_d0_d4=71->57	verified_exact_alignment
+sequence.certified-compare.v1	paralog_fp_119969515_vs_MS_mosaic	ERR1712224.119969515 vs MS_mosaic_k60 (CC40R_00324, 100 bp)	ed=4; glob=180; loc=180; lock_d0_d4=100->96	verified_exact_alignment
+sequence.certified-compare.v1	paralog_fp_119969515_vs_SIB_4209724	ERR1712224.119969515 vs SIB_ERR1712224_4209724 (CC40R_00324, 100 bp)	ed=0; glob=200; loc=200; lock_d0_d4=100->96	verified_exact_alignment
+sequence.certified-compare.v1	hsp90_SM_190670828_vs_S	ERR1740118.190670828 vs S (CC40R_00267, 101 bp)	ed=41; glob=8; loc=26; lock_d0_d4=13->0	verified_exact_alignment
+sequence.certified-compare.v1	hsp90_SM_190670828_vs_M	ERR1740118.190670828 vs M (CC40R_00267, 101 bp)	ed=26; glob=70; loc=79; lock_d0_d4=81->54	verified_exact_alignment
+sequence.certified-compare.v1	hsp90_SM_190670828_vs_SM_mosaic	ERR1740118.190670828 vs SM_mosaic_k28 (CC40R_00267, 101 bp)	ed=22; glob=90; loc=93; lock_d0_d4=80->57	verified_exact_alignment
+sequence.certified-compare.v1	hsp90_SM_190670828_vs_SIB_765127	ERR1740118.190670828 vs SIB_ERR1712078_765127 (CC40R_00267, 101 bp)	ed=31; glob=49; loc=66; lock_d0_d4=79->58	verified_exact_alignment
+sequence.certified-compare.v1	dna_S_ERR868364_55247846_vs_S	ERR868364:55247846 vs S (CC40R_00010, 101 bp)	ed=0; glob=202; loc=202; lock_d0_d4=101->97	verified_exact_alignment
+sequence.certified-compare.v1	dna_S_ERR868364_55247846_vs_M	ERR868364:55247846 vs M (CC40R_00010, 101 bp)	ed=47; glob=-28; loc=15; lock_d0_d4=15->0	verified_exact_alignment
+sequence.certified-compare.v1	dna_S_ERR868364_55247846_vs_Q	ERR868364:55247846 vs Q_ERR1739848_3440514 (CC40R_00010, 87 bp)	ed=40; glob=-29; loc=13; lock_d0_d4=27->0	verified_exact_alignment
+sequence.certified-compare.v1	dna_S_ERR868493_105057840_vs_S	ERR868493:105057840 vs S (CC40R_00052, 101 bp)	ed=0; glob=202; loc=202; lock_d0_d4=101->97	verified_exact_alignment
+sequence.certified-compare.v1	dna_S_ERR868493_105057840_vs_M	ERR868493:105057840 vs M (CC40R_00052, 101 bp)	ed=59; glob=-82; loc=10; lock_d0_d4=10->0	verified_exact_alignment

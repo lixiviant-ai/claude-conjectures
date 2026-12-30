@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2026-12-30T02:05:00Z",
-  "audited_count": 7,
+  "updated_utc": "2026-12-30T20:40:00Z",
+  "audited_count": 8,
   "entries": [
     {
       "conjecture_id": 289,
@@ -301,6 +301,50 @@
         "PRJNA831566"
       ],
       "audited_date": "2026-12-29"
+    },
+    {
+      "conjecture_id": 40,
+      "folder": "40-algal-endosymbiont-editing",
+      "title": "Green-algal endosymbiont extensive mRNA editing in marine plankton",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/40",
+      "verdict": "DATA_SUPPORTS_WITH_BOUNDS",
+      "headline_finding": "Verdict DATA_SUPPORTS_WITH_BOUNDS is strictly scoped to our reconstructed Tara Oceans sequence patterns across 1,050,011,372 raw RNA pairs (9 PRJEB6609 runs: 4 focal SMARTer, 3 technical repeats, 2 TruSeq SuperScript II), 908,516,852 raw DNA pairs (8 PRJEB4352/PRJEB64422 runs, incl. 6 shared-BioSample WGS runs totaling 745.30M pairs), and 30 Logan DNA assemblies; biochemical conversion, cellular compartment, temporal reaction order, strain linkage, kit equivalence, and exclusion of all competing biological and library-derived sources remain unresolved. Because Anthropic released zero row-level tables, contig IDs, spot IDs, or scripts, every CC40R_* locus carries reconstructed provenance. Lead Tier 1 results: (1) zero M-arm variation leaves strain linkage inconclusive on reconstructed LHC_II switches (closer three-run Figure-4 purine-to-C calls give 75/85 raw, 45/50 binned, and 0/85 M-ALT, 82 scored: 72 vs 63.06 expected and 0 vs 18.34 M-ALT; TRONLY 21/22, Q30 R_TO_C 71/79, all lineages 96/107 and 56/62 binned; no basis to equate with 85 of Conjecture #40's 86; 0/79 Q20 and 0/67 Q30 library x locus groups vary on M; complete-case n = 211 gives 193 vs 163.95 independent, 95.5% marginal mismatch, Frechet [161.26, 169.88], M-fixed 200.52 reversing excess, DP >= 30 gives 152 vs 130.95 with 0 M-ALT; attrition 666 -> 652 -> 282 -> 221 -> 211, Q30 495 -> 169; exact gain-3 tails 1.30E-448 and 2.82E-348); (2) competing-sequence library sensitivity on CC40R_00324: mosaic ERR1712224_4209724 (37:6 M / 40:1 S) passed the threshold only within ARC_AFDAOSW_r1 among the examined records (0/33.45M contigs and 0/1.62M captured pairs across 7 outside RNA runs = 5 libraries; 0 across 635,936 DNA pairs and 1 ERR868438 assembly), and fixed-panel panel3b counterfactual on 25 selected spots shifts B = 0 switch support from [0, 0] to [3, 3] (omit 4209724) to [6, 9] (omit ERR1712224/ERR1712124 siblings; 6 favored spots +9 to +19, 3 tied) to [13, 23] (omit all siblings). Under Q30/5v adapter-free rules (all Hsp90 kept, zero directional calibration claims, nominal binomial p-values descriptive), strict R_TO_C raw counts reverse at gain >= 1 (2,954:4,548) and gain >= 3 (885:1,355), whereas boundary-binned counts favor MS across thresholds (1,188:997, 509:271, 298:86; Fig-4 3 runs 219:47 / 136:30; ex-LHC_II 84:51 / 63:23; controls F_CTRL 1,991:1,244 -> 185:249 and G_CTRL 4,139:4,498 -> 177:170). At gain >= 5, 1,276 pair-only calls become 630 retained (479:151), 288 at gain <= 0 (best-cost: 14 Q, 12 tied with sibling, 262 sibling; independent availability <= sw_cost: 14 Q only, 38 both, 236 sibling only), and 358 shrunk to gain 1 to 4. All 24 aligned Hsp90 CC40R_00267 switch spans (5'-S to 3'-M; 23 KKKK, 1 KKRKK) are stop-free in the specified standard-code frame (best-of-six-frame raw-mate checks give 23/24 Table 1 and 24/24 Table 6; a divergent homolog remains a possible explanation), and adapter-free microhomology averages 1.9165 vs 1.8660 bp (MS) and 2.3974 vs 1.8789 bp (SM). Matched SAMEA2622106 CC40R_00052 WGS DNA ERR868493.20276130 (site 93 A Q41) pairs with TruSeq RNA ERR1719161.32740624 (G Q26/Q41, without single-cell phasing); read headers show ERR1719161 lane 3 and ERR1739848 lane 7 share flowcell H7:D2C5KACXX while ERR1740118 (H4:C2FHFACXX:5, all 24 TruSeq Q calls, 20/24 on nested CC40R_00109/238) is unshared. Presence in TruSeq weakens SMARTer-TSO dependence without ruling out shared M-MLV SuperScript II artifacts (MS/S RR 1.02, MS per switch-capable 11.69x, MS:SM p = 0.0061, TruSeq sign 1.000 and 0.0784), PsbO spots represent observed cDNA states, and the single reconciled 5,059-call clean Q30/5v gain >= 5 G cohort (with 23-fragment diff ledger reconciling the 75-call helper delta) gives +6.79 pp pooled MS excess (21.15% vs 14.36%, mean Q37.97; TruSeq 24.00% vs 4.00%), while F_CTRL rises +0.61 pp (5.37% vs 4.76%) and G_CTRL falls -3.80 pp (16.00% vs 19.80%, controls up to 20.22%). Four shared BioSamples (6 WGS runs, 745.30M pairs) hold extended STD0 DNA at 562:0 (564:0 all 8; strict flag in_strict_std0_m_563 = 563/561 + 1 D07a bridge at CC40R_00954) and ALL_2562 at 2,438:20,625 (2,781:21,663 all 8; equal-locus 51.6% S); atomic D01..D10 sum to 100% of 30,623 spots (94.64% of all broad M in exact GC/failed-control union; 0 strict S-to-M flips); all 846/846 spots carry >= 17 votes with unmasked Q0 gain >= 5 at 0/846 (kit Q30 MS NA for 754/846; 0/813 within-run distinct pairs, 0/809 pooled pair hashes, UB 0.370%; 0/883 Q); 17/17 Logan DNA30 leads resolve; 0/32 (+3 R2) H queries hit >= 95% over >= 60 bp (max 91.18% Q28, 90.32% H6); borrowed mu = 77 host bounds stay wide (50 bp 0.00004, 75 bp 0.14905 NB k = 1 P(0) = 0.080, NB k = 0.5 cutoff 2.591 uninformative); Station 110 splits R_TO_C from TRONLY; and 190/201 (94.5%) strict M contigs lack specified 5'-completeness evidence. Separated Tier 2 bounds span 4 completed sequence.* workflows (124 primary / 126 total calls, 85 summary rows; mapping-candidates omitted, TruSeq Q affine 182 to 202): two-stage placement (ov - 2*mis then eff_mis) vs exhaustive ungapped sensitivity (128543156 R1 88/64 at 0:31(-) vs 57/33 at full[197:298](-); 83/324 PsbO & 56/272 TruSeq lower, keeping [13, 13] and B_flip_zero = 230 invariant with PsbO upper bound 25 -> 26 at B = 229, 230), and exact observed-contig crosswalk obs_Q_sub = full_oriented_ERR1711937_205814[78:346] (128543156 R2 local [144:245] == full [222:323], 93436091 R1 local [12:113] == full [90:191], 0 mm; accept 0, reject 8, both feasible at B = 12).",
+      "what_settles_it": "Generate native direct RNA sequencing (Oxford Nanopore direct RNA without reverse transcription, testing native base modifications directly on intact RNA) paired with full-length cDNA sequencing (ONT or PacBio Iso-Seq resolving 5' ends, spliced leaders, and transit peptides), combined with single-cell sorted dinotom or nucleomorph long-read genomic DNA to test short-exon nuclear M genes and single-cell phasing directly, plus targeted tryptic LC-MS/MS proteomics of enriched plastid fractions to settle compartment origin and editing biochemistry.",
+      "lixiviant_workflows": [
+        "sequence.fastq-qc.v2",
+        "sequence.certified-compare.v1",
+        "sequence.paralog-molecule-support.v1",
+        "sequence.adjudicate-locus.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+        "https://lixiviant.ai/docs/modules/sequence/certified-compare/",
+        "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/",
+        "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/algal-endosymbiont-editing/",
+      "verifier_script": "40-algal-endosymbiont-editing/verify_conjecture_40.py",
+      "verifier_runtime_s": 2.5,
+      "accessions": [
+        "PRJEB6609",
+        "PRJEB4352",
+        "PRJEB64422",
+        "ERR1711937",
+        "ERR1712078",
+        "ERR1712224",
+        "ERR1739848",
+        "ERR1719161",
+        "ERR1740118",
+        "ERR868364",
+        "ERR868438",
+        "ERR868442",
+        "ERR868493",
+        "ERR1726527",
+        "ERR1726609",
+        "ERR1740328",
+        "ERR11733641"
+      ],
+      "audited_date": "2026-12-30"
     }
   ]
 }

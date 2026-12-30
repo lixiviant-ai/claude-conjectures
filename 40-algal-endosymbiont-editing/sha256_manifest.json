@@ -1,0 +1,213 @@
+{
+  "schema": "cc40_sanitized_sha256_manifest.v2",
+  "files": {
+    "inputs/decisive_competitors.tsv": {
+      "bytes": 4543,
+      "sha256": "144a61493ad85ce9e1ba50dff73211d12d684f5fe5e0aa6f41e28a0a9c04a7a2"
+    },
+    "inputs/decisive_dna_reads.tsv": {
+      "bytes": 42764,
+      "sha256": "e5b8c93bcac620253e3dbbd9c26f260ffa59138c66f9c1a117556b13a0f9ef83"
+    },
+    "inputs/decisive_rna_reads.tsv": {
+      "bytes": 41434,
+      "sha256": "f9b05f0f576fd1b629e2a53937551bf484577e798afd9504f55f5df8ad4128e1"
+    },
+    "inputs/decisive_targets_panel.tsv": {
+      "bytes": 26030,
+      "sha256": "fab8b11d493f357844211d1bfbf9b0357edb7a9fc12bb7f51053d1857eec0f0e"
+    },
+    "inputs/dna_direct_h_hits.tsv": {
+      "bytes": 1560,
+      "sha256": "40bfa4f4c681e15e3afd27a4be0b42f73bc666da072eca76bedeeb6af1d5389c"
+    },
+    "inputs/lhc_nonswitch_parental_baseline.tsv": {
+      "bytes": 29325,
+      "sha256": "6406f5158da6abe2b641e5d0221c6636fa5c23233460c2e3c14707ad694c7717"
+    },
+    "inputs/lhc_switches_for_conditional.tsv": {
+      "bytes": 58817,
+      "sha256": "c4267a239231f713e84b0d9f521483f7dc326a1d3412db25317bfe646fae5f9e"
+    },
+    "inputs/paralog_support_panels.json": {
+      "bytes": 411010,
+      "sha256": "d4f98acdbc41272ecccb35adeb1831e22cae014896934e23c97f4f2e4e2c35fb"
+    },
+    "inputs/rev2_cc40r_00052_matched_dna.tsv": {
+      "bytes": 4882,
+      "sha256": "efdf3d17f8441c2dacd05209081d8c56805ce6ab4e19d11be175914144e146ba"
+    },
+    "inputs/rev2_hsp90_cc40r_00267_all24.tsv": {
+      "bytes": 20788,
+      "sha256": "331e979af30f298cd85d4f21e4bb775ac573e4e952a9f25a4fe573940e36fcc6"
+    },
+    "inputs/rev2_lhc_attrition_ledger.tsv": {
+      "bytes": 392453,
+      "sha256": "968e3a4c0c28de0caa75a8119ad979b86648c6054d8b35bcb3c48a8d1c392f4a"
+    },
+    "inputs/rev2_logan_dna30_contrary_contigs.fa": {
+      "bytes": 4030,
+      "sha256": "94eac23ad09bad939638406a982b97b034ed2574f1174d18eafc7100be51bcca"
+    },
+    "inputs/rev2_logan_dna30_contrary_leads.tsv": {
+      "bytes": 13209,
+      "sha256": "653dab4f96b247c778a840478507827583e52cfb5d5bcdee36d6524e64087115"
+    },
+    "inputs/rev2_paralog_panel_spots.tsv": {
+      "bytes": 132181,
+      "sha256": "4c4ee8f136c8951a9e17daadb4c44871a93b716db94653edc31d788a52bdae59"
+    },
+    "inputs/rev2_rna_h_queries_32.tsv": {
+      "bytes": 8664,
+      "sha256": "8fc80c28cf209743b5b5e92cb54c8ec204db2a473ddd2dc7f002d7bd36ccaa81"
+    },
+    "inputs/rev2_strict_rc_gain5_event_ledger.tsv": {
+      "bytes": 591038,
+      "sha256": "0890859da4d103177e197cddeaac92cb2da06dd32eb95b85a23e14f5cf91d5b0"
+    },
+    "inputs/rna_h_queries_29.tsv": {
+      "bytes": 8150,
+      "sha256": "ee0c301cebe94f5d5e8453f7892730865ce5f4ae140e386b7accf4912df96c33"
+    },
+    "results/citations_verified.json": {
+      "bytes": 8907,
+      "sha256": "10523658c4e30c76dcfcb362092d5c244adf5e97eb15b3d9294bfaf6087391c1"
+    },
+    "results/phase1a_logan_discovery_summary.tsv": {
+      "bytes": 849,
+      "sha256": "6bcee6cbbc22aa9f33c42cbb0106dbf427845032dd9a2fa9ae7640d0969c93f4"
+    },
+    "results/phase1b_chance_fusion_summary.tsv": {
+      "bytes": 3051,
+      "sha256": "9f139530071a9462a87a6ea0df39e0ead2087bea027e82968ccca36d7d9b3ba2"
+    },
+    "results/phase1b_dna_host_bounds_and_exon_sensitivity.tsv": {
+      "bytes": 17550,
+      "sha256": "423d19b4f3084f5a678914c971fa15c5ee0279ec330eddc0f94261860d1e9151"
+    },
+    "results/phase1b_dna_reversal_summary.tsv": {
+      "bytes": 22561,
+      "sha256": "71f010e9121eb2d5fe9b6e4e86f0add044fc1338a49ea2be839ce4ea8f41e1b5"
+    },
+    "results/phase1b_dna_stream_manifest.tsv": {
+      "bytes": 4279,
+      "sha256": "8e80c12fb6d0653d2530d705f64d22a736d455c81ffbc741da873bfc67e6ef7c"
+    },
+    "results/phase1b_dna_switch_and_g_controls.tsv": {
+      "bytes": 6042,
+      "sha256": "e2aec1653991f74373615f6b0aa4ddcccf5bdd0092f393b6539d6a2042e53097"
+    },
+    "results/phase1b_logan_dna30_summary.tsv": {
+      "bytes": 43803,
+      "sha256": "f5cc81e5a29b487e32b331c94f9bb13e1c25e657ff150b57941dcac637d8213b"
+    },
+    "results/phase1b_rna_g_and_chemistry.tsv": {
+      "bytes": 56028,
+      "sha256": "85049f66f12e1c045fb60cc8469a549d4751916891de6ae8f6019f225fcf51bb"
+    },
+    "results/phase1b_rna_stream_manifest.tsv": {
+      "bytes": 3220,
+      "sha256": "82b6ba0a42229105b64ce58110872966dc158854730c517dd5a2ff3908f86a6c"
+    },
+    "results/phase1b_rna_switch_summary.tsv": {
+      "bytes": 49781,
+      "sha256": "654406d892968f4205c73fe924d9579942f8b2a3097a97e4fc0c05981f932c7f"
+    },
+    "results/phase1c_five_prime_completeness.tsv": {
+      "bytes": 15074,
+      "sha256": "c76728809d1e9a07cb0f175219741cfd4555826abc4488e43e19b3bfd0c13b32"
+    },
+    "results/phase1c_five_prime_summary.json": {
+      "bytes": 4783,
+      "sha256": "ed81f815191c6d48b29689c527c92008b4033f57b369f4b097b50076b532a4be"
+    },
+    "results/phase1c_station110_depth_swap.json": {
+      "bytes": 2029,
+      "sha256": "07fbc4c64c18e8e1cedd19a92386f41196eab23a763006f02a2c088f42a4ded5"
+    },
+    "results/rev2_cc40r_00324_holdout_summary.tsv": {
+      "bytes": 2750,
+      "sha256": "29c78ff1e2fd9dfdc4509b2112708356affc4618747a0dea1dc5ea3bbeaf1782"
+    },
+    "results/rev2_chance_fusion_audit.tsv": {
+      "bytes": 3962,
+      "sha256": "a3e541e98b1ba5601c771a7b1bf4af856ae98e21e5c86945c406eb3c64cd11a9"
+    },
+    "results/rev2_chance_fusion_exact_tails.tsv": {
+      "bytes": 2015,
+      "sha256": "6d9cf4ce749ec8789866aa6e70054c14d323c3a6c1bbfb1478e81e00b3827273"
+    },
+    "results/rev2_direct_h_32queries_ledger.tsv": {
+      "bytes": 7778,
+      "sha256": "a855bdc75701b7ae3e0bbb239c5625bdb6d20ee6e9df697bd9c986fc9ee61360"
+    },
+    "results/rev2_dna_disjoint_decomposition.tsv": {
+      "bytes": 14430,
+      "sha256": "61777887d3b34893be9e7ee3d60911369c45f9056c332303f066c6959f4d9d58"
+    },
+    "results/rev2_dna_sample_pair_coverage.tsv": {
+      "bytes": 10831,
+      "sha256": "01fb203fbcdbdafb7367a778aa5fff8da0617a62d066752b3386010c02e9bc63"
+    },
+    "results/rev2_dna_switch_eligibility.tsv": {
+      "bytes": 165958,
+      "sha256": "9f8f1cc8d844e4e07327b2972d537152aeef1c1d099a86b9fd796d1c98c1b8d9"
+    },
+    "results/rev2_g_rate_clean_cohort.tsv": {
+      "bytes": 17721,
+      "sha256": "c9a3269f219f6721c5625f6cc1ac0316c1f8ef7a9f2f104aa0dc0a85cbfbdb32"
+    },
+    "results/rev2_host_and_stn110_refinements.json": {
+      "bytes": 33770,
+      "sha256": "4f74ca687f949b54e2f8fb95c78021d7911e748ec423b03f3963b605cd35f0be"
+    },
+    "results/rev2_microhomology_audit.tsv": {
+      "bytes": 1998,
+      "sha256": "15397b937dafe47f3aaedc62b2b9d40b4072b9cc712f1f0c298879764088a1d0"
+    },
+    "results/rev2_rna_flowcell_lane_inventory.tsv": {
+      "bytes": 3946,
+      "sha256": "660a8d2d04821821022f08b73a3bddeb020a593a0f6dd1a080bffc53fb4e1c97"
+    },
+    "results/rev2_rna_library_and_loo_rates.tsv": {
+      "bytes": 5586,
+      "sha256": "6f69de535f6915ad42d86b7c9b169593a12223849fb1fe078223489f7accb8d0"
+    },
+    "results/rev2_switch_directionality_grid.tsv": {
+      "bytes": 9806,
+      "sha256": "794be816f983d11592657f24e7c9e738ad06f702962bcbec1d9ffc87e3397012"
+    },
+    "results/rev3_g_rate_replay_reconciliation.tsv": {
+      "bytes": 8511,
+      "sha256": "b78480da021623185a792fe22813ab22baa7e931c63d734dc2752ad9f1fdc063"
+    },
+    "results/rev3_panel_placement_and_counterfactual_sensitivity.json": {
+      "bytes": 8554,
+      "sha256": "24468507283380726a83f2c0b9f73dabe2cef28ca82c19f51ca15891a4364c3a"
+    },
+    "results/tier2_workflow_bounds.json": {
+      "bytes": 86546,
+      "sha256": "5138bdeb7924019c2eb629057cc5b18fab30e254761e9ce7f66009605a601dfb"
+    },
+    "results/tier2_workflow_summary.tsv": {
+      "bytes": 15272,
+      "sha256": "6e1698b8b02f078bac78ae101d0de16502004e4f96ef0c7368d0ee80c5f8801b"
+    },
+    "baselines/conditional_fusion_exact.py": {
+      "bytes": 3263,
+      "sha256": "8afb03f6de08035627deb8f87d809363af58d1c6fe49c0a8378770c88ac28f96"
+    },
+    "baselines/regenerate_rev2_tables.py": {
+      "bytes": 20993,
+      "sha256": "7071a76ee073f38b425df0f4c3fb7f35bc88b09e044885961257c2a5373ed64f"
+    },
+    "baselines/score_switches_and_q.py": {
+      "bytes": 6306,
+      "sha256": "f6f8bb24887e3f41534c9edd21e07885b673472a4b73b7ef4cd9f56bc472b57c"
+    },
+    "baselines/verify_dna_reversal_and_bounds.py": {
+      "bytes": 3355,
+      "sha256": "cf0a93ab3b616710e9c94803f23023dd44c2da040251b8f9049a9c75aeb18633"
+    }
+  }
+}
