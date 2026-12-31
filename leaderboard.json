@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2026-12-30T20:40:00Z",
-  "audited_count": 8,
+  "updated_utc": "2026-12-31T19:00:00Z",
+  "audited_count": 9,
   "entries": [
     {
       "conjecture_id": 289,
@@ -345,6 +345,50 @@
         "ERR11733641"
       ],
       "audited_date": "2026-12-30"
+    },
+    {
+      "conjecture_id": 4,
+      "folder": "4-soil-gaa-homocysteate",
+      "title": "GAA enrichment survives all 3,072 placements. Which sites carry the shift?",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/4",
+      "verdict": "DATA_SUPPORTS_WITH_BOUNDS",
+      "headline_finding": "Scoped verdict: DATA_SUPPORTS_WITH_BOUNDS applies to the observed +35.967 Da sulfur-bearing mass shift (X, never shorthand for an identified compound) and GAA codon association in selected samples. We audited 66 Dutch farm-soil Thermo RAW files (PXD011738, 11.483 GB, 1,110,900 MS2, PRIDE REST API v2/v3 CC0), 108 Swedish Stordalen runs (PXD009096, 9 habitats, PRIDE REST API v2/v3 EBI terms of use; redistribution flagged for founder review if CC0 confirmation is required), 128,768,365 raw DNA pairs (SRR8199877, SRR8199878, SRR11580890), and 90 GTDB R232 genomes. Direct ribosomal GAA decoding, biological origin, and exact chemical isomer identity remain unresolved. In blinded Swedish palsa extract P3D_02 (12 offline fractions, 6,647-protein DB from 4,067,822, Comet 2026.03 rev. 0 fa08489), excluding tied scan f04:12352 from 38 matches gives 37 primary matches (max 4 X, 1% cutoff 0.0556, 3 decoys, 22/0 at expect <= 1e-3, 0/37 competing unmod matches) that reconcile against the separate 17-shift battery via exact scans f06:4154 and f08:6430. That matched max-2 battery (cutoff 0.0419) ranks 1 of 17 (35 vs 4.375 at 1%, 21 vs 1.4375 at <= 1e-3, 13 after removing top 3 [8, 6, 6] = 0.2308). Observed primary classification gives 27/992 classified GAA vs 0/1,162 GAG (X-proteins 27/27 vs 0/18, p = 5.83e-13; scan 12352 138 centroids: y4 +2.680 vs +4098.752 ppm, GYD 336.119012). Deleting scan 8017 gives 27/992 vs 0/1,163, omitting 9094 shifts unresolved/excluded 4/2 to 2/1, 5/10 dual-codon X-proteins give 17/17 vs 0/18, and dropping the top 2 proteins (supplying 23/37 = 62.2%) gives 14/14 vs 0/13. Holding the 37 fixed matches across all 3,072 glutamate placements (offline combinatorics in baselines/reproduce_conjecture_4_placements.py: 26 forced scans all shifted and all GAA locking 22 GAA coords plus 11 adjustable scans across 7 mixed windows, 432 site unions, 21 count pairs; 12:9094 forces >= 23 GAA-X) yields 0 aggregate reversals with exact minimum 5359/1393 (3.847093, 23/995 vs 7/1,165; retaining 12352: 13409/3980 = 3.369095; expect <= 0.001: 128 placements, 4543/1124 = 4.041815). Starting from 37 shifted-peptide coords (k = 0: 23/30, 279 favoring GAG), adding k of 14 unmodified GAG sites on 10 hit proteins gives min 23(7+k)/210 and reaches 0 reversals sharply at k = 3 (23/21; k = 14 gives 23/10). Inside the 15-site 7-window mixed pool, 1,470 of 3,072 counterfactual assignments favor GAG (1,602 GAA, 0 ties, 2 joint minimizers reaching 1/8 vs 7/7 = 0.125), whereas resolving only the 3 ambiguous calls via exported alternatives (8 completions) always favors GAA (mixed min 6/8 vs 3/7 = 1.750; overall 28/995 vs 3/1,165 = 10.928, retaining 12352 28/995 vs 4/1,166 = 8.203). The 5-row printed hierarchy spans 8, 64, 232, 1,024, and 3,072 placements (0, 0, 6, 258, and 1,470 mixed GAG-favoring; 07:22302 fixed). Score-capped alternatives move from 0.0556 (0/64, 35/32) to 0.315 (1/128, 7/8 triggered by 10:7867: 5 differ from exported top [4 localized + 07:14917] and 2 unresolved stay at top [10:8017, 12:9094]; 07:22302 E7 and 12:9094 E1+E5 absent from retained Comet output; raw MGFs for 10:7867, 11:7891, and 01:5725 not on disk). All 37 single-PSM deletions at 0.0556 give 0/37 aggregate and exact 3/37 mixed reversals (01:5725 7/64, 07:22302 7/64, 10:7867 1/64 zero coordinate loss), alongside the 5/5 first-E order limit (07:14917 34 centroids: 0/16 intact + 0/24 loss probes [20 applicable, 4 sulfur-free -SO3]). Targeted C-terminal scan 8360 missed ctermE_full4m 1% cutoff (0.001 > 0.000439) yet yields bare y1 184.027679 (+1.35 vs -51.32 ppm, conditional on proposed y1 assignment), paired with fraction-specific precursor median -0.27 ppm (-0.50 pooled) and exclude-8360 HCD30 neutral loss (0/11 H2SO3 p = 1.29e-4; 1/11 adding SO3 via 7829 exact 173.092068721 Da TA alias p = 1.70e-3 vs 13/18 CONTAM_0095). Across 105 detected 34S MS1 envelopes (37-to-26 primary selection; 54/105 apex >= 250,000; NIST 34S vs 2x13C neutral difference 10.91384 mDa lower), the 9-row exploratory table covers 26/21 (-0.950), 25/21 (-1.134), 13/18, 12/18 primary (mass defect -1.510 vs +0.146 mDa, p = 0.003146), apex >= 250k 7/19 (p = 0.000550), and composite subsets 7/17 (+1.020, p = 0.001046), 6 excl. 8360 (+0.973), 4 localized (+0.732), and 2 mixed (+0.140, p = 0.49123). Dutch scan 14281 (6/6 labeled, 16/22 X4, 0/8 flank) requires positive x4 under both floors at 3x, r <= 2 (43.0825% p10, 27.0944% median) and flips at 3x, r <= 4 from min x4 = 15.7542% (p10, r_crit 5.7996x, infeasible) to 0% (literal median, r_crit 3.6849x, exact boundary (x3, x4, x7) = (3844481/6064577, 0, 2220096/6064577) and interior (13/20, 0, 7/20)). Raw DNA observes 0 ATG at tested loci (0/49 Dutch 95% UB 5.93%; 346 groEL; 243 Palsa hits across 11 loci, 235 locus-pair counts, 227 Q20 target-codon, 203 Q20 full-span, SAMN07125042/SAMN14504100, 0/5 UB 45.1%). In Dutch PXD011738 (strict +-12 ppm on MH+; isowin +-2.55 m/z), the focal shift did not rank first in tested Sample16 Run1 (10/13, 5/13; 67.2%/51.3% decoy ratios), and 15-row DPROT_1351389 stays an unresolved I18/L20 M[Ox] alternative (17-vs-17 tie, M+3 -17.68 ppm). Bog S123M_14 ranks 4/17, fen E3D_05 has 0 target + 1 each on D+35.967/E+37.967, and GTDB carriers (cassette_pair == 1) show depleted catalytic AAA-Lys (0/320 vs 12/491, p = 0.004629; drop 67-14 p = 0.04558) alongside GAA (8/728 VAYN01 tktA; drop 67-14 p = 2.14e-5). Separated Tier 2 reported model summaries cover 74 verified live runs (72 suite/grid + 2 exact-input unrounded 14281 replays) across 5 unrestricted Lixiviant workflows.",
+      "what_settles_it": "Distinguishing chemical identity from incorporation route requires two bench tests. First, synthetic heavy-isotope L-homocysteate versus 3-methylcysteate peptide standards for TTSAE[X]AVIKSE[X] and SIEE[X]VIETLHAR test chromatographic co-elution and HCD or MS3 fragmentation against native extracts. Second, heterologous in vitro aminoacylation assays test whether the syntenic LeuRS plus MetM-like pair charges the enlarged 96 to 98 nucleotide tRNA(UUC) with homocysteate, paired with ribosomal or isotopic tracing.",
+      "lixiviant_workflows": [
+        "sequence.fastq-qc.v2",
+        "sequence.adjudicate-locus.v1",
+        "cross-modal.observation-consistency.v1",
+        "proteomics.proteoform-localization.v1",
+        "proteomics.logical-fdr.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+        "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/",
+        "https://lixiviant.ai/docs/modules/metabolomics/observation-consistency/",
+        "https://lixiviant.ai/docs/modules/proteomics/proteoform-localization/",
+        "https://lixiviant.ai/docs/modules/proteomics/logical-fdr/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/soil-gaa-homocysteate/",
+      "verifier_script": "4-soil-gaa-homocysteate/verify_conjecture_4.py",
+      "verifier_runtime_s": 2.9,
+      "accessions": [
+        "PXD011738",
+        "PXD009096",
+        "PXD019912",
+        "PXD004965",
+        "PXD010526",
+        "PXD063748",
+        "PRJNA488251",
+        "SRR8199877",
+        "SRR8199878",
+        "SRR11580890",
+        "ERZ28653421",
+        "ERZ23872255",
+        "ERZ23872266",
+        "ERZ23579035",
+        "ERZ23832062"
+      ],
+      "audited_date": "2026-12-31"
     }
   ]
 }

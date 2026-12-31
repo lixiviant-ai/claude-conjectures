@@ -1,0 +1,671 @@
+{
+  "conjecture_id": "4-soil-gaa-homocysteate",
+  "conjecture_number": 4,
+  "canonical_slug": "soil-gaa-homocysteate",
+  "conjecture_url": "https://conjectures.claude.com/genome-gazing/4",
+  "audit_date": "2026-12-31",
+  "revision": "rev5",
+  "comet_version": "2026.03 rev. 0 (fa08489)",
+  "candidate_verdict": "data_supports_with_bounds",
+  "verdict_scope": {
+    "observed_mass_shift_and_gaa_association_in_selected_samples": "data_supports_with_bounds",
+    "direct_ribosomal_gaa_decoding_as_homocysteate_and_exact_structural_isomer": "unresolved"
+  },
+  "tier1_primary_findings": {
+    "flagship_fig5a_reconstruction": {
+      "primary_usi": "mzspec:PXD011738:Isolife_Sample16_Elite_SIP_Run1_01.raw:scan:14281",
+      "candidate_status": "best matching candidate for Figure 5a",
+      "targeted_scans_across_pxd011738": 13,
+      "targeted_raw_files": 10,
+      "all_6_label_scans": [
+        14281,
+        17552,
+        13571,
+        14050
+      ],
+      "zero_flank_among_all_6_scans": [
+        14281,
+        14050
+      ],
+      "unmodified_sleee_scans": 0,
+      "fig5a_6_labeled_peaks_matched_15ppm": 6,
+      "labeled_6_abs_ppm_range": [
+        0.377,
+        4.376
+      ],
+      "x4_22_ions_matched_15ppm": 16,
+      "all_16_x4_abs_ppm_range": [
+        0.377,
+        14.828
+      ],
+      "flank_8_distinguishing_ions_matched_15ppm": 0,
+      "informative_cut_ions_and_cleavages": "7 matched informative ions across 4 backbone cleavages (b6 absent)",
+      "s4_subset_s3_union_s7_size": "22/22 covered, 30 union, 8 distinguishing",
+      "rcrit_no_x4_mixture_p10_50mz": {
+        "1x_noise": 19.8566,
+        "2x_noise": 9.3092,
+        "3x_noise": 5.7996
+      },
+      "min_x4_pct_3x_p10_50mz": {
+        "r_le_2": 43.0825,
+        "r_le_4": 15.7542,
+        "r_le_2_exact_fraction": "2018949496133/4686238796213",
+        "r_le_4_exact_fraction": "1201418710133/7626038358293",
+        "r_le_4_outward_1e4_grid_fraction": "63/400"
+      },
+      "rcrit_no_x4_mixture_literal_median_50mz": {
+        "1x_noise": 13.4039,
+        "2x_noise": 6.1199,
+        "3x_noise": 3.6849
+      },
+      "min_x4_pct_3x_literal_median_50mz": {
+        "r_le_2": 27.0944,
+        "r_le_4": 0.0,
+        "r_le_2_exact_fraction": "3106641306043/11466003874663",
+        "r_le_4_exact_fraction": "0"
+      },
+      "both_floors_r_le_2_require_positive_x4": "Both floors require a positive position-4 contribution at 3x, r <= 2: p10 requires at least 43.0825% (2018949496133/4686238796213) and literal median requires at least 27.0944% (3106641306043/11466003874663).",
+      "literal_median_3x_r4_exact_interval_x3": {
+        "lower_y6_exact": "3844481/6064577",
+        "lower_y6_dec": 0.6339240148,
+        "upper_b3_exact": "2337432/3482963",
+        "upper_b3_dec": 0.671104459,
+        "outward_1e4_interval": [
+          "6339/10000",
+          "839/1250"
+        ],
+        "outward_6339_y6_unrounded_slack": -2.40148e-05
+      },
+      "literal_median_3x_r4_zero_x4_assignment": {
+        "x3": "13/20",
+        "x4": "0",
+        "x7": "7/20",
+        "y6_slack_exact": "1949881/121291540",
+        "y6_slack_dec": 0.0160759852,
+        "informative_bounds": 7,
+        "vacuous_bounds": 1
+      },
+      "literal_median_3x_r4_exact_boundary_point": {
+        "x3": "3844481/6064577",
+        "x4": "0",
+        "x7": "2220096/6064577",
+        "y6_slack_exact": "0",
+        "b3_slack_dec": 0.0371804442
+      },
+      "h35cl_in_scan_residuals": {
+        "b4_hca_ppm": 1.596,
+        "b4_h35cl_ppm": -17.977,
+        "b5_hca_ppm": -0.509,
+        "b5_h35cl_ppm": -16.819,
+        "z1_favoring_Hca_raw_abs_ppm": [
+          "y9",
+          "b4",
+          "b5",
+          "b7"
+        ],
+        "z1_favoring_EH35Cl_raw_abs_ppm": [
+          "y10",
+          "b8",
+          "b9",
+          "b10"
+        ],
+        "z2_favoring_Hca_raw_abs_ppm": [
+          "y9",
+          "y10"
+        ]
+      },
+      "ms1_weak_evidence": "10 complete triplets: M+2/M0 0.144-0.852 (pooled 0.441 vs 0.351 X / 0.627 whole-peptide E+HCl); pooled M+1/M0=0.949 vs 0.728 predicted for X."
+    },
+    "dna_read_phasing": {
+      "dutch_initial_soil_runs": [
+        "SRR8199877",
+        "SRR8199878"
+      ],
+      "dutch_total_read_pairs_scanned": 96255391,
+      "dutch_rpoa_counts": {
+        "raw_hits": 52,
+        "read_pairs": 50,
+        "unique_molecules": 49,
+        "q20_spots_best_mate": 46,
+        "q30_spots_best_mate": 39,
+        "dedup_key": "(seq1[:30], seq2[:30])",
+        "duplicate_pair": [
+          "SRR8199878.1527503",
+          "SRR8199878.1529368"
+        ],
+        "one_sided_95_upper_0_of_49_pct": 5.93,
+        "atg_hits": 0
+      },
+      "dutch_groel_5loci_SRR8199878": "346 hits across 5 loci, 0 ATG",
+      "palsa_SRR11580890_read_pairs_scanned": 32512974,
+      "palsa_biosample_distinction": "Assembly ERZ28653421 derives from BioSample SAMN07125042 whereas SRR11580890 derives from distinct Stordalen BioSample SAMN14504100 (same site/depth, not authenticated as identical DNA extract).",
+      "palsa_counts": {
+        "loci": 11,
+        "raw_hits": 243,
+        "read_pairs": 235,
+        "read_pairs_scope_note": "235 is the sum of per-locus pair counts (NOT globally distinct pairs; 2 cross-locus IDs SRR11580890.11867989 and SRR11580890.27771500 acknowledged upstream).",
+        "per_locus_ordered_pref30_sum": 216,
+        "global_ordered_pref30_unique": 214,
+        "global_canonical_pref30_unique": 212,
+        "exact_assembly_nt_matches": 213,
+        "exact_assembly_nt_breakdown": "212/212 across 10 non-rpoA loci + 1/31 on PPROT_0066490_RPOA_LOCUS",
+        "hits_q20_ecod": 227,
+        "hits_q20_span": 203,
+        "rpoa_codon_window_note": "PPROT_0066490_RPOA_LOCUS spans D:GAC alongside E:GAG/E:GAA; all tested glutamate positions carry GAA or GAG with zero ATG there.",
+        "terminal_0_of_5_upper95_pct": 45.07,
+        "atg_hits": 0
+      },
+      "empirical_non_e_atg_recovery": "Observed directly in scanner outputs: 4 M/ATG homolog hits in SRR8199878; 2 rpoA ATG hits + 2,608 non-E background reads in SRR11580890.",
+      "scope_wording": "No ATG alternative was observed at the tested loci (0/49 Dutch unique templates: 5.93% one-sided 95% upper bound; 0/5 Palsa terminal locus: 45.1% one-sided 95% upper bound; Dutch 49-template and Palsa 216->214->212 global deduplication rely on upstream paired 30-base prefix keys)."
+    },
+    "dutch_pxd011738_codon_blind_search": {
+      "runs_searched": 66,
+      "total_ms2_spectra": 1110900,
+      "pride_submission_date": "2018-11-19",
+      "pride_license": "Creative Commons Public Domain (CC0) (PRIDE REST API v2/v3 projects/PXD011738, HTTP 200)",
+      "search_db_entries": 43081,
+      "decoy_ratios_global_1pct": {
+        "strict": "133/198 (0.6717)",
+        "isowin": "175/341 (0.5132)"
+      },
+      "strict_expect1e3_all_sym": "GAA 4/1485 vs GAG 3/4327 (OR=3.89, p=0.0756)",
+      "isowin_expect1e3_all_sym": "GAA 8/1515 (4 X-only + 4 both) vs GAG 4/4436 (1 X-only + 3 both) (OR=5.88, p=0.00312; omit-both p=0.01659)",
+      "permutation_tails_expect5e3": {
+        "strict_global_vs_within_prot": [
+          0.1089,
+          0.8218
+        ],
+        "isowin_global_vs_within_prot": [
+          0.0297,
+          0.495
+        ],
+        "scope_note": "0.495 within-protein tail applies strictly to isowin expect <= 0.005."
+      },
+      "empirical_null_14shift_sample16_run1": {
+        "strict_1e3_vs_12E_and_incl_D": [
+          "10/13",
+          "11/14"
+        ],
+        "isowin_1e3_vs_12E_and_incl_D": [
+          "5/13",
+          "5/14"
+        ],
+        "scope_note": "The focal shift did not rank first in the tested Dutch run (Sample16 Run1); does not by itself refute whole-soil enrichment."
+      },
+      "gaa_restriction_transitions": {
+        "strict_1e3": "Input 7 GAA + 10 GAG = 17 -> Outcome 11 GAA-X + 3 reverted + 3 lost = 17 (4 non-GAA flips)",
+        "isowin_1e3": "Input 14 GAA + 12 GAG + 1 mixed = 27 -> Outcome 18 GAA-X + 8 reverted + 1 lost = 27 (4 non-GAA flips)",
+        "isowin_1pct_global": "Input 115 GAA + 206 GAG + 19 mixed + 1 unknown = 341 -> Outcome 168 GAA-X + 140 reverted + 33 lost = 341 (57 non-GAA flips)"
+      },
+      "forensic_dprot_1351389": "Downgraded to unresolved I18->M[Ox] vs L20->M[Ox] analytical alternative (2x M[Ox], 2766.345584 Da, identical y14/y11, 17-vs-17 z=1+z=2 match tie with 0 discriminating y7/y8/b18/b19 hits locally verified on 217-centroid scan 7217; companion 7237/8727 absences reported upstream; 15 rows = 6 z=2 neg + 4 z=3 neg + 4 M+2/M+3/M+5 + 15th row z=4 scan 7237 M+0 -2.00794 Da; prominent M+1 losses at -2.88 and -10.99 ppm, double-loss M+3 at -17.68 ppm outside +-15 ppm; observed expect 5.21e-09 strict vs 1.82e-07 isowin at identical XCorr 2.008; no DNA variant established).",
+      "dipeptide_near_isobar_correction": "I/L + Hca minus D + Y = +3.3713 mDa (near-isobar, not exact equality).",
+      "search_window_parameters": {
+        "strict": "+-12 ppm neutral mass (MH+, precursor_tolerance_type=0), isotope_error=4 (-1..+3 13C offsets)",
+        "isowin": "+-2.55 m/z (peptide_mass_units=0, precursor_tolerance_type=1 -> +-5.10 Da at z=2, +-7.65 Da at z=3, +-10.20 Da at z=4), isotope_error=0"
+      },
+      "unimod_1384_net_formula_from_Met": "-C -2H +3O (+33.969094 Da)"
+    },
+    "palsa_pxd009096_blind_and_chemistry": {
+      "habitats_searched": 9,
+      "habitats_with_17shift_tables": 3,
+      "runs_searched": 108,
+      "pride_submission_date": "2018-06-11",
+      "pride_license": "EBI terms of use (explicitly returned by official PRIDE REST API v2/v3 projects/PXD009096, HTTP 200, submissionDate 2018-06-11, publicationDate 2018-07-23)",
+      "search_db_entries": 6647,
+      "p3d02_blind_x_1pct": "Primary search (max_var_mods=5, E+35.967 max 4, 1% cutoff 0.0556): 37 margin-passing target / 3 decoy PSMs (22/0 at <=0.001; 38 targets before margin>=0.2; f04:12352 excluded by XCorr 1.530 vs 1.530 score tie margin 0.000 < 0.2, with y4 +2.680 vs +4098.752 ppm and coherent positive residuals incl. GYD 336.119012 [+2.744 ppm] favoring unmodified R.LGYDLTK.Y).",
+      "p3d02_17shift_empirical_null": {
+        "search_separation": "Separate 17-shift matched battery (max_var_mods=3, shift max 2, 1% cutoff 0.0419): 35 at 1% and 21 at <=0.001; exact diff vs primary 37/22 is f06:4154 (4X ILEEAKEEK, structurally excluded by max 2) and f08:6430 (expect 0.0405 -> 0.0425 > 0.0419); 0 battery-only scans.",
+        "1pct": "Rank 1/17 (35 vs all-16 mean 4.375)",
+        "ev1e3": "21 vs all-16 mean 23/16 = 1.4375 (trimmed sensitivity: 13 after removing the three largest controls [8, 6, 6] = 0.2308)"
+      },
+      "fen_e3d05_controls": "E+35.967 = 0; D+35.967 = 1 and E+37.967 = 1 at both 1% and <=0.001 (all-16 mean 0.125, rank 17/17)",
+      "bog_s123m14_comparison": "6 target vs all-16 mean 3.000, conservative rank 4/17 (2 greater, 1 tied); habitat comparison only (historical positive control unidentified)",
+      "p3d02_rebuilt_scan_level_codon_contingency": {
+        "legacy_38_xpsms_1pct": "All 27/992 vs 1/1,163 (OR=32.51, p=1.04e-08); X-prots(11) 27/27 vs 1/19 (p=6.74e-12); del 8017 -> 27/27 vs 1/20 (p=2.87e-12)",
+        "consistent_37_margin0p2_drop_12352": "All 27/992 vs 0/1,162 (p=6.67e-10); X-prots(10) 27/27 vs 0/18 (p=5.83e-13); del 8017 (or 8017+9094) -> All 27/992 vs 0/1,163 (p=6.59e-10), X-prots 27/27 vs 0/19 (p=2.41e-13)",
+        "ev1e3_margin0p2": "All 17/561 vs 0/647 (p=1.91e-06); X-prots(6) 17/17 vs 0/9 (p=3.20e-07); del 8017 -> 17/17 vs 0/10 (p=1.19e-07)",
+        "matched_peptide_first_e_limitation": "5/5 localized single-X 2-E mixed-codon peptides at 1% (3/3 at <=0.001) place GAA first; reverse-order f07:14917 is a 0-vs-0 spectral tie.",
+        "assignment_sensitivity_16_combinations": {
+          "exclude_12352_worst": "28/995 GAA vs 3/1,165 GAG (rate ratio 10.93, Fisher p=3.58e-7)",
+          "retain_12352_worst": "28/995 (2.814%) GAA vs 4/1,166 (0.343%) GAG (rate ratio 8.20, Fisher p=1.98e-6; 8017 E9, 9094 E5+E9, 14917 E4)",
+          "all_16_preserve_direction": true
+        },
+        "descriptive_protein_subsets": {
+          "dual_codon_5_of_10_xprots": "17/17 GAA vs 0/18 GAG (Fisher p=2.20e-10)",
+          "drop_top_2_xprots": "14/14 GAA vs 0/13 GAG (Fisher p=4.99e-8)",
+          "omit_9094_unresolved_excluded": "4/2 -> 2/1 with all 4 classified cells unchanged"
+        }
+      },
+      "terminal_x_y1_64bit": "P3D_02_05:8360 TTSAE[X]AVIKSE[X] (ctermE_full4m: expect=0.001, XCorr=1.6150, delta_cn=0.4186, Sp=188.8): missed ctermE_full4m global 1% cutoff (0.001 > 0.000439), met inclusive exploratory <=0.001, lies outside primary 37, retained for targeted y1 comparison (184.027679: +1.35 ppm homocysteate-compatible vs -51.32 ppm E+H35Cl conditional on proposed y1 assignment; 3 nearby scans 8370/8374/8375 within 2.36 s sample the same feature).",
+      "precursor_exact_mass_calibration": "24 calibrants (20 seqs), 3/27 within 1 min, median gap 10.65 min, +-20 ppm window: fraction-specific median -0.2712 vs -8.9659 ppm (pooled -0.5030 vs -8.5231 ppm).",
+      "sulfonate_neutral_loss": "H2SO3-only: 0/12 vs 13/18 scans (p=8.70e-5; excl. 8360: 0/11 vs 13/18, p=1.29e-4), 0/10 vs 4/5 peptides (p=0.00366; excl. 8360: 0/9, p=0.00500). Both channels (H2SO3 or SO3): 1/12 vs 13/18 (p=7.96e-4; excl. 8360: 1/11, p=0.00170), 1/10 vs 4/5 peptides (p=0.01698; excl. 8360: 1/9, p=0.02298); lone candidate f04:7829 matches exact 173.092068721 Da alias between b2(SX)-SO3 and internal TA (source undecided). All 18/18 positive controls derive from 1 protein (CONTAM_0095).",
+      "scan_14917_probe_accounting": {
+        "n_centroids": 34,
+        "tol_ppm": 20,
+        "total_numerical_probes": 40,
+        "intact_site_discriminating_targets": 16,
+        "exploratory_loss_probes_total": 24,
+        "chemically_applicable_loss_probes": 20,
+        "inapplicable_so3_on_sulfur_free_fragments": 4,
+        "hits_within_20ppm": 0
+      },
+      "ms1_34s_envelopes": {
+        "envelopes_total_rows": 106,
+        "envelopes_detected": 105,
+        "apex_ge_250k_all_categories": 54,
+        "nist_34S_vs_2x13C_fine_structure_mDa": {
+          "signed_neutral_mDa": -10.91384054,
+          "abs_neutral_mDa_5dp": "10.91384",
+          "scope_note": "Neutral fine-structure difference for one 34S vs two 13C is 10.91384 mDa lower; divide by |z| in m/z, while an unresolved M+2 centroid shift depends on elemental composition and isotope weights."
+        },
+        "primary_37_to_26_selection": {
+          "primary_psm_count": 37,
+          "selected_primary_rows": 26,
+          "targeted_non_primary_rows": [
+            "05:8360"
+          ],
+          "undetected_x_rows": [
+            "05:9950"
+          ],
+          "detected_primary_x_rows": 25,
+          "detected_all_x_rows": 26,
+          "selection_rule": "expect <= 0.015 (5 omitted above 0.015) and first-seen deduplication on (fraction, plain_peptide, charge, nX) (6 omitted as duplicates)",
+          "omitted_primary_scan_ids": [
+            "01:15385",
+            "03:16167",
+            "03:16487",
+            "04:16730",
+            "05:11695",
+            "06:14076",
+            "08:6430",
+            "09:13200",
+            "09:7320",
+            "10:7867",
+            "11:7891"
+          ],
+          "note": "10:7867 and 11:7891 lack their own MS1 envelope rows here; the 27-precursor exact-mass calibration set is distinct from these 26 primary (+1 targeted 05:8360) envelope rows."
+        },
+        "exploratory_9_row_isotope_table": [
+          {
+            "subset": "all_detected_incl_8360",
+            "n_x": 26,
+            "n_0s": 21,
+            "med_x": -0.94957,
+            "med_0s": -0.19507,
+            "exact_p": 0.12156
+          },
+          {
+            "subset": "all_detected_primary_only",
+            "n_x": 25,
+            "n_0s": 21,
+            "med_x": -1.1336,
+            "med_0s": -0.19507,
+            "exact_p": 0.066861
+          },
+          {
+            "subset": "peak_scans_and_m1_incl_8360",
+            "n_x": 13,
+            "n_0s": 18,
+            "med_x": 0.06261,
+            "med_0s": -0.09892,
+            "exact_p": 0.678661
+          },
+          {
+            "subset": "peak_scans_and_m1_primary_only",
+            "n_x": 12,
+            "n_0s": 18,
+            "med_x": -0.03761,
+            "med_0s": -0.09892,
+            "exact_p": 0.950179
+          },
+          {
+            "subset": "apex_ge_250k_alone",
+            "n_x": 7,
+            "n_0s": 19,
+            "med_x": 1.01987,
+            "med_0s": -0.17208,
+            "exact_p": 0.00055
+          },
+          {
+            "subset": "composite_high_signal_incl_8360",
+            "n_x": 7,
+            "n_0s": 17,
+            "med_x": 1.01987,
+            "med_0s": -0.02576,
+            "exact_p": 0.001046
+          },
+          {
+            "subset": "composite_high_signal_excl_8360",
+            "n_x": 6,
+            "n_0s": 17,
+            "med_x": 0.97346,
+            "med_0s": -0.02576,
+            "exact_p": 0.003348
+          },
+          {
+            "subset": "composite_primary_and_localized",
+            "n_x": 4,
+            "n_0s": 17,
+            "med_x": 0.73179,
+            "med_0s": -0.02576,
+            "exact_p": 0.040434
+          },
+          {
+            "subset": "composite_primary_localized_and_mixed",
+            "n_x": 2,
+            "n_0s": 17,
+            "med_x": 0.14024,
+            "med_0s": -0.02576,
+            "exact_p": 0.491228
+          }
+        ],
+        "post_12x_primary_dM2_mDa": {
+          "n_x": 12,
+          "n_0s": 18,
+          "med_x": -1.51025,
+          "med_0s": 0.14605,
+          "U": 40,
+          "exact_p": 0.003146
+        },
+        "m2_only_0s_n": 17,
+        "m2_only_0s_med": -0.0258,
+        "apex_200k_only": {
+          "n_x": 11,
+          "n_0s": 19,
+          "med_x": 0.4183,
+          "exact_p": 0.30703
+        },
+        "apex_250k_only": {
+          "n_x": 7,
+          "n_0s": 19,
+          "med_x": 1.0199,
+          "exact_p": 0.00055
+        },
+        "composite_above_nf": {
+          "n_x": 7,
+          "n_0s": 17,
+          "med_x": 1.0199,
+          "med_0s": -0.0258,
+          "per_x_med": 0.9271,
+          "exact_p": 0.001046
+        },
+        "protein_medians": {
+          "n_x": 4,
+          "n_0s": 14,
+          "med_x": 1.003,
+          "exact_p": 0.03464
+        },
+        "post_13x_dM2_mDa": {
+          "med_x": -1.6735,
+          "med_0s": 0.1461,
+          "exact_p": 0.001447
+        },
+        "lopo_drop_pprot_1279992": {
+          "n_remaining": 3,
+          "med_x": 1.0199,
+          "med_dM2_mDa": -3.1087,
+          "exact_p": 0.09298
+        },
+        "composite_7_status_counts": {
+          "localized": 4,
+          "unlocalized": 2,
+          "separate_cterm": 1
+        },
+        "primary_localized_mixed_codon_scope": "Only 2/7 high-SNR composite envelopes (f04:13590 addS=-0.138, f11:8055 addS=+0.418) are primary, localized, mixed-codon rows (neither individually near +1.0 S); no calibrated 1-to-4-site stoichiometric series is established.",
+        "composite_4_row_subset_table": [
+          {
+            "subset": "as_reported",
+            "n_x": 7,
+            "med_x": 1.0199,
+            "exact_p": 0.001046
+          },
+          {
+            "subset": "exclude_8360",
+            "n_x": 6,
+            "med_x": 0.9735,
+            "exact_p": 0.003348
+          },
+          {
+            "subset": "primary_and_localized",
+            "n_x": 4,
+            "med_x": 0.7318,
+            "exact_p": 0.04043,
+            "note": "3 of 4 from PPROT_1279992"
+          },
+          {
+            "subset": "primary_localized_and_mixed_codon",
+            "n_x": 2,
+            "med_x": 0.1402,
+            "exact_p": 0.4912,
+            "values": {
+              "13590": -0.13783,
+              "8055": 0.418319
+            }
+          }
+        ]
+      },
+      "exported_targeted_peak_lists": [
+        "inputs/palsa_f04_scan12352_peaks.tsv (138 centroids)",
+        "inputs/palsa_f07_scan14917_peaks.tsv (34 centroids)",
+        "inputs/dutch_scan7217_peaks.tsv (217 centroids)"
+      ],
+      "palsa_exhaustive_placement_bounds": {
+        "artifact": "results/palsa_placement_bounds.json",
+        "replay_script": "baselines/reproduce_conjecture_4_placements.py",
+        "exhaustive_3072": {
+          "n_assignments": 3072,
+          "distinct_site_unions": 432,
+          "distinct_count_pairs": 21,
+          "aggregate_reversals": 0,
+          "mixed_reversals": 1470,
+          "min_all_fraction": "5359/1393",
+          "min_all_decimal": 3.847093,
+          "min_mixed_fraction": "1/8",
+          "min_mixed_decimal": 0.125,
+          "n_minimizers": 2
+        },
+        "zero_gag_ratio_label": "No finite ratio (zero GAG-X)",
+        "four_denominators_at_minimizer": {
+          "seven_mixed_windows_pooled": "1/8 vs 7/7 (1/8 = 0.125; 1,470 GAG-favoring, 0 ties, 1,602 GAA-favoring)",
+          "all_selected_peptide_coordinates": "23/30 vs 7/7 (23/30 = 0.766667; 279 GAG-favoring, 0 ties, 2,793 GAA-favoring)",
+          "ten_hit_proteins_with_background": "23/30 vs 7/21 (23/10 = 2.3; 0 GAG-favoring, 3,072 GAA-favoring)",
+          "full_fixed_background": "23/995 vs 7/1,165 (5359/1393 = 3.847093; 0 GAG-favoring, 3,072 GAA-favoring)"
+        },
+        "denominator_k_threshold_ladder": {
+          "formula": "23*(7+k)/210 for k unmodified GAG sites added on 10 hit proteins (0 unmodified GAA, 14 unmodified GAG)",
+          "sharp_zero_reversal_threshold_k": 3,
+          "k_0": "23/30 (279 favoring GAG)",
+          "k_1": "92/105 (90 favoring GAG)",
+          "k_2": "69/70 (2 favoring GAG)",
+          "k_3": "23/21 (0 favoring GAG)",
+          "k_14": "23/10 (0 favoring GAG)",
+          "full": "5359/1393 (0 favoring GAG)"
+        },
+        "unrestricted_variants": {
+          "force_04_12352_retained": "3,072 placements, 23/995 vs 8/1,166 (13409/3980 = 3.369095)",
+          "primary_expect_le_0p001": "22 scans, 128 placements, 14/562 vs 4/649 (4543/1124 = 4.041815, mixed 0/4 vs 4/4)"
+        },
+        "five_row_printed_hierarchy": {
+          "resolve_3_ambiguous_only": "8 assignments, 0 mixed reversals, 28/995 vs 3/1,165 (6524/597), mixed 6/8 vs 3/7 (7/4)",
+          "plus_at_most_1_localized_change": "64 assignments, 0 mixed reversals, 27/995 vs 4/1,165 (6291/796), mixed 5/8 vs 4/7 (35/32)",
+          "plus_at_most_2_localized_changes": "232 assignments, 6 mixed reversals, 26/995 vs 5/1,165 (6058/995), mixed 4/8 vs 5/7 (7/10)",
+          "all_printed_alternatives": "1,024 assignments, 258 mixed reversals, 24/995 vs 6/1,165 (932/199), mixed 2/8 vs 6/7 (7/24)",
+          "any_glutamate_placement": "3,072 assignments, 1,470 mixed reversals, 23/995 vs 7/1,165 (5359/1393), mixed 1/8 vs 7/7 (1/8)"
+        },
+        "score_capped_printed_alternatives": {
+          "cap_0p0556": "64 assignments, 0 mixed reversals, min mixed 35/32 (5/8 vs 4/7), overall 27/995 vs 4/1,165",
+          "cap_0p315_trigger_10_7867": "128 assignments, 1 mixed reversal, min mixed 7/8 (4/8 vs 4/7), overall 26/995 vs 4/1,165",
+          "cap_0p315_single_reversal_breakdown": "5 changed from exported top (4 localized: 06:11658 E7->E8, 10:7867 E8->E9, 11:7891 E8->E9, 11:8055 E8->E9; 1 unresolved: 07:14917 E6->E4) + 2 unresolved unchanged (10:8017 E9->E9, 12:9094 E5+E9->E5+E9)",
+          "all_printed": "1,024 assignments, 258 mixed reversals, min mixed 7/24 (2/8 vs 6/7), overall 24/995 vs 6/1,165"
+        },
+        "single_psm_deletions_at_0p0556": {
+          "n_tested": 37,
+          "aggregate_reversals": 0,
+          "mixed_reversal_scans": [
+            "01:5725",
+            "07:22302",
+            "10:7867"
+          ],
+          "zero_coordinate_loss_reversal_scans": [
+            "10:7867"
+          ]
+        },
+        "source_forensics_note": "Comet version 2026.03 rev. 0 (fa08489); 10:7867 verified in primary search log with zero rounding discrepancy (E8 1.1990/2.60E-02, 7/24 ions vs E9 0.9510/3.15E-01, 6/24 ions, +0.724 ppm M+0); 07:22302 (E7) and 12:9094 (E1+E5) are absent from the retained Comet output (prefilter ranks/rows not retained on disk; exact exclusion reason undetermined); raw MS2 centroid peak lists for 10:7867, 11:7891, and 01:5725 are not retained on disk."
+      }
+    },
+    "gtdb_r232_90genome_genomics": {
+      "carrier_definition": "cassette_pair == 1 (syntenic LeuRS2 + MetM2 pair), NOT long_Glu_UUC",
+      "syntenic_carriers_n": 28,
+      "gc3_matched_non_carriers_n": 44,
+      "ultra_high_gc3_non_carriers_n": 16,
+      "carrier_trna_calls": {
+        "long_glu_uuc": 28,
+        "canon_glu_uuc": 2,
+        "canon_glu_cuc": 0,
+        "canon_lys_uuu": 28
+      },
+      "carrier_cat_gaa_dedup": "8/728 (all 8 in VAYN01 tktA Glu411) vs 74/1125 (p=2.01e-9)",
+      "carrier_cat_aaa_lys": "0/320 vs 12/491 (between-group Fisher p=0.004629; distinct from within-carrier catalytic vs invariant 0/320 vs 420/5,215, p=9.17e-12)",
+      "pooled_whole_proteome_fractions_pct": {
+        "GAA_carrier": 19.47091,
+        "GAA_control": 10.59552,
+        "AAA_carrier": 19.76171,
+        "AAA_control": 5.79305
+      },
+      "within_carrier_cat_vs_inv_aaa": {
+        "cat": "0/320",
+        "inv": "420/5215",
+        "exact_fisher_p": 9.165901088903191e-12
+      },
+      "drop_genus_67_14_sensitivity": {
+        "GAA": "8/728 vs 48/1046 (p=2.144e-5)",
+        "AAA": "0/320 vs 6/457 (p=0.04558)"
+      },
+      "vayn01_tkta_glu411_8accessions": [
+        "GCA_963699125.1",
+        "GCA_963695275.1",
+        "GCA_963702075.1",
+        "GCA_963705365.1",
+        "GCA_963719435.1",
+        "GCA_963717495.1",
+        "GCA_963716545.1",
+        "GCA_963715475.1"
+      ],
+      "five_codon_families_wp_mwu": {
+        "Glu_GAA_vs_GAG": {
+          "carrier_median_pct": 19.2248,
+          "ctrl_median_pct": 8.7531,
+          "U": 1131,
+          "exact_p": 4.11271673179297e-11,
+          "normal_cc_p": 2.7977092934039684e-09
+        },
+        "Lys_AAA_vs_AAG": {
+          "carrier_median_pct": 19.6984,
+          "ctrl_median_pct": 4.6439,
+          "U": 1203,
+          "exact_p": 6.094738282434841e-16,
+          "normal_cc_p": 1.2464063414434319e-11
+        },
+        "Gln_CAA_vs_CAG": {
+          "carrier_median_pct": 9.089,
+          "ctrl_median_pct": 7.2362,
+          "U": 836,
+          "exact_p": 0.010586018662056539,
+          "normal_cc_p": 0.011229675746505536
+        },
+        "Arg_AGA_vs_AGG": {
+          "carrier_median_pct": 21.7985,
+          "ctrl_median_pct": 18.7354,
+          "U": 829,
+          "exact_p": 0.013430391087974973,
+          "normal_cc_p": 0.014103689906111026
+        },
+        "Leu_UUA_vs_UUG": {
+          "carrier_median_pct": 4.8729,
+          "ctrl_median_pct": 3.5023,
+          "U": 803,
+          "exact_p": 0.03057759207966982,
+          "normal_cc_p": 0.0312180159891403
+        }
+      },
+      "arg_leu_within_pair_note": "Arg (AGA/[AGA+AGG]) and Leu (UUA/[UUA+UUG]) metrics are within-pair fractions, not across all 6 codons."
+    }
+  },
+  "tier2_reported_model_summaries": {
+    "caveat": "Reported model summaries from quarantined workflow executions under declared statistical, scoring, pileup, or interval-response models; they do not establish biochemical mechanism or structural isomer identity.",
+    "total_reported_model_runs": 74,
+    "grid_and_suite_runs": 72,
+    "exact_input_headline_replays": 2,
+    "workflows": [
+      {
+        "workflow_id": "sequence.fastq-qc.v2",
+        "docs_url": "https://lixiviant.ai/docs/modules/sequence/fastq-qc/",
+        "n_runs": 3,
+        "model_summary": "Descriptive read-pair QC on frozen matched-read FASTQ slices from SRR8199877 (229 pairs), SRR8199878 (177 pairs), and SRR11580890 (2,866 pairs)."
+      },
+      {
+        "workflow_id": "sequence.adjudicate-locus.v1",
+        "docs_url": "https://lixiviant.ai/docs/modules/sequence/adjudicate-locus/",
+        "n_runs": 9,
+        "model_summary": "Under the declared contamination/slippage pileup model, phased GAA/GAG haplotypes are supported while ATG alternatives are infeasible ([0, 0]) across Dutch rpoA (52 reads) and 4 Palsa loci (20-43 reads); low-depth TTSAEAVIKSE (5 reads: 4 fwd, 1 rev) remains model-ambiguous under a 1-read reverse-strand budget (no ATG alternative observed at tested loci; 0/5 one-sided 95% Clopper-Pearson upper bound = 45.1%)."
+      },
+      {
+        "workflow_id": "cross-modal.observation-consistency.v1",
+        "docs_url": "https://lixiviant.ai/docs/modules/metabolomics/observation-consistency/",
+        "n_runs": 42,
+        "n_outward_1e4_grid_runs": 40,
+        "n_exact_input_headline_replays": 2,
+        "outward_1e4_grid_verdict_flips_vs_unrounded_exact": 0,
+        "floor_model_breakdown": {
+          "p10_50mz_floor": {
+            "n_runs": 20,
+            "unrestricted_consistent": 10,
+            "no_x4_inconsistent": 7,
+            "no_x4_consistent": 3,
+            "no_x4_3x_r4": "inconsistent",
+            "exact_input_3x_r4_no_x4_verdict": "inconsistent",
+            "exact_input_3x_r4_min_relaxation": "1201418710133/7626038358293"
+          },
+          "literal_median_50mz_floor": {
+            "n_runs": 20,
+            "unrestricted_consistent": 10,
+            "no_x4_inconsistent": 6,
+            "no_x4_consistent": 4,
+            "no_x4_3x_r4": "consistent",
+            "exact_input_3x_r4_no_x4_verdict": "consistent",
+            "exact_input_3x_r4_point_in_declared_chart": {
+              "x3": "3844481/6064577",
+              "x4": "0",
+              "x7": "2220096/6064577"
+            }
+          }
+        },
+        "model_summary": "Across two companion 20-run grids on scan 14281 constructed with 0.0001-outward-rounded constraints (0/40 verdict flips vs unrounded exact; outward-rounded point (6339/10000, 0, 3661/10000) satisfies its submitted 0.0001-rounded rows but has -0.0000240148 slack on the unrounded y6 bound), plus two exact-input unrounded headline replays at 3x, r <= 4, x4 = 0: p10_50mz_floor is inconsistent (min relaxation 1201418710133/7626038358293 = 15.7542%, r_crit=5.80x), whereas literal_median_50mz_floor is consistent returning exact boundary point (x3, x4, x7) = (3844481/6064577, 0, 2220096/6064577) with nonnegative slack on every unrounded row alongside analytic interior point (13/20, 0, 7/20) (y6 slack +0.016076; r_crit=3.68x), while both floors require x4 > 0 at 3x, r <= 2 (43.0825% p10, 27.0944% literal median)."
+      },
+      {
+        "workflow_id": "proteomics.proteoform-localization.v1",
+        "docs_url": "https://lixiviant.ai/docs/modules/proteomics/proteoform-localization/",
+        "n_runs": 12,
+        "model_summary": "Under the declared two-channel fragment-scoring model (alpha=0.05), single-site localization is supported for 6 multi-ion scans (14281, 2956, 14693, 14694, 13590, 22302); single-ion adjacent-EE scans and conflicting scan 8017 (LR=1, p=0.1855) are not accepted; dual-modified scan 8360 yields LR=1 tie between pos 5 and pos 11 (model diagnostic illustrating single-site violation)."
+      },
+      {
+        "workflow_id": "proteomics.logical-fdr.v1",
+        "docs_url": "https://lixiviant.ai/docs/modules/proteomics/logical-fdr/",
+        "n_runs": 8,
+        "model_summary": "Under the declared multilevel FDR model (coherent multilevel precursor-class competition), pooling unmodified and modified precursors on the 1,200-unit P3D_02 slice (1,160 target = 1,095 unmodified + 65 modified, 40 decoy) at global 5% FDR admits 883 protein groups and all 65 modified target precursor classes alongside 1,095 unmodified peptides, whereas isolated E+35.967 subgroup evaluation (102 units: 65 target / 37 decoy in Palsa; 256 in Dutch strict; 390 in Dutch isowin) yields 0 accepted claims at 5% and 10% (illustrating Fu & Qian 2014 subgroup-FDR dilution)."
+      }
+    ]
+  },
+  "open_gaps": [
+    "Exact structural isomer identity (homocysteate vs 3-methylcysteate or other C4H7NO4S isomers) remains unresolved without synthetic standards.",
+    "Mechanism of incorporation (co-translational GAA decoding vs post-translational modification) remains unresolved without biochemical tRNA-charging and isotopic-labeling assays.",
+    "Palsa localized single-X mixed-codon peptides (5/5 at 1%) all place GAA first (order limitation), and reverse-order f07:14917 is a 0-vs-0 spectral tie; the focal shift did not rank first in the tested Dutch Sample16 Run1 empirical null battery (descriptive ranks 10/13 strict, 5/13 isowin)."
+  ],
+  "python_requirement": "Python 3.10+ (tested on Python 3.13.5)",
+  "runtime_scope": "Under-5-seconds runtime applies to a normal run of verify_conjecture_4.py (not --self-test).",
+  "local_replay_scope_limits": [
+    "palsa_protein_e_opportunities.tsv provides 1,337 per-protein unmodified summaries (uniqueness and non-overlap of E-only coordinates are upstream assumptions for public-only replay; full upstream 2,163-coordinate table check confirms 0 internal duplicates and 0 coordinate overlap with the 37 primary shifted-peptide coordinates); blank best_unmod_peptide / 0.0 score means no competing unmodified match cleared Comet export thresholds (rank<=5, expect<=1.0).",
+    "Dutch 49-template and Swedish 216->214->212 global deduplication counts rely on upstream paired 30-base prefix keys not exported in full.",
+    "Negative-peak absence checks for scans 12352 (138 centroids), 14917 (34 centroids), and 7217 (217 centroids) are now locally recomputed from exported TSVs; companion-scan absences (7237, 8727, 9094 Cut 1-4) remain upstream centroid inspection reports."
+  ]
+}

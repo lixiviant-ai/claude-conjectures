@@ -1,0 +1,92 @@
+{
+  "conjecture_id": "4-soil-gaa-homocysteate",
+  "generated_date": "2026-12-31",
+  "revision": "rev5",
+  "file_count": 21,
+  "files": {
+    "inputs/cross_study_lineage.tsv": {
+      "bytes": 12683,
+      "sha256": "424521d2e957086fbd024268c97f8b928e584cc6d496ddeb3a511232f6b20542"
+    },
+    "inputs/dutch_blind_sites_and_controls.json": {
+      "bytes": 56048,
+      "sha256": "6c11a8a94f8f1112c9587b3f4b346eba35d7d34791cf5570a92ac516a93c4729"
+    },
+    "inputs/dutch_rpoa_groel_phased_reads.tsv": {
+      "bytes": 9376,
+      "sha256": "c7a2186de6f83ff80ec94ac3507f9f0624c70550c1d4e7d72941d443d6dbd426"
+    },
+    "inputs/dutch_scan7217_peaks.tsv": {
+      "bytes": 4065,
+      "sha256": "f946e261f39b294c5747d930c6afa5629f58e0f62f69ba42bf4c081e94906263"
+    },
+    "inputs/fig5a_replicates_and_bounds.json": {
+      "bytes": 57451,
+      "sha256": "c0ae19660d85293b9232d59bb48041c5d9b67cad78417285a67ae8415595a4ff"
+    },
+    "inputs/fig5a_scan14281_peaks.tsv": {
+      "bytes": 28143,
+      "sha256": "a4130bfe52919e05016e6c4336fd1148048e6049a0afc505df4af799f8b5fe88"
+    },
+    "inputs/gtdb_r232_90genome_codon_trna.tsv": {
+      "bytes": 21527,
+      "sha256": "f26fc9ce95f993e1ad0160146ca10dd570411a3a9d9829035cbf183b4b661a00"
+    },
+    "inputs/palsa_34s_ms1_envelopes.tsv": {
+      "bytes": 34737,
+      "sha256": "023a1d4f26e7a47fb24980e1f68024500ebc4ca4febfdaf19976db47f48d5e96"
+    },
+    "inputs/palsa_blind_sites_and_controls.json": {
+      "bytes": 56865,
+      "sha256": "ee70b7017dbabcdb0e50433d94019d9e507b870f5acc495643a9a17c9c2ec638"
+    },
+    "inputs/palsa_f04_scan12352_peaks.tsv": {
+      "bytes": 2616,
+      "sha256": "6e7c2d7af4051ea8bce7c51a13452849c1da23a555e2eb4707da496aab3659a0"
+    },
+    "inputs/palsa_f07_scan14917_peaks.tsv": {
+      "bytes": 644,
+      "sha256": "5d0dfe71ca403367a93b73dfec72b8f9d89b250c65ff2e19f21889883149f661"
+    },
+    "inputs/palsa_neutral_loss_audit.tsv": {
+      "bytes": 21212,
+      "sha256": "7dc720df582d5b34078fd46091359aaeb51cc16ec4b2a693047bcdfe45acedaf"
+    },
+    "inputs/palsa_protein_e_opportunities.tsv": {
+      "bytes": 37587,
+      "sha256": "3e11d883b44097a30de0a238f32222c133b883911e85f99dc3feedb9534f0340"
+    },
+    "inputs/palsa_scan_to_site_rebuilt.tsv": {
+      "bytes": 21591,
+      "sha256": "098aec95ff3ce965222147471af12b187ece00a6e4d1c73496c53a8dd0615aa6"
+    },
+    "inputs/palsa_srr11580890_phased_loci.tsv": {
+      "bytes": 1315,
+      "sha256": "77901b8c06e038b046270d513771c9969f5f11255c566167c798a8c4f2da9ec4"
+    },
+    "inputs/targeted_4scans_forensics.json": {
+      "bytes": 22829,
+      "sha256": "83d4d0a35b0b482959a1c48af715d7effdf4891039e1222424333fe3d1aed128"
+    },
+    "results/citations_verified.json": {
+      "bytes": 22201,
+      "sha256": "263238ba44e55d2e00cf09cf72bb9b2040ecbbf811e1f3257e40cc4ab6571073"
+    },
+    "results/conjecture_4_summary.json": {
+      "bytes": 33571,
+      "sha256": "e394ba06133958b21760e5c2eb9179e32886189a8627c4d55996794f7cf5f1fd"
+    },
+    "results/palsa_placement_bounds.json": {
+      "bytes": 58760,
+      "sha256": "3e022ac3b24d7877bf97a24278f108e184f088261a1fa7fa796c2296e9b04b6d"
+    },
+    "baselines/reproduce_conjecture_4_bounds.py": {
+      "bytes": 43616,
+      "sha256": "8dc800876c4f74cf8d60000ac8cd0a826c90f74e28d56e73ec52341c94654760"
+    },
+    "baselines/reproduce_conjecture_4_placements.py": {
+      "bytes": 35104,
+      "sha256": "3691950eaeebb02fbee4d9d6233f2515b6c78ec39024cc6e62bf770d8b711764"
+    }
+  }
+}

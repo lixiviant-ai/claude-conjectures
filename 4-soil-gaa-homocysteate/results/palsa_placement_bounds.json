@@ -1,0 +1,2729 @@
+{
+  "schema": "cc04_palsa_placement_bounds_v1",
+  "conjecture_id": "4-soil-gaa-homocysteate",
+  "revision": "rev5",
+  "inputs_sha256": {
+    "palsa_scan_to_site_rebuilt.tsv": "098aec95ff3ce965222147471af12b187ece00a6e4d1c73496c53a8dd0615aa6",
+    "palsa_protein_e_opportunities.tsv": "3e11d883b44097a30de0a238f32222c133b883911e85f99dc3feedb9534f0340"
+  },
+  "zero_gag_ratio_label": "No finite ratio (zero GAG-X)",
+  "conventions": [
+    "Counts are ordered [GAA, GAG].",
+    "Observed classification table keeps X, E, BOTH, UNRESOLVED, and EXCLUDED strictly separate from completed-assignment bounds; never mix discovery numerators with completion denominators.",
+    "Completed assignments apply X-priority union at repeated coordinates (a coordinate assigned X in any scan counts once as X, else E).",
+    "In score-capped analyses, the numerical cap applies strictly to alt_isomer_expect; absent alternatives never become zero and 07:22302 stays fixed in all printed-alternative sets.",
+    "Minimizing assignments list 1-based peptide positions for unlocalized or moved scans; all unnamed scans retain their exported top placement.",
+    "Ratios are exact fractions in GAA/GAG direction (null / 'No finite ratio (zero GAG-X)' when GAG numerator is 0); neither ratios nor assignment counts are probabilities, confidence intervals, odds ratios, or biological effect estimates."
+  ],
+  "observed_classification_table": {
+    "legacy_38_before_margin": {
+      "n_x_proteins": 11,
+      "gaa_classified": "27/992",
+      "gag_classified": "1/1163",
+      "gaa_x": 27,
+      "gaa_total_classified": 992,
+      "gag_x": 1,
+      "gag_total_classified": 1163,
+      "unresolved_sites": 4,
+      "excluded_sites": 2
+    },
+    "primary_37": {
+      "n_x_proteins": 10,
+      "gaa_classified": "27/992",
+      "gag_classified": "0/1162",
+      "gaa_x": 27,
+      "gaa_total_classified": 992,
+      "gag_x": 0,
+      "gag_total_classified": 1162,
+      "unresolved_sites": 4,
+      "excluded_sites": 2
+    },
+    "primary_without_10_8017": {
+      "n_x_proteins": 10,
+      "gaa_classified": "27/992",
+      "gag_classified": "0/1163",
+      "gaa_x": 27,
+      "gaa_total_classified": 992,
+      "gag_x": 0,
+      "gag_total_classified": 1163,
+      "unresolved_sites": 3,
+      "excluded_sites": 2
+    },
+    "primary_without_12_9094": {
+      "n_x_proteins": 10,
+      "gaa_classified": "27/992",
+      "gag_classified": "0/1162",
+      "gaa_x": 27,
+      "gaa_total_classified": 992,
+      "gag_x": 0,
+      "gag_total_classified": 1162,
+      "unresolved_sites": 2,
+      "excluded_sites": 1
+    },
+    "primary_expect_le_0p001": {
+      "n_x_proteins": 6,
+      "gaa_classified": "17/561",
+      "gag_classified": "0/647",
+      "gaa_x": 17,
+      "gaa_total_classified": 561,
+      "gag_x": 0,
+      "gag_total_classified": 647,
+      "unresolved_sites": 2,
+      "excluded_sites": 1
+    }
+  },
+  "window_structure": {
+    "extract_id": "Iso_JGI_July_P3D_02",
+    "primary_scans_count": 37,
+    "primary_distinct_peptides": 23,
+    "primary_proteins_count": 10,
+    "forced_scans_count": 26,
+    "forced_windows_count": 16,
+    "forced_gaa_coordinates_count": 22,
+    "adjustable_scans_count": 11,
+    "mixed_windows_count": 7,
+    "mixed_gaa_coordinates_count": 8,
+    "mixed_gag_coordinates_count": 7,
+    "forced_and_mixed_disjoint": true,
+    "selected_peptide_coordinates": [
+      30,
+      7
+    ],
+    "fixed_unmodified_background_1pct": [
+      965,
+      1158
+    ],
+    "mixed_background_outside_binary_1pct": 2,
+    "completed_denominators_1pct": [
+      995,
+      1165
+    ],
+    "ten_hit_proteins_background_1pct": [
+      0,
+      14
+    ],
+    "ten_hit_proteins_denominators_1pct": [
+      30,
+      21
+    ],
+    "fixed_unmodified_background_ev1e3": [
+      544,
+      645
+    ],
+    "completed_denominators_ev1e3": [
+      562,
+      649
+    ]
+  },
+  "adjustable_scans": [
+    {
+      "scan": "01:5725",
+      "peptide": "ALEGDETYKQK",
+      "protein": "PPROT_0914439",
+      "sites": {
+        "3": [
+          "PPROT_0914439:180",
+          "GAA"
+        ],
+        "6": [
+          "PPROT_0914439:183",
+          "GAG"
+        ]
+      },
+      "top_positions": [
+        3
+      ],
+      "listed_alt_positions": [
+        6
+      ],
+      "is_localized": true,
+      "alt_expect_fraction": "433/1000",
+      "alt_expect_decimal": 0.433,
+      "delta_xcorr_fraction": "1/2",
+      "delta_xcorr_decimal": 0.5
+    },
+    {
+      "scan": "03:13499",
+      "peptide": "VNAVEYAQDESR",
+      "protein": "PPROT_0642176",
+      "sites": {
+        "5": [
+          "PPROT_0642176:140",
+          "GAA"
+        ],
+        "10": [
+          "PPROT_0642176:145",
+          "GAG"
+        ]
+      },
+      "top_positions": [
+        5
+      ],
+      "listed_alt_positions": [
+        10
+      ],
+      "is_localized": true,
+      "alt_expect_fraction": "387/1000",
+      "alt_expect_decimal": 0.387,
+      "delta_xcorr_fraction": "981/1000",
+      "delta_xcorr_decimal": 0.981
+    },
+    {
+      "scan": "04:13590",
+      "peptide": "VNAVEYAQDESR",
+      "protein": "PPROT_0642176",
+      "sites": {
+        "5": [
+          "PPROT_0642176:140",
+          "GAA"
+        ],
+        "10": [
+          "PPROT_0642176:145",
+          "GAG"
+        ]
+      },
+      "top_positions": [
+        5
+      ],
+      "listed_alt_positions": [
+        10
+      ],
+      "is_localized": true,
+      "alt_expect_fraction": "59/100",
+      "alt_expect_decimal": 0.59,
+      "delta_xcorr_fraction": "523/500",
+      "delta_xcorr_decimal": 1.046
+    },
+    {
+      "scan": "06:11658",
+      "peptide": "RSPSVNEEIYR",
+      "protein": "PPROT_0249225",
+      "sites": {
+        "7": [
+          "PPROT_0249225:116",
+          "GAA"
+        ],
+        "8": [
+          "PPROT_0249225:117",
+          "GAG"
+        ]
+      },
+      "top_positions": [
+        7
+      ],
+      "listed_alt_positions": [
+        8
+      ],
+      "is_localized": true,
+      "alt_expect_fraction": "99/2500",
+      "alt_expect_decimal": 0.0396,
+      "delta_xcorr_fraction": "249/1000",
+      "delta_xcorr_decimal": 0.249
+    },
+    {
+      "scan": "07:14917",
+      "peptide": "DLYEAEVGAAGVTR",
+      "protein": "PPROT_1965530",
+      "sites": {
+        "4": [
+          "PPROT_1965530:406",
+          "GAG"
+        ],
+        "6": [
+          "PPROT_1965530:408",
+          "GAA"
+        ]
+      },
+      "top_positions": [
+        6
+      ],
+      "listed_alt_positions": [
+        4
+      ],
+      "is_localized": false,
+      "alt_expect_fraction": "69/250000",
+      "alt_expect_decimal": 0.000276,
+      "delta_xcorr_fraction": "0",
+      "delta_xcorr_decimal": 0.0
+    },
+    {
+      "scan": "07:22302",
+      "peptide": "EFGAIYEFSR",
+      "protein": "PPROT_1965530",
+      "sites": {
+        "1": [
+          "PPROT_1965530:111",
+          "GAA"
+        ],
+        "7": [
+          "PPROT_1965530:117",
+          "GAG"
+        ]
+      },
+      "top_positions": [
+        1
+      ],
+      "listed_alt_positions": [],
+      "is_localized": true,
+      "alt_expect_fraction": null,
+      "alt_expect_decimal": null,
+      "delta_xcorr_fraction": null,
+      "delta_xcorr_decimal": null
+    },
+    {
+      "scan": "10:7867",
+      "peptide": "YADPSDNEELAAK",
+      "protein": "PPROT_1279992",
+      "sites": {
+        "8": [
+          "PPROT_1279992:341",
+          "GAA"
+        ],
+        "9": [
+          "PPROT_1279992:342",
+          "GAG"
+        ]
+      },
+      "top_positions": [
+        8
+      ],
+      "listed_alt_positions": [
+        9
+      ],
+      "is_localized": true,
+      "alt_expect_fraction": "63/200",
+      "alt_expect_decimal": 0.315,
+      "delta_xcorr_fraction": "31/125",
+      "delta_xcorr_decimal": 0.248
+    },
+    {
+      "scan": "10:8017",
+      "peptide": "YADPSDNEELAAK",
+      "protein": "PPROT_1279992",
+      "sites": {
+        "8": [
+          "PPROT_1279992:341",
+          "GAA"
+        ],
+        "9": [
+          "PPROT_1279992:342",
+          "GAG"
+        ]
+      },
+      "top_positions": [
+        9
+      ],
+      "listed_alt_positions": [
+        8
+      ],
+      "is_localized": false,
+      "alt_expect_fraction": "201/10000000000",
+      "alt_expect_decimal": 2.01e-08,
+      "delta_xcorr_fraction": "1/500",
+      "delta_xcorr_decimal": 0.002
+    },
+    {
+      "scan": "11:7891",
+      "peptide": "YADPSDNEELAAK",
+      "protein": "PPROT_1279992",
+      "sites": {
+        "8": [
+          "PPROT_1279992:341",
+          "GAA"
+        ],
+        "9": [
+          "PPROT_1279992:342",
+          "GAG"
+        ]
+      },
+      "top_positions": [
+        8
+      ],
+      "listed_alt_positions": [
+        9
+      ],
+      "is_localized": true,
+      "alt_expect_fraction": "27/2500",
+      "alt_expect_decimal": 0.0108,
+      "delta_xcorr_fraction": "31/125",
+      "delta_xcorr_decimal": 0.248
+    },
+    {
+      "scan": "11:8055",
+      "peptide": "YADPSDNEELAAK",
+      "protein": "PPROT_1279992",
+      "sites": {
+        "8": [
+          "PPROT_1279992:341",
+          "GAA"
+        ],
+        "9": [
+          "PPROT_1279992:342",
+          "GAG"
+        ]
+      },
+      "top_positions": [
+        8
+      ],
+      "listed_alt_positions": [
+        9
+      ],
+      "is_localized": true,
+      "alt_expect_fraction": "71/20000",
+      "alt_expect_decimal": 0.00355,
+      "delta_xcorr_fraction": "247/1000",
+      "delta_xcorr_decimal": 0.247
+    },
+    {
+      "scan": "12:9094",
+      "peptide": "EGVFEGASEDGKR",
+      "protein": "PPROT_0249225",
+      "sites": {
+        "1": [
+          "PPROT_0249225:311",
+          "GAA"
+        ],
+        "5": [
+          "PPROT_0249225:315",
+          "GAG"
+        ],
+        "9": [
+          "PPROT_0249225:319",
+          "GAA"
+        ]
+      },
+      "top_positions": [
+        5,
+        9
+      ],
+      "listed_alt_positions": [
+        1,
+        9
+      ],
+      "is_localized": false,
+      "alt_expect_fraction": "7/625",
+      "alt_expect_decimal": 0.0112,
+      "delta_xcorr_fraction": "0",
+      "delta_xcorr_decimal": 0.0
+    }
+  ],
+  "exhaustive_3072_placements": {
+    "n_assignments": 3072,
+    "mixed_reversals": 1470,
+    "aggregate_reversals": 0,
+    "all_num": [
+      23,
+      7
+    ],
+    "all_den": [
+      995,
+      1165
+    ],
+    "min_all_fraction": "5359/1393",
+    "min_all_decimal": 3.847093,
+    "mixed_num": [
+      1,
+      7
+    ],
+    "mixed_den": [
+      8,
+      7
+    ],
+    "min_mixed_fraction": "1/8",
+    "min_mixed_decimal": 0.125,
+    "n_minimizers": 2,
+    "changed_localized": [
+      "01:5725",
+      "03:13499",
+      "04:13590",
+      "06:11658",
+      "07:22302",
+      "10:7867",
+      "11:7891",
+      "11:8055"
+    ],
+    "minimizing_assignment": {
+      "01:5725": [
+        6
+      ],
+      "03:13499": [
+        10
+      ],
+      "04:13590": [
+        10
+      ],
+      "06:11658": [
+        8
+      ],
+      "07:14917": [
+        4
+      ],
+      "07:22302": [
+        7
+      ],
+      "10:7867": [
+        9
+      ],
+      "10:8017": [
+        9
+      ],
+      "11:7891": [
+        9
+      ],
+      "11:8055": [
+        9
+      ],
+      "12:9094": [
+        5,
+        9
+      ]
+    },
+    "all_minimizing_assignments": [
+      {
+        "assignment": {
+          "01:5725": [
+            6
+          ],
+          "03:13499": [
+            10
+          ],
+          "04:13590": [
+            10
+          ],
+          "06:11658": [
+            8
+          ],
+          "07:14917": [
+            4
+          ],
+          "07:22302": [
+            7
+          ],
+          "10:7867": [
+            9
+          ],
+          "10:8017": [
+            9
+          ],
+          "11:7891": [
+            9
+          ],
+          "11:8055": [
+            9
+          ],
+          "12:9094": [
+            1,
+            5
+          ]
+        },
+        "uses_printed_9094_option": false
+      },
+      {
+        "assignment": {
+          "01:5725": [
+            6
+          ],
+          "03:13499": [
+            10
+          ],
+          "04:13590": [
+            10
+          ],
+          "06:11658": [
+            8
+          ],
+          "07:14917": [
+            4
+          ],
+          "07:22302": [
+            7
+          ],
+          "10:7867": [
+            9
+          ],
+          "10:8017": [
+            9
+          ],
+          "11:7891": [
+            9
+          ],
+          "11:8055": [
+            9
+          ],
+          "12:9094": [
+            5,
+            9
+          ]
+        },
+        "uses_printed_9094_option": true
+      }
+    ],
+    "distinct_site_unions": 432,
+    "distinct_count_pairs": 21,
+    "count_pair_histogram_21": {
+      "23/7": 2,
+      "24/6": 13,
+      "24/7": 32,
+      "25/5": 36,
+      "25/6": 176,
+      "25/7": 56,
+      "26/4": 55,
+      "26/5": 400,
+      "26/6": 252,
+      "27/3": 50,
+      "27/4": 480,
+      "27/5": 448,
+      "28/2": 27,
+      "28/3": 320,
+      "28/4": 392,
+      "29/1": 8,
+      "29/2": 112,
+      "29/3": 168,
+      "30/0": 1,
+      "30/1": 16,
+      "30/2": 28
+    }
+  },
+  "four_denominator_comparison_at_minimizing_assignment": [
+    {
+      "denominator_scope": "seven_mixed_windows_pooled",
+      "gaa_fraction": "1/8",
+      "gag_fraction": "7/7",
+      "exact_fraction": "1/8",
+      "decimal": 0.125
+    },
+    {
+      "denominator_scope": "all_selected_peptide_coordinates_no_background",
+      "gaa_fraction": "23/30",
+      "gag_fraction": "7/7",
+      "exact_fraction": "23/30",
+      "decimal": 0.766667
+    },
+    {
+      "denominator_scope": "ten_hit_proteins_with_background",
+      "gaa_fraction": "23/30",
+      "gag_fraction": "7/21",
+      "exact_fraction": "23/10",
+      "decimal": 2.3
+    },
+    {
+      "denominator_scope": "full_fixed_background",
+      "gaa_fraction": "23/995",
+      "gag_fraction": "7/1165",
+      "exact_fraction": "5359/1393",
+      "decimal": 3.847093
+    }
+  ],
+  "denominator_k_threshold_ladder": {
+    "formula_from_shifted_peptides": "23*(7+k)/210 for k unmodified GAG sites added on ten hit proteins (which supply 0 unmodified GAA and 14 unmodified GAG)",
+    "sharp_zero_reversal_threshold_k": 3,
+    "rows": [
+      {
+        "scope": "seven_mixed_windows_pooled",
+        "k_unmod_gag_added": "mixed_only",
+        "denominators": [
+          8,
+          7
+        ],
+        "min_ratio_fraction": "1/8",
+        "min_ratio_decimal": 0.125,
+        "gag_favoring_assignments": 1470,
+        "ties": 0,
+        "gaa_favoring_assignments": 1602
+      },
+      {
+        "scope": "shifted_peptides_k0",
+        "k_unmod_gag_added": "0",
+        "denominators": [
+          30,
+          7
+        ],
+        "min_ratio_fraction": "23/30",
+        "min_ratio_decimal": 0.766667,
+        "gag_favoring_assignments": 279,
+        "ties": 0,
+        "gaa_favoring_assignments": 2793
+      },
+      {
+        "scope": "shifted_peptides_plus_1_unmod_gag",
+        "k_unmod_gag_added": "1",
+        "denominators": [
+          30,
+          8
+        ],
+        "min_ratio_fraction": "92/105",
+        "min_ratio_decimal": 0.87619,
+        "gag_favoring_assignments": 90,
+        "ties": 0,
+        "gaa_favoring_assignments": 2982
+      },
+      {
+        "scope": "shifted_peptides_plus_2_unmod_gag",
+        "k_unmod_gag_added": "2",
+        "denominators": [
+          30,
+          9
+        ],
+        "min_ratio_fraction": "69/70",
+        "min_ratio_decimal": 0.985714,
+        "gag_favoring_assignments": 2,
+        "ties": 0,
+        "gaa_favoring_assignments": 3070
+      },
+      {
+        "scope": "shifted_peptides_plus_3_unmod_gag_threshold",
+        "k_unmod_gag_added": "3",
+        "denominators": [
+          30,
+          10
+        ],
+        "min_ratio_fraction": "23/21",
+        "min_ratio_decimal": 1.095238,
+        "gag_favoring_assignments": 0,
+        "ties": 0,
+        "gaa_favoring_assignments": 3072
+      },
+      {
+        "scope": "ten_hit_proteins_k14",
+        "k_unmod_gag_added": "14",
+        "denominators": [
+          30,
+          21
+        ],
+        "min_ratio_fraction": "23/10",
+        "min_ratio_decimal": 2.3,
+        "gag_favoring_assignments": 0,
+        "ties": 0,
+        "gaa_favoring_assignments": 3072
+      },
+      {
+        "scope": "full_fixed_background",
+        "k_unmod_gag_added": "full",
+        "denominators": [
+          995,
+          1165
+        ],
+        "min_ratio_fraction": "5359/1393",
+        "min_ratio_decimal": 3.847093,
+        "gag_favoring_assignments": 0,
+        "ties": 0,
+        "gaa_favoring_assignments": 3072
+      }
+    ]
+  },
+  "unrestricted_variants": {
+    "force_04_12352_retained": {
+      "n_assignments": 3072,
+      "mixed_reversals": 1470,
+      "aggregate_reversals": 0,
+      "all_num": [
+        23,
+        8
+      ],
+      "all_den": [
+        995,
+        1166
+      ],
+      "min_all_fraction": "13409/3980",
+      "min_all_decimal": 3.369095,
+      "mixed_num": [
+        1,
+        7
+      ],
+      "mixed_den": [
+        8,
+        7
+      ],
+      "min_mixed_fraction": "1/8",
+      "min_mixed_decimal": 0.125,
+      "n_minimizers": 2,
+      "changed_localized": [
+        "01:5725",
+        "03:13499",
+        "04:13590",
+        "06:11658",
+        "07:22302",
+        "10:7867",
+        "11:7891",
+        "11:8055"
+      ],
+      "minimizing_assignment": {
+        "01:5725": [
+          6
+        ],
+        "03:13499": [
+          10
+        ],
+        "04:13590": [
+          10
+        ],
+        "06:11658": [
+          8
+        ],
+        "07:14917": [
+          4
+        ],
+        "07:22302": [
+          7
+        ],
+        "10:7867": [
+          9
+        ],
+        "10:8017": [
+          9
+        ],
+        "11:7891": [
+          9
+        ],
+        "11:8055": [
+          9
+        ],
+        "12:9094": [
+          5,
+          9
+        ]
+      },
+      "all_minimizing_assignments": [
+        {
+          "assignment": {
+            "01:5725": [
+              6
+            ],
+            "03:13499": [
+              10
+            ],
+            "04:13590": [
+              10
+            ],
+            "06:11658": [
+              8
+            ],
+            "07:14917": [
+              4
+            ],
+            "07:22302": [
+              7
+            ],
+            "10:7867": [
+              9
+            ],
+            "10:8017": [
+              9
+            ],
+            "11:7891": [
+              9
+            ],
+            "11:8055": [
+              9
+            ],
+            "12:9094": [
+              1,
+              5
+            ]
+          },
+          "uses_printed_9094_option": false
+        },
+        {
+          "assignment": {
+            "01:5725": [
+              6
+            ],
+            "03:13499": [
+              10
+            ],
+            "04:13590": [
+              10
+            ],
+            "06:11658": [
+              8
+            ],
+            "07:14917": [
+              4
+            ],
+            "07:22302": [
+              7
+            ],
+            "10:7867": [
+              9
+            ],
+            "10:8017": [
+              9
+            ],
+            "11:7891": [
+              9
+            ],
+            "11:8055": [
+              9
+            ],
+            "12:9094": [
+              5,
+              9
+            ]
+          },
+          "uses_printed_9094_option": true
+        }
+      ],
+      "min_all_unreduced_fraction": "26818/7960"
+    },
+    "primary_expect_le_0p001": {
+      "n_assignments": 128,
+      "mixed_reversals": 49,
+      "aggregate_reversals": 0,
+      "all_num": [
+        14,
+        4
+      ],
+      "all_den": [
+        562,
+        649
+      ],
+      "min_all_fraction": "4543/1124",
+      "min_all_decimal": 4.041815,
+      "mixed_num": [
+        0,
+        4
+      ],
+      "mixed_den": [
+        4,
+        4
+      ],
+      "min_mixed_fraction": "0",
+      "min_mixed_decimal": 0.0,
+      "n_minimizers": 1,
+      "changed_localized": [
+        "03:13499",
+        "04:13590",
+        "07:22302",
+        "11:7891",
+        "11:8055"
+      ],
+      "minimizing_assignment": {
+        "03:13499": [
+          10
+        ],
+        "04:13590": [
+          10
+        ],
+        "07:14917": [
+          4
+        ],
+        "07:22302": [
+          7
+        ],
+        "10:8017": [
+          9
+        ],
+        "11:7891": [
+          9
+        ],
+        "11:8055": [
+          9
+        ]
+      },
+      "n_primary_scans": 22
+    }
+  },
+  "five_row_printed_alternative_hierarchy": {
+    "0_resolve_3_ambiguous_only": {
+      "n_assignments": 8,
+      "mixed_reversals": 0,
+      "aggregate_reversals": 0,
+      "all_num": [
+        28,
+        3
+      ],
+      "all_den": [
+        995,
+        1165
+      ],
+      "min_all_fraction": "6524/597",
+      "min_all_decimal": 10.927973,
+      "mixed_num": [
+        6,
+        3
+      ],
+      "mixed_den": [
+        8,
+        7
+      ],
+      "min_mixed_fraction": "7/4",
+      "min_mixed_decimal": 1.75,
+      "n_minimizers": 1,
+      "changed_localized": [],
+      "minimizing_assignment": {
+        "07:14917": [
+          4
+        ],
+        "10:8017": [
+          9
+        ],
+        "12:9094": [
+          5,
+          9
+        ]
+      }
+    },
+    "0_legacy_resolve_3_ambiguous_retain_12352": {
+      "n_assignments": 8,
+      "mixed_reversals": 0,
+      "aggregate_reversals": 0,
+      "all_num": [
+        28,
+        4
+      ],
+      "all_den": [
+        995,
+        1166
+      ],
+      "min_all_fraction": "8162/995",
+      "min_all_decimal": 8.203015,
+      "mixed_num": [
+        6,
+        3
+      ],
+      "mixed_den": [
+        8,
+        7
+      ],
+      "min_mixed_fraction": "7/4",
+      "min_mixed_decimal": 1.75,
+      "n_minimizers": 1,
+      "changed_localized": [],
+      "minimizing_assignment": {
+        "07:14917": [
+          4
+        ],
+        "10:8017": [
+          9
+        ],
+        "12:9094": [
+          5,
+          9
+        ]
+      }
+    },
+    "1_plus_at_most_1_localized_change": {
+      "n_assignments": 64,
+      "mixed_reversals": 0,
+      "aggregate_reversals": 0,
+      "all_num": [
+        27,
+        4
+      ],
+      "all_den": [
+        995,
+        1165
+      ],
+      "min_all_fraction": "6291/796",
+      "min_all_decimal": 7.903266,
+      "mixed_num": [
+        5,
+        4
+      ],
+      "mixed_den": [
+        8,
+        7
+      ],
+      "min_mixed_fraction": "35/32",
+      "min_mixed_decimal": 1.09375,
+      "n_minimizers": 2,
+      "changed_localized": [
+        "01:5725"
+      ],
+      "minimizing_assignment": {
+        "01:5725": [
+          6
+        ],
+        "07:14917": [
+          4
+        ],
+        "10:8017": [
+          9
+        ],
+        "12:9094": [
+          5,
+          9
+        ]
+      }
+    },
+    "2_plus_at_most_2_localized_changes": {
+      "n_assignments": 232,
+      "mixed_reversals": 6,
+      "aggregate_reversals": 0,
+      "all_num": [
+        26,
+        5
+      ],
+      "all_den": [
+        995,
+        1165
+      ],
+      "min_all_fraction": "6058/995",
+      "min_all_decimal": 6.088442,
+      "mixed_num": [
+        4,
+        5
+      ],
+      "mixed_den": [
+        8,
+        7
+      ],
+      "min_mixed_fraction": "7/10",
+      "min_mixed_decimal": 0.7,
+      "n_minimizers": 1,
+      "changed_localized": [
+        "01:5725",
+        "06:11658"
+      ],
+      "minimizing_assignment": {
+        "01:5725": [
+          6
+        ],
+        "06:11658": [
+          8
+        ],
+        "07:14917": [
+          4
+        ],
+        "10:8017": [
+          9
+        ],
+        "12:9094": [
+          5,
+          9
+        ]
+      }
+    },
+    "3_all_printed_alternatives": {
+      "n_assignments": 1024,
+      "mixed_reversals": 258,
+      "aggregate_reversals": 0,
+      "all_num": [
+        24,
+        6
+      ],
+      "all_den": [
+        995,
+        1165
+      ],
+      "min_all_fraction": "932/199",
+      "min_all_decimal": 4.683417,
+      "mixed_num": [
+        2,
+        6
+      ],
+      "mixed_den": [
+        8,
+        7
+      ],
+      "min_mixed_fraction": "7/24",
+      "min_mixed_decimal": 0.291667,
+      "n_minimizers": 1,
+      "changed_localized": [
+        "01:5725",
+        "03:13499",
+        "04:13590",
+        "06:11658",
+        "10:7867",
+        "11:7891",
+        "11:8055"
+      ],
+      "minimizing_assignment": {
+        "01:5725": [
+          6
+        ],
+        "03:13499": [
+          10
+        ],
+        "04:13590": [
+          10
+        ],
+        "06:11658": [
+          8
+        ],
+        "07:14917": [
+          4
+        ],
+        "10:7867": [
+          9
+        ],
+        "10:8017": [
+          9
+        ],
+        "11:7891": [
+          9
+        ],
+        "11:8055": [
+          9
+        ],
+        "12:9094": [
+          5,
+          9
+        ]
+      }
+    },
+    "4_any_glutamate_placement": {
+      "n_assignments": 3072,
+      "mixed_reversals": 1470,
+      "aggregate_reversals": 0,
+      "all_num": [
+        23,
+        7
+      ],
+      "all_den": [
+        995,
+        1165
+      ],
+      "min_all_fraction": "5359/1393",
+      "min_all_decimal": 3.847093,
+      "mixed_num": [
+        1,
+        7
+      ],
+      "mixed_den": [
+        8,
+        7
+      ],
+      "min_mixed_fraction": "1/8",
+      "min_mixed_decimal": 0.125,
+      "n_minimizers": 2,
+      "changed_localized": [
+        "01:5725",
+        "03:13499",
+        "04:13590",
+        "06:11658",
+        "07:22302",
+        "10:7867",
+        "11:7891",
+        "11:8055"
+      ],
+      "minimizing_assignment": {
+        "01:5725": [
+          6
+        ],
+        "03:13499": [
+          10
+        ],
+        "04:13590": [
+          10
+        ],
+        "06:11658": [
+          8
+        ],
+        "07:14917": [
+          4
+        ],
+        "07:22302": [
+          7
+        ],
+        "10:7867": [
+          9
+        ],
+        "10:8017": [
+          9
+        ],
+        "11:7891": [
+          9
+        ],
+        "11:8055": [
+          9
+        ],
+        "12:9094": [
+          5,
+          9
+        ]
+      }
+    }
+  },
+  "score_capped_printed_alternatives": {
+    "cap_rule": "Permit printed alternative only if alt_isomer_expect <= cap; primary 37 scans and top scores stay frozen; no new FDR guarantee.",
+    "first_mixed_reversal_cap_fraction": "63/200",
+    "first_mixed_reversal_cap_decimal": 0.315,
+    "first_mixed_reversal_trigger_scan": "10:7867",
+    "cap_0p315_reversal_breakdown": {
+      "n_total_scans_in_assignment_map": 7,
+      "n_changed_from_exported_top": 5,
+      "n_localized_changed": 4,
+      "n_unresolved_changed": 1,
+      "n_unresolved_unchanged": 2,
+      "localized_changed_from_top": {
+        "06:11658": {
+          "exported_top": [
+            7
+          ],
+          "chosen": [
+            8
+          ]
+        },
+        "10:7867": {
+          "exported_top": [
+            8
+          ],
+          "chosen": [
+            9
+          ]
+        },
+        "11:7891": {
+          "exported_top": [
+            8
+          ],
+          "chosen": [
+            9
+          ]
+        },
+        "11:8055": {
+          "exported_top": [
+            8
+          ],
+          "chosen": [
+            9
+          ]
+        }
+      },
+      "unresolved_changed_from_top": {
+        "07:14917": {
+          "exported_top": [
+            6
+          ],
+          "chosen": [
+            4
+          ]
+        }
+      },
+      "unresolved_unchanged_from_top": {
+        "10:8017": {
+          "exported_top": [
+            9
+          ],
+          "chosen": [
+            9
+          ]
+        },
+        "12:9094": {
+          "exported_top": [
+            5,
+            9
+          ],
+          "chosen": [
+            5,
+            9
+          ]
+        }
+      }
+    },
+    "by_cap": {
+      "0.0556": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796",
+        "min_all_decimal": 7.903266,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "min_mixed_decimal": 1.09375,
+        "n_minimizers": 7,
+        "changed_localized": [
+          "06:11658"
+        ],
+        "minimizing_assignment": {
+          "06:11658": [
+            8
+          ],
+          "07:14917": [
+            4
+          ],
+          "10:8017": [
+            9
+          ],
+          "12:9094": [
+            5,
+            9
+          ]
+        },
+        "cap_fraction": "139/2500",
+        "cap_decimal": 0.0556,
+        "admitted_alternative_scans": [
+          "06:11658",
+          "07:14917",
+          "10:8017",
+          "11:7891",
+          "11:8055",
+          "12:9094"
+        ]
+      },
+      "0.315": {
+        "n_assignments": 128,
+        "mixed_reversals": 1,
+        "aggregate_reversals": 0,
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "3029/398",
+        "min_all_decimal": 7.610553,
+        "mixed_num": [
+          4,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "7/8",
+        "min_mixed_decimal": 0.875,
+        "n_minimizers": 1,
+        "changed_localized": [
+          "06:11658",
+          "10:7867",
+          "11:7891",
+          "11:8055"
+        ],
+        "minimizing_assignment": {
+          "06:11658": [
+            8
+          ],
+          "07:14917": [
+            4
+          ],
+          "10:7867": [
+            9
+          ],
+          "10:8017": [
+            9
+          ],
+          "11:7891": [
+            9
+          ],
+          "11:8055": [
+            9
+          ],
+          "12:9094": [
+            5,
+            9
+          ]
+        },
+        "cap_fraction": "63/200",
+        "cap_decimal": 0.315,
+        "admitted_alternative_scans": [
+          "06:11658",
+          "07:14917",
+          "10:7867",
+          "10:8017",
+          "11:7891",
+          "11:8055",
+          "12:9094"
+        ]
+      },
+      "0.387": {
+        "n_assignments": 256,
+        "mixed_reversals": 16,
+        "aggregate_reversals": 0,
+        "all_num": [
+          26,
+          5
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6058/995",
+        "min_all_decimal": 6.088442,
+        "mixed_num": [
+          4,
+          5
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "7/10",
+        "min_mixed_decimal": 0.7,
+        "n_minimizers": 1,
+        "changed_localized": [
+          "03:13499",
+          "06:11658",
+          "10:7867",
+          "11:7891",
+          "11:8055"
+        ],
+        "minimizing_assignment": {
+          "03:13499": [
+            10
+          ],
+          "06:11658": [
+            8
+          ],
+          "07:14917": [
+            4
+          ],
+          "10:7867": [
+            9
+          ],
+          "10:8017": [
+            9
+          ],
+          "11:7891": [
+            9
+          ],
+          "11:8055": [
+            9
+          ],
+          "12:9094": [
+            5,
+            9
+          ]
+        },
+        "cap_fraction": "387/1000",
+        "cap_decimal": 0.387,
+        "admitted_alternative_scans": [
+          "03:13499",
+          "06:11658",
+          "07:14917",
+          "10:7867",
+          "10:8017",
+          "11:7891",
+          "11:8055",
+          "12:9094"
+        ]
+      },
+      "0.433": {
+        "n_assignments": 512,
+        "mixed_reversals": 96,
+        "aggregate_reversals": 0,
+        "all_num": [
+          25,
+          6
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "5825/1194",
+        "min_all_decimal": 4.878559,
+        "mixed_num": [
+          3,
+          6
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "7/16",
+        "min_mixed_decimal": 0.4375,
+        "n_minimizers": 1,
+        "changed_localized": [
+          "01:5725",
+          "03:13499",
+          "06:11658",
+          "10:7867",
+          "11:7891",
+          "11:8055"
+        ],
+        "minimizing_assignment": {
+          "01:5725": [
+            6
+          ],
+          "03:13499": [
+            10
+          ],
+          "06:11658": [
+            8
+          ],
+          "07:14917": [
+            4
+          ],
+          "10:7867": [
+            9
+          ],
+          "10:8017": [
+            9
+          ],
+          "11:7891": [
+            9
+          ],
+          "11:8055": [
+            9
+          ],
+          "12:9094": [
+            5,
+            9
+          ]
+        },
+        "cap_fraction": "433/1000",
+        "cap_decimal": 0.433,
+        "admitted_alternative_scans": [
+          "01:5725",
+          "03:13499",
+          "06:11658",
+          "07:14917",
+          "10:7867",
+          "10:8017",
+          "11:7891",
+          "11:8055",
+          "12:9094"
+        ]
+      },
+      "0.59": {
+        "n_assignments": 1024,
+        "mixed_reversals": 258,
+        "aggregate_reversals": 0,
+        "all_num": [
+          24,
+          6
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "932/199",
+        "min_all_decimal": 4.683417,
+        "mixed_num": [
+          2,
+          6
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "7/24",
+        "min_mixed_decimal": 0.291667,
+        "n_minimizers": 1,
+        "changed_localized": [
+          "01:5725",
+          "03:13499",
+          "04:13590",
+          "06:11658",
+          "10:7867",
+          "11:7891",
+          "11:8055"
+        ],
+        "minimizing_assignment": {
+          "01:5725": [
+            6
+          ],
+          "03:13499": [
+            10
+          ],
+          "04:13590": [
+            10
+          ],
+          "06:11658": [
+            8
+          ],
+          "07:14917": [
+            4
+          ],
+          "10:7867": [
+            9
+          ],
+          "10:8017": [
+            9
+          ],
+          "11:7891": [
+            9
+          ],
+          "11:8055": [
+            9
+          ],
+          "12:9094": [
+            5,
+            9
+          ]
+        },
+        "cap_fraction": "59/100",
+        "cap_decimal": 0.59,
+        "admitted_alternative_scans": [
+          "01:5725",
+          "03:13499",
+          "04:13590",
+          "06:11658",
+          "07:14917",
+          "10:7867",
+          "10:8017",
+          "11:7891",
+          "11:8055",
+          "12:9094"
+        ]
+      }
+    }
+  },
+  "single_psm_deletions_at_0p0556_cap": {
+    "n_tested": 37,
+    "aggregate_reversal_scans": [],
+    "mixed_reversal_scans": [
+      "01:5725",
+      "07:22302",
+      "10:7867"
+    ],
+    "zero_coordinate_loss_reversal_scans": [
+      "10:7867"
+    ],
+    "by_deleted_scan": {
+      "01:11787": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "01:15201": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "01:15385": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "01:5725": {
+        "n_assignments": 64,
+        "mixed_reversals": 7,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          4,
+          4
+        ],
+        "mixed_den": [
+          7,
+          6
+        ],
+        "min_mixed_fraction": "6/7",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          994,
+          1164
+        ],
+        "min_all_fraction": "3783/497"
+      },
+      "02:11795": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          994,
+          1165
+        ],
+        "min_all_fraction": "15145/1988"
+      },
+      "02:17002": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "03:13499": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "03:16167": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "03:16323": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "03:16487": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "04:13590": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "04:16285": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "04:16725": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "04:16730": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "04:7829": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          994,
+          1165
+        ],
+        "min_all_fraction": "15145/1988"
+      },
+      "05:11695": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          994,
+          1165
+        ],
+        "min_all_fraction": "15145/1988"
+      },
+      "05:9950": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "06:11658": {
+        "n_assignments": 32,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          3
+        ],
+        "mixed_den": [
+          7,
+          6
+        ],
+        "min_mixed_fraction": "10/7",
+        "all_num": [
+          27,
+          3
+        ],
+        "all_den": [
+          994,
+          1164
+        ],
+        "min_all_fraction": "5238/497"
+      },
+      "06:12095": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          994,
+          1165
+        ],
+        "min_all_fraction": "15145/1988"
+      },
+      "06:14076": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "06:4154": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          23,
+          4
+        ],
+        "all_den": [
+          991,
+          1165
+        ],
+        "min_all_fraction": "26795/3964"
+      },
+      "06:7523": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "07:10611": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "07:14013": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "07:14917": {
+        "n_assignments": 32,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          3
+        ],
+        "mixed_den": [
+          7,
+          6
+        ],
+        "min_mixed_fraction": "10/7",
+        "all_num": [
+          27,
+          3
+        ],
+        "all_den": [
+          994,
+          1164
+        ],
+        "min_all_fraction": "5238/497"
+      },
+      "07:22302": {
+        "n_assignments": 64,
+        "mixed_reversals": 7,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          4,
+          4
+        ],
+        "mixed_den": [
+          7,
+          6
+        ],
+        "min_mixed_fraction": "6/7",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          994,
+          1164
+        ],
+        "min_all_fraction": "3783/497"
+      },
+      "08:20610": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          994,
+          1165
+        ],
+        "min_all_fraction": "15145/1988"
+      },
+      "08:6430": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          994,
+          1165
+        ],
+        "min_all_fraction": "15145/1988"
+      },
+      "09:13184": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "09:13200": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "09:7320": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          994,
+          1165
+        ],
+        "min_all_fraction": "15145/1988"
+      },
+      "10:7867": {
+        "n_assignments": 64,
+        "mixed_reversals": 1,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          4,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "7/8",
+        "all_num": [
+          26,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "3029/398"
+      },
+      "10:8017": {
+        "n_assignments": 32,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "11:15628": {
+        "n_assignments": 64,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          25,
+          4
+        ],
+        "all_den": [
+          993,
+          1165
+        ],
+        "min_all_fraction": "29125/3972"
+      },
+      "11:7891": {
+        "n_assignments": 32,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "11:8055": {
+        "n_assignments": 32,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          5,
+          4
+        ],
+        "mixed_den": [
+          8,
+          7
+        ],
+        "min_mixed_fraction": "35/32",
+        "all_num": [
+          27,
+          4
+        ],
+        "all_den": [
+          995,
+          1165
+        ],
+        "min_all_fraction": "6291/796"
+      },
+      "12:9094": {
+        "n_assignments": 32,
+        "mixed_reversals": 0,
+        "aggregate_reversals": 0,
+        "mixed_num": [
+          4,
+          3
+        ],
+        "mixed_den": [
+          6,
+          6
+        ],
+        "min_mixed_fraction": "4/3",
+        "all_num": [
+          26,
+          3
+        ],
+        "all_den": [
+          993,
+          1164
+        ],
+        "min_all_fraction": "10088/993"
+      }
+    }
+  },
+  "source_log_verification_summary": {
+    "provenance_tier": "derived_from_exported_records",
+    "comet_export_truncation": {
+      "primary_search": {
+        "num_output_lines": 5,
+        "max_expect_keep": 1.0
+      },
+      "control_battery_search": {
+        "num_output_lines": 5,
+        "max_expect_keep": 0.5
+      },
+      "all_printed_alternatives_same_peptide_and_shift_count": true,
+      "why_07_22302_has_no_exported_alternative": "Rank-1 E1[35.9670] matches 8/18 Comet ions (XCorr 1.8710, expect 9.38e-07, Sp 298.1; 7 raw MS2 site-determining ions recorded in inputs/palsa_blind_sites_and_controls.json); the E7 isomer is absent from the retained Comet output (prefilter ranks/rows are not retained on disk; exact exclusion reason undetermined).",
+      "why_12_9094_has_only_two_exported_options": "Rank-1 ties E5+E9 and E1+E9 (both XCorr 1.1120, expect 1.12e-02, 4/24 ions, with y6+1 and y8+1 supporting E9); the third combinatorial isomer E1+E5 is absent from the retained Comet output (prefilter ranks/rows are not retained on disk; exact exclusion reason undetermined)."
+    },
+    "repeated_window_PPROT_1279992_341_342": {
+      "peptide": "YADPSDNEELAAK",
+      "sites": {
+        "E8": [
+          "PPROT_1279992:341",
+          "GAA"
+        ],
+        "E9": [
+          "PPROT_1279992:342",
+          "GAG"
+        ]
+      },
+      "rounding_difference_vs_rebuilt_tsv": "none (exact match to Comet 3-sig-fig expect and 4-decimal XCorr)",
+      "scans": {
+        "10:7867": {
+          "charge": 2,
+          "isotope_offset_13C": 0,
+          "precursor_ppm_after_iso": 0.724,
+          "unmod_competitor_rows": 0,
+          "rank1": {
+            "modified_peptide": "R.YADPSDNE[35.9670]ELAAK.S",
+            "xcorr": "1.1990",
+            "expect": "2.60E-02",
+            "ions": "7/24"
+          },
+          "rank2": {
+            "modified_peptide": "R.YADPSDNEE[35.9670]LAAK.S",
+            "xcorr": "0.9510",
+            "expect": "3.15E-01",
+            "ions": "6/24"
+          },
+          "tsv_precision_exact_match": true,
+          "raw_ms2_centroid_status": "raw_mgf_not_retained_on_disk_verified_from_comet_logs_only"
+        },
+        "10:8017": {
+          "charge": 2,
+          "isotope_offset_13C": 0,
+          "precursor_ppm_after_iso": 0.921,
+          "unmod_competitor_rows": 0,
+          "rank1": {
+            "modified_peptide": "R.YADPSDNEE[35.9670]LAAK.S",
+            "xcorr": "2.0260",
+            "expect": "1.96E-08",
+            "ions": "12/24"
+          },
+          "rank2": {
+            "modified_peptide": "R.YADPSDNE[35.9670]ELAAK.S",
+            "xcorr": "2.0240",
+            "expect": "2.01E-08",
+            "ions": "12/24"
+          },
+          "tsv_precision_exact_match": true,
+          "raw_ms2_centroid_status": "curated_ions_in_targeted_4scans_forensics_json_full_peak_tsv_private_only"
+        },
+        "11:7891": {
+          "charge": 2,
+          "isotope_offset_13C": 1,
+          "precursor_ppm_after_iso": 0.599,
+          "unmod_competitor_rows": 0,
+          "rank1": {
+            "modified_peptide": "R.YADPSDNE[35.9670]ELAAK.S",
+            "xcorr": "1.4170",
+            "expect": "6.28E-04",
+            "ions": "7/24"
+          },
+          "rank2": {
+            "modified_peptide": "R.YADPSDNEE[35.9670]LAAK.S",
+            "xcorr": "1.1690",
+            "expect": "1.08E-02",
+            "ions": "6/24"
+          },
+          "tsv_precision_exact_match": true,
+          "raw_ms2_centroid_status": "raw_mgf_not_retained_on_disk_verified_from_comet_logs_only"
+        },
+        "11:8055": {
+          "charge": 2,
+          "isotope_offset_13C": 0,
+          "precursor_ppm_after_iso": 0.891,
+          "unmod_competitor_rows": 0,
+          "rank1": {
+            "modified_peptide": "R.YADPSDNE[35.9670]ELAAK.S",
+            "xcorr": "1.5300",
+            "expect": "2.06E-04",
+            "ions": "7/24"
+          },
+          "rank2": {
+            "modified_peptide": "R.YADPSDNEE[35.9670]LAAK.S",
+            "xcorr": "1.2830",
+            "expect": "3.55E-03",
+            "ions": "6/24"
+          },
+          "tsv_precision_exact_match": true,
+          "raw_ms2_centroid_status": "sdi_audit_recorded_from_prior_mgf_raw_mgf_not_on_disk"
+        }
+      }
+    },
+    "other_key_adjustable_scans": {
+      "06:11658": {
+        "charge": 2,
+        "isotope_offset_13C": 0,
+        "precursor_ppm_after_iso": -2.055,
+        "unmod_competitor_rows": 0,
+        "rank1": {
+          "modified_peptide": "R.RSPSVNE[35.9670]EIYR.R",
+          "xcorr": "1.4260",
+          "expect": "3.03E-03",
+          "ions": "6/20"
+        },
+        "rank2": {
+          "modified_peptide": "R.RSPSVNEE[35.9670]IYR.R",
+          "xcorr": "1.1770",
+          "expect": "3.96E-02",
+          "ions": "5/20"
+        },
+        "tsv_precision_exact_match": true,
+        "raw_ms2_centroid_status": "sdi_audit_recorded_from_prior_mgf_raw_mgf_not_on_disk"
+      },
+      "01:5725": {
+        "charge": 2,
+        "isotope_offset_13C": 1,
+        "precursor_ppm_after_iso": 6.028,
+        "unmod_competitor_rows": 0,
+        "rank1": {
+          "modified_peptide": "K.ALE[35.9670]GDETYKQK.I",
+          "xcorr": "1.4910",
+          "expect": "3.95E-03",
+          "ions": "8/20"
+        },
+        "rank2": {
+          "modified_peptide": "K.ALEGDE[35.9670]TYKQK.I",
+          "xcorr": "0.9910",
+          "expect": "4.33E-01",
+          "ions": "6/20"
+        },
+        "tsv_precision_exact_match": true,
+        "raw_ms2_centroid_status": "raw_mgf_not_retained_on_disk_verified_from_comet_logs_only"
+      },
+      "07:22302": {
+        "charge": 2,
+        "isotope_offset_13C": 1,
+        "precursor_ppm_after_iso": 4.624,
+        "unmod_competitor_rows": 0,
+        "rank1": {
+          "modified_peptide": "R.E[35.9670]FGAIYEFSR.T",
+          "xcorr": "1.8710",
+          "expect": "9.38E-07",
+          "ions": "8/18"
+        },
+        "rank2": null,
+        "tsv_precision_exact_match": true,
+        "raw_ms2_centroid_status": "sdi_audit_recorded_from_prior_mgf_raw_mgf_not_on_disk"
+      },
+      "12:9094": {
+        "charge": 2,
+        "isotope_offset_13C": 0,
+        "precursor_ppm_after_iso": 7.115,
+        "unmod_competitor_rows": 0,
+        "rank1": {
+          "modified_peptide": "K.EGVFE[35.9670]GASE[35.9670]DGKR.V",
+          "xcorr": "1.1120",
+          "expect": "1.12E-02",
+          "ions": "4/24"
+        },
+        "rank2": {
+          "modified_peptide": "K.E[35.9670]GVFEGASE[35.9670]DGKR.V",
+          "xcorr": "1.1120",
+          "expect": "1.12E-02",
+          "ions": "4/24"
+        },
+        "tsv_precision_exact_match": true,
+        "raw_ms2_centroid_status": "curated_ions_in_targeted_4scans_forensics_json_full_peak_tsv_private_only"
+      }
+    },
+    "unmodified_background_disjointness": {
+      "public_replay_scope": "inputs/palsa_protein_e_opportunities.tsv supplies 1,337 per-protein unmodified summaries; uniqueness and disjointness from the 37 shifted-peptide coordinates are upstream assumptions for public-only replay.",
+      "upstream_coordinate_table_check": "Checked on the full upstream 2,163-coordinate Palsa site table: 2,125 unmodified E-only sites at 1% (965 GAA, 1,158 GAG, 2 MIXED) and 1,189 at <=0.001 (544 GAA, 645 GAG) have 0 internal duplicates, 0 coordinate overlap with the 37 primary (or 38 legacy) shifted-peptide coordinates, and 0 protein-level mismatches against palsa_protein_e_opportunities.tsv."
+    },
+    "comet_version": "2026.03 rev. 0 (fa08489)",
+    "prefilter_comet_output_retained_on_disk": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Fig 5a dual-floor spectrum, observed vs counterfactual Palsa placement minima, separated Dutch transitions, and shift-null ranks",
+  "alt": "Three-panel dark-plate figure summarizing Tier 1 bounds for Claude Conjecture 4 across PXD011738, PXD009096, and PRJNA488251. Panel A plots 385 peaks of Dutch scan 14281 (6 of 6 labels, 16 of 22 X4 ions, 0 of 8 flanks, 52 of 52 DNA reads, 0 ATG). At 3x noise and ratio at most 4, minimum position-4 weight drops from 15.75% (p10, 5.80x) to 0% (literal median, 3.68x) at (x3, x4, x7) equal to (13 of 20, 0, 7 of 20). Panel B contrasts observed Palsa rates (27 of 992 GAA vs 0 of 1,162 GAG; 27 of 27 vs 0 of 18) with counterfactual minima and Dutch input versus outcome bars. Across 3,072 placements, overall minimum stays at least 3.847x (23 of 995 vs 7 of 1,165), while 1,470 favor GAG in the mixed pool (minimum 1 of 8 vs 7 of 7, 0.125x); 8 printed completions keep overall minimum 10.93x (28 of 995 vs 3 of 1,165) and mixed minimum 6 of 8 vs 3 of 7 (1.75x). Panel C ranks matched shift nulls: Palsa 1 of 17, bog 4 of 17 tie, Sample16 Run1 5 of 13 isowin and 10 of 13 strict.",
+  "caption": "Tier 1 mass spectrometry and DNA bounds for Claude Conjecture 4 across Dutch soil (PXD011738, 66 runs, CC0; PRJNA488251) and Swedish peatlands (PXD009096, Woodcroft et al. 2018, 108 runs, PRIDE API: EBI terms of use), where X denotes the assigned +35.967 Da shift while isomer identity and incorporation route remain unresolved. Panel A reconstructs all 385 peaks of scan 14281, the best matching candidate for Figure 5a (SLEXVLETLHAR; 52 of 52 DNA reads, 49 unique templates, 0 ATG), matching 6 of 6 labeled peaks (0.38 to 4.38 ppm), 16 of 22 X4 ions, and 0 of 8 flank ions, with b4 and b5 favoring homocysteate. At 3x noise and ratio at most 4 on scan 14281, the 10th-percentile (p10) floor requires at least 15.7542% X4 (5.80x asymmetry), whereas the literal median floor (3.68x) permits 0% X4 at (x3, x4, x7) equal to (13 of 20, 0, 7 of 20), meaning 65% pos 3, 0% pos 4, and 35% pos 7. Panel B separates observed margin-passing All-E site rates (Palsa 27 of 992 GAA vs 0 of 1,162 GAG; scan 12352 excluded by score tie, with y4 and coherent mass errors favoring unmodified R.LGYDLTK.Y) from counterfactual placement minima and Dutch transitions. Across all 3,072 counterfactual glutamate placements on the 37 fixed primary Palsa matches, overall enrichment stays at least 3.847x (5359 over 1393; minimum 23 of 995 vs 7 of 1,165), while 1,470 of 3,072 favor GAG in the 15-site 7-window mixed pool (1,602 GAA, 0 ties, 2 joint minimizers reaching 1 of 8 vs 7 of 7). Resolving only the 3 ambiguous Palsa scans via their 8 printed completions keeps the overall minimum at 28 of 995 vs 3 of 1,165 (10.93x) and the mixed minimum at 6 of 8 vs 3 of 7 (1.75x). Separated Dutch isowin (plus or minus 2.55 mass-to-charge units) bars map 27 inputs at expect at most 1e-3 (14 GAA, 12 GAG, 1 mixed; +4 flips) to outcomes (18 GAA-X, 8 reverted, 1 lost) and 341 at 1% FDR (115 GAA, 206 GAG, 19 mixed, 1 unknown; +57 flips) to outcomes (168 GAA-X, 140 reverted, 33 lost). Panel C reports descriptive shift-null ranks (matched max-2 Palsa 35 and 21 stay separate from primary max-4 37 and 22; 13 controls excluding top 3 average 0.23): Palsa ranks 1 of 17, bog S123M_14 4 of 17 tied, and Sample16 Run1 5 of 13 isowin and 10 of 13 strict.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "soil-gaa-homocysteate-hero.png": "87dc47259588856a52e411ade57e3def84ad62373df7fa21608c2218ab4018cb"
+  },
+  "inputs": {
+    "fig5a_scan14281_peaks.tsv": "a4130bfe52919e05016e6c4336fd1148048e6049a0afc505df4af799f8b5fe88",
+    "fig5a_replicates_and_bounds.json": "c0ae19660d85293b9232d59bb48041c5d9b67cad78417285a67ae8415595a4ff",
+    "dutch_rpoa_groel_phased_reads.tsv": "c7a2186de6f83ff80ec94ac3507f9f0624c70550c1d4e7d72941d443d6dbd426",
+    "dutch_blind_sites_and_controls.json": "6c11a8a94f8f1112c9587b3f4b346eba35d7d34791cf5570a92ac516a93c4729",
+    "palsa_blind_sites_and_controls.json": "ee70b7017dbabcdb0e50433d94019d9e507b870f5acc495643a9a17c9c2ec638",
+    "palsa_scan_to_site_rebuilt.tsv": "098aec95ff3ce965222147471af12b187ece00a6e4d1c73496c53a8dd0615aa6",
+    "palsa_protein_e_opportunities.tsv": "3e11d883b44097a30de0a238f32222c133b883911e85f99dc3feedb9534f0340",
+    "targeted_4scans_forensics.json": "83d4d0a35b0b482959a1c48af715d7effdf4891039e1222424333fe3d1aed128",
+    "palsa_placement_bounds.json": "3e022ac3b24d7877bf97a24278f108e184f088261a1fa7fa796c2296e9b04b6d"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,2279 @@
+{
+ "proteome_blinding": {
+  "total_fasta_entries": 3799277,
+  "unique_metag_proteins": 3799152,
+  "total_e_sites": 37536879,
+  "e_gaa_unanimous": 13071075,
+  "e_gag_unanimous": 24459331,
+  "e_mixed": 6473,
+  "pre_unblinding_sha256_locks": {
+   "blind_locked_EX_psms_strict.json.gz": "9693d0dbb079af1f18d6afab22a170ee67264213759a476dfdfa05588b1cd2cc",
+   "blind_locked_unmodE_psms_strict.json.gz": "75c87ee17e61ef915213cecb7846c931ee09ee2f934878f2babb71b2714f43e4",
+   "blind_locked_EX_psms_isowin.json.gz": "9bc00efcdeb2861068cecd6ae503d9799e9dd39308a6e0b9d5bbe388aefcab7e",
+   "blind_locked_unmodE_psms_isowin.json.gz": "edca0d0d8c4e7b1f89b6d2847d70bf68bcb2a540e7943c2103c264364ec99e1b",
+   "control_batteries_locked.json": "299e1869a895826ef227b21359a09272616b9e5d84e3afb87cf5bb68dd3fb281",
+   "blind_head_to_head_chemistry_compete.json": "8fb6eaef75e7a38205b1fdeb32d3fe9597a384c8b9d0d0e6d745f7874d8dc11a",
+   "dutch_codon_map.tsv": "6383c08c52dba9798448502cd222ec141e720dc58c541cfd8fcd46168e96052d",
+   "dutch_orf_parents.tsv.gz": "75ff4f6897a45d0400afe377304e825a401b1e40dc2319973c45eb781b098e85"
+  },
+  "sites_py_rc": {
+   "strict": 0,
+   "isowin": 0
+  },
+  "comet_66run_search_db": {
+   "fasta_name": "dutch_blind_pride_expressed.fa",
+   "total_entries": 43081,
+   "expressed_metag_proteins": 42956,
+   "crap_contaminants": 125,
+   "parent_full_metag_entries": 3799277,
+   "reduction_method": "blind unmodified PRIDE peptide-table expressed subset (2/3 SLE ORFs recovered); cross-checked on 4 runs against full 3.80M proteome recovering SIEE[X]VIETLHAR:14281"
+  }
+ },
+ "pxd011738_search_summary": {
+  "runs_streamed": 66,
+  "total_ms2_spectra": 1110900,
+  "cysteine_fixed_mod_da": 0.0,
+  "permutation_invariance_expect5e3": {
+   "strict": {
+    "expect_cut": 0.005,
+    "n_iterations": 100,
+    "spectral_scores_changed": 0,
+    "peptide_ids_changed": 0,
+    "site_localizations_changed": 0,
+    "observed_binary_sites": 6749,
+    "observed_gaa_x_incl_both": 9,
+    "observed_gag_x_incl_both": 14,
+    "observed_gaa_x_frac": 0.3913,
+    "global_perm_null_gaa_x_mean": 5.81,
+    "global_perm_p_ge": 0.1089,
+    "within_prot_perm_null_gaa_x_mean": 9.32,
+    "within_prot_perm_p_ge": 0.8218
+   },
+   "isowin": {
+    "expect_cut": 0.005,
+    "n_iterations": 100,
+    "spectral_scores_changed": 0,
+    "peptide_ids_changed": 0,
+    "site_localizations_changed": 0,
+    "observed_binary_sites": 7226,
+    "observed_gaa_x_incl_both": 10,
+    "observed_gag_x_incl_both": 11,
+    "observed_gaa_x_frac": 0.4762,
+    "global_perm_null_gaa_x_mean": 5.26,
+    "global_perm_p_ge": 0.0297,
+    "within_prot_perm_null_gaa_x_mean": 9.43,
+    "within_prot_perm_p_ge": 0.495
+   }
+  },
+  "comet_search_parameters_exact": {
+   "strict": {
+    "peptide_mass_tolerance": "+-12.0",
+    "peptide_mass_units": "2 (ppm)",
+    "precursor_tolerance_type": "0 (MH+ neutral mass)",
+    "isotope_error": "4 (-1, 0, +1, +2, +3 13C offsets)",
+    "postfilter": "none beyond Comet rank 1-5 keep_expect=0.1 and 1% FDR"
+   },
+   "isowin": {
+    "peptide_mass_tolerance": "+-2.55",
+    "peptide_mass_units": "0 (Da / amu)",
+    "precursor_tolerance_type": "1 (precursor m/z -> neutral-mass window +-2.55*z Da: +-5.10 Da at z=2, +-7.65 Da at z=3, +-10.20 Da at z=4)",
+    "isotope_error": "0",
+    "postfilter": "none beyond Comet rank 1-5 keep_expect=0.1 and 1% FDR; explains scan 8981 (+3.01757 Da = +1.509 m/z at z=2)"
+   }
+  },
+  "permutation_invariance_scope_note": "Within-protein permutation tail 0.495 applies strictly to isowin expect <= 0.005 (not <= 0.001)."
+ },
+ "symmetric_contingency_tables": {
+  "strict": {
+   "ev_1e3": {
+    "expect_cut": 0.001,
+    "n_x_prots": 7,
+    "all_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 1,
+      "gaa_e": 1481,
+      "gaa_unresolved": 1,
+      "gaa_x": 3,
+      "gag_both": 1,
+      "gag_e": 4324,
+      "gag_unresolved": 1,
+      "gag_x": 2,
+      "mixed_e": 1397
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 4,
+      "gaa_e": 1481,
+      "gag_x": 3,
+      "gag_e": 4324,
+      "gaa_x_rate": 0.002694,
+      "gag_x_rate": 0.000693,
+      "odds_ratio": 3.893,
+      "odds_ratio_str": "3.893",
+      "p_greater": 0.075628,
+      "p_two_sided": 0.075628
+     },
+     "fisher_strict_x_vs_e": {
+      "gaa_x": 3,
+      "gaa_e": 1481,
+      "gag_x": 2,
+      "gag_e": 4324,
+      "gaa_x_rate": 0.002022,
+      "gag_x_rate": 0.000462,
+      "odds_ratio": 4.379,
+      "odds_ratio_str": "4.379",
+      "p_greater": 0.10922,
+      "p_two_sided": 0.10922
+     },
+     "p_two_sided_both_as_X": 0.07562820930959012,
+     "p_two_sided_omit_both": 0.10922487564798036
+    },
+    "x_bearing_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 1,
+      "gaa_e": 1,
+      "gaa_x": 3,
+      "gag_both": 1,
+      "gag_e": 2,
+      "gag_x": 2,
+      "mixed_e": 2
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 4,
+      "gaa_e": 1,
+      "gag_x": 3,
+      "gag_e": 2,
+      "gaa_x_rate": 0.8,
+      "gag_x_rate": 0.6,
+      "odds_ratio": 2.667,
+      "odds_ratio_str": "2.667",
+      "p_greater": 0.5,
+      "p_two_sided": 1.0
+     }
+    },
+    "high_gc3_ge_0p70_symmetric": {
+     "cells": {
+      "gaa_e": 1156,
+      "gaa_unresolved": 1,
+      "gaa_x": 3,
+      "gag_both": 1,
+      "gag_e": 4124,
+      "gag_unresolved": 1,
+      "gag_x": 1,
+      "mixed_e": 1240
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 3,
+      "gaa_e": 1156,
+      "gag_x": 2,
+      "gag_e": 4124,
+      "gaa_x_rate": 0.002588,
+      "gag_x_rate": 0.000485,
+      "odds_ratio": 5.351,
+      "odds_ratio_str": "5.351",
+      "p_greater": 0.073723,
+      "p_two_sided": 0.073723
+     }
+    },
+    "low_gc3_lt_0p70_symmetric": {
+     "cells": {
+      "gaa_both": 1,
+      "gaa_e": 325,
+      "gag_e": 200,
+      "gag_x": 1,
+      "mixed_e": 157
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 1,
+      "gaa_e": 325,
+      "gag_x": 1,
+      "gag_e": 200,
+      "gaa_x_rate": 0.003067,
+      "gag_x_rate": 0.004975,
+      "odds_ratio": 0.615,
+      "odds_ratio_str": "0.615",
+      "p_greater": 0.85498,
+      "p_two_sided": 1.0
+     }
+    }
+   },
+   "ev_5e3": {
+    "expect_cut": 0.005,
+    "n_x_prots": 26,
+    "all_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 1,
+      "gaa_e": 1717,
+      "gaa_unresolved": 1,
+      "gaa_x": 8,
+      "gag_both": 2,
+      "gag_e": 5009,
+      "gag_unresolved": 3,
+      "gag_x": 12,
+      "mixed_both": 2,
+      "mixed_e": 1624,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 9,
+      "gaa_e": 1717,
+      "gag_x": 14,
+      "gag_e": 5009,
+      "gaa_x_rate": 0.005214,
+      "gag_x_rate": 0.002787,
+      "odds_ratio": 1.875,
+      "odds_ratio_str": "1.875",
+      "p_greater": 0.10787,
+      "p_two_sided": 0.15108
+     },
+     "fisher_strict_x_vs_e": {
+      "gaa_x": 8,
+      "gaa_e": 1717,
+      "gag_x": 12,
+      "gag_e": 5009,
+      "gaa_x_rate": 0.004638,
+      "gag_x_rate": 0.00239,
+      "odds_ratio": 1.945,
+      "odds_ratio_str": "1.945",
+      "p_greater": 0.11298,
+      "p_two_sided": 0.19514
+     },
+     "p_two_sided_both_as_X": 0.1510838223418046,
+     "p_two_sided_omit_both": 0.19513550698963264
+    },
+    "x_bearing_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 1,
+      "gaa_e": 5,
+      "gaa_x": 8,
+      "gag_both": 2,
+      "gag_e": 8,
+      "gag_x": 12,
+      "mixed_both": 2,
+      "mixed_e": 5,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 9,
+      "gaa_e": 5,
+      "gag_x": 14,
+      "gag_e": 8,
+      "gaa_x_rate": 0.642857,
+      "gag_x_rate": 0.636364,
+      "odds_ratio": 1.029,
+      "odds_ratio_str": "1.029",
+      "p_greater": 0.62629,
+      "p_two_sided": 1.0
+     }
+    },
+    "high_gc3_ge_0p70_symmetric": {
+     "cells": {
+      "gaa_e": 1351,
+      "gaa_unresolved": 1,
+      "gaa_x": 7,
+      "gag_both": 2,
+      "gag_e": 4774,
+      "gag_unresolved": 3,
+      "gag_x": 9,
+      "mixed_both": 2,
+      "mixed_e": 1445
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 7,
+      "gaa_e": 1351,
+      "gag_x": 11,
+      "gag_e": 4774,
+      "gaa_x_rate": 0.005155,
+      "gag_x_rate": 0.002299,
+      "odds_ratio": 2.249,
+      "odds_ratio_str": "2.249",
+      "p_greater": 0.081339,
+      "p_two_sided": 0.092403
+     }
+    },
+    "low_gc3_lt_0p70_symmetric": {
+     "cells": {
+      "gaa_both": 1,
+      "gaa_e": 366,
+      "gaa_x": 1,
+      "gag_e": 235,
+      "gag_x": 3,
+      "mixed_e": 179,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 2,
+      "gaa_e": 366,
+      "gag_x": 3,
+      "gag_e": 235,
+      "gaa_x_rate": 0.005435,
+      "gag_x_rate": 0.012605,
+      "odds_ratio": 0.428,
+      "odds_ratio_str": "0.428",
+      "p_greater": 0.91929,
+      "p_two_sided": 0.38606
+     }
+    }
+   },
+   "ev_1e2": {
+    "expect_cut": 0.01,
+    "n_x_prots": 38,
+    "all_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 1,
+      "gaa_e": 1816,
+      "gaa_unresolved": 2,
+      "gaa_x": 12,
+      "gag_both": 4,
+      "gag_e": 5393,
+      "gag_unresolved": 6,
+      "gag_x": 18,
+      "mixed_both": 2,
+      "mixed_e": 1717,
+      "mixed_x": 2
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 13,
+      "gaa_e": 1816,
+      "gag_x": 22,
+      "gag_e": 5393,
+      "gaa_x_rate": 0.007108,
+      "gag_x_rate": 0.004063,
+      "odds_ratio": 1.755,
+      "odds_ratio_str": "1.755",
+      "p_greater": 0.080256,
+      "p_two_sided": 0.11819
+     },
+     "fisher_strict_x_vs_e": {
+      "gaa_x": 12,
+      "gaa_e": 1816,
+      "gag_x": 18,
+      "gag_e": 5393,
+      "gaa_x_rate": 0.006565,
+      "gag_x_rate": 0.003327,
+      "odds_ratio": 1.98,
+      "odds_ratio_str": "1.980",
+      "p_greater": 0.053892,
+      "p_two_sided": 0.0887
+     },
+     "p_two_sided_both_as_X": 0.11819341094452655,
+     "p_two_sided_omit_both": 0.0887004169269938
+    },
+    "x_bearing_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 1,
+      "gaa_e": 5,
+      "gaa_x": 12,
+      "gag_both": 4,
+      "gag_e": 13,
+      "gag_x": 18,
+      "mixed_both": 2,
+      "mixed_e": 6,
+      "mixed_x": 2
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 13,
+      "gaa_e": 5,
+      "gag_x": 22,
+      "gag_e": 13,
+      "gaa_x_rate": 0.722222,
+      "gag_x_rate": 0.628571,
+      "odds_ratio": 1.536,
+      "odds_ratio_str": "1.536",
+      "p_greater": 0.35758,
+      "p_two_sided": 0.55479
+     }
+    },
+    "high_gc3_ge_0p70_symmetric": {
+     "cells": {
+      "gaa_e": 1434,
+      "gaa_unresolved": 1,
+      "gaa_x": 10,
+      "gag_both": 4,
+      "gag_e": 5137,
+      "gag_unresolved": 5,
+      "gag_x": 14,
+      "mixed_both": 2,
+      "mixed_e": 1529,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 10,
+      "gaa_e": 1434,
+      "gag_x": 18,
+      "gag_e": 5137,
+      "gaa_x_rate": 0.006925,
+      "gag_x_rate": 0.003492,
+      "odds_ratio": 1.99,
+      "odds_ratio_str": "1.990",
+      "p_greater": 0.066574,
+      "p_two_sided": 0.10452
+     }
+    },
+    "low_gc3_lt_0p70_symmetric": {
+     "cells": {
+      "gaa_both": 1,
+      "gaa_e": 382,
+      "gaa_unresolved": 1,
+      "gaa_x": 2,
+      "gag_e": 256,
+      "gag_unresolved": 1,
+      "gag_x": 4,
+      "mixed_e": 188,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 3,
+      "gaa_e": 382,
+      "gag_x": 4,
+      "gag_e": 256,
+      "gaa_x_rate": 0.007792,
+      "gag_x_rate": 0.015385,
+      "odds_ratio": 0.503,
+      "odds_ratio_str": "0.503",
+      "p_greater": 0.90193,
+      "p_two_sided": 0.44813
+     }
+    }
+   }
+  },
+  "isowin": {
+   "ev_1e3": {
+    "expect_cut": 0.001,
+    "n_x_prots": 13,
+    "all_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 4,
+      "gaa_e": 1507,
+      "gaa_unresolved": 2,
+      "gaa_x": 4,
+      "gag_both": 3,
+      "gag_e": 4432,
+      "gag_x": 1,
+      "mixed_both": 1,
+      "mixed_e": 1452
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 8,
+      "gaa_e": 1507,
+      "gag_x": 4,
+      "gag_e": 4432,
+      "gaa_x_rate": 0.005281,
+      "gag_x_rate": 0.000902,
+      "odds_ratio": 5.882,
+      "odds_ratio_str": "5.882",
+      "p_greater": 0.0031205,
+      "p_two_sided": 0.0031205
+     },
+     "fisher_strict_x_vs_e": {
+      "gaa_x": 4,
+      "gaa_e": 1507,
+      "gag_x": 1,
+      "gag_e": 4432,
+      "gaa_x_rate": 0.002647,
+      "gag_x_rate": 0.000226,
+      "odds_ratio": 11.764,
+      "odds_ratio_str": "11.764",
+      "p_greater": 0.016592,
+      "p_two_sided": 0.016592
+     },
+     "p_two_sided_both_as_X": 0.0031205246752285453,
+     "p_two_sided_omit_both": 0.016592192177840623
+    },
+    "x_bearing_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 4,
+      "gaa_e": 8,
+      "gaa_x": 4,
+      "gag_both": 3,
+      "gag_e": 24,
+      "gag_x": 1,
+      "mixed_both": 1,
+      "mixed_e": 5
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 8,
+      "gaa_e": 8,
+      "gag_x": 4,
+      "gag_e": 24,
+      "gaa_x_rate": 0.5,
+      "gag_x_rate": 0.142857,
+      "odds_ratio": 6.0,
+      "odds_ratio_str": "6.000",
+      "p_greater": 0.014421,
+      "p_two_sided": 0.015863
+     }
+    },
+    "high_gc3_ge_0p70_symmetric": {
+     "cells": {
+      "gaa_both": 2,
+      "gaa_e": 1182,
+      "gaa_unresolved": 2,
+      "gaa_x": 3,
+      "gag_both": 3,
+      "gag_e": 4226,
+      "gag_x": 1,
+      "mixed_both": 1,
+      "mixed_e": 1291
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 5,
+      "gaa_e": 1182,
+      "gag_x": 4,
+      "gag_e": 4226,
+      "gaa_x_rate": 0.004212,
+      "gag_x_rate": 0.000946,
+      "odds_ratio": 4.469,
+      "odds_ratio_str": "4.469",
+      "p_greater": 0.028554,
+      "p_two_sided": 0.028554
+     }
+    },
+    "low_gc3_lt_0p70_symmetric": {
+     "cells": {
+      "gaa_both": 2,
+      "gaa_e": 325,
+      "gaa_x": 1,
+      "gag_e": 206,
+      "mixed_e": 161
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 3,
+      "gaa_e": 325,
+      "gag_x": 0,
+      "gag_e": 206,
+      "gaa_x_rate": 0.009146,
+      "gag_x_rate": 0.0,
+      "odds_ratio": null,
+      "odds_ratio_str": "inf",
+      "p_greater": 0.23092,
+      "p_two_sided": 0.28781
+     }
+    }
+   },
+   "ev_5e3": {
+    "expect_cut": 0.005,
+    "n_x_prots": 23,
+    "all_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 4,
+      "gaa_e": 1821,
+      "gaa_unresolved": 4,
+      "gaa_x": 6,
+      "gag_both": 9,
+      "gag_e": 5384,
+      "gag_unresolved": 7,
+      "gag_x": 2,
+      "mixed_both": 2,
+      "mixed_e": 1688,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 10,
+      "gaa_e": 1821,
+      "gag_x": 11,
+      "gag_e": 5384,
+      "gaa_x_rate": 0.005461,
+      "gag_x_rate": 0.002039,
+      "odds_ratio": 2.688,
+      "odds_ratio_str": "2.688",
+      "p_greater": 0.022461,
+      "p_two_sided": 0.03992
+     },
+     "fisher_strict_x_vs_e": {
+      "gaa_x": 6,
+      "gaa_e": 1821,
+      "gag_x": 2,
+      "gag_e": 5384,
+      "gaa_x_rate": 0.003284,
+      "gag_x_rate": 0.000371,
+      "odds_ratio": 8.87,
+      "odds_ratio_str": "8.870",
+      "p_greater": 0.0045175,
+      "p_two_sided": 0.0045175
+     },
+     "p_two_sided_both_as_X": 0.03992031184973627,
+     "p_two_sided_omit_both": 0.004517514816486502
+    },
+    "x_bearing_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 4,
+      "gaa_e": 11,
+      "gaa_x": 6,
+      "gag_both": 9,
+      "gag_e": 36,
+      "gag_x": 2,
+      "mixed_both": 2,
+      "mixed_e": 7,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 10,
+      "gaa_e": 11,
+      "gag_x": 11,
+      "gag_e": 36,
+      "gaa_x_rate": 0.47619,
+      "gag_x_rate": 0.234043,
+      "odds_ratio": 2.975,
+      "odds_ratio_str": "2.975",
+      "p_greater": 0.044979,
+      "p_two_sided": 0.086313
+     }
+    },
+    "high_gc3_ge_0p70_symmetric": {
+     "cells": {
+      "gaa_both": 2,
+      "gaa_e": 1430,
+      "gaa_unresolved": 4,
+      "gaa_x": 4,
+      "gag_both": 9,
+      "gag_e": 5134,
+      "gag_unresolved": 6,
+      "gag_x": 1,
+      "mixed_both": 2,
+      "mixed_e": 1505
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 6,
+      "gaa_e": 1430,
+      "gag_x": 10,
+      "gag_e": 5134,
+      "gaa_x_rate": 0.004178,
+      "gag_x_rate": 0.001944,
+      "odds_ratio": 2.154,
+      "odds_ratio_str": "2.154",
+      "p_greater": 0.11497,
+      "p_two_sided": 0.13433
+     }
+    },
+    "low_gc3_lt_0p70_symmetric": {
+     "cells": {
+      "gaa_both": 2,
+      "gaa_e": 391,
+      "gaa_x": 2,
+      "gag_e": 250,
+      "gag_unresolved": 1,
+      "gag_x": 1,
+      "mixed_e": 183,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 4,
+      "gaa_e": 391,
+      "gag_x": 1,
+      "gag_e": 250,
+      "gaa_x_rate": 0.010127,
+      "gag_x_rate": 0.003984,
+      "odds_ratio": 2.558,
+      "odds_ratio_str": "2.558",
+      "p_greater": 0.35627,
+      "p_two_sided": 0.65352
+     }
+    }
+   },
+   "ev_1e2": {
+    "expect_cut": 0.01,
+    "n_x_prots": 37,
+    "all_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 5,
+      "gaa_e": 1967,
+      "gaa_unresolved": 5,
+      "gaa_x": 8,
+      "gag_both": 12,
+      "gag_e": 5864,
+      "gag_unresolved": 9,
+      "gag_x": 8,
+      "mixed_both": 3,
+      "mixed_e": 1812,
+      "mixed_x": 2
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 13,
+      "gaa_e": 1967,
+      "gag_x": 20,
+      "gag_e": 5864,
+      "gaa_x_rate": 0.006566,
+      "gag_x_rate": 0.003399,
+      "odds_ratio": 1.938,
+      "odds_ratio_str": "1.938",
+      "p_greater": 0.050609,
+      "p_two_sided": 0.069912
+     },
+     "fisher_strict_x_vs_e": {
+      "gaa_x": 8,
+      "gaa_e": 1967,
+      "gag_x": 8,
+      "gag_e": 5864,
+      "gaa_x_rate": 0.004051,
+      "gag_x_rate": 0.001362,
+      "odds_ratio": 2.981,
+      "odds_ratio_str": "2.981",
+      "p_greater": 0.028075,
+      "p_two_sided": 0.037693
+     },
+     "p_two_sided_both_as_X": 0.06991237365817646,
+     "p_two_sided_omit_both": 0.03769274665933346
+    },
+    "x_bearing_proteins_symmetric": {
+     "cells": {
+      "gaa_both": 5,
+      "gaa_e": 14,
+      "gaa_x": 8,
+      "gag_both": 12,
+      "gag_e": 57,
+      "gag_x": 8,
+      "mixed_both": 3,
+      "mixed_e": 8,
+      "mixed_x": 2
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 13,
+      "gaa_e": 14,
+      "gag_x": 20,
+      "gag_e": 57,
+      "gaa_x_rate": 0.481481,
+      "gag_x_rate": 0.25974,
+      "odds_ratio": 2.646,
+      "odds_ratio_str": "2.646",
+      "p_greater": 0.031074,
+      "p_two_sided": 0.05306
+     }
+    },
+    "high_gc3_ge_0p70_symmetric": {
+     "cells": {
+      "gaa_both": 3,
+      "gaa_e": 1544,
+      "gaa_unresolved": 4,
+      "gaa_x": 6,
+      "gag_both": 12,
+      "gag_e": 5599,
+      "gag_unresolved": 7,
+      "gag_x": 6,
+      "mixed_both": 3,
+      "mixed_e": 1616,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 9,
+      "gaa_e": 1544,
+      "gag_x": 18,
+      "gag_e": 5599,
+      "gaa_x_rate": 0.005795,
+      "gag_x_rate": 0.003205,
+      "odds_ratio": 1.813,
+      "odds_ratio_str": "1.813",
+      "p_greater": 0.1103,
+      "p_two_sided": 0.15845
+     }
+    },
+    "low_gc3_lt_0p70_symmetric": {
+     "cells": {
+      "gaa_both": 2,
+      "gaa_e": 423,
+      "gaa_unresolved": 1,
+      "gaa_x": 2,
+      "gag_e": 265,
+      "gag_unresolved": 2,
+      "gag_x": 2,
+      "mixed_e": 196,
+      "mixed_x": 1
+     },
+     "fisher_xplusboth_vs_e": {
+      "gaa_x": 4,
+      "gaa_e": 423,
+      "gag_x": 2,
+      "gag_e": 265,
+      "gaa_x_rate": 0.009368,
+      "gag_x_rate": 0.007491,
+      "odds_ratio": 1.253,
+      "odds_ratio_str": "1.253",
+      "p_greater": 0.57608,
+      "p_two_sided": 1.0
+     }
+    }
+   }
+  },
+  "isowin_expect1e3_initial_soil_only": {
+   "gaa_x": 6,
+   "gaa_e": 1332,
+   "gag_x": 3,
+   "gag_e": 3853,
+   "gaa_x_rate": 0.004484,
+   "gag_x_rate": 0.000778,
+   "odds_ratio": 5.785,
+   "odds_ratio_str": "5.785",
+   "p_greater": 0.011606,
+   "p_two_sided": 0.011606
+  },
+  "isowin_expect1e3_pot_only": {
+   "gaa_x": 6,
+   "gaa_e": 1325,
+   "gag_x": 4,
+   "gag_e": 3696,
+   "gaa_x_rate": 0.004508,
+   "gag_x_rate": 0.001081,
+   "odds_ratio": 4.184,
+   "odds_ratio_str": "4.184",
+   "p_greater": 0.025903,
+   "p_two_sided": 0.025903
+  },
+  "dm_stratification": {
+   "strict": {
+    "expect_1e-03_mono_lt0p03": {
+     "all_sym": {
+      "gaa_x": 2,
+      "gaa_e": 1119,
+      "gag_x": 0,
+      "gag_e": 3342,
+      "gaa_x_rate": 0.001784,
+      "gag_x_rate": 0.0,
+      "odds_ratio": null,
+      "odds_ratio_str": "inf",
+      "p_greater": 0.063047,
+      "p_two_sided": 0.063047
+     },
+     "xprots_sym": {
+      "gaa_x": 2,
+      "gaa_e": 0,
+      "gag_x": 0,
+      "gag_e": 0,
+      "gaa_x_rate": 1.0,
+      "gag_x_rate": null,
+      "odds_ratio": null,
+      "odds_ratio_str": "NA",
+      "p_greater": 1.0,
+      "p_two_sided": 1.0
+     },
+     "all_cells": {
+      "gaa_both": 1,
+      "gaa_e": 1119,
+      "gaa_unresolved": 1,
+      "gaa_x": 1,
+      "gag_e": 3342,
+      "gag_unresolved": 1,
+      "mixed_e": 1156
+     }
+    },
+    "expect_1e-03_offset_ge0p03": {
+     "all_sym": {
+      "gaa_x": 3,
+      "gaa_e": 915,
+      "gag_x": 3,
+      "gag_e": 2618,
+      "gaa_x_rate": 0.003268,
+      "gag_x_rate": 0.001145,
+      "odds_ratio": 2.861,
+      "odds_ratio_str": "2.861",
+      "p_greater": 0.18441,
+      "p_two_sided": 0.18441
+     },
+     "xprots_sym": {
+      "gaa_x": 3,
+      "gaa_e": 0,
+      "gag_x": 3,
+      "gag_e": 2,
+      "gaa_x_rate": 1.0,
+      "gag_x_rate": 0.6,
+      "odds_ratio": null,
+      "odds_ratio_str": "inf",
+      "p_greater": 0.35714,
+      "p_two_sided": 0.46429
+     },
+     "all_cells": {
+      "gaa_e": 915,
+      "gaa_x": 3,
+      "gag_both": 1,
+      "gag_e": 2618,
+      "gag_x": 2,
+      "mixed_e": 767
+     }
+    },
+    "expect_5e-03_mono_lt0p03": {
+     "all_sym": {
+      "gaa_x": 5,
+      "gaa_e": 1286,
+      "gag_x": 3,
+      "gag_e": 3810,
+      "gaa_x_rate": 0.003873,
+      "gag_x_rate": 0.000787,
+      "odds_ratio": 4.938,
+      "odds_ratio_str": "4.938",
+      "p_greater": 0.028574,
+      "p_two_sided": 0.028574
+     },
+     "xprots_sym": {
+      "gaa_x": 5,
+      "gaa_e": 0,
+      "gag_x": 3,
+      "gag_e": 0,
+      "gaa_x_rate": 1.0,
+      "gag_x_rate": 1.0,
+      "odds_ratio": null,
+      "odds_ratio_str": "NA",
+      "p_greater": 1.0,
+      "p_two_sided": 1.0
+     },
+     "all_cells": {
+      "gaa_both": 1,
+      "gaa_e": 1286,
+      "gaa_unresolved": 1,
+      "gaa_x": 4,
+      "gag_both": 1,
+      "gag_e": 3810,
+      "gag_unresolved": 3,
+      "gag_x": 2,
+      "mixed_e": 1325,
+      "mixed_x": 1
+     }
+    },
+    "expect_5e-03_offset_ge0p03": {
+     "all_sym": {
+      "gaa_x": 6,
+      "gaa_e": 1096,
+      "gag_x": 11,
+      "gag_e": 3159,
+      "gaa_x_rate": 0.005445,
+      "gag_x_rate": 0.00347,
+      "odds_ratio": 1.572,
+      "odds_ratio_str": "1.572",
+      "p_greater": 0.25924,
+      "p_two_sided": 0.4051
+     },
+     "xprots_sym": {
+      "gaa_x": 6,
+      "gaa_e": 3,
+      "gag_x": 11,
+      "gag_e": 5,
+      "gaa_x_rate": 0.666667,
+      "gag_x_rate": 0.6875,
+      "odds_ratio": 0.909,
+      "odds_ratio_str": "0.909",
+      "p_greater": 0.71288,
+      "p_two_sided": 1.0
+     },
+     "all_cells": {
+      "gaa_e": 1096,
+      "gaa_unresolved": 1,
+      "gaa_x": 6,
+      "gag_both": 1,
+      "gag_e": 3159,
+      "gag_x": 10,
+      "mixed_both": 1,
+      "mixed_e": 955,
+      "mixed_x": 1
+     }
+    },
+    "expect_1e-02_mono_lt0p03": {
+     "all_sym": {
+      "gaa_x": 7,
+      "gaa_e": 1357,
+      "gag_x": 5,
+      "gag_e": 4061,
+      "gaa_x_rate": 0.005132,
+      "gag_x_rate": 0.00123,
+      "odds_ratio": 4.19,
+      "odds_ratio_str": "4.190",
+      "p_greater": 0.014544,
+      "p_two_sided": 0.014544
+     },
+     "xprots_sym": {
+      "gaa_x": 7,
+      "gaa_e": 0,
+      "gag_x": 5,
+      "gag_e": 2,
+      "gaa_x_rate": 1.0,
+      "gag_x_rate": 0.714286,
+      "odds_ratio": null,
+      "odds_ratio_str": "inf",
+      "p_greater": 0.23077,
+      "p_two_sided": 0.46154
+     },
+     "all_cells": {
+      "gaa_both": 1,
+      "gaa_e": 1357,
+      "gaa_unresolved": 1,
+      "gaa_x": 6,
+      "gag_both": 3,
+      "gag_e": 4061,
+      "gag_unresolved": 3,
+      "gag_x": 2,
+      "mixed_e": 1388,
+      "mixed_x": 2
+     }
+    },
+    "expect_1e-02_offset_ge0p03": {
+     "all_sym": {
+      "gaa_x": 8,
+      "gaa_e": 1161,
+      "gag_x": 17,
+      "gag_e": 3447,
+      "gaa_x_rate": 0.006843,
+      "gag_x_rate": 0.004908,
+      "odds_ratio": 1.397,
+      "odds_ratio_str": "1.397",
+      "p_greater": 0.28235,
+      "p_two_sided": 0.48784
+     },
+     "xprots_sym": {
+      "gaa_x": 8,
+      "gaa_e": 3,
+      "gag_x": 17,
+      "gag_e": 6,
+      "gaa_x_rate": 0.727273,
+      "gag_x_rate": 0.73913,
+      "odds_ratio": 0.941,
+      "odds_ratio_str": "0.941",
+      "p_greater": 0.69303,
+      "p_two_sided": 1.0
+     },
+     "all_cells": {
+      "gaa_e": 1161,
+      "gaa_unresolved": 2,
+      "gaa_x": 8,
+      "gag_both": 1,
+      "gag_e": 3447,
+      "gag_unresolved": 3,
+      "gag_x": 16,
+      "mixed_both": 1,
+      "mixed_e": 1033,
+      "mixed_x": 1
+     }
+    }
+   },
+   "isowin": {
+    "expect_1e-03_mono_lt0p03": {
+     "all_sym": {
+      "gaa_x": 2,
+      "gaa_e": 1018,
+      "gag_x": 0,
+      "gag_e": 2995,
+      "gaa_x_rate": 0.001961,
+      "gag_x_rate": 0.0,
+      "odds_ratio": null,
+      "odds_ratio_str": "inf",
+      "p_greater": 0.064493,
+      "p_two_sided": 0.064493
+     },
+     "xprots_sym": {
+      "gaa_x": 2,
+      "gaa_e": 0,
+      "gag_x": 0,
+      "gag_e": 1,
+      "gaa_x_rate": 1.0,
+      "gag_x_rate": 0.0,
+      "odds_ratio": null,
+      "odds_ratio_str": "inf",
+      "p_greater": 0.33333,
+      "p_two_sided": 0.33333
+     },
+     "all_cells": {
+      "gaa_both": 1,
+      "gaa_e": 1018,
+      "gaa_unresolved": 1,
+      "gaa_x": 1,
+      "gag_e": 2995,
+      "mixed_both": 1,
+      "mixed_e": 1063
+     }
+    },
+    "expect_1e-03_offset_ge0p03": {
+     "all_sym": {
+      "gaa_x": 7,
+      "gaa_e": 1165,
+      "gag_x": 4,
+      "gag_e": 3441,
+      "gaa_x_rate": 0.005973,
+      "gag_x_rate": 0.001161,
+      "odds_ratio": 5.169,
+      "odds_ratio_str": "5.169",
+      "p_greater": 0.0082005,
+      "p_two_sided": 0.0082005
+     },
+     "xprots_sym": {
+      "gaa_x": 7,
+      "gaa_e": 6,
+      "gag_x": 4,
+      "gag_e": 21,
+      "gaa_x_rate": 0.538462,
+      "gag_x_rate": 0.16,
+      "odds_ratio": 6.125,
+      "odds_ratio_str": "6.125",
+      "p_greater": 0.020684,
+      "p_two_sided": 0.024388
+     },
+     "all_cells": {
+      "gaa_both": 3,
+      "gaa_e": 1165,
+      "gaa_unresolved": 1,
+      "gaa_x": 4,
+      "gag_both": 3,
+      "gag_e": 3441,
+      "gag_x": 1,
+      "mixed_e": 1114
+     }
+    },
+    "expect_5e-03_mono_lt0p03": {
+     "all_sym": {
+      "gaa_x": 2,
+      "gaa_e": 1203,
+      "gag_x": 0,
+      "gag_e": 3532,
+      "gaa_x_rate": 0.00166,
+      "gag_x_rate": 0.0,
+      "odds_ratio": null,
+      "odds_ratio_str": "inf",
+      "p_greater": 0.064669,
+      "p_two_sided": 0.064669
+     },
+     "xprots_sym": {
+      "gaa_x": 2,
+      "gaa_e": 0,
+      "gag_x": 0,
+      "gag_e": 1,
+      "gaa_x_rate": 1.0,
+      "gag_x_rate": 0.0,
+      "odds_ratio": null,
+      "odds_ratio_str": "inf",
+      "p_greater": 0.33333,
+      "p_two_sided": 0.33333
+     },
+     "all_cells": {
+      "gaa_both": 1,
+      "gaa_e": 1203,
+      "gaa_unresolved": 1,
+      "gaa_x": 1,
+      "gag_e": 3532,
+      "gag_unresolved": 1,
+      "mixed_both": 1,
+      "mixed_e": 1227,
+      "mixed_x": 1
+     }
+    },
+    "expect_5e-03_offset_ge0p03": {
+     "all_sym": {
+      "gaa_x": 9,
+      "gaa_e": 1463,
+      "gag_x": 11,
+      "gag_e": 4337,
+      "gaa_x_rate": 0.006114,
+      "gag_x_rate": 0.00253,
+      "odds_ratio": 2.425,
+      "odds_ratio_str": "2.425",
+      "p_greater": 0.043562,
+      "p_two_sided": 0.06619
+     },
+     "xprots_sym": {
+      "gaa_x": 9,
+      "gaa_e": 9,
+      "gag_x": 11,
+      "gag_e": 32,
+      "gaa_x_rate": 0.5,
+      "gag_x_rate": 0.255814,
+      "odds_ratio": 2.909,
+      "odds_ratio_str": "2.909",
+      "p_greater": 0.061651,
+      "p_two_sided": 0.07904
+     },
+     "all_cells": {
+      "gaa_both": 3,
+      "gaa_e": 1463,
+      "gaa_unresolved": 3,
+      "gaa_x": 6,
+      "gag_both": 9,
+      "gag_e": 4337,
+      "gag_unresolved": 6,
+      "gag_x": 2,
+      "mixed_both": 1,
+      "mixed_e": 1367
+     }
+    },
+    "expect_1e-02_mono_lt0p03": {
+     "all_sym": {
+      "gaa_x": 4,
+      "gaa_e": 1280,
+      "gag_x": 3,
+      "gag_e": 3766,
+      "gaa_x_rate": 0.003115,
+      "gag_x_rate": 0.000796,
+      "odds_ratio": 3.923,
+      "odds_ratio_str": "3.923",
+      "p_greater": 0.074269,
+      "p_two_sided": 0.074269
+     },
+     "xprots_sym": {
+      "gaa_x": 4,
+      "gaa_e": 0,
+      "gag_x": 3,
+      "gag_e": 3,
+      "gaa_x_rate": 1.0,
+      "gag_x_rate": 0.5,
+      "odds_ratio": null,
+      "odds_ratio_str": "inf",
+      "p_greater": 0.16667,
+      "p_two_sided": 0.2
+     },
+     "all_cells": {
+      "gaa_both": 1,
+      "gaa_e": 1280,
+      "gaa_unresolved": 1,
+      "gaa_x": 3,
+      "gag_both": 1,
+      "gag_e": 3766,
+      "gag_unresolved": 1,
+      "gag_x": 2,
+      "mixed_both": 1,
+      "mixed_e": 1304,
+      "mixed_x": 2
+     }
+    },
+    "expect_1e-02_offset_ge0p03": {
+     "all_sym": {
+      "gaa_x": 11,
+      "gaa_e": 1623,
+      "gag_x": 17,
+      "gag_e": 4805,
+      "gaa_x_rate": 0.006732,
+      "gag_x_rate": 0.003526,
+      "odds_ratio": 1.916,
+      "odds_ratio_str": "1.916",
+      "p_greater": 0.072846,
+      "p_two_sided": 0.12377
+     },
+     "xprots_sym": {
+      "gaa_x": 11,
+      "gaa_e": 12,
+      "gag_x": 17,
+      "gag_e": 47,
+      "gaa_x_rate": 0.478261,
+      "gag_x_rate": 0.265625,
+      "odds_ratio": 2.534,
+      "odds_ratio_str": "2.534",
+      "p_greater": 0.055256,
+      "p_two_sided": 0.07297
+     },
+     "all_cells": {
+      "gaa_both": 4,
+      "gaa_e": 1623,
+      "gaa_unresolved": 4,
+      "gaa_x": 7,
+      "gag_both": 11,
+      "gag_e": 4805,
+      "gag_unresolved": 8,
+      "gag_x": 6,
+      "mixed_both": 2,
+      "mixed_e": 1490,
+      "mixed_x": 1
+     }
+    }
+   }
+  }
+ },
+ "gaa_restriction_leakage_diagnostic": {
+  "strict": {
+   "expect_le_1.00e-03": {
+    "unrestricted_e_x_by_codon": {
+     "gag": 10,
+     "gaa": 7
+    },
+    "unrestricted_gaa_frac": 0.4118,
+    "gaa_restricted_outcomes": {
+     "lost": 3,
+     "gaa_x": 11,
+     "reverted_to_unmod": 3
+    },
+    "n_non_gaa_flipped_to_gaa_x_isomer": 4,
+    "n_gag_reverted_to_unmod": 3,
+    "n_gag_lost": 3,
+    "flipped_examples": [
+     {
+      "run": "Isolife_Sample15_Elite_SIP_Run3_01",
+      "scan": 2823,
+      "orig_codon": "GAG",
+      "orig_pep": "R.AQVE[35.9670]ETTSDYDKEK.L",
+      "orig_expect": 0.000309,
+      "restricted_pep": "R.AQVEE[35.9670]TTSDYDKEK.L",
+      "restricted_expect": 0.00427
+     },
+     {
+      "run": "Isolife_Sample15_Elite_SIP_Run3_04",
+      "scan": 6721,
+      "orig_codon": "GAG",
+      "orig_pep": "R.AYSM[15.9949]GPDSDILVDPE[35.9670]KTISLGKPVGK.N",
+      "orig_expect": 4.6e-07,
+      "restricted_pep": "R.AYSSGPDNE[35.9670]ILVDPEKTMSLGKPVGK.D",
+      "restricted_expect": 0.615
+     },
+     {
+      "run": "Isolife_Sample16_Elite_SIP_Run1_03",
+      "scan": 7196,
+      "orig_codon": "GAG",
+      "orig_pep": "R.AYSM[15.9949]GPDSDILVDPE[35.9670]KTISLGKPVGK.N",
+      "orig_expect": 0.00057,
+      "restricted_pep": "-.MDQGTIVQCIGAVVDVE[35.9670]FARNQIPK.I",
+      "restricted_expect": 4.57
+     },
+     {
+      "run": "Isolife_Sample16_Elite_SIP_Run1_04",
+      "scan": 7562,
+      "orig_codon": "GAG",
+      "orig_pep": "R.AYSM[15.9949]GPDSDILVDPE[35.9670]KTISLGKPVGK.N",
+      "orig_expect": 8.09e-06,
+      "restricted_pep": "R.AYSSGPDNE[35.9670]ILVDPEKTMSLGKPVGK.D",
+      "restricted_expect": 0.866
+     }
+    ]
+   },
+   "expect_le_5.00e-03": {
+    "unrestricted_e_x_by_codon": {
+     "gag": 28,
+     "gaa": 16,
+     "mixed": 3
+    },
+    "unrestricted_gaa_frac": 0.3636,
+    "gaa_restricted_outcomes": {
+     "gaa_x": 21,
+     "reverted_to_unmod": 18,
+     "lost": 8
+    },
+    "n_non_gaa_flipped_to_gaa_x_isomer": 5,
+    "n_gag_reverted_to_unmod": 15,
+    "n_gag_lost": 8
+   },
+   "expect_le_1.00e-02": {
+    "unrestricted_e_x_by_codon": {
+     "gag": 42,
+     "gaa": 22,
+     "mixed": 4
+    },
+    "unrestricted_gaa_frac": 0.3438,
+    "gaa_restricted_outcomes": {
+     "reverted_to_unmod": 27,
+     "gaa_x": 33,
+     "lost": 8
+    },
+    "n_non_gaa_flipped_to_gaa_x_isomer": 12,
+    "n_gag_reverted_to_unmod": 22,
+    "n_gag_lost": 8
+   },
+   "expect_le_3.05e-02": {
+    "unrestricted_e_x_by_codon": {
+     "gag": 121,
+     "gaa": 67,
+     "mixed": 9,
+     "unknown": 1
+    },
+    "unrestricted_gaa_frac": 0.3564,
+    "gaa_restricted_outcomes": {
+     "reverted_to_unmod": 90,
+     "gaa_x": 87,
+     "lost": 21
+    },
+    "n_non_gaa_flipped_to_gaa_x_isomer": 23,
+    "n_gag_reverted_to_unmod": 77,
+    "n_gag_lost": 21
+   }
+  },
+  "isowin": {
+   "expect_le_1.00e-03": {
+    "unrestricted_e_x_by_codon": {
+     "gaa": 14,
+     "gag": 12,
+     "mixed": 1
+    },
+    "unrestricted_gaa_frac": 0.5385,
+    "gaa_restricted_outcomes": {
+     "gaa_x": 18,
+     "reverted_to_unmod": 8,
+     "lost": 1
+    },
+    "n_non_gaa_flipped_to_gaa_x_isomer": 4,
+    "n_gag_reverted_to_unmod": 7,
+    "n_gag_lost": 1,
+    "flipped_examples": [
+     {
+      "run": "Isolife_Sample15_Elite_SIP_Run2_04",
+      "scan": 7217,
+      "orig_codon": "GAG",
+      "orig_pep": "R.AYSM[15.9949]GPDSDILVDPE[35.9670]KTISLGKPVGK.N",
+      "orig_expect": 1.82e-07,
+      "restricted_pep": "K.AYSE[35.9670]GPDDQILVDPEKTTALGKPVGK.D",
+      "restricted_expect": 10.8
+     },
+     {
+      "run": "Isolife_Sample15_Elite_SIP_Run3_04",
+      "scan": 6721,
+      "orig_codon": "GAG",
+      "orig_pep": "R.AYSM[15.9949]GPDSDILVDPE[35.9670]KTISLGKPVGK.N",
+      "orig_expect": 5.81e-05,
+      "restricted_pep": "K.AYSE[35.9670]GPDDQILVDPEKTTALGKPVGK.D",
+      "restricted_expect": 2.01
+     },
+     {
+      "run": "Isolife_Sample16_Elite_SIP_Run1_03",
+      "scan": 7196,
+      "orig_codon": "GAG",
+      "orig_pep": "R.AYSM[15.9949]GPDSDILVDPE[35.9670]KTISLGKPVGK.N",
+      "orig_expect": 0.000158,
+      "restricted_pep": "-.MDQGTIVQCIGAVVDVE[35.9670]FARNQIPK.I",
+      "restricted_expect": 2.77
+     },
+     {
+      "run": "Isolife_Sample16_Elite_SIP_Run3_04",
+      "scan": 22699,
+      "orig_codon": "GAG",
+      "orig_pep": "K.TVLMAGDALADKE[35.9670]FASITGPAAEGTLFTFGPDPR.N",
+      "orig_expect": 4.45e-05,
+      "restricted_pep": "K.TVLMAGDALADKEFASITGPAAE[35.9670]GTLFTFGPDPR.N",
+      "restricted_expect": 0.0279
+     }
+    ]
+   },
+   "expect_le_5.00e-03": {
+    "unrestricted_e_x_by_codon": {
+     "gag": 30,
+     "gaa": 26,
+     "mixed": 3
+    },
+    "unrestricted_gaa_frac": 0.4643,
+    "gaa_restricted_outcomes": {
+     "gaa_x": 35,
+     "lost": 8,
+     "reverted_to_unmod": 16
+    },
+    "n_non_gaa_flipped_to_gaa_x_isomer": 9,
+    "n_gag_reverted_to_unmod": 13,
+    "n_gag_lost": 8
+   },
+   "expect_le_1.00e-02": {
+    "unrestricted_e_x_by_codon": {
+     "gag": 46,
+     "gaa": 34,
+     "mixed": 6
+    },
+    "unrestricted_gaa_frac": 0.425,
+    "gaa_restricted_outcomes": {
+     "gaa_x": 48,
+     "lost": 11,
+     "reverted_to_unmod": 27
+    },
+    "n_non_gaa_flipped_to_gaa_x_isomer": 14,
+    "n_gag_reverted_to_unmod": 21,
+    "n_gag_lost": 11
+   },
+   "expect_le_4.44e-02": {
+    "unrestricted_e_x_by_codon": {
+     "gag": 206,
+     "gaa": 115,
+     "mixed": 19,
+     "unknown": 1
+    },
+    "unrestricted_gaa_frac": 0.3583,
+    "gaa_restricted_outcomes": {
+     "reverted_to_unmod": 140,
+     "gaa_x": 168,
+     "lost": 33
+    },
+    "n_non_gaa_flipped_to_gaa_x_isomer": 57,
+    "n_gag_reverted_to_unmod": 119,
+    "n_gag_lost": 32
+   }
+  },
+  "scope_note": "Scan-level transition diagnostic on blind all-E versus GAA-restricted searches; does NOT establish historical inflation of the catalogue 26/26 vs 1/78 or 45/49 vs 1/264 counts."
+ },
+ "control_battery_14shift_sample16_run1": {
+  "strict_ev1e3": {
+   "target_E35p967": 2,
+   "ctrl_D35p967": 5,
+   "n_E_controls": 12,
+   "ctrl_mean": 3.167,
+   "ctrl_median": 2.5,
+   "ctrl_sd": 2.623,
+   "ctrl_q25": 1.75,
+   "ctrl_q75": 4.5,
+   "ctrl_min": 0,
+   "ctrl_max": 8,
+   "rank_ge": 10,
+   "n_ctrl_strict_gt": 6,
+   "n_ctrl_tied": 3,
+   "tail_prob_ge": 0.7692,
+   "ctrl_by_shift": {
+    "29.967": 4,
+    "30.967": 3,
+    "31.967": 8,
+    "32.967": 7,
+    "33.967": 6,
+    "34.967": 2,
+    "36.967": 2,
+    "37.967": 0,
+    "38.967": 0,
+    "39.967": 1,
+    "40.967": 2,
+    "41.967": 3
+   },
+   "rank_ge_incl_D": 11,
+   "n_total_incl_D": 14,
+   "tail_prob_ge_incl_D": 0.7857
+  },
+  "strict_ev5e3": {
+   "target_E35p967": 6,
+   "ctrl_D35p967": 6,
+   "n_E_controls": 12,
+   "ctrl_mean": 8.333,
+   "ctrl_median": 7.5,
+   "ctrl_sd": 3.75,
+   "ctrl_q25": 5.0,
+   "ctrl_q75": 11.25,
+   "ctrl_min": 3,
+   "ctrl_max": 14,
+   "rank_ge": 9,
+   "n_ctrl_strict_gt": 6,
+   "n_ctrl_tied": 2,
+   "tail_prob_ge": 0.6923,
+   "ctrl_by_shift": {
+    "29.967": 11,
+    "30.967": 12,
+    "31.967": 14,
+    "32.967": 13,
+    "33.967": 9,
+    "34.967": 11,
+    "36.967": 5,
+    "37.967": 5,
+    "38.967": 3,
+    "39.967": 5,
+    "40.967": 6,
+    "41.967": 6
+   },
+   "rank_ge_incl_D": 10,
+   "n_total_incl_D": 14,
+   "tail_prob_ge_incl_D": 0.7143
+  },
+  "isowin_ev1e3": {
+   "target_E35p967": 9,
+   "ctrl_D35p967": 7,
+   "n_E_controls": 12,
+   "ctrl_mean": 6.833,
+   "ctrl_median": 6.0,
+   "ctrl_sd": 4.509,
+   "ctrl_q25": 3.75,
+   "ctrl_q75": 9.25,
+   "ctrl_min": 1,
+   "ctrl_max": 17,
+   "rank_ge": 5,
+   "n_ctrl_strict_gt": 3,
+   "n_ctrl_tied": 1,
+   "tail_prob_ge": 0.3846,
+   "ctrl_by_shift": {
+    "29.967": 9,
+    "30.967": 7,
+    "31.967": 17,
+    "32.967": 11,
+    "33.967": 8,
+    "34.967": 5,
+    "36.967": 10,
+    "37.967": 3,
+    "38.967": 4,
+    "39.967": 2,
+    "40.967": 1,
+    "41.967": 5
+   },
+   "rank_ge_incl_D": 5,
+   "n_total_incl_D": 14,
+   "tail_prob_ge_incl_D": 0.3571
+  },
+  "isowin_ev2e3_modpep": {
+   "target_E35p967": 10,
+   "ctrl_D35p967": 5,
+   "n_E_controls": 12,
+   "ctrl_mean": 6.583,
+   "ctrl_median": 7.0,
+   "ctrl_sd": 2.811,
+   "ctrl_q25": 4.0,
+   "ctrl_q75": 8.25,
+   "ctrl_min": 3,
+   "ctrl_max": 12,
+   "rank_ge": 2,
+   "n_ctrl_strict_gt": 1,
+   "n_ctrl_tied": 0,
+   "tail_prob_ge": 0.1538,
+   "ctrl_by_shift": {
+    "29.967": 8,
+    "30.967": 8,
+    "31.967": 12,
+    "32.967": 8,
+    "33.967": 9,
+    "34.967": 6,
+    "36.967": 9,
+    "37.967": 4,
+    "38.967": 4,
+    "39.967": 4,
+    "40.967": 3,
+    "41.967": 4
+   },
+   "rank_ge_incl_D": 2,
+   "n_total_incl_D": 14,
+   "tail_prob_ge_incl_D": 0.1429
+  },
+  "isowin_ev5e3": {
+   "target_E35p967": 14,
+   "ctrl_D35p967": 11,
+   "n_E_controls": 12,
+   "ctrl_mean": 12.5,
+   "ctrl_median": 13.5,
+   "ctrl_sd": 4.796,
+   "ctrl_q25": 8.5,
+   "ctrl_q75": 17.0,
+   "ctrl_min": 6,
+   "ctrl_max": 18,
+   "rank_ge": 7,
+   "n_ctrl_strict_gt": 5,
+   "n_ctrl_tied": 1,
+   "tail_prob_ge": 0.5385,
+   "ctrl_by_shift": {
+    "29.967": 17,
+    "30.967": 17,
+    "31.967": 18,
+    "32.967": 17,
+    "33.967": 14,
+    "34.967": 13,
+    "36.967": 17,
+    "37.967": 9,
+    "38.967": 7,
+    "39.967": 6,
+    "40.967": 6,
+    "41.967": 9
+   },
+   "rank_ge_incl_D": 7,
+   "n_total_incl_D": 14,
+   "tail_prob_ge_incl_D": 0.5
+  }
+ },
+ "head_to_head_chemistry_compete_66run": {
+  "strict": {
+   "retained_E35p967": 196,
+   "switched_to_M33p969_Unimod1384": 2
+  },
+  "strict_ev1e3": {
+   "retained_E35p967": 17
+  },
+  "isowin": {
+   "retained_E35p967": 323,
+   "switched_to_M33p969_Unimod1384": 10,
+   "switched_to_decoy": 3,
+   "switched_to_unmod_or_Mox": 5
+  },
+  "isowin_ev1e3": {
+   "retained_E35p967": 27
+  }
+ },
+ "within_peptide_pairs": {
+  "strict": [
+   {
+    "comet_expect": 1.26e-07,
+    "xcorr": 2.961,
+    "n_scans_expect_le_1e2": 4,
+    "run": "Isolife_Sample16_Elite_SIP_Run1_01",
+    "scan": 14281,
+    "dm_da": -0.00797,
+    "modified_peptide": "K.SIEE[35.9670]VIETLHAR.G",
+    "loc_class": "localized",
+    "diag_margin": 3,
+    "localized_pos": 4,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 3.28e-05,
+    "xcorr": 2.504,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_01",
+    "scan": 14693,
+    "dm_da": -0.00405,
+    "modified_peptide": "K.SIEE[35.9670]VIETLHSR.G",
+    "loc_class": "weak_loc",
+    "diag_margin": 1,
+    "localized_pos": 4,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.000309,
+    "xcorr": 1.863,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run3_01",
+    "scan": 2823,
+    "dm_da": 0.01368,
+    "modified_peptide": "R.AQVE[35.9670]ETTSDYDKEK.L",
+    "loc_class": "weak_loc",
+    "diag_margin": 1,
+    "localized_pos": 4,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00123,
+    "xcorr": 1.672,
+    "n_scans_expect_le_1e2": 2,
+    "run": "Isolife_Sample15_Elite_SIP_Run1_02",
+    "scan": 14694,
+    "dm_da": -0.00381,
+    "modified_peptide": "K.VVYKDILE[35.9670]GENLR.E",
+    "loc_class": "localized",
+    "diag_margin": 2,
+    "localized_pos": 8,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00177,
+    "xcorr": 1.662,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run1_05",
+    "scan": 7286,
+    "dm_da": -0.9806,
+    "modified_peptide": "R.AGDIE[35.9670]VTAIHSHMLDEQPR.M",
+    "loc_class": "localized",
+    "diag_margin": 12,
+    "localized_pos": 5,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00191,
+    "xcorr": 1.194,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample16_Elite_SIP_Run1_06",
+    "scan": 5461,
+    "dm_da": 3.01501,
+    "modified_peptide": "R.VVVEKPFGHDLE[35.9670]SGK.S",
+    "loc_class": "localized",
+    "diag_margin": 5,
+    "localized_pos": 12,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00224,
+    "xcorr": 1.094,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_11",
+    "scan": 20477,
+    "dm_da": 2.99583,
+    "modified_peptide": "K.VILRFE[35.9670]FAYDGGRPGAGGNGSIFVNGEK.V",
+    "loc_class": "localized",
+    "diag_margin": 5,
+    "localized_pos": 6,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00469,
+    "xcorr": 1.361,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run1_01",
+    "scan": 4693,
+    "dm_da": 1.99905,
+    "modified_peptide": "K.LAGGAMADNQVVCAE[35.9670]AGGVEGSQK.A",
+    "loc_class": "localized",
+    "diag_margin": 5,
+    "localized_pos": 15,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00527,
+    "xcorr": 2.269,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample16_Elite_SIP_Run2_04",
+    "scan": 15056,
+    "dm_da": 3.01852,
+    "modified_peptide": "K.GM[15.9949]NRSFISVILGGFGGEVAGPADGAE[35.9670]QKPVK.L",
+    "loc_class": "localized",
+    "diag_margin": 7,
+    "localized_pos": 26,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00667,
+    "xcorr": 1.254,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run3_04",
+    "scan": 17374,
+    "dm_da": 0.97992,
+    "modified_peptide": "R.E[35.9670]HIVLEGDVPSPIQPPSGCR.F",
+    "loc_class": "localized",
+    "diag_margin": 2,
+    "localized_pos": 1,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00689,
+    "xcorr": 4.696,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run3_03",
+    "scan": 9,
+    "dm_da": -0.99201,
+    "modified_peptide": "K.LLE[35.9670]E[35.9670]KLGVSAAAATVAAAPAGGGGAAAPAAEEK.T",
+    "loc_class": "multi_x_2",
+    "diag_margin": null,
+    "localized_pos": 3,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00714,
+    "xcorr": 1.237,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_02",
+    "scan": 4142,
+    "dm_da": 1.00958,
+    "modified_peptide": "R.DPQTEAVVM[15.9949]IGEIGGTAEE[35.9670]TAAEYVK.L",
+    "loc_class": "tied_ambiguous",
+    "diag_margin": 0,
+    "localized_pos": 19,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00715,
+    "xcorr": 2.286,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_02",
+    "scan": 15661,
+    "dm_da": -0.00845,
+    "modified_peptide": "K.VVYKDILEGE[35.9670]NLR.E",
+    "loc_class": "weak_loc",
+    "diag_margin": 1,
+    "localized_pos": 8,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.0075,
+    "xcorr": 1.383,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample16_Elite_SIP_Run1_05",
+    "scan": 13234,
+    "dm_da": -0.99638,
+    "modified_peptide": "K.VVE[35.9670]LVMAAGTSIITE[35.9670]R.S",
+    "loc_class": "multi_x_2",
+    "diag_margin": null,
+    "localized_pos": 3,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00983,
+    "xcorr": 1.462,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_07",
+    "scan": 9281,
+    "dm_da": 0.01991,
+    "modified_peptide": "R.ALE[35.9670]LQAPSVVQRQGVSE.-",
+    "loc_class": "localized",
+    "diag_margin": 4,
+    "localized_pos": 3,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   }
+  ],
+  "isowin": [
+   {
+    "comet_expect": 8.58e-07,
+    "xcorr": 2.961,
+    "n_scans_expect_le_1e2": 8,
+    "run": "Isolife_Sample16_Elite_SIP_Run1_01",
+    "scan": 14281,
+    "dm_da": -0.00797,
+    "modified_peptide": "K.SIEE[35.9670]VIETLHAR.G",
+    "loc_class": "localized",
+    "diag_margin": 3,
+    "localized_pos": 4,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 4.45e-05,
+    "xcorr": 2.348,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample16_Elite_SIP_Run3_04",
+    "scan": 22699,
+    "dm_da": -5.99428,
+    "modified_peptide": "K.TVLMAGDALADKE[35.9670]FASITGPAAEGTLFTFGPDPR.N",
+    "loc_class": "localized",
+    "diag_margin": 5,
+    "localized_pos": 13,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 9.13e-05,
+    "xcorr": 1.584,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample16_Elite_SIP_Run3_11",
+    "scan": 8106,
+    "dm_da": 3.13785,
+    "modified_peptide": "R.MHITTMLSPKYEAMVGE[35.9670]PGGK.D",
+    "loc_class": "weak_loc",
+    "diag_margin": 1,
+    "localized_pos": 17,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00022,
+    "xcorr": 2.504,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_01",
+    "scan": 14693,
+    "dm_da": -0.00405,
+    "modified_peptide": "K.SIEE[35.9670]VIETLHSR.G",
+    "loc_class": "weak_loc",
+    "diag_margin": 1,
+    "localized_pos": 4,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00109,
+    "xcorr": 1.863,
+    "n_scans_expect_le_1e2": 3,
+    "run": "Isolife_Sample15_Elite_SIP_Run3_01",
+    "scan": 2823,
+    "dm_da": 0.01368,
+    "modified_peptide": "R.AQVE[35.9670]ETTSDYDKEK.L",
+    "loc_class": "weak_loc",
+    "diag_margin": 1,
+    "localized_pos": 4,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00126,
+    "xcorr": 1.094,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_11",
+    "scan": 20477,
+    "dm_da": 2.99583,
+    "modified_peptide": "K.VILRFE[35.9670]FAYDGGRPGAGGNGSIFVNGEK.V",
+    "loc_class": "localized",
+    "diag_margin": 5,
+    "localized_pos": 6,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00196,
+    "xcorr": 2.52,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run3_02",
+    "scan": 7938,
+    "dm_da": -3.99055,
+    "modified_peptide": "K.VDAE[35.9670]GESYANPPGYSDTVDHQANFYNAVR.T",
+    "loc_class": "weak_loc",
+    "diag_margin": 1,
+    "localized_pos": 4,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00255,
+    "xcorr": 2.411,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_02",
+    "scan": 14769,
+    "dm_da": 2.97362,
+    "modified_peptide": "R.LEE[35.9670]KLGVSAAAAAPVM[15.9949]MAGGGGAAAGAAPAEEK.T",
+    "loc_class": "tied_ambiguous",
+    "diag_margin": 0,
+    "localized_pos": 3,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00824,
+    "xcorr": 1.237,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_02",
+    "scan": 4142,
+    "dm_da": 1.00958,
+    "modified_peptide": "R.DPQTEAVVM[15.9949]IGEIGGTAEE[35.9670]TAAEYVK.L",
+    "loc_class": "tied_ambiguous",
+    "diag_margin": 0,
+    "localized_pos": 19,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00847,
+    "xcorr": 1.672,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run1_02",
+    "scan": 14694,
+    "dm_da": -0.00381,
+    "modified_peptide": "K.VVYKDILE[35.9670]GENLR.E",
+    "loc_class": "localized",
+    "diag_margin": 2,
+    "localized_pos": 8,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00864,
+    "xcorr": 3.552,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run1_03",
+    "scan": 17320,
+    "dm_da": -5.9433,
+    "modified_peptide": "K.TVLM[15.9949]AGDALADKE[35.9670]FASITGPAAEGTLFTFGPDPR.N",
+    "loc_class": "localized",
+    "diag_margin": 3,
+    "localized_pos": 13,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00941,
+    "xcorr": 0.969,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample16_Elite_SIP_Run1_03",
+    "scan": 12840,
+    "dm_da": 0.98572,
+    "modified_peptide": "R.EVYEVAGVADGLRPGGQVAVRAQDE[35.9670]AGK.T",
+    "loc_class": "localized",
+    "diag_margin": 3,
+    "localized_pos": 25,
+    "localized_codon": "gaa",
+    "other_e_codons": null,
+    "protein": null
+   },
+   {
+    "comet_expect": 0.00956,
+    "xcorr": 1.848,
+    "n_scans_expect_le_1e2": 1,
+    "run": "Isolife_Sample15_Elite_SIP_Run2_11",
+    "scan": 14049,
+    "dm_da": 4.16775,
+    "modified_peptide": "K.EAGNPE[35.9670]DHVILPDLISKEPLGPAVR.R",
+    "loc_class": "tied_ambiguous",
+    "diag_margin": 0,
+    "localized_pos": 6,
+    "localized_codon": "gag",
+    "other_e_codons": null,
+    "protein": null
+   }
+  ]
+ },
+ "forensic_top_discordant_gag_dprot_1351389": {
+  "protein": "DPROT_1351389 / DPROT_1409928",
+  "comet_call": "R.AYSM[15.9949]GPDSDILVDPE[35.9670]KTISLGKPVGK.N (GAG; isowin 15 scans min expect=1.82e-07; strict 12 scans min expect=5.21e-09 on same scan 7217)",
+  "exact_mass_basis": "M[Ox] - I/L = +33.951336 Da vs E+X = -2.015650 Da; 15 isowin scans = 9 z=2 (6 neg subset med -1.0112 Da, 3 pos/higher 13C), 5 z=3 (4 neg subset med -2.0208 Da, 1 M+2 at -0.0265 Da), 1 z=4 (-2.0079 Da); MS2 7217 shows complete 13C0..13C3 ladders for -1 CH3SOH (1352.1855/1352.6787/1353.1732/1353.6671) and -2 CH3SOH (1320.1709/1320.6689/1321.1688/1321.6635) + y14=1502.7861 (-1.45 ppm) + y11=1161.6495.",
+  "n_scans": 15,
+  "scans_sample": [
+   {
+    "run": "Isolife_Sample15_Elite_SIP_Run2_04",
+    "scan": 7217,
+    "z": 2,
+    "comet_expect": 1.82e-07,
+    "dm_da": -0.99567
+   },
+   {
+    "run": "Isolife_Sample15_Elite_SIP_Run1_04",
+    "scan": 7432,
+    "z": 3,
+    "comet_expect": 6.94e-06,
+    "dm_da": -2.02096
+   },
+   {
+    "run": "Isolife_Sample16_Elite_SIP_Run1_04",
+    "scan": 7562,
+    "z": 2,
+    "comet_expect": 3.61e-05,
+    "dm_da": -1.00763
+   },
+   {
+    "run": "Isolife_Sample16_Elite_SIP_Run2_04",
+    "scan": 6648,
+    "z": 2,
+    "comet_expect": 3.82e-05,
+    "dm_da": -1.02081
+   },
+   {
+    "run": "Isolife_Sample15_Elite_SIP_Run3_04",
+    "scan": 6721,
+    "z": 2,
+    "comet_expect": 5.81e-05,
+    "dm_da": -1.01471
+   },
+   {
+    "run": "Isolife_Sample16_Elite_SIP_Run2_04",
+    "scan": 6758,
+    "z": 3,
+    "comet_expect": 8.85e-05,
+    "dm_da": -2.01946
+   },
+   {
+    "run": "Isolife_Sample16_Elite_SIP_Run1_04",
+    "scan": 9063,
+    "z": 3,
+    "comet_expect": 0.000106,
+    "dm_da": -2.02055
+   },
+   {
+    "run": "Isolife_Sample16_Elite_SIP_Run1_04",
+    "scan": 9059,
+    "z": 2,
+    "comet_expect": 0.000131,
+    "dm_da": -1.01807
+   },
+   {
+    "run": "Isolife_Sample16_Elite_SIP_Run1_03",
+    "scan": 7196,
+    "z": 2,
+    "comet_expect": 0.000158,
+    "dm_da": 0.97285
+   },
+   {
+    "run": "Isolife_Sample15_Elite_SIP_Run3_04",
+    "scan": 6790,
+    "z": 3,
+    "comet_expect": 0.00238,
+    "dm_da": -2.02756
+   },
+   {
+    "run": "Isolife_Sample15_Elite_SIP_Run1_04",
+    "scan": 8981,
+    "z": 2,
+    "comet_expect": 0.00262,
+    "dm_da": 3.01757
+   },
+   {
+    "run": "Isolife_Sample15_Elite_SIP_Run1_04",
+    "scan": 7402,
+    "z": 2,
+    "comet_expect": 0.00273,
+    "dm_da": 1.00581
+   },
+   {
+    "run": "Isolife_Sample15_Elite_SIP_Run2_04",
+    "scan": 8727,
+    "z": 2,
+    "comet_expect": 0.00675,
+    "dm_da": -0.99927
+   },
+   {
+    "run": "Isolife_Sample15_Elite_SIP_Run2_04",
+    "scan": 7237,
+    "z": 4,
+    "comet_expect": 0.0287,
+    "dm_da": -2.00794
+   },
+   {
+    "run": "Isolife_Sample16_Elite_SIP_Run3_04",
+    "scan": 10890,
+    "z": 3,
+    "comet_expect": 0.0389,
+    "dm_da": -0.02645
+   }
+  ],
+  "analytical_alternative": "Unresolved I18->M[Ox] or L20->M[Ox] analytical alternative (2x M[Ox], neutral mass 2766.345584 Da, -2.015650 Da vs E15+X; exact y14=1502.788306 and y11=1161.666006 equality, 0 discriminating y7/y8/b18/b19 hits across scans 7217/7237/8727; no DNA variant established).",
+  "strict_min_expect": 5.21e-09,
+  "isowin_min_expect": 1.82e-07,
+  "charge_counts": {
+   "z2": 9,
+   "z3": 5,
+   "z4": 1
+  },
+  "fifteen_row_accounting": "6 z=2 negative-offset (<-0.5 Da, med -1.0112 Da) + 4 z=3 negative-offset (<-1.5 Da, med -2.0208 Da) + 4 z=2/z=3 M+2/M+3/M+5 rows (7196, 7402, 8981, 10890) + 15th row: z=4 scan 7237 (M+0, -2.00794 Da) = 15 rows.",
+  "unimod_1384_net_formula_from_Met": "-C -2H +3O (+33.969094 Da)",
+  "loss_envelope_note": "Prominent 7217 M+1 losses at -2.88 and -10.99 ppm; double-loss M+3 peak at -17.68 ppm lies outside a +-15 ppm comparison."
+ },
+ "exact_hca_dipeptide_isomers": [
+  "P + Hca == D + M_ox (0.0000 mDa, exact C9H14N2O5S formula isomer)",
+  "V + Hca == T + M_diox (0.0000 mDa, exact C9H16N2O5S formula isomer)",
+  "I/L + Hca minus D + Y = +3.3713 mDa (near-isobar, NOT exact equality)"
+ ],
+ "dutch_decoy_ratios": {
+  "strict": {
+   "global_1pct_targets": 198,
+   "global_1pct_decoys": 133,
+   "d_over_t": 0.6717,
+   "by_expect": {
+    "0.001": {
+     "T": 17,
+     "D": 5
+    },
+    "0.005": {
+     "T": 47,
+     "D": 20
+    },
+    "0.01": {
+     "T": 68,
+     "D": 38
+    }
+   }
+  },
+  "isowin": {
+   "global_1pct_targets": 341,
+   "global_1pct_decoys": 175,
+   "d_over_t": 0.5132,
+   "by_expect": {
+    "0.001": {
+     "T": 27,
+     "D": 2
+    },
+    "0.005": {
+     "T": 59,
+     "D": 10
+    },
+    "0.01": {
+     "T": 86,
+     "D": 30
+    }
+   }
+  },
+  "definition": "Target-decoy competition in blind All-E Comet search on 43,081 expressed proteins + reversed decoys; global 1% FDR applied across all PSMs, then X-bearing targets and decoys tallied separately."
+ },
+ "dna_rpoa_dedup_provenance": {
+  "raw_rows": 52,
+  "distinct_spots": 50,
+  "distinct_36mers": 7,
+  "at_least_one_mate_q20_spots": 46,
+  "at_least_one_mate_q30_spots": 39,
+  "unique_templates_dedup": 49,
+  "exact_dedup_key": "(seq1[:30], seq2[:30]) (yields identical 49 templates under full (seq1, seq2), canonicalized (seq1, seq2), prefix40, and prefix30)",
+  "exact_duplicate_pair": [
+   "SRR8199878.1527503",
+   "SRR8199878.1529368"
+  ],
+  "one_sided_95_upper_0_of_49_pct": 5.9306
+ },
+ "control_battery_14shift_sample16_run1_scope_note": "Tested on Sample16 Run1 only: the focal shift did not rank first in the tested Dutch run (descriptive ranks; does not by itself refute whole-soil enrichment)."
+}

@@ -1,0 +1,666 @@
+{
+  "palsa_f07_14917_reverse_order": {
+    "fraction": "Iso_JGI_July_P3D_02_07_offline_27May17_Precious_16-11-43",
+    "scan": 14917,
+    "protein": "PPROT_1965530",
+    "plain_peptide": "DLYEAEVGAAGVTR",
+    "codons": {
+      "E4_prot406": "GAG",
+      "E6_prot408": "GAA"
+    },
+    "genomic_parent": "ERZ28653421:WOOD18-1_SAMN07125042_METAG-scaffold_517:84657-87242(+)",
+    "in_11locus_srr11580890_panel": false,
+    "comet_expect": 0.000276,
+    "xcorr": 1.342,
+    "n_centroids": 34,
+    "bpi": 13093.13,
+    "common_ions_matched_15ppm": [
+      "b2+1",
+      "y2+1",
+      "y3+1",
+      "y4+1",
+      "y5+1",
+      "y7+1",
+      "y8+1"
+    ],
+    "n_common_ions": 7,
+    "discriminating_ions_checked": 20,
+    "discriminating_hits_E4_GAG": 0,
+    "discriminating_hits_E6_GAA": 0,
+    "probe_accounting_20ppm": {
+      "total_numerical_probes": 40,
+      "intact_site_discriminating_targets": 16,
+      "exploratory_loss_probes_total": 24,
+      "chemically_applicable_loss_probes": 20,
+      "inapplicable_so3_on_sulfur_free_fragments": 4,
+      "inapplicable_so3_probe_ids": [
+        "E4:y10:minus_SO3",
+        "E4:y9:minus_SO3",
+        "E6:b4:minus_SO3",
+        "E6:b5:minus_SO3"
+      ],
+      "hits_15ppm": 0,
+      "hits_20ppm": 0
+    },
+    "discriminating_z1_theo_mz": {
+      "b4": {
+        "E4_GAG": 557.191191,
+        "E6_GAA": 521.224205
+      },
+      "b5": {
+        "E4_GAG": 628.228305,
+        "E6_GAA": 592.261319
+      },
+      "y10": {
+        "E4_GAG": 930.50032,
+        "E6_GAA": 966.467306
+      },
+      "y9": {
+        "E4_GAG": 859.463207,
+        "E6_GAA": 895.430192
+      }
+    },
+    "status": "strict_0_vs_0_spectral_tie_unresolved",
+    "subthreshold_reverse_order_5pct_fdr_scans": [
+      {
+        "frac_no": "06",
+        "scan": 11689,
+        "protein": "PPROT_0837433",
+        "plain_peptide": "EMAIYQESIAR",
+        "modified_peptide": "R.EM[15.9949]AIYQE[35.9670]SIAR.V",
+        "comet_expect": 0.06,
+        "xcorr": 1.442,
+        "passes_1pct_fdr": false,
+        "x_on_downstream_gaa": true
+      },
+      {
+        "frac_no": "02",
+        "scan": 17966,
+        "protein": "PPROT_0066490",
+        "plain_peptide": "SIDEVIETLHAR",
+        "modified_peptide": "K.SIDEVIE[35.9670]TLHAR.G",
+        "comet_expect": 0.134,
+        "xcorr": 0.96,
+        "passes_1pct_fdr": false,
+        "x_on_downstream_gaa": true
+      },
+      {
+        "frac_no": "12",
+        "scan": 15000,
+        "protein": "PPROT_0837433",
+        "plain_peptide": "EMAIYQESIAR",
+        "modified_peptide": "R.EMAIYQE[35.9670]SIAR.V",
+        "comet_expect": 0.21,
+        "xcorr": 1.041,
+        "passes_1pct_fdr": false,
+        "x_on_downstream_gaa": true
+      }
+    ],
+    "peak_list_file": "inputs/palsa_f07_scan14917_peaks.tsv",
+    "matching_rule": "Exact +-15 ppm and +-20 ppm matching against 34 exported centroids across 40 numerical probes for E4_GAG vs E6_GAA (b4, b5, y10, y9): 16 intact site-discriminating m/z targets (z=+1,+2; 0/16 hits) plus 24 exploratory loss probes (-H2O, -NH3, -SO3 at z=+1; 0/24 hits, of which 4 -SO3 subtractions apply to sulfur-free fragments leaving 20 chemically applicable loss probes)."
+  },
+  "palsa_f10_8017_conflict": {
+    "fraction": "Iso_JGI_July_P3D_02_10_offline_27May17_Precious_16-11-43",
+    "scan": 8017,
+    "protein": "PPROT_1279992",
+    "plain_peptide": "YADPSDNEELAAK",
+    "codons": {
+      "E8_prot341": "GAA",
+      "E9_prot342": "GAG"
+    },
+    "comet_expect_E9": 1.96e-08,
+    "comet_expect_E8": 2.01e-08,
+    "xcorr_E9": 2.026,
+    "xcorr_E8": 2.024,
+    "n_centroids": 126,
+    "bpi": 171593.69,
+    "is_localized": 0,
+    "status": "genuine_conflicting_ions_unresolved",
+    "supporting_E8_GAA": {
+      "y5+1": {
+        "obs_mz": 531.314331,
+        "theo_mz": 531.313689,
+        "rel_bpi": 0.26562,
+        "ppm": 1.209
+      },
+      "y5-H2O+1": {
+        "obs_mz": 513.30365,
+        "theo_mz": 513.303124,
+        "rel_bpi": 0.03968,
+        "ppm": 1.024
+      }
+    },
+    "supporting_E9_GAG": {
+      "b8+1": {
+        "obs_mz": 892.335327,
+        "theo_mz": 892.331918,
+        "rel_bpi": 0.02576,
+        "ppm": 3.821
+      },
+      "b8-NH3+1": {
+        "obs_mz": 875.30719,
+        "theo_mz": 875.305369,
+        "rel_bpi": 0.0203,
+        "ppm": 2.081
+      },
+      "b8-H2O+1": {
+        "obs_mz": 874.313416,
+        "theo_mz": 874.321353,
+        "rel_bpi": 0.00772,
+        "ppm": -9.078
+      }
+    },
+    "internal_ion_alternative_for_892p3353": {
+      "ion": "int_b[4:11=PSDNE[X]ELA] under E8(GAA)",
+      "theo_mz": 892.335289,
+      "ppm": 0.04,
+      "mass_diff_vs_b8_mDa": 3.3713
+    }
+  },
+  "palsa_f12_9094_dual_x": {
+    "fraction": "Iso_JGI_July_P3D_02_12_offline_27May17_Precious_16-11-43",
+    "scan": 9094,
+    "protein": "PPROT_0249225",
+    "plain_peptide": "EGVFEGASEDGKR",
+    "codons": {
+      "E1_prot311": "GAA",
+      "E5_prot315": "GAG",
+      "E9_prot319": "GAA"
+    },
+    "comet_expect": 0.0112,
+    "xcorr_tied": 1.112,
+    "n_centroids": 14,
+    "bpi": 3371.19,
+    "e9_independently_localized": true,
+    "e9_localizing_ions": {
+      "y6+1": {
+        "obs_mz": 727.304688,
+        "theo_mz": 727.303929,
+        "rel_bpi": 0.23309,
+        "ppm": 1.043
+      },
+      "y8+1": {
+        "obs_mz": 855.355652,
+        "theo_mz": 855.362507,
+        "rel_bpi": 0.24399,
+        "ppm": -8.014
+      }
+    },
+    "cut_1_to_4_discriminating_hits": 0,
+    "status": "e9_gaa_localized_e1_vs_e5_0_vs_0_tie",
+    "note": "Exported GAG label came solely from Comet tie-break order between {E1(GAA),E9(GAA)} and {E5(GAG),E9(GAA)}.",
+    "unresolved_excluded_omission_impact": "Omitting scan 9094 alone changes unresolved/excluded site counts from 4/2 to 2/1 while all four classified contingency cells remain fixed (27/992, 0/1,162, 27/27, 0/18). E9 (y6 +1.043 ppm, y8 -8.014 ppm) is discussed separately while the primary whole-PSM localization rule keeps is_localized = 0 (alt_iso_dxcorr = 0.000 < 0.15 between {E1,E9} and {E5,E9}).",
+    "cut_1_to_4_absence_provenance": "upstream_full_archive_or_external_tool"
+  },
+  "palsa_f04_7829_so3_confounder": {
+    "fraction": "Iso_JGI_July_P3D_02_04_offline_27May17_Precious_16-11-43",
+    "scan": 7829,
+    "protein": "PPROT_0072426",
+    "plain_peptide": "SETASSVTPTSVR",
+    "comet_expect": 1.78e-05,
+    "n_centroids": 30,
+    "parent_ion": "b2+1",
+    "parent_obs_mz": 253.04895,
+    "parent_int": 3341.7,
+    "candidate_so3_obs_mz": 173.092697,
+    "candidate_so3_theo_mz": 173.092068721,
+    "candidate_so3_int": 777.2,
+    "candidate_so3_ratio_to_parent": 0.232576,
+    "candidate_so3_ppm": 3.631,
+    "exact_formula_confounder": {
+      "internal_ion": "int_b[3:4=TA] from SE[X]-T-A-SSVTPTSVR",
+      "formula": "C7H13N2O3+",
+      "theo_mz": 173.092068721,
+      "mass_diff_Da": 0.0,
+      "ppm": 3.631,
+      "interpretation_note": "Exact 0.000000000 Da theoretical alias (173.092068721 Da) between b2(SX)-SO3 and internal TA leaves the peak's physical source undecided; keep the conservative both-channel count."
+    },
+    "conservative_both_channels_H2SO3_or_SO3": {
+      "x_scans": "1/12",
+      "cysteate_scans": "13/18",
+      "fisher_p_scans": 0.0007964438833214972,
+      "x_peptides": "1/10",
+      "cysteate_peptides": "4/5",
+      "fisher_p_peptides": 0.016983016983016984,
+      "eligible_cysteate_control_proteins": {
+        "CONTAM_0095": 18
+      }
+    },
+    "excluding_terminal_8360_neutral_loss": {
+      "H2SO3_only": {
+        "x_scans": "0/11",
+        "cysteate_scans": "13/18",
+        "fisher_p_scans": 0.00012850716969994456,
+        "x_peptides": "0/9",
+        "cysteate_peptides": "4/5",
+        "fisher_p_peptides": 0.004995004995004995
+      },
+      "H2SO3_or_SO3": {
+        "x_scans": "1/11",
+        "cysteate_scans": "13/18",
+        "fisher_p_scans": 0.0016991504491427976,
+        "x_peptides": "1/9",
+        "cysteate_peptides": "4/5",
+        "fisher_p_peptides": 0.022977022977022976
+      },
+      "eligible_cysteate_control_proteins": {
+        "CONTAM_0095": 18
+      }
+    }
+  },
+  "palsa_f04_12352_legacy_gag_x_solved": {
+    "fraction": "Iso_JGI_July_P3D_02_04_offline_27May17_Precious_16-11-43",
+    "scan": 12352,
+    "legacy_protein_site": "PPROT_1222603:85",
+    "legacy_codon": "GAG",
+    "legacy_modified_peptide": "K.LGE[35.9670]LLTK.F",
+    "unmodified_match_protein": "PPROT_0624271",
+    "unmodified_match_peptide": "R.LGYDLTK.Y",
+    "comet_expect_x": 0.00341,
+    "comet_expect_unmod": 0.00318,
+    "xcorr_tied": 1.53,
+    "unmod_margin": 0.0,
+    "n_centroids": 138,
+    "near_isobar_offset_mDa": 3.3713,
+    "key_fragments_confirming_LGYDLTK": {
+      "y4+1_DLTK": {
+        "obs_mz": 476.272766,
+        "theo_mz": 476.27149,
+        "theo_mz_LGXLLTK": 474.328611,
+        "ppm": 2.68,
+        "ppm_LGXLLTK": 4098.752,
+        "lgek_match": false,
+        "reading_15ppm": "clear_single_peak_separation"
+      },
+      "int_b_GYD": {
+        "obs_mz": 336.119934,
+        "theo_mz": 336.119012,
+        "theo_mz_LGX_b3": 336.122383,
+        "ppm": 2.744,
+        "vs_LGEX_b3_ppm": -7.286,
+        "reading_15ppm": "both_fit_15ppm_coherent_positive_residual_favors_GYD"
+      },
+      "b4+1": {
+        "obs_mz": 449.20401,
+        "theo_LGYDLTK": 449.203076,
+        "theo_LGXLLTK": 449.206447,
+        "ppm_LGYDLTK": 2.08,
+        "ppm_LGEXLLTK": -5.425,
+        "reading_15ppm": "both_fit_15ppm"
+      },
+      "y5+1": {
+        "obs_mz": 639.336731,
+        "theo_LGYDLTK": 639.334818,
+        "theo_LGXLLTK": 639.338189,
+        "ppm_LGYDLTK": 2.992,
+        "ppm_LGEXLLTK": -2.281,
+        "reading_15ppm": "both_fit_15ppm"
+      },
+      "y6+1": {
+        "obs_mz": 696.358093,
+        "theo_LGYDLTK": 696.356282,
+        "theo_LGXLLTK": 696.359653,
+        "ppm_LGYDLTK": 2.601,
+        "ppm_LGEXLLTK": -2.241,
+        "reading_15ppm": "both_fit_15ppm"
+      }
+    },
+    "status": "excluded_by_score_tie_margin_0p000_y4_and_coherent_residuals_favor_LGYDLTK",
+    "impact_on_site_table": "Excluded by margin>=0.2 from 37-PSM table yet retained in legacy 38-PSM site_obs; removing it changes legacy 27/992 vs 1/1,163 and 27/27 vs 1/19 to 27/992 vs 0/1,162 and 27/27 vs 0/18.",
+    "peak_list_file": "inputs/palsa_f04_scan12352_peaks.tsv",
+    "matching_rule": "Singly-charged monoisotopic b/y and internal b-ion matching within +-15 ppm against 138 exported centroids (X = C4H7NO4S). Shared +-15 ppm tolerance does not imply equal likelihood.",
+    "exclusion_basis": "Score tie on XCorr (1.530 vs 1.530; unmod_margin = 0.000 < 0.2) independently excludes scan 12352 under the primary margin criterion without requiring definitive chemical identification of the alternative peptide.",
+    "identification_assessment": "Observed y4+1 (476.272766: +2.680 ppm for unmodified LGYDLTK [476.271490] vs +4098.752 ppm for LGXLLTK [474.328611], which is absent at +-15 ppm) provides a clear 1-peak separation, and coherent positive residuals across b4, y4, y5, y6, and internal b-ion GYD (+2.080 to +2.992 ppm) favor unmodified LGYDLTK over LGXLLTK (-7.286 to -2.241 ppm). Shared +-15 ppm tolerance does not imply equal likelihood, and a single distinguishing assignment cannot rule out a mixture.",
+    "shared_by_construction_ions": {
+      "b2+1": {
+        "obs_mz": 171.113632,
+        "theo_mz": 171.112804,
+        "ppm": 4.838,
+        "note": "identical_for_both_candidates"
+      },
+      "y1+1": {
+        "obs_mz": 147.112976,
+        "theo_mz": 147.112804,
+        "ppm": 1.168,
+        "note": "identical_for_both_candidates"
+      },
+      "y2+1": {
+        "obs_mz": 248.161026,
+        "theo_mz": 248.160483,
+        "ppm": 2.19,
+        "note": "identical_for_both_candidates"
+      },
+      "y3+1": {
+        "obs_mz": 361.245361,
+        "theo_mz": 361.244547,
+        "ppm": 2.254,
+        "note": "identical_for_both_candidates"
+      }
+    },
+    "ion_classification_counts": {
+      "shared_by_construction": 4,
+      "clear_single_peak_separation": 1,
+      "shared_15ppm_tolerance_near_isobar": 4
+    }
+  },
+  "dutch_sample15_run2_04_7217_mox_alternative": {
+    "raw_file": "Isolife_Sample15_Elite_SIP_Run2_04.raw",
+    "raw_sha256": "2a6f832cac6858cc52780a7a81d63952f2d7d01bf16b46cca3fd9797dd4f2770",
+    "scan": 7217,
+    "protein": "DPROT_1351389",
+    "n_ms2_peaks": 217,
+    "n_ms1_scans_checked": 10,
+    "ms1_peak_apex_scan_7245_mz": {
+      "M0": 1384.185791,
+      "M1": 1384.67981,
+      "M2": 1385.184692
+    },
+    "neutral_mass_2x_Mox_Da": 2766.345584,
+    "neutral_mass_E15_X_Da": 2768.361234,
+    "delta_mass_Mox_minus_E15X_Da": -2.01565,
+    "ms2_ch3soh_envelopes": {
+      "minus_1_CH3SOH_z2": {
+        "13C0": {
+          "obs_mz": 1352.185547,
+          "theo_mz": 1352.180925,
+          "int": 7232.63,
+          "rel_bpi": 0.79245,
+          "ppm": 3.418
+        },
+        "13C1": {
+          "obs_mz": 1352.678711,
+          "theo_mz": 1352.682603,
+          "int": 9126.96,
+          "rel_bpi": 1.0,
+          "ppm": -2.877
+        },
+        "13C2": {
+          "obs_mz": 1353.173218,
+          "theo_mz": 1353.18428,
+          "int": 6598.93,
+          "rel_bpi": 0.72302,
+          "ppm": -8.175
+        },
+        "13C3": {
+          "obs_mz": 1353.667114,
+          "theo_mz": 1353.685958,
+          "int": 3260.01,
+          "rel_bpi": 0.35718,
+          "ppm": -13.92
+        }
+      },
+      "minus_2_CH3SOH_z2": {
+        "13C0": {
+          "obs_mz": 1320.170898,
+          "theo_mz": 1320.181782,
+          "int": 1540.15,
+          "rel_bpi": 0.16875,
+          "ppm": -8.245
+        },
+        "13C1": {
+          "obs_mz": 1320.668945,
+          "theo_mz": 1320.68346,
+          "int": 2500.67,
+          "rel_bpi": 0.27399,
+          "ppm": -10.99
+        },
+        "13C2": {
+          "obs_mz": 1321.168823,
+          "theo_mz": 1321.185137,
+          "int": 1493.38,
+          "rel_bpi": 0.16362,
+          "ppm": -12.348
+        },
+        "13C3": {
+          "obs_mz": 1321.663452,
+          "theo_mz": 1321.686815,
+          "int": 917.12,
+          "rel_bpi": 0.10048,
+          "ppm": -17.676,
+          "outside_15ppm_comparison": true
+        }
+      }
+    },
+    "y14_and_y11_obs": {
+      "y14_z1": {
+        "obs_mz": 1502.786133,
+        "theo_mz": 1502.788306,
+        "int": 797.87,
+        "rel_bpi": 0.08742,
+        "ppm": -1.446
+      },
+      "y14_minus_CH3SOH": {
+        "obs_mz": 1438.77356,
+        "theo_mz": 1438.79002,
+        "int": 311.63,
+        "rel_bpi": 0.03414,
+        "ppm": -11.44
+      },
+      "y11_z1": {
+        "obs_mz": 1161.649536,
+        "theo_mz": 1161.666006,
+        "int": 88.88,
+        "rel_bpi": 0.00974,
+        "ppm": -14.178
+      }
+    },
+    "isobaric_placement_tie": {
+      "candidate_A": "I18->M[Ox] (AYSM[Ox]GPDSDILVDPEKTM[Ox]SLGKPVGK)",
+      "candidate_B": "L20->M[Ox] (AYSM[Ox]GPDSDILVDPEKTISM[Ox]GKPVGK)",
+      "by_15ppm_matches_7217": {
+        "I18_Mox": 17,
+        "L20_Mox": 17,
+        "E15_X": 15
+      },
+      "shared_theo_z1": {
+        "y14": 1502.788306,
+        "y11": 1161.666006
+      },
+      "discriminating_theo_z1": {
+        "I18_Mox": {
+          "y8": 785.487965,
+          "y7": 698.455936,
+          "b18": 1982.872172,
+          "b19": 2069.9042
+        },
+        "L20_Mox": {
+          "y8": 819.4393,
+          "y7": 732.407272,
+          "b18": 1948.920836,
+          "b19": 2035.952865
+        }
+      },
+      "discriminating_hits_7217": 0,
+      "discriminating_hits_8727": 0,
+      "scan_7237_note": "In z=4 scan 7237, zero unmodified y7/y8/b18/b19 ions match either I18 or L20; the peak at 801.4336 (nominally +6.06 ppm to L20 y8-H2O+1) is a closer +1.99 ppm match to the shared y15+2 ion (801.4320 Da), leaving I18 vs L20 strictly unresolved across all three extracted scans (7217, 7237, 8727).",
+      "status": "unresolved_I18_vs_L20_Mox_analytical_alternative_no_DNA_variant"
+    },
+    "strict_vs_isowin_reconciliation": {
+      "strict_n_scans": 12,
+      "strict_min_expect": 5.21e-09,
+      "strict_delta_cn_7217": 0.7405,
+      "strict_params": "peptide_mass_tolerance=+-12 ppm, peptide_mass_units=2 (ppm), precursor_tolerance_type=0 (MH+ neutral mass), isotope_error=4 (-1,0,+1,+2,+3 13C offsets)",
+      "isowin_n_scans": 15,
+      "isowin_min_expect": 1.82e-07,
+      "isowin_delta_cn_7217": 0.6524,
+      "isowin_params": "peptide_mass_tolerance=+-2.55, peptide_mass_units=0 (Da), precursor_tolerance_type=1 (precursor m/z -> +-5.10 Da neutral mass at z=2, +-7.65 Da at z=3, +-10.20 Da at z=4), isotope_error=0; no postfilter beyond keep_expect=0.1 and 1% FDR",
+      "same_scan": "Isolife_Sample15_Elite_SIP_Run2_04:7217 (z=2, identical xcorr=2.008, sp_score=48.7, ions_matched=10/50, dM=-0.99567 Da; observed expect shifts from 5.21e-09 [delta_cn=0.7405] in strict to 1.82e-07 [delta_cn=0.6524] in isowin, consistent with the wider +-2.55 m/z [+-5.10 Da at z=2] candidate window, though per-scan candidate count N is not recorded in Comet .txt logs)."
+    },
+    "isotope_ladder_15_rows_charge_counts": {
+      "z2": 9,
+      "z3": 5,
+      "z4": 1
+    },
+    "reconciled_15_rows": [
+      {
+        "run": "Isolife_Sample15_Elite_SIP_Run2_04",
+        "scan": 7217,
+        "z": 2,
+        "comet_expect_isowin": 1.82e-07,
+        "dm_da": -0.99567,
+        "isotope_class": "M+1",
+        "expected_dm_da": -1.0123,
+        "residual_da": 0.01663,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample15_Elite_SIP_Run1_04",
+        "scan": 7432,
+        "z": 3,
+        "comet_expect_isowin": 6.94e-06,
+        "dm_da": -2.02096,
+        "isotope_class": "M+0",
+        "expected_dm_da": -2.01565,
+        "residual_da": -0.00531,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample16_Elite_SIP_Run1_04",
+        "scan": 7562,
+        "z": 2,
+        "comet_expect_isowin": 3.61e-05,
+        "dm_da": -1.00763,
+        "isotope_class": "M+1",
+        "expected_dm_da": -1.0123,
+        "residual_da": 0.00467,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample16_Elite_SIP_Run2_04",
+        "scan": 6648,
+        "z": 2,
+        "comet_expect_isowin": 3.82e-05,
+        "dm_da": -1.02081,
+        "isotope_class": "M+1",
+        "expected_dm_da": -1.0123,
+        "residual_da": -0.00851,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample15_Elite_SIP_Run3_04",
+        "scan": 6721,
+        "z": 2,
+        "comet_expect_isowin": 5.81e-05,
+        "dm_da": -1.01471,
+        "isotope_class": "M+1",
+        "expected_dm_da": -1.0123,
+        "residual_da": -0.00241,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample16_Elite_SIP_Run2_04",
+        "scan": 6758,
+        "z": 3,
+        "comet_expect_isowin": 8.85e-05,
+        "dm_da": -2.01946,
+        "isotope_class": "M+0",
+        "expected_dm_da": -2.01565,
+        "residual_da": -0.00381,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample16_Elite_SIP_Run1_04",
+        "scan": 9063,
+        "z": 3,
+        "comet_expect_isowin": 0.000106,
+        "dm_da": -2.02055,
+        "isotope_class": "M+0",
+        "expected_dm_da": -2.01565,
+        "residual_da": -0.0049,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample16_Elite_SIP_Run1_04",
+        "scan": 9059,
+        "z": 2,
+        "comet_expect_isowin": 0.000131,
+        "dm_da": -1.01807,
+        "isotope_class": "M+1",
+        "expected_dm_da": -1.0123,
+        "residual_da": -0.00577,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample16_Elite_SIP_Run1_03",
+        "scan": 7196,
+        "z": 2,
+        "comet_expect_isowin": 0.000158,
+        "dm_da": 0.97285,
+        "isotope_class": "M+3",
+        "expected_dm_da": 0.99441,
+        "residual_da": -0.02156,
+        "in_filtered_neg_subset": false
+      },
+      {
+        "run": "Isolife_Sample15_Elite_SIP_Run3_04",
+        "scan": 6790,
+        "z": 3,
+        "comet_expect_isowin": 0.00238,
+        "dm_da": -2.02756,
+        "isotope_class": "M+0",
+        "expected_dm_da": -2.01565,
+        "residual_da": -0.01191,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample15_Elite_SIP_Run1_04",
+        "scan": 8981,
+        "z": 2,
+        "comet_expect_isowin": 0.00262,
+        "dm_da": 3.01757,
+        "isotope_class": "M+5",
+        "expected_dm_da": 3.00112,
+        "residual_da": 0.01645,
+        "in_filtered_neg_subset": false
+      },
+      {
+        "run": "Isolife_Sample15_Elite_SIP_Run1_04",
+        "scan": 7402,
+        "z": 2,
+        "comet_expect_isowin": 0.00273,
+        "dm_da": 1.00581,
+        "isotope_class": "M+3",
+        "expected_dm_da": 0.99441,
+        "residual_da": 0.0114,
+        "in_filtered_neg_subset": false
+      },
+      {
+        "run": "Isolife_Sample15_Elite_SIP_Run2_04",
+        "scan": 8727,
+        "z": 2,
+        "comet_expect_isowin": 0.00675,
+        "dm_da": -0.99927,
+        "isotope_class": "M+1",
+        "expected_dm_da": -1.0123,
+        "residual_da": 0.01303,
+        "in_filtered_neg_subset": true
+      },
+      {
+        "run": "Isolife_Sample15_Elite_SIP_Run2_04",
+        "scan": 7237,
+        "z": 4,
+        "comet_expect_isowin": 0.0287,
+        "dm_da": -2.00794,
+        "isotope_class": "M+0",
+        "expected_dm_da": -2.01565,
+        "residual_da": 0.00771,
+        "in_filtered_neg_subset": false
+      },
+      {
+        "run": "Isolife_Sample16_Elite_SIP_Run3_04",
+        "scan": 10890,
+        "z": 3,
+        "comet_expect_isowin": 0.0389,
+        "dm_da": -0.02645,
+        "isotope_class": "M+2",
+        "expected_dm_da": -0.00894,
+        "residual_da": -0.01751,
+        "in_filtered_neg_subset": false
+      }
+    ],
+    "peak_list_file": "inputs/dutch_scan7217_peaks.tsv",
+    "fragment_matching_rule": "+-15 ppm matching for z=1 and z=2 b/y ions against 217 exported centroids (17 I18_Mox, 17 L20_Mox, 15 E15_X; 0 discriminating y7/y8/b18/b19 hits on scan 7217 locally recomputed). Discriminating absences on companion scans 7237 and 8727 remain upstream centroid inspection reports.",
+    "loss_envelope_tolerance_note": "Prominent M+1 neutral-loss peaks fall at -2.877 ppm (1352.678711, 100% BPI) and -10.990 ppm (1320.668945, 27.4% BPI). 7 of 8 -1/-2 CH3SOH 13C0..13C3 z=2 peaks lie within +-15 ppm; the final double-loss M+3 (13C3) peak at 1321.663452 (-17.676 ppm) lies OUTSIDE a +-15 ppm comparison and is evaluated separately under a +-20 ppm loss-envelope window.",
+    "fifteen_row_accounting": "All 15 DPROT_1351389 isowin rows: 6 z=2 negative-offset (<-0.5 Da, med -1.0112 Da) + 4 z=3 negative-offset (<-1.5 Da, med -2.0208 Da) + 4 z=2/z=3 M+2/M+3/M+5 rows (7196, 7402, 8981 [+3.01757 Da = +1.509 m/z], 10890) + 15th row z=4 scan 7237 (M+0, -2.00794 Da = -0.502 m/z)."
+  }
+}
