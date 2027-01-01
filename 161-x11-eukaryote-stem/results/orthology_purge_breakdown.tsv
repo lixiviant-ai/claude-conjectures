@@ -1,0 +1,36 @@
+status	provenance_track	purge_reason	panel_family	reference_id	n_contigs	reference_description
+purged	proxy	non_proteolipid_vatpase_c_subunit_d	VATPase_c	VATPase_c|DPANN|A0A5Q0UGD7	9	tr|A0A5Q0UGD7|A0A5Q0UGD7_9ARCH A-type ATP synthase subunit D OS=Candidatus Nanohalobium constans OX=2565781 GN=ntpD PE=3 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0A5B9DGX0	77	tr|A0A5B9DGX0|A0A5B9DGX0_9ARCH glycogen phosphorylase OS=Promethearchaeum syntrophicum OX=2594042 GN=glgP PE=3 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0A5B9DBM0	64	tr|A0A5B9DBM0|A0A5B9DBM0_9ARCH Amidophosphoribosyltransferase OS=Promethearchaeum syntrophicum OX=2594042 GN=purF PE=3 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0ABY6I124	39	tr|A0ABY6I124|A0ABY6I124_9ARCH Amidophosphoribosyltransferase OS=Candidatus Lokiarchaeum ossiferum OX=2951803 GN=purF PE=3 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0ABY6HTH2	37	tr|A0ABY6HTH2|A0ABY6HTH2_9ARCH 4-alpha-glucanotransferase OS=Candidatus Lokiarchaeum ossiferum OX=2951803 GN=NEF87_002452 PE=3 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0A5B9D9U3	24	tr|A0A5B9D9U3|A0A5B9D9U3_9ARCH Glycosyltransferase family 2 protein OS=Promethearchaeum syntrophicum OX=2594042 GN=DSAG12_01866 PE=4 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0A5B9D6L6	22	tr|A0A5B9D6L6|A0A5B9D6L6_9ARCH 4-alpha-glucanotransferase OS=Promethearchaeum syntrophicum OX=2594042 GN=malQ PE=3 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0ABY6HQG8	21	tr|A0ABY6HQG8|A0ABY6HQG8_9ARCH Amidophosphoribosyltransferase OS=Candidatus Lokiarchaeum ossiferum OX=2951803 GN=NEF87_001091 PE=3 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0A5B9DBB4	8	tr|A0A5B9DBB4|A0A5B9DBB4_9ARCH AMP phosphorylase OS=Promethearchaeum syntrophicum OX=2594042 GN=DSAG12_02244 PE=4 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0ABY6HUY6	6	tr|A0ABY6HUY6|A0ABY6HUY6_9ARCH D-inositol-3-phosphate glycosyltransferase OS=Candidatus Lokiarchaeum ossiferum OX=2951803 GN=NEF87_002654 PE
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0ABY6HXB4	6	tr|A0ABY6HXB4|A0ABY6HXB4_9ARCH D-inositol-3-phosphate glycosyltransferase OS=Candidatus Lokiarchaeum ossiferum OX=2951803 GN=NEF87_004291 PE
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0A5B9D6J0	3	tr|A0A5B9D6J0|A0A5B9D6J0_9ARCH Glycosyltransferase OS=Promethearchaeum syntrophicum OX=2594042 GN=DSAG12_00465 PE=4 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0ABY6I0K5	3	tr|A0ABY6I0K5|A0ABY6I0K5_9ARCH Glycogen synthase OS=Candidatus Lokiarchaeum ossiferum OX=2951803 GN=NEF87_004524 PE=4 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0A5B9DBY1	2	tr|A0A5B9DBY1|A0A5B9DBY1_9ARCH Glycosyltransferase OS=Promethearchaeum syntrophicum OX=2594042 GN=DSAG12_02090 PE=4 SV=1
+purged	proxy	non_stt3_asgard_transferase_or_phosphorylase	STT3	STT3|Asgard|A0A5B9D6T0	1	tr|A0A5B9D6T0|A0A5B9D6T0_9ARCH Glycosyltransferase family 4 protein OS=Promethearchaeum syntrophicum OX=2594042 GN=DSAG12_00646 PE=4 SV=1
+purged	proxy	non_stt3_cterm_cyclophilin_domain	STT3	STT3|Archaea|A0A557SV43	112	tr|A0A557SV43|A0A557SV43_9ARCH dolichyl-phosphooligosaccharide-protein glycotransferase OS=Candidatus Nitrosocosmicus arcticus OX=2035267 GN
+purged	proxy	non_vatpase_b_oxidoreductase_rnfb	VATPase_B	VATPase_B|Asgard|A0ABY6HRH9	55	tr|A0ABY6HRH9|A0ABY6HRH9_9ARCH Ion-translocating oxidoreductase complex subunit B OS=Candidatus Lokiarchaeum ossiferum OX=2951803 GN=NEF87_0
+purged	proxy	uncharacterized_rpl1_ref	RPL1	RPL1|Asgard|A0A5B9D9R7	3	tr|A0A5B9D9R7|A0A5B9D9R7_9ARCH Uncharacterized protein OS=Promethearchaeum syntrophicum OX=2594042 GN=DSAG12_01787 PE=3 SV=2
+retained_clean	proxy	clean_archaeal_ortholog	EF1A	ALL_RETAINED_IN_FAMILY	160	Retained strictly orthology-screened archaeal candidates in EF1A
+retained_clean	proxy	clean_archaeal_ortholog	EF2	ALL_RETAINED_IN_FAMILY	639	Retained strictly orthology-screened archaeal candidates in EF2
+retained_clean	proxy	clean_archaeal_ortholog	ESCRT_Vps4	ALL_RETAINED_IN_FAMILY	137	Retained strictly orthology-screened archaeal candidates in ESCRT_Vps4
+retained_clean	proxy	clean_archaeal_ortholog	RPL1	ALL_RETAINED_IN_FAMILY	1	Retained strictly orthology-screened archaeal candidates in RPL1
+retained_clean	proxy	clean_archaeal_ortholog	RPL10	ALL_RETAINED_IN_FAMILY	20	Retained strictly orthology-screened archaeal candidates in RPL10
+retained_clean	proxy	clean_archaeal_ortholog	RPL2	ALL_RETAINED_IN_FAMILY	25	Retained strictly orthology-screened archaeal candidates in RPL2
+retained_clean	proxy	clean_archaeal_ortholog	RPL3	ALL_RETAINED_IN_FAMILY	18	Retained strictly orthology-screened archaeal candidates in RPL3
+retained_clean	proxy	clean_archaeal_ortholog	RPL4	ALL_RETAINED_IN_FAMILY	22	Retained strictly orthology-screened archaeal candidates in RPL4
+retained_clean	proxy	clean_archaeal_ortholog	RPL5	ALL_RETAINED_IN_FAMILY	188	Retained strictly orthology-screened archaeal candidates in RPL5
+retained_clean	proxy	clean_archaeal_ortholog	RPS2	ALL_RETAINED_IN_FAMILY	90	Retained strictly orthology-screened archaeal candidates in RPS2
+retained_clean	proxy	clean_archaeal_ortholog	RPS3	ALL_RETAINED_IN_FAMILY	65	Retained strictly orthology-screened archaeal candidates in RPS3
+retained_clean	proxy	clean_archaeal_ortholog	STT3	ALL_RETAINED_IN_FAMILY	2	Retained strictly orthology-screened archaeal candidates in STT3
+retained_clean	proxy	clean_archaeal_ortholog	Sec61	ALL_RETAINED_IN_FAMILY	9	Retained strictly orthology-screened archaeal candidates in Sec61
+retained_clean	proxy	clean_archaeal_ortholog	Tubulin	ALL_RETAINED_IN_FAMILY	216	Retained strictly orthology-screened archaeal candidates in Tubulin
+retained_clean	proxy	clean_archaeal_ortholog	VATPase_A	ALL_RETAINED_IN_FAMILY	42	Retained strictly orthology-screened archaeal candidates in VATPase_A
+retained_clean	proxy	clean_archaeal_ortholog	VATPase_B	ALL_RETAINED_IN_FAMILY	173	Retained strictly orthology-screened archaeal candidates in VATPase_B
+retained_clean	proxy	clean_archaeal_ortholog	VATPase_c	ALL_RETAINED_IN_FAMILY	4	Retained strictly orthology-screened archaeal candidates in VATPase_c

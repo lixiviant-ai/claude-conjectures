@@ -1,0 +1,273 @@
+{
+  "conjecture_id": "161",
+  "slug": "161-x11-eukaryote-stem",
+  "line_endings": "LF",
+  "file_count": 66,
+  "total_bytes": 3952339,
+  "files": {
+    "baselines/cores.py": {
+      "bytes": 3069,
+      "sha256": "9c3a22a8fbebc562aecc886009482214ee84dfd49bd91e7014c966d2396d703e"
+    },
+    "baselines/edges.py": {
+      "bytes": 7619,
+      "sha256": "6cb3fab3076fdaaaf27ef0c127b5a03107af1503b36d70f4882feac88b1490a7"
+    },
+    "baselines/pairs.py": {
+      "bytes": 2606,
+      "sha256": "5369dde869860a98efb5101efdeb6042e7e8b575178bf58c40eae3e0c7b28202"
+    },
+    "baselines/pooling.py": {
+      "bytes": 2561,
+      "sha256": "c4e737881a9eb6faddb5f06ee1f57d32abd889267af1d880c8a34b005ca9d3cf"
+    },
+    "baselines/scores.py": {
+      "bytes": 4648,
+      "sha256": "fb62a217913d2ac1708ce3e395f77dcd89098a5d71532d140af58ed179906636"
+    },
+    "baselines/switch.py": {
+      "bytes": 5315,
+      "sha256": "7c7cf115df3f2ed2633185316a263de88595ea24415c924805fb4c8766eda028"
+    },
+    "inputs/backbone_heimdall_sister.nwk": {
+      "bytes": 2295,
+      "sha256": "88cde60ef560de8b6912b0a4efd8cb1e7858c87b9ad039e6bc0a17849504b4b6"
+    },
+    "inputs/backbone_hod_sister.nwk": {
+      "bytes": 2295,
+      "sha256": "3cb169595feda542a56906875ef0a2a2de8083c07058aaabfed86739a73fb72c"
+    },
+    "inputs/bin161_sec61_locus_slice.fa": {
+      "bytes": 1571,
+      "sha256": "710c012ccc7feda0e7f755793f50501dec24bc707ed1ce6aed723f149fc68554"
+    },
+    "inputs/candidate_rrnas.fa": {
+      "bytes": 28704,
+      "sha256": "1866eac79a64fc77cd879a3f96bbfd42864292c1398cc57d95e30b9f2081940e"
+    },
+    "inputs/circle_audit_panel.fa": {
+      "bytes": 9466,
+      "sha256": "f3f31d61613c75114d064df5c17cee20be16bf2cddaae0968b23ddae56c79f45"
+    },
+    "inputs/circle_audit_SRR35786807_read_pairs.tsv": {
+      "bytes": 14548,
+      "sha256": "42d2844afd4a0d41dd0d2b61b8c67eeafdc2b93ce2952bb2f883e120f711d16b"
+    },
+    "inputs/circle_audit_SRR35786808_read_pairs.tsv": {
+      "bytes": 14548,
+      "sha256": "dc95d8415f64aeff9d4ab7b3626317c0c3be7816764dfe9b5262e3a690bff984"
+    },
+    "inputs/eukaryotes_17.txt": {
+      "bytes": 259,
+      "sha256": "6af099db8a29b3b527b1fcd8ae94cdc57825cb859c01bb0edef5256039ed6baf"
+    },
+    "inputs/hk23_cores_input.tsv": {
+      "bytes": 4789,
+      "sha256": "79678b76a5c8896c05ee4b72b6aa87b85ad075c87cf377f82ca7c84e175f80d1"
+    },
+    "inputs/hk23_sz24_clean_selection_matrix.tsv": {
+      "bytes": 415155,
+      "sha256": "4b94fd67f7ffb24f9775ad2becd5bc8d3e528a3bc9392548c0e9d1acac83c58d"
+    },
+    "inputs/low_x11_pe_targets.fa": {
+      "bytes": 21528,
+      "sha256": "ad91454fcd7e2c1b06424ee308a50b7ee091bb98835db3faaa7f69b66b3d91f9"
+    },
+    "inputs/pond_amoeba_window_seqs.fa": {
+      "bytes": 1216,
+      "sha256": "ae6717112bd451b7380c01ee43db22fb799ae8ba9b9d7190b3f4769c5b4ceabf"
+    },
+    "inputs/pooling_loci_scores.tsv": {
+      "bytes": 630157,
+      "sha256": "9f620d8dcdffab36fa2ffe18d1a8d4fb19108e2adbfda9daa9b96440c9b737d9"
+    },
+    "inputs/prot_backbone_heimdall_sister.nwk": {
+      "bytes": 338,
+      "sha256": "ce534d423d5c550bc7bdef768c7ae2da60cb09d8f61cf588cf9dcf77811ca80f"
+    },
+    "inputs/prot_backbone_hod_sister.nwk": {
+      "bytes": 338,
+      "sha256": "9eade6b1cc96a20cbea3fa3c8e48fef4db0f7a597a8f5457362dbdfa3adde189"
+    },
+    "inputs/prot_eukaryotes_5.txt": {
+      "bytes": 76,
+      "sha256": "5396948c10ca1d7e037f63d9ed1da2dfe1741bb81d91a236f4c17c145e04b9d7"
+    },
+    "inputs/reference_panel_53_manifest.tsv": {
+      "bytes": 16771,
+      "sha256": "79b4432355a81a33b194154f10eab6b218bd04b4c7ad4db2d23dedd33339aa4a"
+    },
+    "inputs/site_block_screens.tsv": {
+      "bytes": 859601,
+      "sha256": "e728a19c6ffc46e483069e508eaa70bcfc479a8d64f166629a9931d841206175"
+    },
+    "inputs/switch_3002330_4way_ext.fa": {
+      "bytes": 4961,
+      "sha256": "49993b01f15186fb58606e2a938b510aebb5ef87d02023e9568b8ff166295d65"
+    },
+    "inputs/switch_3002330_panel_chimera.fa": {
+      "bytes": 1557,
+      "sha256": "d840209673b124c7d8d8bc96da7cf033fd042d5af4685d51cb082999f101c8dd"
+    },
+    "inputs/switch_3002330_panel_intact.fa": {
+      "bytes": 1556,
+      "sha256": "7188b9752a686530ea6fb2d1bdd6f18d38f63bf5d34936439557cabc3ccfb92f"
+    },
+    "inputs/switch_3002330_read_pairs.tsv": {
+      "bytes": 4467,
+      "sha256": "fefc7477225b73c9e1526ba6d90812fe95d60a6ebb45a7ed65d80969baa30236"
+    },
+    "inputs/targets.tsv": {
+      "bytes": 7949,
+      "sha256": "97edacf37d21231528e889e1163ce86ea35e24e6996a58dc5f1701f371da0033"
+    },
+    "results/candidate_junction_hypotheses.tsv": {
+      "bytes": 7464,
+      "sha256": "631b2cf47d2e51aa1795fcc07631c2631c7bda2b29fbeac4187c73ea6bf835f5"
+    },
+    "results/cat_vs_pool_336745_diagnosis.tsv": {
+      "bytes": 2221,
+      "sha256": "6c4df69fb39725a14ce2c458481457a4d52badb58b02eba2c61f95fc62a31eef"
+    },
+    "results/circ80_three_bioproject_contigs.tsv": {
+      "bytes": 3977,
+      "sha256": "03dd4f40557703fc994bdf8eab14d3870ab5d39db1db2c7c613efe9362c3a724"
+    },
+    "results/citations_verified.json": {
+      "bytes": 20600,
+      "sha256": "8e30acad803b37648c28ad2e6665b6bf65100c4afaa1088880f820af817ee498"
+    },
+    "results/controls.tsv": {
+      "bytes": 2927,
+      "sha256": "8076ed6fadf7dc708cffde138384a5dc9f800bb7ee1e5c18184f6b7f08a937ba"
+    },
+    "results/dna_provenance_competing_donors.tsv": {
+      "bytes": 60474,
+      "sha256": "10e180fe31c35bf858104c4fd431e4df25721626d8d0a02d0cf8f1e3cd3653d2"
+    },
+    "results/edges.tsv": {
+      "bytes": 244361,
+      "sha256": "0d9fd3ab87e1e2bcb4d02e69a9fe3903ee7057c9b0f57ba50b72660f90e77122"
+    },
+    "results/fit_replay_provenance.tsv": {
+      "bytes": 46648,
+      "sha256": "7e287e6d910c700d57ed081e3703af9092d53e2fd05d6416b91256890e6e808d"
+    },
+    "results/fits.tsv": {
+      "bytes": 58015,
+      "sha256": "151a8bc5667cbfbc97aaf0f3d0cc4f280cf10bfbf54e42fa76b496b43dcca1f2"
+    },
+    "results/hk23_ecological_confounding_partial_corrs.tsv": {
+      "bytes": 1168,
+      "sha256": "d731fec000bf268aa5529f58e56f5c911ca64a7e93f6895c8863608828df5d31"
+    },
+    "results/hk23_loco_adjusted_sensitivity.tsv": {
+      "bytes": 48756,
+      "sha256": "9a4e81b3c9b6183ba5b7b1411a04a0b7b6dd915801afa4dab50ca7b2a09e8629"
+    },
+    "results/hk23_null_reselection_dual_rules.tsv": {
+      "bytes": 26102,
+      "sha256": "46603c7c66a0ce43b94ee72b988abb7e1fd07a6ea113716421ac5eec39d8e65b"
+    },
+    "results/hk23_paired_rna_dna_matrix.tsv": {
+      "bytes": 8204,
+      "sha256": "74270a61cd5c040298f0be6c32b3cb98e89c1c745cd3c0f6251ac1bf961603e8"
+    },
+    "results/hk23_rna_dna_enrichment_summary.tsv": {
+      "bytes": 1370,
+      "sha256": "d12b051c01ec9ec8cd58a41c3510ebe5ac250b70aec1ce227ba2f3244cbbf3fe"
+    },
+    "results/hk_dna_rna_common_support_conflicts.tsv": {
+      "bytes": 14037,
+      "sha256": "9c9fa7451ce9ecd65de7122c37277812f57f6b31f1566a7d106c895c521d8b12"
+    },
+    "results/hk_dna_rna_common_support_summary.tsv": {
+      "bytes": 5064,
+      "sha256": "beb39bed57b7ed5ae4d22ca8f94c5e02f3d08fabe687c827c3db44d79799e94e"
+    },
+    "results/hong_kong_24slice_reconciliation.tsv": {
+      "bytes": 10629,
+      "sha256": "255a41171d21e67dcbe27e08b705b2a07f82118a393245105461b968cdd40ee7"
+    },
+    "results/j1a_j1b_overlap_audit.tsv": {
+      "bytes": 8291,
+      "sha256": "7f5a1c49d903abd76ac3ad4bb9dc43d57ef2aead8f778d55f2eba88a0c421866"
+    },
+    "results/loci.tsv": {
+      "bytes": 5532,
+      "sha256": "ad3319127c43bfdc6bad8e56b4f7d241934ad14e699a53e9990de1a784465b4f"
+    },
+    "results/logan_70run_summary.tsv": {
+      "bytes": 9963,
+      "sha256": "fbab5622f5a6f9dbebf54c475a27276c76a28e79dad7c77821f1d765abbfb046"
+    },
+    "results/low_x11_paired_read_evidence.tsv": {
+      "bytes": 46180,
+      "sha256": "d7e3f23c1eab1f8abe77a9d985ff1e7e04c52fd8a12eca34f306bcfa0a0c7461"
+    },
+    "results/mag_12hits_provenance.tsv": {
+      "bytes": 5185,
+      "sha256": "76c04658c7ce8115b846ff65291fa1f8b6f5dfe866e3d80000551d079961002e"
+    },
+    "results/orthology_purge_breakdown.tsv": {
+      "bytes": 6438,
+      "sha256": "e925a7e9eb3f9a35a588ac847dd142800f51223ee51947e25b91ac057d1fc090"
+    },
+    "results/pilot_junctions_reconciled.tsv": {
+      "bytes": 8026,
+      "sha256": "4f22778110be987ece15cfa767aba54207c262c0181d7819386f78ced2d590d7"
+    },
+    "results/pond_262796_comparison_reconciled.tsv": {
+      "bytes": 46241,
+      "sha256": "5935dca7a2c31620e158e28be2fe5997dd41dc2a58dd1ab3f6f2db901d42cfb5"
+    },
+    "results/protein_placements.tsv": {
+      "bytes": 14188,
+      "sha256": "bdc6593c75eab3414f02bccdb0ac69ead41c6770635621880ccdeebf659eded7"
+    },
+    "results/quartet_edge_compatibility.tsv": {
+      "bytes": 24480,
+      "sha256": "542d256fc3f2cafe436157c159abb12a3ce20f250ab79b3d599e2eae69992df7"
+    },
+    "results/r5_shortlist_scores.tsv": {
+      "bytes": 17747,
+      "sha256": "3d52b2d56b5e86d7a7f91a74fa1fa6818b25aa67d8d37744e563d75f40bd41c3"
+    },
+    "results/rpl5_1467063_audit.tsv": {
+      "bytes": 16201,
+      "sha256": "999a5f3f5ed402265ecb7d39da3acdbab145fac8bafb29bde0d5d459fd2521eb"
+    },
+    "results/scores.tsv": {
+      "bytes": 767002,
+      "sha256": "f32e5df00ccdc7070ba1e516b2401c8992141d783c5a158d8d46e8348d8479ac"
+    },
+    "results/shenzhen24_clean_protein_and_rrna_sensitivity.tsv": {
+      "bytes": 76521,
+      "sha256": "8f7b33eac103bb279e8ee571a0c2b92b89fa51fd7dfd264f5f66403977861b43"
+    },
+    "results/shenzhen_metadata_audit.tsv": {
+      "bytes": 7137,
+      "sha256": "417ef1613689cade3a0d7ee82c63b7494e5121541913b3ad3fd331bbac3655b9"
+    },
+    "results/sites.tsv": {
+      "bytes": 5563,
+      "sha256": "3f2551cc7b4ad8d6346920371ee698e2a2ce9880bd678fbbfa7129bf3fe4de6a"
+    },
+    "results/switch_3002330_competition_ledger.tsv": {
+      "bytes": 150467,
+      "sha256": "b5561b013b172e5208412a47fd6f5713e022ecf8b50f3bbddc0ef133932a233c"
+    },
+    "results/tier2_masking_inputs_reconciliation.tsv": {
+      "bytes": 15472,
+      "sha256": "f0749ae51e9d176c443fbf7478583f98ce560973f4b67a928393304a60beaca7"
+    },
+    "results/tier2_workflow_bounds.json": {
+      "bytes": 67642,
+      "sha256": "305ba48edee1fd8d1afd9e7be439c4c630c0f4954028358cfcc09b1303c1d4d8"
+    },
+    "results/tier2_workflow_summary.tsv": {
+      "bytes": 22083,
+      "sha256": "5c7f4f44467b960081f359eec63a874a33d380290459f15693861b4d106ffb8a"
+    }
+  }
+}

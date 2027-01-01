@@ -1,0 +1,1856 @@
+{
+  "conjecture_id": "161",
+  "scope_note": "Tier 2 model-conditional summary across 79 completed local executions (76 unique inputs + 3 exact Euk_Homo anchor-panel replays of primary Q1 quartets) of 4 public workflows. All outcomes hold strictly under their declared scoring, gap-budget, masking, branch-length, or indel models.",
+  "texas_prespecified_endpoints_from_entry": {
+    "prespecified_threshold_rho": 0.8,
+    "full_texas_n45_rho": 0.71,
+    "replication_texas_n34_rho": 0.75,
+    "both_below_prespecified_threshold": true,
+    "shenzhen_n12_rho": 0.77,
+    "shenzhen_nonzero_pair_runs_disclosed_in_svg": 3
+  },
+  "workflows": {
+    "phylo.sequence.audit": {
+      "docs_url": "https://lixiviant.ai/docs/modules/phylogenetics/sequence-audit/",
+      "run_count": 37,
+      "runs": [
+        {
+          "run_id": "PSA_12TAX_16S",
+          "panel_type": "12_taxon_panel",
+          "taxa_count": 12,
+          "sites": 1426,
+          "adequacy_check": "adequate",
+          "supported_quartets": 7,
+          "gap_sensitive_quartets": 2,
+          "unresolved_quartets": 9,
+          "conflicts": 0,
+          "outcome_label": "panel_12tax_partial_support",
+          "input_fasta_sha256": "df7dd9a51df626b3b1171df93ce69782e3681da5bad23cf9c8a7c691f3472e3d",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_12TAX_262796",
+          "panel_type": "12_taxon_panel",
+          "taxa_count": 12,
+          "sites": 2760,
+          "adequacy_check": "adequate",
+          "supported_quartets": 6,
+          "gap_sensitive_quartets": 2,
+          "unresolved_quartets": 10,
+          "conflicts": 0,
+          "outcome_label": "panel_12tax_partial_support",
+          "input_fasta_sha256": "d80628f84b887a119cbfccfa78b0a117a0a9c32bff713feab914ff5ae595cb19",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_12TAX_297515_08",
+          "panel_type": "12_taxon_panel",
+          "taxa_count": 12,
+          "sites": 2760,
+          "adequacy_check": "adequate",
+          "supported_quartets": 3,
+          "gap_sensitive_quartets": 6,
+          "unresolved_quartets": 9,
+          "conflicts": 0,
+          "outcome_label": "panel_12tax_partial_support",
+          "input_fasta_sha256": "728e979bbeef81e9af6daa2abc2c6e85f1f0afaae344b4728e2c3a3d21ca0b1c",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_12TAX_297515_arch",
+          "panel_type": "12_taxon_panel",
+          "taxa_count": 12,
+          "sites": 2760,
+          "adequacy_check": "adequate",
+          "supported_quartets": 7,
+          "gap_sensitive_quartets": 2,
+          "unresolved_quartets": 9,
+          "conflicts": 0,
+          "outcome_label": "panel_12tax_partial_support",
+          "input_fasta_sha256": "f744f91e28a10b33891e42c0b4ad85f7ca70c5bae1c7ad27d3b1c0e922f4b105",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_12TAX_297515_chim",
+          "panel_type": "12_taxon_panel",
+          "taxa_count": 12,
+          "sites": 2760,
+          "adequacy_check": "adequate",
+          "supported_quartets": 7,
+          "gap_sensitive_quartets": 2,
+          "unresolved_quartets": 9,
+          "conflicts": 0,
+          "outcome_label": "panel_12tax_partial_support",
+          "input_fasta_sha256": "1a3221ae75cdc672dd7cad8bfefd1fdf1c2fc03ee4e19007e5d4fb8267683b33",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_12TAX_CAT_262",
+          "panel_type": "12_taxon_panel",
+          "taxa_count": 12,
+          "sites": 4186,
+          "adequacy_check": "adequate",
+          "supported_quartets": 8,
+          "gap_sensitive_quartets": 2,
+          "unresolved_quartets": 8,
+          "conflicts": 0,
+          "outcome_label": "panel_12tax_partial_support",
+          "input_fasta_sha256": "189da740edbeadf0613f1e736868ed6b53d50a18786853d38effc77847bd5e96",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_12TAX_CAT_arch",
+          "panel_type": "12_taxon_panel",
+          "taxa_count": 12,
+          "sites": 4186,
+          "adequacy_check": "adequate",
+          "supported_quartets": 8,
+          "gap_sensitive_quartets": 4,
+          "unresolved_quartets": 6,
+          "conflicts": 0,
+          "outcome_label": "panel_12tax_partial_support",
+          "input_fasta_sha256": "72effb9d7856f63cfc871b05eea7fa7335f8837a09edbb2dbd3b3688d3dac9dd",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_12TAX_CAT_chim",
+          "panel_type": "12_taxon_panel",
+          "taxa_count": 12,
+          "sites": 4186,
+          "adequacy_check": "adequate",
+          "supported_quartets": 8,
+          "gap_sensitive_quartets": 3,
+          "unresolved_quartets": 7,
+          "conflicts": 0,
+          "outcome_label": "panel_12tax_partial_support",
+          "input_fasta_sha256": "8c54715e95a9670275f273a84bc7ddfc8e21e2fa957b4628c350b42c97fda554",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_CTRL_Hod_HC1_Q1_23S",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "Hod_HC1",
+            "Euk_Homo",
+            "Hod_SC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 2607,
+          "gapped_sites": 153,
+          "informative_split_counts": [
+            51,
+            165,
+            35
+          ],
+          "leading_split": "Hod_HC1,Hod_SC1|Euk_Homo,Loki_MKD1",
+          "gap_overturn_budget": 85,
+          "gap_budget_tested": 15,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "8b1919bd75dc5afd998da70bb3850b267b0e8ee0dfb84e69231a29e3ef82ff10",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_CTRL_Loki_B35_Q1_23S",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "Loki_B35",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 2612,
+          "gapped_sites": 148,
+          "informative_split_counts": [
+            27,
+            19,
+            249
+          ],
+          "leading_split": "Loki_B35,Loki_MKD1|Euk_Homo,Hod_HC1",
+          "gap_overturn_budget": 149,
+          "gap_budget_tested": 14,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "5698c7fe0e0409d2c55b4a19b2ffa42f0490e39f9aca854e1f0cf1d86225a393",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q1_16S_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1242,
+          "gapped_sites": 184,
+          "informative_split_counts": [
+            63,
+            19,
+            23
+          ],
+          "leading_split": "X11,Euk_Homo|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 22,
+          "gap_budget_tested": 18,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "d3871a4f0c6f474dc1d4cc4a15ecc08ef63e58c4ccb0305ef26012342ab89754",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q1_262796_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1981,
+          "gapped_sites": 779,
+          "informative_split_counts": [
+            64,
+            58,
+            60
+          ],
+          "leading_split": null,
+          "gap_overturn_budget": 0,
+          "gap_budget_tested": 77,
+          "adequacy_check": "adequate",
+          "outcome_label": "unresolved_under_model",
+          "input_fasta_sha256": "d6148ad876f9d41d7a5fd3dcd74f2345483063ded1bf4aa68f3a37cefd848dfd",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q1_262796_thor",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Asg_Thor_062028884",
+            "Hod_HC1"
+          ],
+          "complete_sites": 1982,
+          "gapped_sites": 778,
+          "informative_split_counts": [
+            66,
+            81,
+            58
+          ],
+          "leading_split": null,
+          "gap_overturn_budget": 0,
+          "gap_budget_tested": 77,
+          "adequacy_check": "adequate",
+          "outcome_label": "unresolved_under_model",
+          "input_fasta_sha256": "a26bd0357bc7805ea34ccd72b59db6fb51e70dac36459d3d79a9397ff8398edc",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q1_297515_08_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1518,
+          "gapped_sites": 1242,
+          "informative_split_counts": [
+            77,
+            21,
+            57
+          ],
+          "leading_split": null,
+          "gap_overturn_budget": 0,
+          "gap_budget_tested": 124,
+          "adequacy_check": "adequate",
+          "outcome_label": "unresolved_under_model",
+          "input_fasta_sha256": "fa78c5fb6089c611d53ce52ae2eeb77c20561fc1dd5fed0c2d33e0c3cdc9a500",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q1_297515_arch_heim",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Heim_PR6",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 2301,
+          "gapped_sites": 459,
+          "informative_split_counts": [
+            91,
+            55,
+            63
+          ],
+          "leading_split": "X11,Euk_Homo|Heim_PR6,Loki_MKD1",
+          "gap_overturn_budget": 7,
+          "gap_budget_tested": 45,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "5952c4a31db1a06f55b71da0738f971f2566d579d692d495cc0ba09ec9991cf0",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q1_297515_arch_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 2312,
+          "gapped_sites": 448,
+          "informative_split_counts": [
+            110,
+            45,
+            79
+          ],
+          "leading_split": "X11,Euk_Homo|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 7,
+          "gap_budget_tested": 44,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "b425b9653dd6bc17e909420038c373238893b92f60e2fd23c8d880feeeec0aeb",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q1_297515_chim_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1850,
+          "gapped_sites": 910,
+          "informative_split_counts": [
+            100,
+            28,
+            66
+          ],
+          "leading_split": "X11,Euk_Homo|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 12,
+          "gap_budget_tested": 91,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "a1fc57592550439b03bc61809e331b4b682798d71231cb90c09fa6e489441006",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q1_CAT_arch_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 3554,
+          "gapped_sites": 632,
+          "informative_split_counts": [
+            173,
+            64,
+            102
+          ],
+          "leading_split": "X11,Euk_Homo|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 41,
+          "gap_budget_tested": 63,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "40861499f6dc69ef0fef5d28b4eb5d8f00a5c221026de2efdcc7505d49933552",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q2_16S_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "Euk_Homo",
+            "Euk_Arabidopsis",
+            "X11",
+            "Hod_HC1"
+          ],
+          "complete_sites": 1172,
+          "gapped_sites": 254,
+          "informative_split_counts": [
+            167,
+            6,
+            5
+          ],
+          "leading_split": "Euk_Homo,Euk_Arabidopsis|X11,Hod_HC1",
+          "gap_overturn_budget": 132,
+          "gap_budget_tested": 25,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "cd74986ebb25ad596ade0d64c4c49d572002f46fdf670cfb1a331d58eaf454f8",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q2_297515_arch_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "Euk_Homo",
+            "Euk_Arabidopsis",
+            "X11",
+            "Hod_HC1"
+          ],
+          "complete_sites": 2192,
+          "gapped_sites": 568,
+          "informative_split_counts": [
+            222,
+            18,
+            27
+          ],
+          "leading_split": "Euk_Homo,Euk_Arabidopsis|X11,Hod_HC1",
+          "gap_overturn_budget": 161,
+          "gap_budget_tested": 56,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "e57dba271b8d36f0514ab58963a520d708cf0f55c2d06dd65743431ed4dcd3d5",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q2_297515_chim_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "Euk_Homo",
+            "Euk_Arabidopsis",
+            "X11",
+            "Hod_HC1"
+          ],
+          "complete_sites": 1768,
+          "gapped_sites": 992,
+          "informative_split_counts": [
+            156,
+            15,
+            22
+          ],
+          "leading_split": "Euk_Homo,Euk_Arabidopsis|X11,Hod_HC1",
+          "gap_overturn_budget": 106,
+          "gap_budget_tested": 99,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "1ad0e0bdb4e5a158a5836de1c6dd999461273a6e58b2ac3b98bd515d8a3a1156",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_Q2_CAT_arch_hod",
+          "panel_type": "4_taxon_quartet",
+          "taxa": [
+            "Euk_Homo",
+            "Euk_Arabidopsis",
+            "X11",
+            "Hod_HC1"
+          ],
+          "complete_sites": 3364,
+          "gapped_sites": 822,
+          "informative_split_counts": [
+            389,
+            24,
+            32
+          ],
+          "leading_split": "Euk_Homo,Euk_Arabidopsis|X11,Hod_HC1",
+          "gap_overturn_budget": 312,
+          "gap_budget_tested": 82,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "ef6792d60c61cb7c8bf7ec07e002b49aab7cdaedf3c658044e2d5deb4308dadf",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_16S_Euk_Acanthamoeba",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Acanthamoeba",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1232,
+          "gapped_sites": 194,
+          "informative_split_counts": [
+            60,
+            24,
+            22
+          ],
+          "leading_split": "X11,Euk_Acanthamoeba|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 19,
+          "gap_budget_tested": 19,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "62bbc415a67645175d3ca4445c798883f7f4102e1c644cc82271238771098f9b",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_16S_Euk_Acanthamoeba_Heim",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Acanthamoeba",
+            "Heim_PR6",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1230,
+          "gapped_sites": 196,
+          "informative_split_counts": [
+            67,
+            17,
+            18
+          ],
+          "leading_split": "X11,Euk_Acanthamoeba|Heim_PR6,Loki_MKD1",
+          "gap_overturn_budget": 31,
+          "gap_budget_tested": 19,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "c81b45d7e2349a8aa9a1347f753c55dd4f62146e7bea63e3125ca652d29abb8a",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_16S_Euk_Arabidopsis",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Arabidopsis",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1173,
+          "gapped_sites": 253,
+          "informative_split_counts": [
+            54,
+            20,
+            26
+          ],
+          "leading_split": "X11,Euk_Arabidopsis|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 12,
+          "gap_budget_tested": 25,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "dfd85c338da8b58820f673d2659d7754eb06c2ba17284dfd00fd509ec4d949d7",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_16S_Euk_Arabidopsis_Heim",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Arabidopsis",
+            "Heim_PR6",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1171,
+          "gapped_sites": 255,
+          "informative_split_counts": [
+            67,
+            17,
+            20
+          ],
+          "leading_split": "X11,Euk_Arabidopsis|Heim_PR6,Loki_MKD1",
+          "gap_overturn_budget": 29,
+          "gap_budget_tested": 25,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "841cbdfdf5e9d1527fa17b9a31830a838c102130435c777dcd06aaf7a739f39b",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_16S_Euk_Homo",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1242,
+          "gapped_sites": 184,
+          "informative_split_counts": [
+            63,
+            19,
+            23
+          ],
+          "leading_split": "X11,Euk_Homo|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 22,
+          "gap_budget_tested": 18,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "d3871a4f0c6f474dc1d4cc4a15ecc08ef63e58c4ccb0305ef26012342ab89754",
+          "is_duplicate_execution": true,
+          "duplicate_of_run_id": "PSA_Q1_16S_hod"
+        },
+        {
+          "run_id": "PSA_ANC_16S_Euk_Saccharomyces",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Saccharomyces",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1245,
+          "gapped_sites": 181,
+          "informative_split_counts": [
+            51,
+            26,
+            25
+          ],
+          "leading_split": "X11,Euk_Saccharomyces|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 9,
+          "gap_budget_tested": 18,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "10edff1fa7a0b81e355f2ef2d14f56fdd41358f021ed9e823753c4b333e22c78",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_16S_Euk_Saccharomyces_Heim",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Saccharomyces",
+            "Heim_PR6",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 1243,
+          "gapped_sites": 183,
+          "informative_split_counts": [
+            57,
+            18,
+            21
+          ],
+          "leading_split": "X11,Euk_Saccharomyces|Heim_PR6,Loki_MKD1",
+          "gap_overturn_budget": 19,
+          "gap_budget_tested": 18,
+          "adequacy_check": "adequate",
+          "outcome_label": "split_supported_under_model",
+          "input_fasta_sha256": "cbf100393e0b5ddddbba2966fb51a67ca84e6b441f1e99fd0913f1edbd75a9c6",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_23S_297515_arch_Euk_Acanthamoeba",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Acanthamoeba",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 2332,
+          "gapped_sites": 428,
+          "informative_split_counts": [
+            115,
+            64,
+            77
+          ],
+          "leading_split": "X11,Euk_Acanthamoeba|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 14,
+          "gap_budget_tested": 42,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "57c2ed1c40f6b57054036c357f180eae4ad89fb3bf58912bc3b924a54d82afd1",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_23S_297515_arch_Euk_Arabidopsis",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Arabidopsis",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 2172,
+          "gapped_sites": 588,
+          "informative_split_counts": [
+            118,
+            50,
+            77
+          ],
+          "leading_split": "X11,Euk_Arabidopsis|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 17,
+          "gap_budget_tested": 58,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "a19717ef45faba4d1cbaa52e365bd37b937846f701b711a99ef43bfb99d4b0e6",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_23S_297515_arch_Euk_Homo",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 2312,
+          "gapped_sites": 448,
+          "informative_split_counts": [
+            110,
+            45,
+            79
+          ],
+          "leading_split": "X11,Euk_Homo|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 7,
+          "gap_budget_tested": 44,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "b425b9653dd6bc17e909420038c373238893b92f60e2fd23c8d880feeeec0aeb",
+          "is_duplicate_execution": true,
+          "duplicate_of_run_id": "PSA_Q1_297515_arch_hod"
+        },
+        {
+          "run_id": "PSA_ANC_23S_297515_arch_Euk_Saccharomyces",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Saccharomyces",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 2302,
+          "gapped_sites": 458,
+          "informative_split_counts": [
+            110,
+            52,
+            75
+          ],
+          "leading_split": "X11,Euk_Saccharomyces|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 11,
+          "gap_budget_tested": 45,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "04b31f7fba1237e7e3fe4f5bec983ba01c24da7b8456752fc454694e599f036e",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_CAT_arch_Euk_Acanthamoeba",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Acanthamoeba",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 3564,
+          "gapped_sites": 622,
+          "informative_split_counts": [
+            175,
+            88,
+            99
+          ],
+          "leading_split": "X11,Euk_Acanthamoeba|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 46,
+          "gap_budget_tested": 62,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "591dee723e332b67f4ee78b10c982b0a0aecffdba31c7410bfca778f544f1ce3",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_CAT_arch_Euk_Arabidopsis",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Arabidopsis",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 3345,
+          "gapped_sites": 841,
+          "informative_split_counts": [
+            172,
+            70,
+            103
+          ],
+          "leading_split": "X11,Euk_Arabidopsis|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 39,
+          "gap_budget_tested": 84,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "24eb68c9e7515ba6393f4bcba8e11011881a055294e02fe89d85460539949323",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        },
+        {
+          "run_id": "PSA_ANC_CAT_arch_Euk_Homo",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 3554,
+          "gapped_sites": 632,
+          "informative_split_counts": [
+            173,
+            64,
+            102
+          ],
+          "leading_split": "X11,Euk_Homo|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 41,
+          "gap_budget_tested": 63,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "40861499f6dc69ef0fef5d28b4eb5d8f00a5c221026de2efdcc7505d49933552",
+          "is_duplicate_execution": true,
+          "duplicate_of_run_id": "PSA_Q1_CAT_arch_hod"
+        },
+        {
+          "run_id": "PSA_ANC_CAT_arch_Euk_Saccharomyces",
+          "panel_type": "4_taxon_anchor_sensitivity",
+          "taxa": [
+            "X11",
+            "Euk_Saccharomyces",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "complete_sites": 3547,
+          "gapped_sites": 639,
+          "informative_split_counts": [
+            161,
+            78,
+            100
+          ],
+          "leading_split": "X11,Euk_Saccharomyces|Hod_HC1,Loki_MKD1",
+          "gap_overturn_budget": 32,
+          "gap_budget_tested": 63,
+          "adequacy_check": "adequate",
+          "outcome_label": "gap_sensitive_under_model",
+          "input_fasta_sha256": "899eb1754216bb0b99c218a72e594781ab675fbb4f4b9e4fa586fa235ed6d116",
+          "is_duplicate_execution": false,
+          "duplicate_of_run_id": null
+        }
+      ],
+      "unique_input_run_count": 34,
+      "anchor_panel_duplicate_replays": 3,
+      "outcome_counts_all_37_executions": {
+        "gap_sensitive_under_model": 15,
+        "panel_12tax_partial_support": 8,
+        "split_supported_under_model": 11,
+        "unresolved_under_model": 3
+      },
+      "outcome_counts_unique_34_inputs": {
+        "gap_sensitive_under_model": 13,
+        "panel_12tax_partial_support": 8,
+        "split_supported_under_model": 10,
+        "unresolved_under_model": 3
+      }
+    },
+    "sequence.alignment-uniform-phylogeny.v1": {
+      "docs_url": "https://lixiviant.ai/docs/modules/sequence/alignment-uniform-phylogeny/",
+      "run_count": 11,
+      "runs": [
+        {
+          "run_id": "AUP_16S_CTRL_HC1_GTR",
+          "taxa": [
+            "Euk_Homo",
+            "Hod_HC1",
+            "Hod_SC1",
+            "Loki_MKD1"
+          ],
+          "loci_used": 1,
+          "evaluated_states": 4476134,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_16S_Q1_heim_GTR",
+          "taxa": [
+            "Euk_Homo",
+            "Heim_PR6",
+            "Loki_MKD1",
+            "X11"
+          ],
+          "loci_used": 1,
+          "evaluated_states": 4573630,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_16S_Q1_hod_GTR",
+          "taxa": [
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1",
+            "X11"
+          ],
+          "loci_used": 1,
+          "evaluated_states": 4562403,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_16S_Q2_hod_GTR",
+          "taxa": [
+            "Euk_Arabidopsis",
+            "Euk_Homo",
+            "Hod_HC1",
+            "X11"
+          ],
+          "loci_used": 1,
+          "evaluated_states": 3902017,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_23S_262796_Q1_GTR",
+          "taxa": [
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1",
+            "X11"
+          ],
+          "loci_used": 4,
+          "evaluated_states": 1912365,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_23S_297515_08_Q1_GTR",
+          "taxa": [
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1",
+            "X11"
+          ],
+          "loci_used": 3,
+          "evaluated_states": 1489814,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_23S_297515_arch_Q1_GTR",
+          "taxa": [
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1",
+            "X11"
+          ],
+          "loci_used": 4,
+          "evaluated_states": 1986253,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_23S_297515_arch_Q2_GTR",
+          "taxa": [
+            "Euk_Arabidopsis",
+            "Euk_Homo",
+            "Hod_HC1",
+            "X11"
+          ],
+          "loci_used": 4,
+          "evaluated_states": 2211712,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_23S_297515_chim_Q1_GTR",
+          "taxa": [
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1",
+            "X11"
+          ],
+          "loci_used": 3,
+          "evaluated_states": 1522518,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_23S_CTRL_HC1_Q1_GTR",
+          "taxa": [
+            "Euk_Homo",
+            "Hod_HC1",
+            "Hod_SC1",
+            "Loki_MKD1"
+          ],
+          "loci_used": 4,
+          "evaluated_states": 1921164,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        },
+        {
+          "run_id": "AUP_23S_CTRL_HC1_Q1_JC",
+          "taxa": [
+            "Euk_Homo",
+            "Hod_HC1",
+            "Hod_SC1",
+            "Loki_MKD1"
+          ],
+          "loci_used": 4,
+          "evaluated_states": 1910895,
+          "supported_splits": [],
+          "outcome_label": "model_abstained"
+        }
+      ]
+    },
+    "sequence.quartet-masking-bounds.v1": {
+      "docs_url": "https://lixiviant.ai/docs/modules/sequence/quartet-masking-bounds/",
+      "run_count": 18,
+      "runs": [
+        {
+          "run_id": "QMB_FIT_16S_Q1_MASK_5prime_1_350",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [
+            0
+          ],
+          "columns": 1242,
+          "masked_cells": 342,
+          "rho": "689/10000",
+          "radius": "6/125",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "unique_surviving_split",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "77/100",
+            "11/20",
+            "39/50",
+            "4/5"
+          ],
+          "internal_survival_param": "9/10",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "d3871a4f0c6f474dc1d4cc4a15ecc08ef63e58c4ccb0305ef26012342ab89754",
+          "masked_alignment_sha256": "20846b9eb781fcdc10c2b18ac6c84a2abe84a4e481692ee14a8c08463f8872c8",
+          "masked_reports_sha256": "7d5a95cca0a67c983c1c24b76119a00df14ff9f9bbd7b35fe8c9255130ff1cf1",
+          "mask_column_range": "ungapped_1-350|aln_cols_1-351(342_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_01_16S_Q1_1_350"
+        },
+        {
+          "run_id": "QMB_FIT_16S_Q2_MASK_5prime_1_350",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Euk_Arabidopsis",
+            "Hod_HC1"
+          ],
+          "surviving_splits": [
+            2
+          ],
+          "columns": 1239,
+          "masked_cells": 407,
+          "rho": "411/5000",
+          "radius": "49/1000",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "unique_surviving_split",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "77/100",
+            "22/25",
+            "89/100",
+            "71/100"
+          ],
+          "internal_survival_param": "13/20",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "b312c49d91d1ded4decfd3bf87dc8e489923ed5c56cee8f14642ca78f2cdf2be",
+          "masked_alignment_sha256": "86fa8768ce30c0908e8c02db75fac82191e252a99f06503c888f1adb6adf1f17",
+          "masked_reports_sha256": "2373368641cc5b83289f128147c24e5d36e8dbad0624a5dd1798bf5031edf2a7",
+          "mask_column_range": "ungapped_1-350|aln_cols_1-351(340_query_masked_cols;ref_iupac=67)",
+          "split_coding": "0=(X11,Euk_Homo)|(Euk_Arabidopsis,Hod_HC1);1=(X11,Euk_Arabidopsis)|(Euk_Homo,Hod_HC1);2=(X11,Hod_HC1)|(Euk_Homo,Euk_Arabidopsis)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "singleton_16S_Q2_1_350"
+        },
+        {
+          "run_id": "QMB_FIT_262796_Q1_MASK_Pond1050_1800",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [
+            0,
+            1,
+            2
+          ],
+          "columns": 1981,
+          "masked_cells": 734,
+          "rho": "927/10000",
+          "radius": "39/1000",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "ambiguous_masking_set",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "17/25",
+            "29/50",
+            "37/50",
+            "18/25"
+          ],
+          "internal_survival_param": "49/50",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "d6148ad876f9d41d7a5fd3dcd74f2345483063ded1bf4aa68f3a37cefd848dfd",
+          "masked_alignment_sha256": "0e6301ab2a7aadfcb0096d3a9173f1cd0590d013a631c4c05b39eb37afd679fe",
+          "masked_reports_sha256": "1f7d73121a38fe90cb74f3dc079270f8a4d05ae926e0349c1696f1eeede72d0c",
+          "mask_column_range": "ungapped_1050-1800|aln_cols_1534-2292(734_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_02_262796_Q1_1050_1800"
+        },
+        {
+          "run_id": "QMB_FIT_262796_Q1_MASK_Pond1108_1224",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [
+            0,
+            1,
+            2
+          ],
+          "columns": 1981,
+          "masked_cells": 116,
+          "rho": "147/10000",
+          "radius": "39/1000",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "ambiguous_masking_set",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "17/25",
+            "29/50",
+            "37/50",
+            "18/25"
+          ],
+          "internal_survival_param": "49/50",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "d6148ad876f9d41d7a5fd3dcd74f2345483063ded1bf4aa68f3a37cefd848dfd",
+          "masked_alignment_sha256": "a6369c99a2dc923d1bc80378566fe59b20d979e3b0e77b4e414331eaec787263",
+          "masked_reports_sha256": "cefdc772cf6326a353357bd2de760ed6f39413b9e7907ed613afe8fcc91f413f",
+          "mask_column_range": "ungapped_1108-1224|aln_cols_1592-1708(116_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_03_262796_Q1_1108_1224"
+        },
+        {
+          "run_id": "QMB_FIT_262796_THOR_MASK_Pond1108_1224",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Asg_Thor_062028884",
+            "Euk_Homo",
+            "Hod_HC1"
+          ],
+          "surviving_splits": [
+            0,
+            1,
+            2
+          ],
+          "columns": 1982,
+          "masked_cells": 114,
+          "rho": "9/625",
+          "radius": "39/1000",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "ambiguous_masking_set",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "71/100",
+            "18/25",
+            "57/100",
+            "3/4"
+          ],
+          "internal_survival_param": "24/25",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "2cfd8622deb6cc121d57d3b7f37da3a3f426e65bb7ba3ab49fa450a22eb056ba",
+          "masked_alignment_sha256": "0c2b0eb5d7f18cccdec963c1e2318fd35df8653b77a3017a7920a7525f175b9b",
+          "masked_reports_sha256": "5859ddf25b4b33e26589f75cf1a94a5952125b6d11820ba509e6a4d72e067d97",
+          "mask_column_range": "ungapped_1108-1224|aln_cols_1592-1708(114_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Asg_Thor_062028884)|(Euk_Homo,Hod_HC1);1=(X11,Euk_Homo)|(Asg_Thor_062028884,Hod_HC1);2=(X11,Hod_HC1)|(Asg_Thor_062028884,Euk_Homo)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "singleton_262796_THOR_1108_1224"
+        },
+        {
+          "run_id": "QMB_FIT_297515_arch_Q1_MASK_Pond450_750",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [
+            0,
+            1,
+            2
+          ],
+          "columns": 2312,
+          "masked_cells": 282,
+          "rho": "61/2000",
+          "radius": "9/250",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "ambiguous_masking_set",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "73/100",
+            "31/50",
+            "73/100",
+            "73/100"
+          ],
+          "internal_survival_param": "23/25",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "b425b9653dd6bc17e909420038c373238893b92f60e2fd23c8d880feeeec0aeb",
+          "masked_alignment_sha256": "7ad12495337bd45e849e347fd14bc72ec477a8d684f88979978d75fd786f48d0",
+          "masked_reports_sha256": "6f2135f0ad56cc5ff1fd41c414997a7b1a5af8d0a20edaea21606cd09dc77655",
+          "mask_column_range": "ungapped_450-750|aln_cols_455-755(282_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_04_297515_arch_Q1_450_750"
+        },
+        {
+          "run_id": "QMB_FIT_297515_arch_Q1_MASK_post3002330",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [
+            0,
+            1,
+            2
+          ],
+          "columns": 2312,
+          "masked_cells": 261,
+          "rho": "283/10000",
+          "radius": "9/250",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "ambiguous_masking_set",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "73/100",
+            "31/50",
+            "73/100",
+            "73/100"
+          ],
+          "internal_survival_param": "23/25",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "b425b9653dd6bc17e909420038c373238893b92f60e2fd23c8d880feeeec0aeb",
+          "masked_alignment_sha256": "b8c3da3830af1286c3b9c30f38463e53f1bac24cf2ad32926e7126b1a61ad47d",
+          "masked_reports_sha256": "7a40037d79e484d931eab27626d89a8340092b1c6c2c0456ad4af94f9b17c20d",
+          "mask_column_range": "ungapped_2188-end|aln_cols_2197-2457(261_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_05_297515_arch_Q1_post3002330"
+        },
+        {
+          "run_id": "QMB_FIT_297515_arch_Q2_MASK_Pond450_750",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Euk_Arabidopsis",
+            "Hod_HC1"
+          ],
+          "surviving_splits": [
+            2
+          ],
+          "columns": 2302,
+          "masked_cells": 388,
+          "rho": "211/5000",
+          "radius": "9/250",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "unique_surviving_split",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "71/100",
+            "87/100",
+            "22/25",
+            "67/100"
+          ],
+          "internal_survival_param": "37/50",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "551fd33b589f7be786cd29a96ca9a122a5ac2559b0c0f5538f9e712bb11f364a",
+          "masked_alignment_sha256": "edc4e402542cc8be00538985d8835cdfba868ec43f81158835fe3afc1938961e",
+          "masked_reports_sha256": "ceb2ed63eb02b0ad4f1f1e22828bc9eec6da110c3dcc6717000510d09d05f685",
+          "mask_column_range": "ungapped_450-750|aln_cols_455-755(278_query_masked_cols;ref_iupac=110)",
+          "split_coding": "0=(X11,Euk_Homo)|(Euk_Arabidopsis,Hod_HC1);1=(X11,Euk_Arabidopsis)|(Euk_Homo,Hod_HC1);2=(X11,Hod_HC1)|(Euk_Homo,Euk_Arabidopsis)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "singleton_297515_arch_Q2_450_750"
+        },
+        {
+          "run_id": "QMB_FIT_297515_chim_Q1_MASK_post3002330",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [
+            0
+          ],
+          "columns": 1850,
+          "masked_cells": 0,
+          "rho": "1/1000",
+          "radius": "1/25",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "unique_surviving_split",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "37/50",
+            "63/100",
+            "37/50",
+            "73/100"
+          ],
+          "internal_survival_param": "9/10",
+          "no_op_mask_flag": 1,
+          "input_alignment_sha256": "a1fc57592550439b03bc61809e331b4b682798d71231cb90c09fa6e489441006",
+          "masked_alignment_sha256": "a1fc57592550439b03bc61809e331b4b682798d71231cb90c09fa6e489441006",
+          "masked_reports_sha256": "e6642f665ccb161bcbb5b2750df3f188b145ea93b36e8985da8a99606948fdc2",
+          "mask_column_range": "ungapped_2188-end(core70_max=1983;no_op)|none(0_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_06_297515_chim_Q1_post3002330"
+        },
+        {
+          "run_id": "QMB_FIT_CTRL_Hod_HC1_MASK_120bp",
+          "analysis": "hard_cap",
+          "taxa": [
+            "Hod_HC1",
+            "Euk_Homo",
+            "Hod_SC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [
+            1
+          ],
+          "columns": 2607,
+          "masked_cells": 120,
+          "rho": "29/2500",
+          "radius": "17/500",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "unique_surviving_split",
+          "analysis_mode": "fit_empirical",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "empirical_4point_equal_input_fixed",
+          "pendants_survival_vector": [
+            "87/100",
+            "14/25",
+            "21/25",
+            "73/100"
+          ],
+          "internal_survival_param": "43/50",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "8b1919bd75dc5afd998da70bb3850b267b0e8ee0dfb84e69231a29e3ef82ff10",
+          "masked_alignment_sha256": "ade6d2f498c50b0ebeeaa7f0cf87d7a2e4c24b65e00fa5424637562e2425b80a",
+          "masked_reports_sha256": "95081a3ae581edd2925e0a597d1e973447795017948cff83626d337d2303e0d5",
+          "mask_column_range": "ungapped_1100-1220|aln_cols_1114-1239(120_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(Hod_HC1,Euk_Homo)|(Hod_SC1,Loki_MKD1);1=(Hod_HC1,Hod_SC1)|(Euk_Homo,Loki_MKD1);2=(Hod_HC1,Loki_MKD1)|(Euk_Homo,Hod_SC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_07_CTRL_Hod_HC1_120bp"
+        },
+        {
+          "run_id": "QMB_HC_16S_MASK_5prime_1_350",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [],
+          "columns": 1242,
+          "masked_cells": 342,
+          "rho": "689/10000",
+          "radius": "6/125",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "masking_conflict",
+          "analysis_mode": "hard_cap",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "uniform_default_3of4_4of5_fixed",
+          "pendants_survival_vector": [
+            "3/4",
+            "3/4",
+            "3/4",
+            "3/4"
+          ],
+          "internal_survival_param": "4/5",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "d3871a4f0c6f474dc1d4cc4a15ecc08ef63e58c4ccb0305ef26012342ab89754",
+          "masked_alignment_sha256": "20846b9eb781fcdc10c2b18ac6c84a2abe84a4e481692ee14a8c08463f8872c8",
+          "masked_reports_sha256": "7d5a95cca0a67c983c1c24b76119a00df14ff9f9bbd7b35fe8c9255130ff1cf1",
+          "mask_column_range": "ungapped_1-350|aln_cols_1-351(342_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_01_16S_Q1_1_350"
+        },
+        {
+          "run_id": "QMB_HC_262796_MASK_Pond1050_1800",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [
+            0
+          ],
+          "columns": 1981,
+          "masked_cells": 734,
+          "rho": "927/10000",
+          "radius": "39/1000",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "unique_surviving_split",
+          "analysis_mode": "hard_cap",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "uniform_default_3of4_4of5_fixed",
+          "pendants_survival_vector": [
+            "3/4",
+            "3/4",
+            "3/4",
+            "3/4"
+          ],
+          "internal_survival_param": "4/5",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "d6148ad876f9d41d7a5fd3dcd74f2345483063ded1bf4aa68f3a37cefd848dfd",
+          "masked_alignment_sha256": "0e6301ab2a7aadfcb0096d3a9173f1cd0590d013a631c4c05b39eb37afd679fe",
+          "masked_reports_sha256": "1f7d73121a38fe90cb74f3dc079270f8a4d05ae926e0349c1696f1eeede72d0c",
+          "mask_column_range": "ungapped_1050-1800|aln_cols_1534-2292(734_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_02_262796_Q1_1050_1800"
+        },
+        {
+          "run_id": "QMB_HC_262796_MASK_Pond1108_1224",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [],
+          "columns": 1981,
+          "masked_cells": 116,
+          "rho": "147/10000",
+          "radius": "39/1000",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "masking_conflict",
+          "analysis_mode": "hard_cap",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "uniform_default_3of4_4of5_fixed",
+          "pendants_survival_vector": [
+            "3/4",
+            "3/4",
+            "3/4",
+            "3/4"
+          ],
+          "internal_survival_param": "4/5",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "d6148ad876f9d41d7a5fd3dcd74f2345483063ded1bf4aa68f3a37cefd848dfd",
+          "masked_alignment_sha256": "a6369c99a2dc923d1bc80378566fe59b20d979e3b0e77b4e414331eaec787263",
+          "masked_reports_sha256": "cefdc772cf6326a353357bd2de760ed6f39413b9e7907ed613afe8fcc91f413f",
+          "mask_column_range": "ungapped_1108-1224|aln_cols_1592-1708(116_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_03_262796_Q1_1108_1224"
+        },
+        {
+          "run_id": "QMB_HC_297515_arch_MASK_Pond450_750",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [
+            0
+          ],
+          "columns": 2312,
+          "masked_cells": 282,
+          "rho": "61/2000",
+          "radius": "9/250",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "unique_surviving_split",
+          "analysis_mode": "hard_cap",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "uniform_default_3of4_4of5_fixed",
+          "pendants_survival_vector": [
+            "3/4",
+            "3/4",
+            "3/4",
+            "3/4"
+          ],
+          "internal_survival_param": "4/5",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "b425b9653dd6bc17e909420038c373238893b92f60e2fd23c8d880feeeec0aeb",
+          "masked_alignment_sha256": "7ad12495337bd45e849e347fd14bc72ec477a8d684f88979978d75fd786f48d0",
+          "masked_reports_sha256": "6f2135f0ad56cc5ff1fd41c414997a7b1a5af8d0a20edaea21606cd09dc77655",
+          "mask_column_range": "ungapped_450-750|aln_cols_455-755(282_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_04_297515_arch_Q1_450_750"
+        },
+        {
+          "run_id": "QMB_HC_297515_arch_MASK_post3002330",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [],
+          "columns": 2312,
+          "masked_cells": 261,
+          "rho": "283/10000",
+          "radius": "9/250",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "masking_conflict",
+          "analysis_mode": "hard_cap",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "uniform_default_3of4_4of5_fixed",
+          "pendants_survival_vector": [
+            "3/4",
+            "3/4",
+            "3/4",
+            "3/4"
+          ],
+          "internal_survival_param": "4/5",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "b425b9653dd6bc17e909420038c373238893b92f60e2fd23c8d880feeeec0aeb",
+          "masked_alignment_sha256": "b8c3da3830af1286c3b9c30f38463e53f1bac24cf2ad32926e7126b1a61ad47d",
+          "masked_reports_sha256": "7a40037d79e484d931eab27626d89a8340092b1c6c2c0456ad4af94f9b17c20d",
+          "mask_column_range": "ungapped_2188-end|aln_cols_2197-2457(261_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_05_297515_arch_Q1_post3002330"
+        },
+        {
+          "run_id": "QMB_HC_297515_chim_MASK_post3002330",
+          "analysis": "hard_cap",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [],
+          "columns": 1850,
+          "masked_cells": 0,
+          "rho": "1/1000",
+          "radius": "1/25",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "masking_conflict",
+          "analysis_mode": "hard_cap",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "uniform_default_3of4_4of5_fixed",
+          "pendants_survival_vector": [
+            "3/4",
+            "3/4",
+            "3/4",
+            "3/4"
+          ],
+          "internal_survival_param": "4/5",
+          "no_op_mask_flag": 1,
+          "input_alignment_sha256": "a1fc57592550439b03bc61809e331b4b682798d71231cb90c09fa6e489441006",
+          "masked_alignment_sha256": "a1fc57592550439b03bc61809e331b4b682798d71231cb90c09fa6e489441006",
+          "masked_reports_sha256": "e6642f665ccb161bcbb5b2750df3f188b145ea93b36e8985da8a99606948fdc2",
+          "mask_column_range": "ungapped_2188-end(core70_max=1983;no_op)|none(0_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_06_297515_chim_Q1_post3002330"
+        },
+        {
+          "run_id": "QMB_HC_CTRL_Hod_HC1_MASK_120bp",
+          "analysis": "hard_cap",
+          "taxa": [
+            "Hod_HC1",
+            "Euk_Homo",
+            "Hod_SC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": [],
+          "columns": 2607,
+          "masked_cells": 120,
+          "rho": "29/2500",
+          "radius": "17/500",
+          "rho_star": null,
+          "calibrated": true,
+          "outcome_label": "masking_conflict",
+          "analysis_mode": "hard_cap",
+          "model_family": "equal_input",
+          "fit_parameter_mode": "fixed",
+          "branch_length_mode": "uniform_default_3of4_4of5_fixed",
+          "pendants_survival_vector": [
+            "3/4",
+            "3/4",
+            "3/4",
+            "3/4"
+          ],
+          "internal_survival_param": "4/5",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "8b1919bd75dc5afd998da70bb3850b267b0e8ee0dfb84e69231a29e3ef82ff10",
+          "masked_alignment_sha256": "ade6d2f498c50b0ebeeaa7f0cf87d7a2e4c24b65e00fa5424637562e2425b80a",
+          "masked_reports_sha256": "95081a3ae581edd2925e0a597d1e973447795017948cff83626d337d2303e0d5",
+          "mask_column_range": "ungapped_1100-1220|aln_cols_1114-1239(120_query_masked_cols;ref_iupac=0)",
+          "split_coding": "0=(Hod_HC1,Euk_Homo)|(Hod_SC1,Loki_MKD1);1=(Hod_HC1,Hod_SC1)|(Euk_Homo,Loki_MKD1);2=(Hod_HC1,Loki_MKD1)|(Euk_Homo,Hod_SC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "pair_07_CTRL_Hod_HC1_120bp"
+        },
+        {
+          "run_id": "QMB_THRESH_K80_p1_q2",
+          "analysis": "threshold",
+          "taxa": [
+            "X11",
+            "Euk_Homo",
+            "Hod_HC1",
+            "Loki_MKD1"
+          ],
+          "surviving_splits": null,
+          "columns": null,
+          "masked_cells": null,
+          "rho": null,
+          "radius": null,
+          "rho_star": "73503/3125000",
+          "calibrated": null,
+          "outcome_label": "threshold_bound",
+          "analysis_mode": "threshold_k80",
+          "model_family": "k80",
+          "fit_parameter_mode": "pure_refit",
+          "branch_length_mode": "k80_range_pendant=3/5,9/10;internal=1/2,4/5",
+          "pendants_survival_vector": [
+            "3/5",
+            "9/10"
+          ],
+          "internal_survival_param": "1/2,4/5",
+          "no_op_mask_flag": 0,
+          "input_alignment_sha256": "not_applicable_model_threshold",
+          "masked_alignment_sha256": "not_applicable_model_threshold",
+          "masked_reports_sha256": "not_applicable_model_threshold",
+          "mask_column_range": "theoretical_k80_exponents_1_2",
+          "split_coding": "0=(X11,Euk_Homo)|(Hod_HC1,Loki_MKD1);1=(X11,Hod_HC1)|(Euk_Homo,Loki_MKD1);2=(X11,Loki_MKD1)|(Euk_Homo,Hod_HC1)",
+          "workflow_version": "sequence.quartet-masking-bounds.v1|quartet-masking-v1",
+          "pair_group_id": "singleton_threshold_k80"
+        }
+      ],
+      "outcome_counts": {
+        "ambiguous_masking_set": 5,
+        "masking_conflict": 5,
+        "threshold_bound": 1,
+        "unique_surviving_split": 7
+      },
+      "fit_vs_default_pair_note": "All 7 paired QMB_FIT vs QMB_HC runs use byte-identical masked column reports, taxa, rho, and Hoeffding radius, and differ strictly in fixed branch-length survival vectors (empirical 4-point fit vs uniform default 3/4 pendants and 4/5 internal). Both post-3002330 eukchim runs have masked_cells=0 (no_op_mask_flag=1) because eukchim retains 1,983 called bases in RF02540 core70 (< raw divergence coordinate 2,188)."
+    },
+    "sequence.certified-compare.v1": {
+      "docs_url": "https://lixiviant.ai/docs/modules/sequence/certified-compare/",
+      "run_count": 13,
+      "runs": [
+        {
+          "run_id": "CC_16S_vs_Acanthamoeba",
+          "forward_score": 164,
+          "forward_tie_count": 24,
+          "reverse_score": 26,
+          "reverse_tie_count": 1,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_16S_vs_Hod_HC1",
+          "forward_score": 478,
+          "forward_tie_count": 561842749440,
+          "reverse_score": 23,
+          "reverse_tie_count": 2,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_16S_vs_Thorarchaeia",
+          "forward_score": 476,
+          "forward_tie_count": 59719680,
+          "reverse_score": 22,
+          "reverse_tie_count": 1,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_262796_vs_Acanthamoeba",
+          "forward_score": 122,
+          "forward_tie_count": 1440,
+          "reverse_score": 27,
+          "reverse_tie_count": 2,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_262796_vs_Dictyostelium",
+          "forward_score": 98,
+          "forward_tie_count": 6144,
+          "reverse_score": 22,
+          "reverse_tie_count": 3,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_262796_vs_Hod_HC1",
+          "forward_score": 537,
+          "forward_tie_count": 25883796245305098240000,
+          "reverse_score": 27,
+          "reverse_tie_count": 1,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_262796_vs_Thorarchaeia",
+          "forward_score": 579,
+          "forward_tie_count": 883500245173080686592000000,
+          "reverse_score": 25,
+          "reverse_tie_count": 1,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_297515_arch_vs_08_378345",
+          "forward_score": 3898,
+          "forward_tie_count": 1,
+          "reverse_score": 26,
+          "reverse_tie_count": 1,
+          "outcome_label": "unique_optimal_match"
+        },
+        {
+          "run_id": "CC_297515_arch_vs_262796",
+          "forward_score": 235,
+          "forward_tie_count": 2507700918114230055469056000,
+          "reverse_score": 26,
+          "reverse_tie_count": 2,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_297515_arch_vs_297515_chim",
+          "forward_score": 4439,
+          "forward_tie_count": 8,
+          "reverse_score": 26,
+          "reverse_tie_count": 2,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_297515_arch_vs_Acanthamoeba",
+          "forward_score": 221,
+          "forward_tie_count": 4320,
+          "reverse_score": 25,
+          "reverse_tie_count": 15,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_297515_arch_vs_Hod_HC1",
+          "forward_score": 474,
+          "forward_tie_count": 6421690777427293932532614498877440000000000,
+          "reverse_score": 25,
+          "reverse_tie_count": 1,
+          "outcome_label": "tied_optimal_match"
+        },
+        {
+          "run_id": "CC_297515_chim_vs_Skeletonema",
+          "forward_score": 399,
+          "forward_tie_count": 129818292708184833392640000,
+          "reverse_score": 27,
+          "reverse_tie_count": 1,
+          "outcome_label": "tied_optimal_match"
+        }
+      ]
+    }
+  },
+  "total_runs": 79,
+  "unique_input_runs": 76,
+  "exact_duplicate_anchor_replays": {
+    "PSA_ANC_16S_Euk_Homo": "PSA_Q1_16S_hod",
+    "PSA_ANC_23S_297515_arch_Euk_Homo": "PSA_Q1_297515_arch_hod",
+    "PSA_ANC_CAT_arch_Euk_Homo": "PSA_Q1_CAT_arch_hod"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2026-12-31T19:00:00Z",
-  "audited_count": 9,
+  "updated_utc": "2027-01-01T14:55:21Z",
+  "audited_count": 10,
   "entries": [
     {
       "conjecture_id": 289,
@@ -387,6 +387,45 @@
         "ERZ23872266",
         "ERZ23579035",
         "ERZ23832062"
+      ],
+      "audited_date": "2026-12-31"
+    },
+    {
+      "conjecture_id": 161,
+      "folder": "161-x11-eukaryote-stem",
+      "title": "X11 uncultured coastal-sediment lineage on the eukaryote stem",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/161",
+      "verdict": "INSUFFICIENT_OR_MISSING_DATA",
+      "headline_finding": "Strictly scoped to public Hong Kong and Shenzhen proxy reconstructions (public v1 released 17 Dec 2026 / 2026-12-17T16:20:34Z; internal payload c/161/v2/page.json; exact FASTAs, alignments, 16 protein fragments, and Texas/28-low-X11/control manifests are not available in the material examined). Across 111.58M raw pilot read pairs (SRR35786807 54.62M, SRR35786808 56.96M; PRJNA1344283), reads support specific proxy joins: shared 43-bp stem 3002330 breaks observation-law equivalence at >= 45 bp (12 local positives: 7 ARB, 5 CRD, 12/12 >= 10 bp, 8/12 >= 20 bp, ARB discriminating at base 1465; post-competition 15 ARB / 44 CRD / 0 ARD / 0 CRB in SRR35786807 and 18 ARB [17 SR + 1 MP] / 566 CRD / 0 ARD / 0 CRB in SRR35786808, with all 40 pre-competition chimera hits strictly beaten with 0 ties by intact ARB/CRD); candidate 23S processing junction (J1a 100% subset of J1b under the <= 2 mismatches rule, union 7,872 / 5,950, never summed; separate Q30 rules record 816 / 649 J1a-only spots; SRR35786807.2858 spans 221 bp uninterrupted on rawcirc; tested across 5 competing junction hypotheses with circ80 matching doubled mature at 47/80 and 0/80 testing 3127->1; unbroken 80/80 single-contig hits span 3 BioProjects, separated from 2 HK pilot libraries; SRR35786808_378345 matches 2,197/2,198 bp; archaeal-like feature pending independent end mapping); like-for-like 23S-262796 comparison separates raw identity (116/117 = 99.1453% limit) from model distance (0.00072), giving Gotoh DP 73/89 = 82.02% ungapped / 73/98 = 74.49% gapped (scores 62 and 65 vs. Hod_HC1 102) and fixed 117-bp ungapped 60/117, 63/117, 88/117 (without refuting Pond's unshared 2,354-nt window); and 15/15 PRJNA1281289 runs assemble 1.11M to 2.67M contigs (consistent with shotgun libraries despite the SRA AMPLICON tag, pending original-methods check). Conversely, placement depends on the model (127/197 fits join directly to 141 full score vectors, 5 to R5 shortlists, 65 summary-only; model_flags blank on all 205 provenance rows; positive controls cover a subset of regimes, with HC1_SEG_H2_451_900 selecting edge_0093 and CHIM120 having B = 0): full 103/103-edge CAT_16S_297515__hod__R5 (D_A = +45.5233, D_C = +545.7791), DNA GTR+F+G4 (+46.1961 / +552.0910; Heimdall +50.29), RY+G4 (+9.66), partitioned 16S + 297515 RY R5 (RY_POOL__R5 +4.3653 shared, +2.9787 separate, B = 1.39; isolated 23S-297515 RY R5 +5.0077; reported upstream -spp summary +8.3388), and stratified 24-edge R5 shortlists (upper bounds) stay stem-positive, whereas full 103/103 unpartitioned 16S + 297515 RY_CAT__R5 flips into Asgard archaea (edge_0100, D_A = -3.2778, numerically just below -3..+24; causal parameter not isolated), 16S flips archaeal under RY (-2.03 to -2.33) and 4-segment pooling (-5.40, B = +11.47), Euk-Rfam swaps inflate D_A by +32.33 to +71.90 lnL (flipping 23S-262796 -18.28 to +9.04), and on both 16S + 336745 paths (isolated LSU -27.7470 and -22.9181), shared-edge pooling stays archaeal (-13.8347 on via1212877, -9.2969 on via2027792), reported upstream partition summaries change sign between unlinked -sp (-13.8554, -9.3403) and proportional -p (+0.2183, +2.5233; equal -q +0.3554, +2.5561), and unpartitioned CAT favors the stem by only +0.3107 on via1212877 (+2.4566 on via2027792). In Hong Kong (common18/common20 archive label conflicts pending sample sheet, separating 3 pooled correlations from 1 habitat enrichment ratio 1.37x vs. 0.79x), orthology screening (2,303 screened, 492 removed, 1,811 retained) preserves raw ordering (broad +0.4985 and clean +0.4827 > bact +0.4797, reversing after adjustment to +0.3721 vs. +0.5183), LOCO adjusted-rank shows strong covariation across sampled slices for 23S-297515 (+0.9407..+0.9864) while Sec61_2534730 spans -0.2103..+0.3648 (flipping negative when omitting bare core B2), clean_arch_1811 (+0.2422..+0.5910) trails ctrl_bact (+0.4516..+0.6153; paired diff -0.1462, 12/12), dual null-reselection gives Rule A fixed top-15 9/12 raw / 5/12 adj and Rule B >= 0.70 6/10 raw / 7/10 adj (2 empty NA), Shenzhen 455-subset (top15 max +0.3077 vs. bact max +0.3217; head-to-head 206 higher, 21 tied, 228 lower; 297515 +0.7133..+0.9790) plus 5 intact treatment triplets (4 higher, 1 lower; no consistent advantage and does not demonstrate equivalence) separate 23S from clean HK mRNAs, and entry-reported Texas 0.71 and 0.75 sit numerically below 0.80 (0.75 still above reported controls; no reanalysis). Zero of 27 proxy protein fragments place on the stem across all 3 regimes (26 archaeal, 1 crown RPS3_1096128, 0 stem; STT3 and V-ATPase c absent); 0/305 Figshare MAGs carry X11 rRNA alongside 2 trace DNA detections on 297515_core, while 12 candidate proteins map to 8 non-X11 archaeal MAGs (14 rows; Sec61_749255 = bin.161 240/240 bp vs. unbinned Sec61_2534730) plus 302 query-level best-hit DNA rows covering 284 distinct best DNA contig IDs (18 repeated twice; 236 ex-66 STT3; 226 joining 1,811 clean; 6 of 12 MAG-linked overlap 302; 2 MAG-linked STT3 outside 1,811; 24 full-query alignment, 141 < 50%); low-X11 yields 48 alignment rows = 47 distinct spots (41 protein + 6 rRNA incl. 3948509 2x rRNA cautioning against calling SRR35786814 X11-free; 5 spots / 4 protein all >= Q40, 5403416 median Q24, >= 88% overlap [26 both mates, 15 one, 0 neither] and full-mate [17 both, 11 one, 13 neither] on 41 protein, Sec61 545417 single-mate R2) and SRR35786814.1467063 overlaps 52 bases (17 complete codons and one additional base) of ORF_2 (0 bp on annotated 466..888 RPL5 homology core, R2 100% in ORF_3). Separated Tier 2 bounds cover 79 recorded runs (76 unique + 3 byte-identical Euk_Homo replays) across 4 public workflows with explicit quartet and masking scope (34 distinct sequence-audit inputs = 10 supported, 13 gap-sensitive, 8 partial, 3 unresolved; 18 masking runs = 10 empirical [5 unique + 5 ambiguous], 7 uniform-default [2 unique + 5 masking_conflict], 1 separate K80 threshold, 0 CAT masking runs; 7/7 FIT/HC pairs, 2 0-cell no-op masks; Q1_Heim 8 Hod arch + 1 stem + 32 crown; Q2 alone 70 arch + 1 stem).",
+      "what_settles_it": "Release Anthropic's exact X11 rRNA FASTAs, alignments, 16 candidate protein fragments, and Texas, Shenzhen, and 28-low-X11 run manifests (plus Pond's 2,354-nt 23S-262796 contig) for shared-input replay, and obtain strong physical linkage and independent loci via targeted single-cell genomics (SAG), Hi-C proximity ligation, or deep long-read sequencing on Hong Kong San Tau Pier seagrass sediment at 6 to 9 cm (SSS_6_1, SSS_6_2, SSS_6_3) alongside independent end mapping to test native 23S RNA topology.",
+      "lixiviant_workflows": [
+        "phylo.sequence.audit",
+        "sequence.quartet-masking-bounds.v1",
+        "sequence.alignment-uniform-phylogeny.v1",
+        "sequence.certified-compare.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/phylogenetics/sequence-audit/",
+        "https://lixiviant.ai/docs/modules/sequence/quartet-masking-bounds/",
+        "https://lixiviant.ai/docs/modules/sequence/alignment-uniform-phylogeny/",
+        "https://lixiviant.ai/docs/modules/sequence/certified-compare/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/x11-eukaryote-stem/",
+      "verifier_script": "161-x11-eukaryote-stem/verify_conjecture_161.py",
+      "verifier_runtime_s": 1.6,
+      "accessions": [
+        "PRJNA1344283",
+        "PRJNA1344282",
+        "PRJNA1176214",
+        "PRJNA1281289",
+        "SRR35786807",
+        "SRR35786808",
+        "SRR35786814",
+        "SRR35786815",
+        "SRR35786817",
+        "SRR31076168",
+        "SRR34148103",
+        "10.6084/m9.figshare.30329509.v1"
       ],
       "audited_date": "2026-12-31"
     }

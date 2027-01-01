@@ -1,0 +1,27 @@
+{
+  "title": "X11 proxy rRNA joins and model-dependent 53-taxon placement",
+  "alt": "Two-panel dark-plate chart of Claude Conjecture 161 proxy data (INSUFFICIENT_OR_MISSING_DATA). Panel A tests five junction hypotheses across 80 pilot pairs (30 SR, 30 MP, 20 internal-1800) for the candidate 23S processing junction (circ80 264 to 343): linear raw walk (3,127 bp) places 30/30/20 without wrap, cuts 1800, 304, and 161 drop to 30/30/0, 5/0/20, and 0/0/20, and doubled mature (2,824 bp) lacks circ80 (0/0/20). 3 BioProjects assemble 80/80 circ80 contigs; 2 HK pilots show 16S (1,561/919 SR), 23S J1b union (7,872/5,950; J1a nested at <=2 mismatches), and 3002330 switch (15/18 ARB, 44/566 CRD, 0 ARD/CRB; 40 pre-comp beaten). Panel B plots 53-taxon D_A: 16S+297515 DNA G4 (+46.2), R5 (+45.5), RY G4 (+9.66), RY R5 reversing +8.34 (-spp) to -3.28 (CAT; isol. LSU +5.01), 16S+336745 -sp to -p flips (via1212877 CAT +0.31, LSU -27.75; via2027792 +2.46, LSU -22.92), and Hod_HC1 (-157.2).",
+  "caption": "Paired-end read support for specific X11 proxy joins (Panel A) alongside model-dependent 53-taxon rRNA placement margins (Panel B; verdict INSUFFICIENT_OR_MISSING_DATA, proxy-scoped). Panel A separates the 16S join (1,561 and 919 single reads) from the candidate 23S processing junction (circ80 bases 264 to 343 of rawcirc, pending independent end mapping). Across 80 selected pairs (30 SR, 30 MP, 20 internal-1800), linear raw walk (3,127 bp) places all 30/30/20 pairs without wraparound. Linear cuts at 161 (0/0/20), 304 (5/0/20), and 1800 (30/30/0) split reads crossing each cut, while doubled mature (2,824 bp; 0/0/20) lacks circ80. Three BioProjects (Hong Kong, Shenzhen field, Shenzhen microcosm) assemble unbroken 80/80 circ80 contigs, distinct from the two Hong Kong pilot read libraries. Under the <= 2 mismatches rule, J1a is 100% nested inside J1b (union 7,872 in SRR35786807 and 5,950 in SRR35786808); under separate Q30 rules the ledger records 816 and 649 J1a-only spots. Across the 43-bp stem 3002330 switch, unique-best counts yield 15 ARB, 44 CRD, 0 ARD, and 0 CRB in SRR35786807 and 17 SR plus 1 MP ARB, 566 CRD, 0 ARD, and 0 CRB in SRR35786808. All 40 pre-competition chimera hits are strictly beaten on the same mate (12/12 exact local positives at rawcirc base 1465). Panel B plots log-likelihood margins D_A (stem minus best archaeal edge) on a symlog scale across full 103/103-edge CAT and LSU fits alongside reported upstream partition summaries. Full-backbone 16S + 297515 DNA G4 (+46.2, D_C +552.1), DNA R5 (+45.5, D_C +545.8), and RY G4 (+9.66) favor the stem. For recoded 16S + 297515, RY R5 shows a model-dependent reversal from reported upstream proportional partitioned -spp (+8.34) and shared pool (+4.37) to unpartitioned CAT (-3.28, Asgard edge_0100, contrasting with isolated 297515 RY R5 at +5.01). Both 16S + 336745 paths flip sign between unlinked -sp and proportional -p models while shared pools stay archaeal: via1212877 moves from isolated LSU -27.75 and pool -13.83 (-sp -13.86) to -p +0.22 and unpartitioned CAT +0.31. Adverse path 16S + 336745 (via2027792) moves from isolated LSU -22.92 and pool -9.30 (-sp -9.34) to -p +2.52 and unpartitioned CAT +2.46, while blinded Hod_HC1 hits its exact archaeal edge (-157.2 RY LSU; B = 0.00).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "x11-eukaryote-stem-hero.png": "0bbe93aab460eea8dbadde24ab996299cc49380630e81133924f0a196cc0ec26"
+  },
+  "inputs": {
+    "candidate_junction_hypotheses.tsv": "631b2cf47d2e51aa1795fcc07631c2631c7bda2b29fbeac4187c73ea6bf835f5",
+    "circ80_three_bioproject_contigs.tsv": "03dd4f40557703fc994bdf8eab14d3870ab5d39db1db2c7c613efe9362c3a724",
+    "j1a_j1b_overlap_audit.tsv": "7f5a1c49d903abd76ac3ad4bb9dc43d57ef2aead8f778d55f2eba88a0c421866",
+    "pilot_junctions_reconciled.tsv": "4f22778110be987ece15cfa767aba54207c262c0181d7819386f78ced2d590d7",
+    "switch_3002330_competition_ledger.tsv": "b5561b013b172e5208412a47fd6f5713e022ecf8b50f3bbddc0ef133932a233c",
+    "fits.tsv": "151a8bc5667cbfbc97aaf0f3d0cc4f280cf10bfbf54e42fa76b496b43dcca1f2",
+    "cat_vs_pool_336745_diagnosis.tsv": "6c4df69fb39725a14ce2c458481457a4d52badb58b02eba2c61f95fc62a31eef",
+    "controls.tsv": "8076ed6fadf7dc708cffde138384a5dc9f800bb7ee1e5c18184f6b7f08a937ba",
+    "loci.tsv": "ad3319127c43bfdc6bad8e56b4f7d241934ad14e699a53e9990de1a784465b4f"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

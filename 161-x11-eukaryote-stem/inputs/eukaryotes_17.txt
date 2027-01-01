@@ -1,0 +1,17 @@
+Euk_Acanthamoeba
+Euk_Dictyostelium
+Euk_Vermamoeba
+Euk_Salpingoeca
+Euk_Saccharomyces
+Euk_Caenorhabditis
+Euk_Drosophila
+Euk_Homo
+Euk_Arabidopsis
+Euk_Oryza
+Euk_Phytophthora
+Euk_Plasmodium
+Euk_Skeletonema
+Euk_Tetrahymena
+Euk_Naegleria
+Euk_Giardia
+Euk_Trichomonas

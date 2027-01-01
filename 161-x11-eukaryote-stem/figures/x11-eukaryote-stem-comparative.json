@@ -1,0 +1,33 @@
+{
+  "title": "Partition choice, core leverage, donor MAGs, and model-conditional bounds",
+  "alt": "Four-panel dark-plate chart separating Tier 1 audits (Panels A to C) from Tier 2 model-conditional runs (Panel D) for Conjecture 161 proxies. Panel A tracks Shared pool, upstream -sp, -p/-spp, -q, and Unpartitioned CAT: 16S+336745 via1212877 (-13.83 to +0.31), via2027792 (-9.30 to +2.46), and 16S+297515 RY R5 (+4.37 to +8.34 to -3.28); all 27 proteins place 26 archaeal, 1 crown, 0 stem. Panel B plots HK LOCO adjusted rho (2,303 screened, 492 removed, 1,811 retained; Sec61 flipping to -0.210), dual nulls, and Shenzhen envelopes (206/21/228 subsets; 4/5 triplets). Panel C separates 12 proteins on 8 MAGs (6 overlap) from 302 query best-hit rows (284 distinct DNA contig IDs; 226 in 1,811) and common18 conflicts. Panel D splits 10 empirical quartet-masking-bounds (QMB) (5+5), 7 uniform (2+5 conf), 1 K80 bound, and 34 sequence-audit inputs (10 supported, 13 gap-sensitive, 8 partial, 3 unresolved).",
+  "caption": "Tier 1 primary-data audits (Panels A to C) explicitly separated from Tier 2 model-conditional workflow runs (Panel D; 79 runs = 76 unique inputs + 3 byte-identical Euk_Homo replays). Panel A tracks the model sequence from recomputed Shared pool through reported upstream partition summaries (-sp, -p/-spp, -q, marked with open symbols and asterisks) to recomputed Unpartitioned CAT across 16S + 336745 and 16S + 297515 RY R5 without isolating a single biological cause. On 16S + 336745 via1212877, D_A shifts from -13.83 (shared pool) and -13.86 (-sp) to +0.22 (-p), +0.36 (-q), and a narrow +0.31 stem margin under Unpartitioned CAT; via2027792 shifts from -9.30 to +2.46, while 16S + 297515 RY R5 reverses from +8.34 (-spp) to -3.28 (Unpartitioned CAT). All 27/27 proxy candidate protein fragments across 8 families (STT3 and V-ATPase c absent) unanimously place 26 archaeal, 1 crown (RPS3_1096128), and 0 stem across LG+F+G4 Hod, LG+F+R4 Hod, and LG+F+G4 Heim-sister regimes. Panel B aligns Hong Kong 6-core leave-one-core-out adjusted rank ranges after exact orthology screening (2,303 screened, 492 removed, 1,811 retained): 23S-297515 (+0.975) shows strong covariation across sampled slices, whereas clean archaea (+0.372) trails bacteria (+0.518) and Sec61_2534730 (+0.221) flips to -0.210 on bare core B2. Clean dual null reselection under FASTQ cores places observed HK panels inside the null (Rule A top-15: raw 9/12, adj 5/12; Rule B >= 0.70, n = 13: raw 6/10, adj 7/10, 2 empty NA). Shenzhen n = 24 cohorts separate field9 and micro15 from Simpson-pooled all24 (-0.045); head-to-head vs bacteria, clean top-15 scores 206 higher, 21 tied, and 228 lower across 455 subsets and 4 higher vs 1 lower across 5 intact triplets. Panel C separates 302 query-level best-hit rows covering 284 distinct best DNA contig IDs (18 repeated twice; 24 full-query, 141 under 50%; 226 joining the 1,811 clean panel vs 236 excluding 66 STT3). Separately, 12 candidate proteins map to 8 non-X11 archaeal MAGs (14 rows, 90.1 to 100%, 6 overlapping the 302 DNA rows, 2 MAG-linked STT3 outside 1,811), alongside 2 trace 297515_core DNA detections. Panel C also separates 3 common18 pooled RNA-DNA correlations from 1 DNA diazotroph habitat ratio (1.37x vs 0.79x) as archive label conflicts pending the original sample sheet. Panel D summarizes all 79 Tier 2 runs strictly under declared models, splitting 10 empirical quartet-masking-bounds (QMB) runs (5 unique + 5 ambiguous), 7 uniform-default runs (2 unique + 5 masking_conflict in coral hatching across 7/7 pairs), and 1 separate K80 threshold_bound. There are 0 CAT masking runs in the 18-row table (297515 and 262796 alone). For phylo.sequence.audit, 34 distinct inputs split into 10 supported, 13 gap-sensitive, 8 partial, and 3 unresolved (plus 3 Euk_Homo replays), alongside 2 zero-cell no-op masks, 11/11 alignment-uniform abstentions, and exact 103-edge quartet compatibility scopes.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "x11-eukaryote-stem-comparative.png": "652a7908dbf043a8bb2d4f4c20275d6ae40ea94694834b32cffc871991f6b9ef"
+  },
+  "inputs": {
+    "cat_vs_pool_336745_diagnosis.tsv": "6c4df69fb39725a14ce2c458481457a4d52badb58b02eba2c61f95fc62a31eef",
+    "protein_placements.tsv": "bdc6593c75eab3414f02bccdb0ac69ead41c6770635621880ccdeebf659eded7",
+    "hk23_loco_adjusted_sensitivity.tsv": "9a4e81b3c9b6183ba5b7b1411a04a0b7b6dd915801afa4dab50ca7b2a09e8629",
+    "hk23_null_reselection_dual_rules.tsv": "46603c7c66a0ce43b94ee72b988abb7e1fd07a6ea113716421ac5eec39d8e65b",
+    "orthology_purge_breakdown.tsv": "e925a7e9eb3f9a35a588ac847dd142800f51223ee51947e25b91ac057d1fc090",
+    "shenzhen24_clean_protein_and_rrna_sensitivity.tsv": "8f7b33eac103bb279e8ee571a0c2b92b89fa51fd7dfd264f5f66403977861b43",
+    "mag_12hits_provenance.tsv": "76c04658c7ce8115b846ff65291fa1f8b6f5dfe866e3d80000551d079961002e",
+    "dna_provenance_competing_donors.tsv": "10e180fe31c35bf858104c4fd431e4df25721626d8d0a02d0cf8f1e3cd3653d2",
+    "hk23_sz24_clean_selection_matrix.tsv": "4b94fd67f7ffb24f9775ad2becd5bc8d3e528a3bc9392548c0e9d1acac83c58d",
+    "hk23_rna_dna_enrichment_summary.tsv": "d12b051c01ec9ec8cd58a41c3510ebe5ac250b70aec1ce227ba2f3244cbbf3fe",
+    "hk_dna_rna_common_support_summary.tsv": "beb39bed57b7ed5ae4d22ca8f94c5e02f3d08fabe687c827c3db44d79799e94e",
+    "hong_kong_24slice_reconciliation.tsv": "255a41171d21e67dcbe27e08b705b2a07f82118a393245105461b968cdd40ee7",
+    "tier2_workflow_summary.tsv": "5c7f4f44467b960081f359eec63a874a33d380290459f15693861b4d106ffb8a",
+    "tier2_masking_inputs_reconciliation.tsv": "f0749ae51e9d176c443fbf7478583f98ce560973f4b67a928393304a60beaca7",
+    "quartet_edge_compatibility.tsv": "542d256fc3f2cafe436157c159abb12a3ce20f250ab79b3d599e2eae69992df7"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}
