@@ -1,0 +1,13 @@
+scan	scan_uid	model	extension_seq	predicted_increment_Da	obs_minus_theory_Da	long_fixed_error_ppm	approx_symmetric_free_threshold_ppm	b6_theory_mz	b6_obs_mz	b6_ppm_error_6ppm	b6_has_m_plus_1_6ppm	mono_score_6ppm	paired_score_6ppm	paired_labels_6ppm
+bio2_tech1_scan1376	Ecoli_FAIMS_AC_bio2_tech1_scan1376	PKTAMA	PKTAMA	599.310118	16.030589	2906.512	1534.816	600.317394			0	26	16	b11,y15,y17,y18,y20,y22,y29,y31,y32,y33,y36,y40,y42,y43,y7,y9
+bio2_tech1_scan1376	Ecoli_FAIMS_AC_bio2_tech1_scan1376	P_MetOx	PKTAMA	615.305032	0.035675	5.692	3.416	616.312309			0	26	15	y15,y17,y18,y20,y22,y29,y31,y32,y33,y36,y40,y42,y43,y7,y9
+bio2_tech1_scan1376	Ecoli_FAIMS_AC_bio2_tech1_scan1376	LKTAMA	LKTAMA	615.341418	-0.000711	-0.888	0.068	616.348694	616.345947	-4.457	0	31	16	b22,y15,y17,y18,y20,y22,y29,y31,y32,y33,y36,y40,y42,y43,y7,y9
+bio2_tech1_scan1376	Ecoli_FAIMS_AC_bio2_tech1_scan1376	PKTAFA	PKTAFA	615.338047	0.00266	-0.279	0.255	616.345323	616.345947	1.012	1	26	14	b22,b6,y15,y17,y18,y20,y22,y29,y31,y32,y33,y36,y7,y9
+bio2_tech1_scan1377	Ecoli_FAIMS_AC_bio2_tech1_scan1377	PKTAMA	PKTAMA	599.310118	16.030589	2906.512	1534.816	600.317394			0	13	8	y18,y19,y22,y29,y30,y31,y32,y7
+bio2_tech1_scan1377	Ecoli_FAIMS_AC_bio2_tech1_scan1377	P_MetOx	PKTAMA	615.305032	0.035675	5.692	3.416	616.312309			0	16	9	b15,y18,y19,y22,y29,y30,y31,y32,y7
+bio2_tech1_scan1377	Ecoli_FAIMS_AC_bio2_tech1_scan1377	LKTAMA	LKTAMA	615.341418	-0.000711	-0.888	0.068	616.348694	616.348572	-0.199	1	17	9	b6,y18,y19,y22,y29,y30,y31,y32,y7
+bio2_tech1_scan1377	Ecoli_FAIMS_AC_bio2_tech1_scan1377	PKTAFA	PKTAFA	615.338047	0.00266	-0.279	0.255	616.345323	616.348572	5.270	1	17	9	b6,y18,y19,y22,y29,y30,y31,y32,y7
+bio3_tech1_scan1389	Ecoli_FAIMS_AC_bio3_tech1_scan1389	PKTAMA	PKTAMA	599.310118	16.030589	2906.512	1534.816	600.317394			0	21	13	y18,y19,y22,y29,y30,y31,y32,y33,y36,y38,y40,y42,y7
+bio3_tech1_scan1389	Ecoli_FAIMS_AC_bio3_tech1_scan1389	P_MetOx	PKTAMA	615.305032	0.035675	5.692	3.416	616.312309			0	18	12	y18,y19,y22,y29,y30,y31,y32,y33,y36,y38,y42,y7
+bio3_tech1_scan1389	Ecoli_FAIMS_AC_bio3_tech1_scan1389	LKTAMA	LKTAMA	615.341418	-0.000711	-0.888	0.068	616.348694	616.347961	-1.189	1	22	14	b6,y18,y19,y22,y29,y30,y31,y32,y33,y36,y38,y40,y42,y7
+bio3_tech1_scan1389	Ecoli_FAIMS_AC_bio3_tech1_scan1389	PKTAFA	PKTAFA	615.338047	0.00266	-0.279	0.255	616.345323	616.347961	4.280	1	21	12	b6,y18,y19,y22,y29,y30,y31,y32,y33,y36,y38,y7

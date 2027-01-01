@@ -1,0 +1,29 @@
+{
+  "title": "Chromatographic apex order, diagnostic ion matrix, four 44-mer models, and intact localization bounds",
+  "alt": "Four-panel dark-plate diagnostic figure for Claude Conjecture 163. Panel A plots 9 same-charge n=3 minus n=4 M0 apex deltas in 6/8 Abele runs (5 earlier -2.82 to -0.43 s, 3 later +0.70 to +2.00 s, 1 tied); 10 ppm two-cut bars show KP 794 25 vs 24 (21 vs 20 at 5 ppm, 25 vs 24 at 10-20 ppm; B2-b2 601.3666, rank 114/136, 0 M+1) and KP 797 12 vs 12 (ties 5-20 ppm). Panel B maps 11 short scans (M at 8 ppm, M+1 at 6/8 ppm): y1 3+ below 400 m/z, y2 3+ (3/11 at 6, 4/11 at 8), y4 3+ (5/11, 4/4 cultures), y4 2+ (8/11 open M-only, 0 M+1; bio3_tech1 715 5+ ladder, bio2_tech1 716 singlet), b37 9+ (8/11, bio4_tech2 716 M-1 below M). Panel C orders 1376/1377/1389 across 4 models (I/L-KTAMA 16/9/14 vs PKTAFA 14/9/12; purities 72.5%, 45.2%, 75.8%). Panel D plots intact bounds for 14 scans (1376 b43 singlet 223; open-site veto 1/11 short, 0/3 long).",
+  "caption": "A. Nine Abele apex pairs (5 earlier, 3 later, 1 tied) and 10 ppm two-cut bars (KP 794: 21 vs 20 at 5 ppm, 25 vs 24 at 10–20 ppm; KP 797 ties 5–20 ppm). B. Eleven short scans (M 8 ppm, M+1 6/8 ppm; y4 2+ open, 0 M+1). C. 44-mer models (1376/1377/1389). D. Intact 14-scan bounds.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "ygib-tail-mass-audit-comparative.png": "3b059463041bac52d13dd8154206e093cc866569689f5820924705a92ba79f53"
+  },
+  "inputs": {
+    "native_xic_within_run_apex_pairs.tsv": "db58a467e3aa646b8d4f5c74e8c76410c347f7ee1d6e33ba600c75391e75827d",
+    "native_symmetric_twocut_sensitivity.tsv": "0439ca6210c38d62f10952aab5c12f35f92b939e98810b56b8a4935d0b546c16",
+    "native_symmetric_twocut_differences.tsv": "db019a67972328a9c1dae42926982e7510f16a3db7c81af59f08ded7acf7c5c2",
+    "kline_diagnostic_ions_audit.tsv": "d89da373cc8191ab282f5c73f7d225e851608085eb86f054f43bf003536c31c9",
+    "kline_isolation_and_near726_audit.tsv": "38e7fd9d5afc053c8b930c9ad88d6e1706a09de87cc2cd633e18094286cb2301",
+    "long_form_extension_comparison.tsv": "0fce1b53dd51dc1c39dcdacbf77a7d807112eafa5cbe25a150768e770e98f45d",
+    "kline_ms1_calibrants_412.tsv": "0f02adb27ae4e0c64f7bfc91f6bfe21503bcf32b03808fb7f9ec449e59bc1127",
+    "kline_48file_manifest_and_audit_strata.tsv": "abd882c5a5f79c021695ca3bec4c56e3d33657f14d2d655ba8fb6662b4ea0afc",
+    "kline_recovered_ygib_scans_master.tsv": "2ab648fb013df9ecd34f17d70622c41e90427f51093d74afd6980d1a2d7ba191",
+    "proteoform_localization_bounds.tsv": "db4042b2d32d274102aa7ad738964d68c20ddf458b311775fd9850534722eb08",
+    "kline_open_site_competition.tsv": "455086355e809cb5e2912d6c95960583700c774109bff0097c9c9ab956701455"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

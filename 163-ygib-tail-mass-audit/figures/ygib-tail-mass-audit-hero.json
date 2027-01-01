@@ -1,0 +1,27 @@
+{
+  "title": "One YgiB mass survives a four-culture isotope check; two repeat models fit key spectra",
+  "alt": "Three-panel dark-plate figure for Claude Conjecture 163. Panel A compares scan 720 centroids across 11 recovered Kline short-form spectra around y4 3+ at 0.000 Da (484.3089 to 484.6433 m/z, delta 0.3344, empty midpoint, interval -0.0077 to +0.0031 Da, max 5/11, sole 4/4-culture survivor) against displaced intervals (max 8, 6; point checks +5.380 Da 8/11 to 0 via 486.2706 6+ midpoint and +5.885 Da 6/11 to 0 at 5, 6, 8 ppm; at most 2 scans/2 cultures near +5.378 Da, failing 4/4). Panel B contrasts repeat-2 swaps (0101010 vs 0100110; +10 for 781) in E. cloacae 780 (2/8 block, 3/35 all at 10 ppm, 6 at 5) and 781 (2/16, 2/126, 4/12 at 5; 0 B2 in 24/25, 2-cut tie holds). Panel C plots 6 ppm deletion margins for 14 scans: 11 wins (2, 3, 4, 9, 10, 10, 11, 11, 12, 16, 16; 9 >=3, 8 >=8; 1389 ties on 2, 720 leads 35-19) and 3 non-wins (1377, 710, 716).",
+  "caption": "A. Across 11 recovered Kline short-form spectra, only the 0.000 Da interval (max 5/11) keeps 4/4 cultures post-check; point checks +5.380 Da (8/11) and +5.885 Da (6/11) drop to 0 via 6+ midpoints. B. Repeat-2 oxygen swaps tie E. cloacae 780 and 781. C. 11 of 14 scans lead six-frame search by 2 to 16 peaks.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "ygib-tail-mass-audit-hero.png": "4851a3e066cedef271f9207bb4926876ad4bb9652a59f52d8f9bc5a69d8ad8fb"
+  },
+  "inputs": {
+    "kline_14_recovered_native_spectra.json": "f0ec22d5d61a4603a74cd2a118efe9d7fb6649d2dc7c611d9d25d7138f5563ba",
+    "pinned_constants_and_sequences.json": "09b47c9bd2b57d05bad25ed6818b067e0097c484b595c262118a8e778ff24847",
+    "continuous_offset_charge_control.tsv": "6d93ebfe2e4297f44c45b6cc4ea089d9f3043d6576fbcea0906755bb03501283",
+    "continuous_offset_scan_profiles.tsv": "2db59c44cea3c91a99d67467ee316b920c9da8487176604464a992694c53ecd9",
+    "native_ec780_781_splits.tsv": "2815f628630e920f2e3c2861d39dad6f7cce22de74225cfcfaff028b80865ba2",
+    "native_b2_all25_scans.tsv": "88b55e3a678774a411ba55ed19cccb0ac65ccfe16ed97bd76506df2fb318291f",
+    "native_symmetric_twocut_sensitivity.tsv": "0439ca6210c38d62f10952aab5c12f35f92b939e98810b56b8a4935d0b546c16",
+    "sixframe_deletion_robustness_6ppm.tsv": "44a04bb1f527826dd7e78613f9e6e3337c29650b45450b62194271d34a1a0442",
+    "kline_recovered_ygib_scans_master.tsv": "2ab648fb013df9ecd34f17d70622c41e90427f51093d74afd6980d1a2d7ba191"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,3 @@
+break	b_len	y_len	b_theory	b_obs	b_ppm	b_int	b_rank	b_rel_pct	b_sn	b_M1_iso	y_theory	y_obs	y_ppm	y_int	y_rank	y_rel_pct	y_sn	y_M1_iso	y_M2_iso	y_M3_iso	reconstructed_add_Da	diff_from_4repeat_Da
+SM/GG	2	2	219.079790	219.079849	+0.272	76777.80	14	4.297	6.46	none	411.618607	411.618622	+0.036	1786983.62	1	100.000	150.39	411.952911(-0.4ppm,int=1006685)	412.286987(-1.3ppm,int=198148)	412.621948(-0.1ppm,int=13005)	1099.780604	+0.000104
+SMG/G	3	1	276.101253	276.101593	+1.230	8698.31	84	0.487	0.73	none	392.611452	392.611481	+0.072	173567.67	6	9.713	14.61	392.945801(-0.3ppm,int=88826)	393.281677(+3.3ppm,int=22946)	none	1099.780924	+0.000425

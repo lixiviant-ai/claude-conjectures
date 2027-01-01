@@ -1,7 +1,7 @@
 {
   "schema": "lixiviant.claude-conjectures.leaderboard.v1",
-  "updated_utc": "2027-01-01T14:55:21Z",
-  "audited_count": 10,
+  "updated_utc": "2027-01-01T19:45:00Z",
+  "audited_count": 11,
   "entries": [
     {
       "conjecture_id": 289,
@@ -428,6 +428,36 @@
         "10.6084/m9.figshare.30329509.v1"
       ],
       "audited_date": "2026-12-31"
+    },
+    {
+      "conjecture_id": 163,
+      "folder": "163-ygib-tail-mass-audit",
+      "title": "Bacterial spermidine-peptide ligases (YgiC) modifying neighboring Gly/Ser protein tails (YgiB)",
+      "catalog_url": "https://conjectures.claude.com/genome-gazing/163",
+      "verdict": "DATA_SUPPORTS_WITH_BOUNDS",
+      "headline_finding": "Scoped dual verdicts cleanly separated: primary Claude Conjecture #163 (c/163/v2/page.json, v2 released 2026-12-17T16:20:36Z) locks DATA_SUPPORTS_WITH_BOUNDS strictly for the tail-mass and regional-localization evidence (S220 to G223 in E. coli, not established at G223, no y1 pair in range; original 11/13, long-form origin, pre-ionization n=3, YgiC catalysis, alternating chemistry, length control, and >30 strains stay unresolved or outside scope). Separately, independent 2000to20000/Problems@b2fe57ad locks ALTERNATIVE_EXPLAINS_DATA qualified strictly as identical matched masses for two formal oxygen allocations, EC 780/781, specified cuts (never attributed to Anthropic). In an exploratory continuous -30 to +30 Da four-culture charge check across the 11 recovered Kline short-form spectra, nearby intervals reach maxima of 8 and 6 matches before checking intermediate peaks, yet +5.380 Da (8/11, scan 720 6+ midpoint 486.270630) and +5.885 Da (6/11; 6 raw from +5.880113 to +5.889906 Da vs 5 dropping to 0 at +5.880 Da) fail completely and at most 2 cultures pass elsewhere in the first displaced interval (e.g. +5.378 Da); only -0.007699488 to +0.003143828 Da (max 5/11 scans; 4 or 5 scans across 4/4 cultures) retains 4-culture support at 5, 6, and 8 ppm (supplementary GG uses separate lower cutoffs of >= 3 scans/2 cultures at 5-6 ppm and >= 4 scans/3 cultures at 8 ppm; no global FDR or chemical uniqueness). All 588 rebuilt Ledger 1 and Ledger 2 graphs plus 70 primary 6 ppm Konig bounds match native peaks with 0 discrepancies across 3 circular RefSeq genomes: ATCC GCF_012974805.1 multi-k wins 11/14 (9/11 short, 2/3 long) with sharp per-spectrum deletion margins 2, 3, 4, 9, 10, 10, 11, 11, 12, 16, 16 across 14 deletion rows, including 11 exact tie sets and three baseline non-wins (9 survive any 3 deletions, 8 survive any 8; exact m-deletion ties exported incl. bio3_tech1 1389 indices 319 and 56 and bio1_tech1 720 16-peak tie), while one-sided YgiB isotope penalties leave conditional lower bounds 14, 13, 13, and 10 of 14 at 5, 6, 10, and 15 ppm pending release of maximizing isotope rival sequences. Across 8 native Abele MSV000096603 .mzML runs (562,935 MS2, 25/25 0.0 ppm parity), identical oxygen-mask counts incl. reference are EC 780 2/8 block (6, 3, 2 of 35 all) and EC 781 4 and 2 of 16 block (12 and 2 of 126 all) across primary 1+/2+ charges, 4 neutral losses, and 1 water addition (0 intact B2 in 24/25 scans). Symmetric two-cut checks remove KP 797's sole exclusive peak (632.481079 = A3 - B1; KP 797 ties 10-10, 12-12, 13-13, and 13-13 across 5, 10, 15, and 20 ppm), preserve EC 780/781 ties, and give KP 794 (terminal Gly of SMGG) one weak reference peak (126, B2-b2 1+, rank 114/136, 0.510x median, 0 M+1; 21 vs 20 at 5 ppm and 25 vs 24 at 10, 15, and 20 ppm as conditional mass arithmetic). Nine within-run Abele apex pairs split 5 earlier, 3 later (+0.70446, +1.99728, +0.89754 s), and 1 tied (0 s), with KP 38-SPD 2+ spanning 46 common scans (0.903 to 0.405, 12.012x over 707 to 769, 16/33 rising); data challenge simple proportional coelution while source contributions, preparation effects, and biological origin remain unresolved. Among the 15 fully searched Kline runs (12/12 FAIMS_AC + 1/12 in each of the other 3 strata), 14 scans equal 12 run-by-form combinations in 10 injections across 4 cultures with 18/18 reconciled K-12 to ATCC 25922 marker calls (rplX A75T +30.011, rplY I40V/A52V/Q87L -0.959, ygaV A19S/D63G/P98L -25.979 Da). On the bio2 MS1 increment (615.340707 Da) and 412 exported calibrants (bio2 n=99 median +0.8370 ppm), both [I/L]KTAMA (-0.888 ppm) and PKTAFA (M184F, -0.279 ppm) fit anchors and 3/3 b6 peaks at 6 ppm, with differential y40/y42/y43 favoring [I/L]KTAMA 16-14, 9-9, and 14-12 across purities 72.52%, 45.15%, and 75.84% (4-culture MS1 upstream; no reference error attributed to Anthropic). In Kline scans, y1 3+ (392.61145 m/z) sits below the 400 m/z floor (unobservable), y1 1+/2+ are 0/14 at 8 ppm, y2 3+ is near noise (3/11 at 6 ppm, 4/11 at 8 ppm), bio2_tech1 716 y4 2+ is an unvalidated singlet (5+ ladder in bio3_tech1 715), b37 9+ occurs in 8/11 at 6 ppm (bio4_tech2 716 M-1 < M), and open-site M-1 vetoing leaves 1/11 short (bio3_tech3 710 b36 8+, intact 216-221, 21 vs 20) and 0/3 long non-terminal leads. Conditional 1,020-run Abele bookkeeping gives 318 - q + 1[q > 0] = 296 (q = 23 controls, 295 non-QC, omitting 14 of 309). Separated Tier 2 bounds cover 43 local CLI replays of proteomics.proteoform-localization.v1 (topdown_peaks; 3 single-run kit_6site_control + 20 two-partition full_length_union [40 runs] across all 14 scans incl. bio2_tech1 1377 intact 217-223, not hosted HTTP), backed by 445-row localization_label_provenance.tsv.",
+      "what_settles_it": "Three targeted computational and bench tests decide what public spectra leave open: (1) release the original 13 scan IDs, winner labels, and scoring rule for same-rule six-frame evaluation (3 non-wins in a fixed 13 or 4 in a 14-scan superset would overturn 11 of 13; prioritizing bio2_tech1 1377, bio2_tech1 716, bio2_tech2 710, and bio3_tech1 1389); (2) test long-form models on an untouched dataset plus Sanger-sequence ygiB codon 180 (CCG vs CTG) in Kline's ATCC 25922 stock and assay a delta-aat knockout; and (3) test delta-ygiC and catalytically dead ygiC mutants in ATCC 25922 acetate cultures with subcellular fractionation alongside targeted MS3 synthetic SMGG-spermidine-malate standards (monitoring B2 ions 819.439 / 632.482 vs 803.444 / 648.477) and mild non-TFA lysis LC-MS with matched coelution controls.",
+      "lixiviant_workflows": [
+        "proteomics.proteoform-localization.v1"
+      ],
+      "workflow_doc_urls": [
+        "https://lixiviant.ai/docs/modules/proteomics/proteoform-localization/"
+      ],
+      "canonical_article_url": "https://lixiviant.ai/analyses/ygib-tail-mass-audit/",
+      "verifier_script": "163-ygib-tail-mass-audit/verify_conjecture_163.py",
+      "verifier_runtime_s": 2.3,
+      "accessions": [
+        "MSV000091610",
+        "MSV000096603",
+        "PXD058650",
+        "GCF_012974805.1",
+        "GCF_000743255.1",
+        "GCF_000005845.2",
+        "NZ_CP037449.1",
+        "NC_000913.3",
+        "P0ADT2"
+      ],
+      "audited_date": "2027-01-01"
     }
   ]
 }

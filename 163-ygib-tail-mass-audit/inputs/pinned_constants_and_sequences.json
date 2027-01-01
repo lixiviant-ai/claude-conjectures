@@ -1,0 +1,114 @@
+{
+  "atomic_masses_da": {
+    "H": "1.00782503223",
+    "N": "14.00307400443",
+    "O": "15.99491461957",
+    "proton": "1.00727646662",
+    "c13_isotope_step": "1.00335483507"
+  },
+  "amino_acid_masses_da": {
+    "G": "11404292747/200000000",
+    "A": "14207422761/200000000",
+    "S": "17406405687/200000000",
+    "P": "776422111/8000000",
+    "V": "19813682789/200000000",
+    "T": "20209535701/200000000",
+    "C": "20601836901/200000000",
+    "I": "22616812803/200000000",
+    "L": "22616812803/200000000",
+    "N": "11404292747/100000000",
+    "D": "23005388613/200000000",
+    "Q": "6402928877/50000000",
+    "K": "25618992603/200000000",
+    "E": "25808518627/200000000",
+    "M": "26208096929/200000000",
+    "H": "219294259/1600000",
+    "F": "29413682789/200000000",
+    "R": "3122022221/20000000",
+    "Y": "6522533143/40000000",
+    "W": "9303965649/50000000"
+  },
+  "polymer_model_formulas": {
+    "spermidine_S": "C7H19N3",
+    "repeat_unit_R": "C11H21N3O3",
+    "cap_S_minus_H2O": "C7H17N3-O",
+    "spermidine_mass_da": "145.157897626",
+    "repeat_mass_da": "243.158291549",
+    "cap_mass_da": "127.147332942",
+    "shift_3rep_da": "856.622207588",
+    "shift_4rep_da": "1099.780499137"
+  },
+  "ygib_sequences": {
+    "uniprot_accession": "P0ADT2",
+    "refseq_atcc25922_protein": "WP_000831543.1",
+    "refseq_k12_protein": "NP_417509.3",
+    "full_length_aa": 223,
+    "codon_180_reference": "CCG (Pro)",
+    "tryptic_tail_smgg": "SMGG",
+    "c_terminal_38mer": "PKPATTTTVTRGGFGESVAKQSTMQRSATGTSSRSMGG",
+    "n_term_extension_reference_pktama": "PKTAMA",
+    "n_term_extension_observed_ilktama": "LKTAMA",
+    "c_terminal_44mer_reference_pktama": "PKTAMAPKPATTTTVTRGGFGESVAKQSTMQRSATGTSSRSMGG",
+    "c_terminal_44mer_observed_ilktama": "LKTAMAPKPATTTTVTRGGFGESVAKQSTMQRSATGTSSRSMGG"
+  },
+  "paired_38_44_calibration": {
+    "calibration_controls": {
+      "n_k0_controls": 412,
+      "median_ppm": 0.456,
+      "q05_ppm": -0.9973,
+      "q95_ppm": 1.6957,
+      "min_ppm": -1.961,
+      "max_ppm": 4.113,
+      "sign_convention": "(obs_neutral_mass_minus_theory_neutral_mass)/theory_neutral_mass*1e6",
+      "selection_rule": "kind=control;iso_k=0;by_iso_10ppm>=25;seq_len<=105",
+      "bio2_tech1_run_local": {
+        "n_k0_controls": 99,
+        "median_ppm": 0.837,
+        "q05_ppm": -0.7114,
+        "q95_ppm": 1.7389,
+        "min_ppm": -1.268,
+        "max_ppm": 3.908
+      }
+    },
+    "bio2_same_run_ms1_anchors": {
+      "ms1_scan_38mer": 713,
+      "z_38mer": 9,
+      "obs_mz_38mer": "547.07898",
+      "ms1_scan_44mer": 1373,
+      "z_44mer": 11,
+      "obs_mz_44mer": "503.73328"
+    },
+    "calibration_windows_ppm": [
+      {
+        "label": "tight_emp_[-3.0,+1.5]ppm",
+        "eps_lo_ppm": "-3.0",
+        "eps_hi_ppm": "1.5"
+      },
+      {
+        "label": "conservative_[-4.0,+2.5]ppm",
+        "eps_lo_ppm": "-4.0",
+        "eps_hi_ppm": "2.5"
+      },
+      {
+        "label": "wide_[-5.0,+5.0]ppm",
+        "eps_lo_ppm": "-5.0",
+        "eps_hi_ppm": "5.0"
+      },
+      {
+        "label": "all4_q05_q95_[-0.9973,+1.6957]ppm",
+        "eps_lo_ppm": "-0.9973",
+        "eps_hi_ppm": "1.6957"
+      },
+      {
+        "label": "bio2_local_q05_q95_[-0.7114,+1.7389]ppm",
+        "eps_lo_ppm": "-0.7114",
+        "eps_hi_ppm": "1.7389"
+      },
+      {
+        "label": "bio2_local_minmax_[-1.2680,+3.9080]ppm",
+        "eps_lo_ppm": "-1.2680",
+        "eps_hi_ppm": "3.9080"
+      }
+    ]
+  }
+}

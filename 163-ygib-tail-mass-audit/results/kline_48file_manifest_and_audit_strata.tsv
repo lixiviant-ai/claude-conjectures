@@ -1,0 +1,49 @@
+raw_file	massive_ftps_path	size_bytes	faims_mode	medium	bio_rep	tech_rep	audit_status	sha256	ms2_scans_total	ygib_38mer_scans	ygib_44mer_lktama_scans	recovered_scan_ids
+Ecoli_FAIMS_AC_bio1_tech1.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio1_tech1.raw	2191668543	FAIMS	AC	bio1	tech1	scanned_full	0b9b6ca58af16428df8e6b8b17d21ceccd444717145b96a4863f740886f72b43	11265	1	0	720
+Ecoli_FAIMS_AC_bio1_tech2.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio1_tech2.raw	2193250623	FAIMS	AC	bio1	tech2	scanned_full	d380b6ae965d1524e3451df99b11ef4b2714ea261da73a8d125238b85da5e4ee	11241	0	0	
+Ecoli_FAIMS_AC_bio1_tech3.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio1_tech3.raw	2177979603	FAIMS	AC	bio1	tech3	scanned_full	3a33568f4f3af3d41137f32cfc708d97720d004e62561c511051acf6e50b6707	11071	0	0	
+Ecoli_FAIMS_AC_bio2_tech1.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio2_tech1.raw	2252992748	FAIMS	AC	bio2	tech1	scanned_full	42dcbfc24f1948919250f7bdb9b22ab03987e88000c3d91c73a181bf0ebdcc7d	11705	1	2	716,1376,1377
+Ecoli_FAIMS_AC_bio2_tech2.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio2_tech2.raw	2193125036	FAIMS	AC	bio2	tech2	scanned_full	1db8d697aa33f1418fc7ab5bef88ff747ebdf35e29d1cbd993a71fb398027aec	11166	2	0	709,710
+Ecoli_FAIMS_AC_bio2_tech3.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio2_tech3.raw	2153071934	FAIMS	AC	bio2	tech3	scanned_full	894db152934ddbe2456f7436c8f1c3acf1d1ea1419faaa8338febda9737e360d	10948	1	0	708
+Ecoli_FAIMS_AC_bio3_tech1.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio3_tech1.raw	2250345218	FAIMS	AC	bio3	tech1	scanned_full	19a9d38566297059920d5f4b32f7b91eb31a39b24ea67d1abb81cf356f8eaa49	11719	1	1	715,1389
+Ecoli_FAIMS_AC_bio3_tech2.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio3_tech2.raw	2131609376	FAIMS	AC	bio3	tech2	scanned_full	e6b3d7ab04a80ac7e16c19e6f5b3cb6712cd336d895af67c03ea6e417ab30024	10885	1	0	724
+Ecoli_FAIMS_AC_bio3_tech3.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio3_tech3.raw	2125848007	FAIMS	AC	bio3	tech3	scanned_full	809bb9eec3cd1df9e34c2b7bac8deaacc4675cb935e0df32b77e80afe0f949ec	10748	1	0	710
+Ecoli_FAIMS_AC_bio4_tech1.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio4_tech1.raw	2262153221	FAIMS	AC	bio4	tech1	scanned_full	2f6bf51b0f3d6f617fac33f594c197fbb532cdc07773c072c4f4b48eaaf03f57	11589	1	0	727
+Ecoli_FAIMS_AC_bio4_tech2.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio4_tech2.raw	2175262724	FAIMS	AC	bio4	tech2	scanned_full	52e7ae7c3f1b17c631b8bab843a8736c8d2911a49005e28e6f7c6f72e9f16762	11105	1	0	716
+Ecoli_FAIMS_AC_bio4_tech3.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_AC_bio4_tech3.raw	2149941855	FAIMS	AC	bio4	tech3	scanned_full	bf05ad154a4dfa6812bb0418892c971c312f908fc4fbcbe42a8cadae0be80027	10959	1	0	700
+Ecoli_FAIMS_LB_bio1_tech1b.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio1_tech1b.raw	2295297131	FAIMS	LB	bio1	tech1b	scanned_full	175ca4ba5efb84044c86059fb6455b21285eb0fd8ae79ea6db378a5b6ab69e25	11818	0	0	
+Ecoli_FAIMS_LB_bio1_tech2.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio1_tech2.raw	2246850549	FAIMS	LB	bio1	tech2	manifest_only					
+Ecoli_FAIMS_LB_bio1_tech3.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio1_tech3.raw	2210720989	FAIMS	LB	bio1	tech3	manifest_only					
+Ecoli_FAIMS_LB_bio2_tech1.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio2_tech1.raw	2346168691	FAIMS	LB	bio2	tech1	manifest_only					
+Ecoli_FAIMS_LB_bio2_tech2.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio2_tech2.raw	2237396542	FAIMS	LB	bio2	tech2	manifest_only					
+Ecoli_FAIMS_LB_bio2_tech3.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio2_tech3.raw	2180142323	FAIMS	LB	bio2	tech3	manifest_only					
+Ecoli_FAIMS_LB_bio3_tech1.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio3_tech1.raw	2301901484	FAIMS	LB	bio3	tech1	manifest_only					
+Ecoli_FAIMS_LB_bio3_tech2.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio3_tech2.raw	2197765079	FAIMS	LB	bio3	tech2	manifest_only					
+Ecoli_FAIMS_LB_bio3_tech3.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio3_tech3.raw	2164837266	FAIMS	LB	bio3	tech3	manifest_only					
+Ecoli_FAIMS_LB_bio4_tech1.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio4_tech1.raw	2320381353	FAIMS	LB	bio4	tech1	manifest_only					
+Ecoli_FAIMS_LB_bio4_tech2.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio4_tech2.raw	2243871832	FAIMS	LB	bio4	tech2	manifest_only					
+Ecoli_FAIMS_LB_bio4_tech3.raw	/v05/MSV000091610/raw/Ecoli_FAIMS_LB_bio4_tech3.raw	2163168062	FAIMS	LB	bio4	tech3	manifest_only					
+Ecoli_noFAIMS_AC_bio1_tech1.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio1_tech1.raw	2261276794	noFAIMS	AC	bio1	tech1	scanned_full	176b5afa422cd771376916eb27c52957e90ddf7ec522815c4e785a9e5af1e5ee	21559	0	0	
+Ecoli_noFAIMS_AC_bio1_tech2.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio1_tech2.raw	2236548192	noFAIMS	AC	bio1	tech2	manifest_only					
+Ecoli_noFAIMS_AC_bio1_tech3.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio1_tech3.raw	2292712126	noFAIMS	AC	bio1	tech3	manifest_only					
+Ecoli_noFAIMS_AC_bio2_tech1.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio2_tech1.raw	2286081793	noFAIMS	AC	bio2	tech1	manifest_only					
+Ecoli_noFAIMS_AC_bio2_tech2.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio2_tech2.raw	2295301602	noFAIMS	AC	bio2	tech2	manifest_only					
+Ecoli_noFAIMS_AC_bio2_tech3.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio2_tech3.raw	2288830729	noFAIMS	AC	bio2	tech3	manifest_only					
+Ecoli_noFAIMS_AC_bio3_tech1.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio3_tech1.raw	2259041431	noFAIMS	AC	bio3	tech1	manifest_only					
+Ecoli_noFAIMS_AC_bio3_tech2.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio3_tech2.raw	2217943351	noFAIMS	AC	bio3	tech2	manifest_only					
+Ecoli_noFAIMS_AC_bio3_tech3.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio3_tech3.raw	2214141811	noFAIMS	AC	bio3	tech3	manifest_only					
+Ecoli_noFAIMS_AC_bio4_tech1.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio4_tech1.raw	2220372852	noFAIMS	AC	bio4	tech1	manifest_only					
+Ecoli_noFAIMS_AC_bio4_tech2.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio4_tech2.raw	2225441363	noFAIMS	AC	bio4	tech2	manifest_only					
+Ecoli_noFAIMS_AC_bio4_tech3.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_AC_bio4_tech3.raw	2216946115	noFAIMS	AC	bio4	tech3	manifest_only					
+Ecoli_noFAIMS_LB_bio1_tech1.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio1_tech1.raw	2351079097	noFAIMS	LB	bio1	tech1	scanned_full	4de1a3ed55f195e2db00244e22a888226fcdb57fc62c6bf22a22eef048c2dc98	21988	0	0	
+Ecoli_noFAIMS_LB_bio1_tech2.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio1_tech2.raw	2328640836	noFAIMS	LB	bio1	tech2	manifest_only					
+Ecoli_noFAIMS_LB_bio1_tech3.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio1_tech3.raw	2294243722	noFAIMS	LB	bio1	tech3	manifest_only					
+Ecoli_noFAIMS_LB_bio2_tech1.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio2_tech1.raw	2413616732	noFAIMS	LB	bio2	tech1	manifest_only					
+Ecoli_noFAIMS_LB_bio2_tech2.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio2_tech2.raw	2344367965	noFAIMS	LB	bio2	tech2	manifest_only					
+Ecoli_noFAIMS_LB_bio2_tech3.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio2_tech3.raw	2288796191	noFAIMS	LB	bio2	tech3	manifest_only					
+Ecoli_noFAIMS_LB_bio3_tech1.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio3_tech1.raw	2398239689	noFAIMS	LB	bio3	tech1	manifest_only					
+Ecoli_noFAIMS_LB_bio3_tech2.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio3_tech2.raw	2340769051	noFAIMS	LB	bio3	tech2	manifest_only					
+Ecoli_noFAIMS_LB_bio3_tech3.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio3_tech3.raw	2321945846	noFAIMS	LB	bio3	tech3	manifest_only					
+Ecoli_noFAIMS_LB_bio4_tech1.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio4_tech1.raw	2380935200	noFAIMS	LB	bio4	tech1	manifest_only					
+Ecoli_noFAIMS_LB_bio4_tech2.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio4_tech2.raw	2376003073	noFAIMS	LB	bio4	tech2	manifest_only					
+Ecoli_noFAIMS_LB_bio4_tech3.raw	/v05/MSV000091610/raw/Ecoli_noFAIMS_LB_bio4_tech3.raw	2323865473	noFAIMS	LB	bio4	tech3	manifest_only					

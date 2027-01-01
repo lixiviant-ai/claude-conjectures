@@ -1,0 +1,4 @@
+spd	sheet_runs	ftp_raw_files	ccms_peak_mzml_files	qc_runs	qc_with_mzml	non_qc_runs	non_qc_with_mzml	unique_non_qc_strains	unique_non_qc_species	duplicate_non_qc_strains	non_qc_excl_wrong_well	non_qc_excl_wrong_well_and_noref	in_metadata_xlsx	bookkeeping_318_296_qc_solution	bookkeeping_318_296_non_qc_runs	bookkeeping_omitted_vs_309_mzml	bookkeeping_identity_note
+14_SPD	341	341	332	23	22	318	310	318	303	0	318	315	341				not_38spd_target_stratum
+38_SPD	340	340	332	23	23	317	309	317	302	0	315	312	340	23	295	14	Under supplied 38-SPD labels (317 unique non-QC + 23 shared-label QC), 318 - q + 1[q>0] = 296 uniquely forces q=23 controls (295 non-QC, omitting 14 of 309 converted non-QC files); conditional bookkeeping identity, not evidence of upstream filter
+80_SPD	339	339	339	22	22	317	317	317	302	0	316	313	339				not_38spd_target_stratum

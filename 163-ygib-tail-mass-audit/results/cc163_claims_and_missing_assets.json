@@ -1,0 +1,116 @@
+{
+  "conjecture_id": "163",
+  "public_url": "https://conjectures.claude.com/genome-gazing/163",
+  "payload_url": "https://conjectures.claude.com/data/c/163/v2/page.json",
+  "payload_sha256": "9cfa05f01367d080f2e873f997cbabdff3ae1c9f149120b986ec594050a29fb3",
+  "payload_content_sha256": "1be1287a886b306b618439a6afdf1866fa4c3b59fa9a38cae492eda3ca5e4655",
+  "payload_bytes": 23360,
+  "version": 2,
+  "status": "conjecture",
+  "first_version": 2,
+  "current_version": 2,
+  "first_released_at_utc": "2026-12-17T02:18:11Z",
+  "v2_released_at_utc": "2026-12-17T16:20:36Z",
+  "title": "Bacterial ligases that attach spermidine to small peptides may also modify proteins encoded by neighboring genes",
+  "quantitative_claims": {
+    "comparative_genomics_gtdb_r232": {
+      "representative_genomes_searched": 93402,
+      "ligase_genes_scored": 16842,
+      "ligase_genera": 2438,
+      "tail_neighbor_within_3_genes_pct_genus_weighted": 56.5,
+      "gss_control_genes": 820,
+      "gss_tail_neighbor_pct": 2.1,
+      "random_control_genes": 328447,
+      "random_tail_neighbor_pct": 2.05,
+      "other_atp_grasp_control_genes": 27766,
+      "phyla_with_at_least_5x_enrichment": 26,
+      "homolog_occurrence_in_pf03738_genomes_pct": 57.0,
+      "homolog_occurrence_in_ligase_free_relatives_pct": 0.6,
+      "inactive_ligase_tail_persistence_genera": "6 of 7 testable genera (too few to judge)",
+      "tails_beside_ligase_count": 9719,
+      "tails_beside_ligase_genera": 1528,
+      "tails_beside_ligase_end_gly_or_ser_pct": 87.8,
+      "tails_beside_ligase_positions_m4_to_m12_gly_ser_avg_pct": 51.3,
+      "control_tails_ligase_free_count": 318775,
+      "control_tails_ligase_free_genera": 33957,
+      "control_tails_end_gly_or_ser_pct": 13.2,
+      "gly_ser_rich_control_tails_end_gly_or_ser_pct_range": "4.5-25%",
+      "export_and_membrane_anchor_survey_genera": 670,
+      "export_limitation_acknowledged": true
+    },
+    "ecoli_topdown_proteomics_msv000091610": {
+      "dataset": "MSV000091610",
+      "strain_named": "E. coli ATCC 25922",
+      "protein": "YgiB (Swiss-Prot P0ADT2)",
+      "five_datasets_searched_for_ygib": [
+        "MSV000091610",
+        "MSV000085258",
+        "PXD017265",
+        "PXD071282",
+        "PXD018248"
+      ],
+      "single_spermidine_in_vitro_mod_detected": "did not stand out in any of five datasets searched for YgiB",
+      "claimed_modified_ygib_spectra_count": 13,
+      "claimed_strict_wins_vs_atcc25922_six_frame": 11,
+      "claimed_cultures": "undigested protein in four acetate cultures",
+      "claimed_peptide_forms_aa": [
+        38,
+        44
+      ],
+      "claimed_added_mass_Da": 1099.78,
+      "claimed_minus_one_repeat_mass_Da": 856.62,
+      "claimed_repeat_step_Da": 243.158,
+      "claimed_ecoli_localization_bound": "within the last four residues",
+      "claimed_control_masses_count": 400
+    },
+    "multistrain_tryptic_proteomics_msv000096603": {
+      "dataset": "MSV000096603 (Abele et al. 2025, PMC11919601)",
+      "runs_searched_38spd": 318,
+      "strains_represented": 296,
+      "rt_window_searched_min": 2.5,
+      "strains_reported_with_tail_shift": ">30 strains (mostly Enterobacterales)",
+      "shifts_reported_Da": [
+        1099.78,
+        856.62
+      ],
+      "fragment_inspected_runs_count": 4,
+      "claimed_terminal_localization": "Spectra from some of these strains placed the extra mass on the last residue"
+    },
+    "follow_up_hypotheses_explicitly_labeled_proposals": [
+      "YgiC as a polymerase building a nylon-like alternating spermidine/diacid chain and counting repeats",
+      "Modified tail as a tethered polyamine reinforcing stressed membranes"
+    ]
+  },
+  "assets_not_available_in_material_examined": [
+    {
+      "asset": "13 native MSV000091610 scan IDs and raw-file mapping",
+      "status": "not_published_in_cc163_v2",
+      "audit_impact": "Prevented direct 1-to-1 reproduction of the exact 13-spectrum list; addressed via independent full-gradient recovery across all 12/12 FAIMS_AC runs plus 3 comparison strata."
+    },
+    {
+      "asset": "11-of-13 winner/loser labels and exact six-frame scoring formula / tie-breaking rule",
+      "status": "not_published_in_cc163_v2",
+      "audit_impact": "Prevented exact reproduction of Anthropic's ranking statistic; addressed via transparent König vertex-cover bounded one-to-one bipartite peak matching across 3 reference genomes x 4 tolerances x 2 modification ledgers."
+    },
+    {
+      "asset": "400 arbitrary control masses list and control-scoring outputs",
+      "status": "not_published_in_cc163_v2",
+      "audit_impact": "Control null distribution could not be replayed verbatim."
+    },
+    {
+      "asset": "Exact ATCC 25922 genome assembly accession (GCF_012974805.1 vs GCF_000743255.1) and plasmid inclusion status",
+      "status": "not_published_in_cc163_v2",
+      "audit_impact": "Addressed by indexing BOTH complete RefSeq ATCC 25922 assemblies (chromosomes + plasmids) AND K-12 MG1655 (NC_000913.3)."
+    },
+    {
+      "asset": "318-run 38-SPD MSV000096603 manifest, >30-strain hit table, and IDs of the 4 fragment-inspected runs",
+      "status": "not_published_in_cc163_v2",
+      "audit_impact": "Addressed independently in Track A (Abele 14-SPD & 38-SPD audit)."
+    },
+    {
+      "asset": "Custom comparative-genomics scripts, exact 16,842-ligase / 9,719-tail tables, and 670-genus export-prediction table",
+      "status": "not_published_in_cc163_v2",
+      "audit_impact": "GTDB comparative genomics was independently corroborated in community prior art (EvoMeter #71, CrimsonZC SignalP/DeepTMHMM/AF3) and documented in prior_art_summary.tsv."
+    }
+  ]
+}

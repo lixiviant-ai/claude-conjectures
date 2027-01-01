@@ -1,0 +1,31 @@
+run	spd	species	scan	rt	rt_unit	n_repeats	z	offset	selected_mz	prec_ppm	native_peaks	in_observations_json	ref_B2_10ppm_1to4	swap_B2_10ppm_1to4
+BBM_429_P110_31_MIA_009	14_SPD	Enterobacter cloacae	780	1.56092	minute	3	2	0	604.379972	-2.334	33	1		
+BBM_429_P110_31_MIA_009	14_SPD	Enterobacter cloacae	781	1.56178	minute	4	2	0	725.959456	-1.478	31	1		
+BBM_429_P110_31_MIA_009	14_SPD	Enterobacter cloacae	786	1.56608	minute	4	3	0	484.307985	-3.013	25	1		
+BBM_429_P110_31_MIA_009	14_SPD	Enterobacter cloacae	797	1.57552	minute	3	3	1	403.589996	-2.815	15	1		
+BBM_429_P110_31_MIA_009	14_SPD	Enterobacter cloacae	802	1.58178	minute	4	4	0	363.483120	-2.152	14	1		
+BBM_429_P110_31_MIA_009	14_SPD	Enterobacter cloacae	87718	77.69571	minute	3	2	1	604.891660	+14.218	84	0		
+BBM_429_P110_31_MIA_009	14_SPD	Enterobacter cloacae	101919	90.67428	minute	4	2	1	726.465884	+5.063	46	0		
+BBM_441_P110_31_MIA_004	14_SPD	Klebsiella pneumoniae	794	1.66670	minute	4	4	0	363.483269	-1.743	136	1		
+BBM_441_P110_31_MIA_004	14_SPD	Klebsiella pneumoniae	797	1.66932	minute	4	3	0	484.309597	+0.316	70	1	chain1+@632.481079(int=6214,ppm=-1.07)	
+BBM_441_P110_31_MIA_004	14_SPD	Klebsiella pneumoniae	813	1.68592	minute	3	3	0	403.256153	-1.308	25	1		
+BBM_441_P110_31_MIA_037	14_SPD	Escherichia fergusonii	766	1.08892	minute	4	4	0	363.483633	-0.743	33	1		
+BBM_441_P110_31_MIA_037	14_SPD	Escherichia fergusonii	771	1.09327	minute	3	3	1	403.590624	-1.261	23	1		
+BBM_441_P110_31_MIA_037	14_SPD	Escherichia fergusonii	775	1.09839	minute	4	3	0	484.309454	+0.020	10	1		
+BBM_441_P110_31_MIA_037	14_SPD	Escherichia fergusonii	1415	1.71392	minute	4	4	0	363.483925	+0.061	20	1		
+BBM_441_P110_31_MIA_037	14_SPD	Escherichia fergusonii	26267	22.42479	minute	3	3	0	403.255778	-2.238	86	0		
+BBM_441_P110_31_MIA_037	14_SPD	Escherichia fergusonii	70928	61.20959	minute	3	2	1	604.874007	-14.967	154	0		
+BBM_446_P110_31_MIA_042	14_SPD	Salmonella enterica	541	0.77125	minute	4	4	0	363.484121	+0.600	22	1		
+BBM_446_P110_31_MIA_042	14_SPD	Salmonella enterica	724	0.96969	minute	4	3	0	484.310034	+1.217	11	1		
+BBM_446_P110_31_MIA_042	14_SPD	Salmonella enterica	1072	1.35789	minute	4	4	0	363.483594	-0.848	56	1		
+BBM_446_P110_31_MIA_042	14_SPD	Salmonella enterica	25098	22.02621	minute	4	3	0	484.313112	+7.573	161	0		
+BBM_428_P110_31_MIA_009_30	38_SPD	Enterobacter cloacae	792	1.49991	minute	3	2	0	604.379744	-2.711	6	1		
+BBM_428_P110_31_MIA_009_30	38_SPD	Enterobacter cloacae	808	1.51818	minute	4	2	0	725.958415	-2.912	9	1		
+BBM_428_P110_31_MIA_009_30	38_SPD	Enterobacter cloacae	838	1.54676	minute	4	3	0	484.308759	-1.416	4	1		
+BBM_428_P110_31_MIA_009_30	38_SPD	Enterobacter cloacae	882	1.58466	minute	4	4	0	363.482291	-4.434	19	1		
+BBM_440_P110_31_MIA_004_30	38_SPD	Klebsiella pneumoniae	709	1.38622	minute	3	2	0	604.380800	-0.964	8	1		
+BBM_440_P110_31_MIA_004_30	38_SPD	Klebsiella pneumoniae	716	1.39389	minute	4	2	0	725.959458	-1.474	8	1		
+BBM_440_P110_31_MIA_004_30	38_SPD	Klebsiella pneumoniae	723	1.40326	minute	4	3	0	484.309522	+0.160	9	1		
+BBM_445_P110_31_MIA_073_30	38_SPD	Escherichia fergusonii	742	1.51788	minute	4	4	0	363.481918	-5.460	12	1		
+BBM_445_P110_31_MIA_042_30	38_SPD	Salmonella enterica	689	1.41437	minute	4	2	0	725.958492	-2.805	5	1		
+BBM_445_P110_31_MIA_042_30	38_SPD	Salmonella enterica	789	1.55225	minute	4	4	1	363.733795	-2.601	22	1		

@@ -1,0 +1,1021 @@
+spd	run	ground_truth_species	ground_truth_strain	is_qc	ncbi_fasta_14spd	in_ftp_raw	raw_bytes	in_ccms_peak_mzml	mzml_bytes	in_metadata_xlsx	metadata_strain	metadata_organism	status_flags
+14_SPD	BBM_429_P110_31_MIA_007	Bacillus cereus	31	0	GCF_006094295.1	1	598812888	1	684795072	1	DSM 31	Bacillus cereus	abele_no_ref_genome
+14_SPD	BBM_429_P110_31_MIA_008	Citrobacter freundii	30039	0	GCF_011064845.1	1	737013199	1	774345222	1	DSM 30039	Citrobacter freundii	eligible
+14_SPD	BBM_429_P110_31_MIA_009	Enterobacter cloacae	30054	0	GCF_000755525.1	1	817985444	1	829649890	1	DSM 30054	Enterobacter cloacae	eligible
+14_SPD	BBM_429_P110_31_MIA_010	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	780729082	1	800363974	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_429_P110_31_MIA_011	Bacillus mycoides	2048	0	GCF_000832605.1	1	638328885	1	708440008	1	DSM 2048	Bacillus mycoides	eligible
+14_SPD	BBM_429_P110_31_MIA_012	Limosilactobacillus fermentum	20052	0	GCF_013394085.1	1	730341711	0	0	1	DSM 20052	Limosilactobacillus fermentum	missing_ccms_peak_mzml
+14_SPD	BBM_429_P110_31_MIA_013	Weizmannia coagulans	1	0	GCF_000832905.1	1	749248039	1	797773847	1	DSM 1	Weizmannia coagulans	eligible
+14_SPD	BBM_429_P110_31_MIA_015	Lactococcus lactis	20481	0	GCF_004354485.1	1	607284817	1	691991066	1	DSM 20481	Lactococcus lactis	eligible
+14_SPD	BBM_429_P110_31_MIA_020	Peribacillus simplex	1321	0	GCF_002243645.1	1	768147351	1	805198642	1	DSM 1321	Peribacillus simplex	eligible
+14_SPD	BBM_429_P110_31_MIA_022	Lacticaseibacillus paracasei	5622	0	GCF_001436385.1	1	648126454	1	717188015	1	DSM 5622	Lacticaseibacillus paracasei	eligible
+14_SPD	BBM_429_P110_31_MIA_023	Bacillus pumilus	27	0	GCF_900186955.1	1	729687144	1	776341900	1	DSM 27	Bacillus pumilus	eligible
+14_SPD	BBM_429_P110_31_MIA_024	Bacillus subtilis	10	0	GCF_006088795.1	1	716259561	1	763435899	1	DSM 10	Bacillus subtilis	eligible
+14_SPD	BBM_429_P110_31_MIA_026	Lactococcus raffinolactis	20443	0	GCF_002441745.1	1	610643504	1	603081736	1	DSM 20443	Lactococcus raffinolactis	eligible
+14_SPD	BBM_429_P110_31_MIA_027	Lactococcus plantarum	20686	0	GCF_002441715.1	1	646555837	1	731097725	1	DSM 20686	Lactococcus plantarum	eligible
+14_SPD	BBM_429_P110_31_MIA_028	Weissella paramesenteroides	20288	0	GCF_000160575.1	1	705887330	1	763657180	1	DSM 20288	Weissella paramesenteroides	eligible
+14_SPD	BBM_429_P110_31_MIA_029	Leuconostoc pseudomesenteroides	20193	0	GCF_014634745.1	1	577594308	1	640476024	1	DSM 20193	Leuconostoc pseudomesenteroides	eligible
+14_SPD	BBM_429_P110_31_MIA_030	Lactococcus lactis	20450	0	GCF_002441785.1	1	738723647	1	786754669	1	DSM 20450	Lactococcus lactis	eligible
+14_SPD	BBM_429_P110_31_MIA_031	Weissella kandleri	20593	0	GCF_001438705.1	1	553925309	1	657314481	1	DSM 20593	Weissella kandleri	eligible
+14_SPD	BBM_429_P110_31_MIA_032	Leuconostoc carnosum	5576	0	GCF_014207505.1	1	685386400	1	738683589	1	DSM 5576	Leuconostoc carnosum	eligible
+14_SPD	BBM_429_P110_31_MIA_033	Leuconostoc mesenteroides	20343	0	GCF_000014445.1	1	859674307	1	875850331	1	DSM 20343	Leuconostoc mesenteroides	eligible
+14_SPD	BBM_429_P110_31_MIA_034	Leuconostoc citreum	5577	0	GCF_004354555.1	1	625083557	1	698768069	1	DSM 5577	Leuconostoc citreum	eligible
+14_SPD	BBM_429_P110_31_MIA_035	Lactiplantibacillus paraplantarum	10667	0	GCF_001435655.1	1	582784427	1	617998012	1	DSM 10667	Lactiplantibacillus paraplantarum	eligible
+14_SPD	BBM_429_P110_31_MIA_036	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	734898456	1	776071137	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_429_P110_31_MIA_037	Lysinibacillus fusiformis	2898	0	GCF_003367495.1	1	790212730	1	818579580	1	DSM 2898	Lysinibacillus fusiformis	eligible
+14_SPD	BBM_429_P110_31_MIA_039	Lactococcus garvieae	20684	0	GCF_002441675.1	1	632347002	1	712851360	1	DSM 20684	Lactococcus garvieae	eligible
+14_SPD	BBM_429_P110_31_MIA_042	Weissella hellenica	7378	0	GCF_006540065.1	1	639709092	1	613225186	1	DSM 7378	Weissella hellenica	eligible
+14_SPD	BBM_429_P110_31_MIA_043	Lactiplantibacillus pentosus	20314	0	GCF_004354685.1	1	788779951	1	815813243	1	DSM 20314	Lactiplantibacillus pentosus	eligible
+14_SPD	BBM_429_P110_31_MIA_048	Bacillus thuringiensis	2046	0	GCF_000161615.1	1	575648388	1	652865528	1	DSM 2046	Bacillus thuringiensis	eligible
+14_SPD	BBM_429_P110_31_MIA_049	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	732657624	1	768971824	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_429_P110_31_MIA_054	Aneurinibacillus migulanus	2895	0	GCF_001274715.1	1	751017169	1	803735479	1	DSM 2895	Aneurinibacillus migulanus	eligible
+14_SPD	BBM_429_P110_31_MIA_055	Erwinia amylovora	30165	0	GCF_000696075.1	1	752044061	1	792512591	1	DSM 30165	Erwinia amylovora	eligible
+14_SPD	BBM_429_P110_31_MIA_057	Enterobacter cloacae	16657	0	GCF_009660455.1	1	698909228	1	749259620	1	DSM 16657	Enterobacter cloacae	eligible
+14_SPD	BBM_429_P110_31_MIA_060	Obesumbacterium proteus	2777	0	GCF_001655035.1	1	631138304	1	702377192	1	DSM 2777	Obesumbacterium proteus	eligible
+14_SPD	BBM_429_P110_31_MIA_061	Providencia heimbachae	3591	0	GCF_001655055.1	1	625841732	1	697901680	1	DSM 3591	Providencia heimbachae	eligible
+14_SPD	BBM_430_P110_31_MIA_004	Tatumella citrea	13699	0	GCF_002163585.1	1	789529575	1	822303814	1	DSM 13699	Tatumella citrea	eligible
+14_SPD	BBM_430_P110_31_MIA_005	Staphylococcus simiae	17636	0	GCF_002902085.1	1	578317585	1	623900633	1	DSM 17636	Staphylococcus simiae	eligible
+14_SPD	BBM_430_P110_31_MIA_006	Citrobacter rodentium	16636	0	GCF_000759815.1	1	806064552	1	839281254	1	DSM 16636	Citrobacter rodentium	eligible
+14_SPD	BBM_430_P110_31_MIA_007	Klebsiella variicola	15968	0	GCF_000828055.2	1	810866818	1	837410709	1	DSM 15968	Klebsiella variicola	eligible
+14_SPD	BBM_430_P110_31_MIA_008	Carnobacterium maltaromaticum	20342	0	GCF_001437315.1	1	635731899	1	719084384	1	DSM 20342	Carnobacterium maltaromaticum	eligible
+14_SPD	BBM_430_P110_31_MIA_009	Kosakonia radicincitans	16656	0	GCF_000280495.2	1	798531676	1	831794157	1	DSM 16656	Kosakonia radicincitans	abele_no_ref_genome
+14_SPD	BBM_430_P110_31_MIA_011	Vagococcus lutrae	15741	0	GCF_003987555.1	1	735506221	1	791755843	1	DSM 15741	Vagococcus lutrae	eligible
+14_SPD	BBM_430_P110_31_MIA_012	Kosakonia cowanii	18146	0	GCF_001975225.1	1	756269001	1	802365082	1	DSM 18146	Kosakonia cowanii	eligible
+14_SPD	BBM_430_P110_31_MIA_013	Carnobacterium divergens	20623	0	GCF_001437085.1	1	587630670	1	687552433	1	DSM 20623	Carnobacterium divergens	eligible
+14_SPD	BBM_430_P110_31_MIA_014	Niallia circulans	11	0	GCF_001591585.1	1	706155158	1	778722796	1	DSM 11	Niallia circulans	eligible
+14_SPD	BBM_430_P110_31_MIA_016	Trichococcus collinsii	14526	0	GCF_900107505.1	1	677949156	1	756138839	1	DSM 14526	Trichococcus collinsii	eligible
+14_SPD	BBM_430_P110_31_MIA_017	Trichococcus flocculiformis	2094	0	GCF_900113645.1	1	655808598	1	739926045	1	DSM 2094	Trichococcus flocculiformis	eligible
+14_SPD	BBM_430_P110_31_MIA_018	Vagococcus carniphilus	17031	0	GCF_014397115.1	1	554606585	1	645767749	1	DSM 17031	Vagococcus carniphilus	eligible
+14_SPD	BBM_430_P110_31_MIA_020	Enterobacter kobei	13645	0	GCF_001729765.1	1	759881086	1	805229517	1	DSM 13645	Enterobacter kobei	eligible
+14_SPD	BBM_430_P110_31_MIA_023	Pseudomonas cichorii	50259	0	GCF_900104015.1	1	785546734	0	0	1	DSM 50259	Pseudomonas cichorii	missing_ccms_peak_mzml
+14_SPD	BBM_430_P110_31_MIA_024	Sphingobacterium lactis	22361	0	GCF_900107985.1	1	708850751	1	759647376	1	DSM 22361	Sphingobacterium lactis	eligible
+14_SPD	BBM_430_P110_31_MIA_025	Lysinibacillus boronitolerans	17140	0	GCF_002200915.1	1	775471173	0	0	1	DSM 17140	Lysinibacillus boronitolerans	missing_ccms_peak_mzml
+14_SPD	BBM_430_P110_31_MIA_028	Alcaligenes faecalis	30030	0	GCF_000739855.1	1	921132155	1	914672524	1	DSM 30030	Alcaligenes faecalis	eligible
+14_SPD	BBM_430_P110_31_MIA_029	Solibacillus isronensis	21046	0	GCF_000298255.1	1	682832390	1	760506321	1	DSM 21046	Solibacillus isronensis	eligible
+14_SPD	BBM_430_P110_31_MIA_030	Lysinibacillus xylanilyticus	23493	0	GCF_001183605.1	1	847150988	0	0	1	DSM 23493	Lysinibacillus xylanilyticus	missing_ccms_peak_mzml
+14_SPD	BBM_430_P110_31_MIA_031	Lysinibacillus odysseyi	18869	0	GCF_001591965.1	1	849517762	1	874233642	1	DSM 18869	Lysinibacillus odysseyi	eligible
+14_SPD	BBM_430_P110_31_MIA_033	Jeotgalibacillus alimentarius	18867	0	GCF_000829445.1	1	671506224	1	560553308	1	DSM 18867	Jeotgalibacillus alimentarius	eligible
+14_SPD	BBM_430_P110_31_MIA_034	Niallia nealsonii	15077	0	GCF_002835805.1	1	687515458	1	762934223	1	DSM 15077	Niallia nealsonii	eligible
+14_SPD	BBM_430_P110_31_MIA_035	Metabacillus indicus	15820	0	GCF_000708755.2	1	587017743	1	679343167	1	DSM 15820	Metabacillus indicus	eligible
+14_SPD	BBM_430_P110_31_MIA_037	Pseudomonas deceptionensis	26521	0	GCF_001042895.1	1	786148179	1	829250038	1	DSM 26521	Pseudomonas deceptionensis	eligible
+14_SPD	BBM_430_P110_31_MIA_038	Pseudomonas libanensis	17149	0	GCF_001439685.1	1	765432749	1	810976895	1	DSM 17149	Pseudomonas libanensis	eligible
+14_SPD	BBM_430_P110_31_MIA_039	Pseudomonas lundensis	6252	0	GCF_001042985.1	1	862162404	1	871775954	1	DSM 6252	Pseudomonas lundensis	eligible
+14_SPD	BBM_430_P110_31_MIA_041	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	783076203	0	0	1	QC	Pseudomonas aeruginosa	qc_control;missing_ccms_peak_mzml
+14_SPD	BBM_430_P110_31_MIA_042	Auraticoccus monumenti	23257	0	GCF_900101785.1	1	646506546	1	732321217	1	DSM 23257	Auraticoccus monumenti	eligible
+14_SPD	BBM_430_P110_31_MIA_043	Pseudomonas marginalis	13124	0	GCF_007858155.1	1	947243363	1	928618985	1	DSM 13124	Pseudomonas marginalis	eligible
+14_SPD	BBM_430_P110_31_MIA_044	Pseudomonas trivialis	14937	0	GCF_900104885.1	1	749113039	1	804997960	1	DSM 14937	Pseudomonas trivialis	eligible
+14_SPD	BBM_430_P110_31_MIA_045	Pseudomonas lini	16768	0	GCF_001042905.1	1	760531164	1	810546407	1	DSM 16768	Pseudomonas lini	eligible
+14_SPD	BBM_430_P110_31_MIA_046	Pseudomonas psychrophila	17535	0	GCF_001043005.1	1	804497875	1	829991552	1	DSM 17535	Pseudomonas psychrophila	eligible
+14_SPD	BBM_430_P110_31_MIA_047	Pseudomonas synxantha	18928	0	GCF_001439725.1	1	746326969	1	787217055	1	DSM 18928	Pseudomonas synxantha	eligible
+14_SPD	BBM_430_P110_31_MIA_048	Pseudomonas taetrolens	21104	0	GCF_001042915.1	1	837507731	1	857873248	1	DSM 21104	Pseudomonas taetrolens	eligible
+14_SPD	BBM_430_P110_31_MIA_049	Bacillus cytotoxicus	22905	0	GCF_000017425.1	1	655211344	1	725400518	1	DSM 22905	Bacillus cytotoxicus	eligible
+14_SPD	BBM_430_P110_31_MIA_052	Pseudomonas orientalis	17489	0	GCF_001439815.1	1	734639204	1	779492847	1	DSM 17489	Pseudomonas orientalis	eligible
+14_SPD	BBM_430_P110_31_MIA_054	Pseudomonas cedrina	17516	0	GCF_001983175.1	1	712019860	1	776292052	1	DSM 17516	Pseudomonas cedrina	eligible
+14_SPD	BBM_430_P110_31_MIA_055	Granulicoccus phenolivorans	17626	0	GCF_001552335.1	1	525361913	1	619263955	1	DSM 17626	Granulicoccus phenolivorans	eligible
+14_SPD	BBM_430_P110_31_MIA_056	Pseudomonas extremaustralis	17835	0	GCF_007858235.1	1	881024227	1	895967912	1	DSM 17835	Pseudomonas extremaustralis	eligible
+14_SPD	BBM_430_P110_31_MIA_058	Aestuariimicrobium kwangyangense	21549	0	GCF_000421525.1	1	688751786	1	765363672	1	DSM 21549	Aestuariimicrobium kwangyangense	eligible
+14_SPD	BBM_437_P110_31_MIA_001	Enterococcus sulfureus	6905	0	GCF_000407025.1	1	555668822	1	663633519	1	DSM 6905	Enterococcus sulfureus	eligible
+14_SPD	BBM_437_P110_31_MIA_002	Buttiauxella gaviniae	9393	0	GCF_001654835.1	1	663221113	1	746215409	1	DSM 9393	Buttiauxella gaviniae	eligible
+14_SPD	BBM_437_P110_31_MIA_003	Serratia rubidaea	4480	0	GCF_001598675.1	1	727020653	1	775141420	1	DSM 4480	Serratia rubidaea	eligible
+14_SPD	BBM_437_P110_31_MIA_004	Shigella boydii	7532	0	GCF_900457095.1	1	733988605	1	779732480	1	DSM 7532	Shigella boydii	eligible
+14_SPD	BBM_437_P110_31_MIA_005	Enterococcus columbae	7374	0	GCF_000373065.1	1	674173268	1	748427196	1	DSM 7374	Enterococcus columbae	eligible
+14_SPD	BBM_437_P110_31_MIA_006	Pluralibacter gergoviae	9245	0	GCF_001598855.1	1	746852459	1	793543075	1	DSM 9245	Pluralibacter gergoviae	eligible
+14_SPD	BBM_437_P110_31_MIA_007	Budvicia aquatica	5075	0	GCF_000427805.1	1	708194382	1	773312088	1	DSM 5075	Budvicia aquatica	eligible
+14_SPD	BBM_437_P110_31_MIA_008	Buttiauxella izardii	9397	0	GCF_003601925.1	1	772998891	1	817247624	1	DSM 9397	Buttiauxella izardii	eligible
+14_SPD	BBM_437_P110_31_MIA_009	Buttiauxella brennerae	9396	0	GCF_001654925.1	1	703525466	1	766487238	1	DSM 9396	Buttiauxella brennerae	eligible
+14_SPD	BBM_437_P110_31_MIA_010	Buttiauxella noackiae	9401	0	GCF_001654865.1	1	713299471	1	777290964	1	DSM 9401	Buttiauxella noackiae	eligible
+14_SPD	BBM_437_P110_31_MIA_011	Buttiauxella warmboldiae	9404	0	GCF_003818135.1	1	686790505	1	759226465	1	DSM 9404	Buttiauxella warmboldiae	eligible
+14_SPD	BBM_437_P110_31_MIA_012	Citrobacter amalonaticus	4593	0	GCF_018323885.1	1	763311010	1	806468170	1	DSM 4593	Citrobacter amalonaticus	eligible
+14_SPD	BBM_437_P110_31_MIA_013	Buttiauxella ferragutiae	9390	0	GCF_001654915.1	1	697465537	1	770354607	1	DSM 9390	Buttiauxella ferragutiae	eligible
+14_SPD	BBM_437_P110_31_MIA_014	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	810831315	1	828844204	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_437_P110_31_MIA_015	Dickeya chrysanthemi	4610	0	GCF_000406105.1	1	731176536	1	779611721	1	DSM 4610	Dickeya chrysanthemi	eligible
+14_SPD	BBM_437_P110_31_MIA_017	Buttiauxella agrestis	4586	0	GCF_000735355.1	1	764773051	1	805365457	1	DSM 4586	Buttiauxella agrestis	eligible
+14_SPD	BBM_437_P110_31_MIA_019	Lonsdalea quercina	4561	0	GCF_900107885.1	1	681792863	1	754632392	1	DSM 4561	Lonsdalea quercina	eligible
+14_SPD	BBM_437_P110_31_MIA_020	Lelliottia amnigena	4486	0	GCF_001514515.1	1	760623586	1	805559221	1	DSM 4486	Lelliottia amnigena	eligible
+14_SPD	BBM_437_P110_31_MIA_021	Cronobacter sakazakii	4485	0	GCF_000982825.1	1	722087597	1	773160006	1	DSM 4485	Cronobacter sakazakii	eligible
+14_SPD	BBM_437_P110_31_MIA_022	Shigella flexneri	4782	0	GCF_002950215.1	1	807642342	1	840342089	1	DSM 4782	Shigella flexneri	eligible
+14_SPD	BBM_437_P110_31_MIA_023	Companilactobacillus farciminis	20184	0	GCF_001434775.1	1	732718368	1	779553912	1	DSM 20184	Companilactobacillus farciminis	eligible
+14_SPD	BBM_437_P110_31_MIA_024	Enterococcus dispar	6630	0	GCF_000406945.1	1	545480787	1	610998829	1	DSM 6630	Enterococcus dispar	eligible
+14_SPD	BBM_437_P110_31_MIA_025	Tetragenococcus solitarius	5634	0	GCF_001544195.1	1	543125287	1	611631364	1	DSM 5634	Tetragenococcus solitarius	eligible
+14_SPD	BBM_437_P110_31_MIA_026	Shigella sonnei	5570	0	GCF_900457155.1	1	719985728	1	769502704	1	DSM 5570	Shigella sonnei	eligible
+14_SPD	BBM_437_P110_31_MIA_028	Pantoea cypripedii	3873	0	GCF_002095535.1	1	841356950	1	856950963	1	DSM 3873	Pantoea cypripedii	eligible
+14_SPD	BBM_437_P110_31_MIA_029	Hafnia alvei	30163	0	GCF_003668715.1	1	728584797	1	776120028	1	DSM 30163	Hafnia alvei	eligible
+14_SPD	BBM_437_P110_31_MIA_031	Raoultella ornithinolytica	7464	0	GCF_001598295.1	1	750494178	1	804848369	1	DSM 7464	Raoultella ornithinolytica	eligible
+14_SPD	BBM_437_P110_31_MIA_032	Kluyvera ascorbata	4611	0	GCF_000735365.1	1	809144880	1	838551912	1	DSM 4611	Kluyvera ascorbata	eligible
+14_SPD	BBM_437_P110_31_MIA_033	Ewingella americana	4580	0	GCF_000735345.1	1	647471837	1	708752222	1	DSM 4580	Ewingella americana	eligible
+14_SPD	BBM_437_P110_31_MIA_034	Pseudescherichia vulneris	4564	0	GCF_000759795.1	1	781579429	1	821068672	1	DSM 4564	Pseudescherichia vulneris	eligible
+14_SPD	BBM_437_P110_31_MIA_035	Providencia rustigianii	4541	0	GCF_000156395.1	1	688550221	1	754454165	1	DSM 4541	Providencia rustigianii	eligible
+14_SPD	BBM_437_P110_31_MIA_036	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	799066592	1	827038157	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_437_P110_31_MIA_037	Proteus penneri	4544	0	GCF_003144535.1	1	716891114	1	766621934	1	DSM 4544	Proteus penneri	eligible
+14_SPD	BBM_437_P110_31_MIA_040	Serratia fonticola	4576	0	GCF_001006005.1	1	653290709	1	718405693	1	DSM 4576	Serratia fonticola	eligible
+14_SPD	BBM_437_P110_31_MIA_041	Atlantibacter hermannii	4560	0	GCF_000248015.1	1	804200668	1	832474747	1	DSM 4560	Atlantibacter hermannii	eligible
+14_SPD	BBM_437_P110_31_MIA_042	Klebsiella oxytoca	5175	0	GCF_001598695.1	1	717752796	1	773378437	1	DSM 5175	Klebsiella oxytoca	eligible
+14_SPD	BBM_437_P110_31_MIA_043	Kluyvera cryocrescens	4588	0	GCF_001571285.1	1	759884092	1	802503073	1	DSM 4588	Kluyvera cryocrescens	eligible
+14_SPD	BBM_441_P110_31_MIA_001	Staphylococcus nepalensis	15150	0	GCF_002902745.1	1	660025619	1	600671046	1	DSM 15150	Staphylococcus nepalensis	eligible
+14_SPD	BBM_441_P110_31_MIA_002_R2	Acinetobacter haemolyticus	6962	0	GCF_000369065.1	1	692690180	1	760201158	1	DSM 6962	Acinetobacter haemolyticus	eligible
+14_SPD	BBM_441_P110_31_MIA_003_R2	Staphylococcus xylosus	20266	0	GCF_002732165.1	1	570645864	1	632360546	1	DSM 20266	Staphylococcus xylosus	eligible
+14_SPD	BBM_441_P110_31_MIA_004	Klebsiella pneumoniae	30104	0	GCF_001590945.1	1	742522961	1	787715019	1	DSM 30104	Klebsiella pneumoniae	eligible
+14_SPD	BBM_441_P110_31_MIA_005	Acinetobacter junii	6964	0	GCF_900444875.1	1	704645675	1	767660297	1	DSM 6964	Acinetobacter junii	eligible
+14_SPD	BBM_441_P110_31_MIA_006	Acinetobacter lwoffii	2403	0	GCF_000836095.1	1	709932523	1	774943906	1	DSM 2403	Acinetobacter lwoffii	eligible
+14_SPD	BBM_441_P110_31_MIA_007	Staphylococcus haemolyticus	20263	0	GCF_002901805.1	1	642063409	1	600172400	1	DSM 20263	Staphylococcus haemolyticus	eligible
+14_SPD	BBM_441_P110_31_MIA_010	Serratia liquefaciens	4487	0	GCF_000422085.1	1	734623750	1	783144313	1	DSM 4487	Serratia liquefaciens	eligible
+14_SPD	BBM_441_P110_31_MIA_013	Macrococcus caseolyticus	20597	0	GCF_002902665.1	1	638021703	1	714782976	1	DSM 20597	Macrococcus caseolyticus	eligible
+14_SPD	BBM_441_P110_31_MIA_014	Staphylococcus carnosus	11676	0	GCF_900458365.1	1	665482867	1	590758204	1	DSM 11676	Staphylococcus carnosus	eligible
+14_SPD	BBM_441_P110_31_MIA_015	Pseudomonas fluorescens	50090	0	GCF_001269845.1	1	740233189	1	797898185	1	DSM 50090	Pseudomonas fluorescens	eligible
+14_SPD	BBM_441_P110_31_MIA_016	Staphylococcus aureus	20231	0	GCF_006094915.1	1	568603045	1	627554846	1	DSM 20231	Staphylococcus aureus	eligible
+14_SPD	BBM_441_P110_31_MIA_017	Comamonas terrigena	7099	0	GCF_900461435.1	1	842285993	1	870647453	1	DSM 7099	Comamonas terrigena	eligible
+14_SPD	BBM_441_P110_31_MIA_018	Hydrogenophaga palleronii	63	0	GCF_001571225.1	1	674675408	1	750554995	1	DSM 63	Hydrogenophaga palleronii	eligible
+14_SPD	BBM_441_P110_31_MIA_020	Staphylococcus condimenti	11674	0	GCF_002902505.1	1	663489579	1	591971241	1	DSM 11674	Staphylococcus condimenti	eligible
+14_SPD	BBM_441_P110_31_MIA_021	Pseudomonas aeruginosa	50071	0	GCF_001042925.1	1	734613016	1	770340707	1	DSM 50071	Pseudomonas aeruginosa	eligible
+14_SPD	BBM_441_P110_31_MIA_022	Aeromonas hydrophila	30187	0	GCF_000014805.1	1	775384117	1	809751373	1	DSM 30187	Aeromonas hydrophila	eligible
+14_SPD	BBM_441_P110_31_MIA_024	Acinetobacter calcoaceticus	30006	0	GCF_000368965.1	1	665114541	1	735506324	1	DSM 30006	Acinetobacter calcoaceticus	eligible
+14_SPD	BBM_441_P110_31_MIA_025	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	737994003	1	780867389	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_441_P110_31_MIA_026	Cedecea lapagei	4587	0	GCF_900635955.1	1	691086397	1	752962162	1	DSM 4587	Cedecea lapagei	eligible
+14_SPD	BBM_441_P110_31_MIA_027	Listeria grayi	20601	0	GCF_000148995.1	1	721302059	1	782281023	1	DSM 20601	Listeria grayi	eligible
+14_SPD	BBM_441_P110_31_MIA_028	Moraxella osloensis	6998	0	GCF_001679175.1	1	680275936	1	748256187	1	DSM 6998	Moraxella osloensis	eligible
+14_SPD	BBM_441_P110_31_MIA_029	Acinetobacter radioresistens	6976	0	GCF_006757745.1	1	690228027	1	754290621	1	DSM 6976	Acinetobacter radioresistens	eligible
+14_SPD	BBM_441_P110_31_MIA_031	Burkholderia cepacia	7288	0	GCF_000473485.1	1	721262175	1	787216173	1	DSM 7288	Burkholderia cepacia	eligible
+14_SPD	BBM_441_P110_31_MIA_032	Micrococcus cohnii	23974	0	GCF_014205175.1	1	722937401	1	779959191	1	DSM 23974	Micrococcus cohnii	eligible
+14_SPD	BBM_441_P110_31_MIA_034	Staphylococcus succinus	14617	0	GCF_001006765.1	1	660251013	1	580133188	1	DSM 14617	Staphylococcus succinus	eligible
+14_SPD	BBM_441_P110_31_MIA_035	Acinetobacter baumannii	30007	0	GCF_009759685.1	1	632374688	1	709968333	1	DSM 30007	Acinetobacter baumannii	eligible
+14_SPD	BBM_441_P110_31_MIA_037	Escherichia fergusonii	13698	0	GCF_000026225.1	1	768881705	1	814024405	1	DSM 13698	Escherichia fergusonii	eligible
+14_SPD	BBM_441_P110_31_MIA_038	Chromobacterium violaceum	30191	0	GCF_000007705.1	1	692714883	1	750463005	1	DSM 30191	Chromobacterium violaceum	eligible
+14_SPD	BBM_441_P110_31_MIA_039	Staphylococcus simulans	20322	0	GCF_900474685.1	1	619768548	1	605521030	1	DSM 20322	Staphylococcus simulans	eligible
+14_SPD	BBM_441_P110_31_MIA_040	Staphylococcus capitis	20326	0	GCF_901482635.1	1	695175514	1	588495979	1	DSM 20326	Staphylococcus capitis	eligible
+14_SPD	BBM_441_P110_31_MIA_043	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	658733555	1	717700795	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_441_P110_31_MIA_044	Pseudomonas oleovorans	50188	0	GCF_002091775.1	1	683448356	1	755087202	1	DSM 50188	Pseudomonas oleovorans	eligible
+14_SPD	BBM_441_P110_31_MIA_047	Pseudomonas chlororaphis	50083	0	GCF_003945765.1	1	705242856	1	760088369	1	DSM 50083	Pseudomonas chlororaphis	eligible
+14_SPD	BBM_441_P110_31_MIA_048	Achromobacter denitrificans	30026	0	GCF_001571365.1	1	682862263	1	752321711	1	DSM 30026	Achromobacter denitrificans	eligible
+14_SPD	BBM_441_P110_31_MIA_049	Vibrio proteolyticus	30189	0	GCF_000467125.1	1	1020570310	1	980554702	1	DSM 30189	Vibrio proteolyticus	eligible
+14_SPD	BBM_441_P110_31_MIA_050	Stenotrophomonas maltophilia	50170	0	GCF_001591205.1	1	714955834	1	776435071	1	DSM 50170	Stenotrophomonas maltophilia	eligible
+14_SPD	BBM_441_P110_31_MIA_051	Achromobacter ruhlandii	653	0	GCF_902859695.1	1	769010653	1	813692789	1	DSM 653	Achromobacter ruhlandii	eligible
+14_SPD	BBM_441_P110_31_MIA_053	Cupriavidus necator	531	0	GCF_001598755.1	1	839210863	1	856086356	1	DSM 531	Cupriavidus necator	eligible
+14_SPD	BBM_441_P110_31_MIA_054	Variovorax paradoxus	30034	0	GCF_001591365.1	1	722053046	1	770015279	1	DSM 30034	Variovorax paradoxus	eligible
+14_SPD	BBM_441_P110_31_MIA_055	Staphylococcus auricularis	20609	0	GCF_002902455.1	1	563971849	1	634337771	1	DSM 20609	Staphylococcus auricularis	eligible
+14_SPD	BBM_441_P110_31_MIA_058	Staphylococcus chromogenes	20454	0	GCF_002901945.1	1	671828497	1	564551547	1	DSM 20454	Staphylococcus chromogenes	eligible
+14_SPD	BBM_441_P110_31_MIA_059	Staphylococcus kloosii	20676	0	GCF_003019255.1	1	732809613	1	549481131	1	DSM 20676	Staphylococcus kloosii	eligible
+14_SPD	BBM_441_P110_31_MIA_061	Staphylococcus piscifermentans	7373	0	GCF_003970555.1	1	707308096	1	545497769	1	DSM 7373	Staphylococcus piscifermentans	eligible
+14_SPD	BBM_441_P110_31_MIA_062	Staphylococcus lutrae	10244	0	GCF_002902165.1	1	706600593	1	564359962	1	DSM 10244	Staphylococcus lutrae	eligible
+14_SPD	BBM_441_P110_31_MIA_063	Staphylococcus hominis	20328	0	GCF_002901845.1	1	587522756	1	664845830	1	DSM 20328	Staphylococcus hominis	eligible
+14_SPD	BBM_441_P110_31_MIA_064	Staphylococcus hyicus	20459	0	GCF_900474585.1	1	633015077	1	593796012	1	DSM 20459	Staphylococcus hyicus	eligible
+14_SPD	BBM_441_P110_31_MIA_065	Staphylococcus intermedius	20373	0	GCF_900458545.1	1	607734150	1	604439132	1	DSM 20373	Staphylococcus intermedius	eligible
+14_SPD	BBM_441_P110_31_MIA_066	Staphylococcus saprophyticus	20229	0	GCF_001997165.1	1	672509901	1	575721656	1	DSM 20229	Staphylococcus saprophyticus	eligible
+14_SPD	BBM_441_P110_31_MIA_067	Staphylococcus epidermidis	20044	0	GCF_002087975.1	1	597789025	1	610755239	1	DSM 20044	Staphylococcus epidermidis	eligible
+14_SPD	BBM_441_P110_31_MIA_068	Staphylococcus warneri	20316	0	GCF_900636385.1	1	664283320	1	568007954	1	DSM 20316	Staphylococcus warneri	eligible
+14_SPD	BBM_441_P110_31_MIA_069	Staphylococcus cohnii	20260	0	GCF_007992675.1	1	798213164	1	533173998	1	DSM 20260	Staphylococcus cohnii	eligible
+14_SPD	BBM_441_P110_31_MIA_070	Staphylococcus pasteuri	10656	0	GCF_003970495.1	1	679827673	1	573844837	1	DSM 10656	Staphylococcus pasteuri	eligible
+14_SPD	BBM_441_P110_31_MIA_071	Staphylococcus coagulans	6628	0	GCF_002901995.1	1	673065972	1	569779226	1	DSM 6628	Staphylococcus coagulans	eligible
+14_SPD	BBM_441_P110_31_MIA_072	Staphylococcus schleiferi	4807	0	GCF_003968865.1	1	663296884	1	591180354	1	DSM 4807	Staphylococcus schleiferi	eligible
+14_SPD	BBM_444_P110_31_MIA_001	Brenneria nigrifluens	30175	0	GCF_003115835.1	1	772393917	1	813992012	1	DSM 30175	Brenneria nigrifluens	eligible
+14_SPD	BBM_444_P110_31_MIA_002	Lacticaseibacillus rhamnosus	20021	0	GCF_001435405.1	1	823856820	1	846631615	1	DSM 20021	Lacticaseibacillus rhamnosus	eligible
+14_SPD	BBM_444_P110_31_MIA_003	Enterococcus hirae	20160	0	GCF_001885955.1	1	664091774	1	737686115	1	DSM 20160	Enterococcus hirae	eligible
+14_SPD	BBM_444_P110_31_MIA_004	Pantoea dispersa	30073	0	GCF_014155765.1	1	812097926	1	836708461	1	DSM 30073	Pantoea dispersa	eligible
+14_SPD	BBM_444_P110_31_MIA_005	Serratia proteamaculans	4543	0	GCF_008830365.1	1	844470130	1	860978120	1	DSM 4543	Serratia proteamaculans	eligible
+14_SPD	BBM_444_P110_31_MIA_006	Raoultella terrigena	2687	0	GCF_006539725.1	1	833068766	1	853868403	1	DSM 2687	Raoultella terrigena	eligible
+14_SPD	BBM_444_P110_31_MIA_007	Raoultella planticola	3069	0	GCF_000735435.1	1	824766301	1	845543598	1	DSM 3069	Raoultella planticola	eligible
+14_SPD	BBM_444_P110_31_MIA_009	Staphylococcus capitis	6717	0	GCF_002901925.1	1	598313748	1	595946538	1	DSM 6717	Staphylococcus capitis	eligible
+14_SPD	BBM_444_P110_31_MIA_010	Proteus myxofaciens	4482	0	GCF_001654855.1	1	635855871	1	714148059	1	DSM 4482	Proteus myxofaciens	eligible
+14_SPD	BBM_444_P110_31_MIA_012	Proteus mirabilis	4479	0	GCF_000160755.1	1	707491771	1	770749769	1	DSM 4479	Proteus mirabilis	eligible
+14_SPD	BBM_444_P110_31_MIA_014	Ligilactobacillus animalis	20602	0	GCF_001434535.1	1	583139535	1	682324660	1	DSM 20602	Ligilactobacillus animalis	eligible
+14_SPD	BBM_444_P110_31_MIA_015	Enterococcus raffinosus	5633	0	GCF_001886185.1	1	608208042	1	704917363	1	DSM 5633	Enterococcus raffinosus	eligible
+14_SPD	BBM_444_P110_31_MIA_018	Brenneria salicis	30166	0	GCF_003666165.1	1	638700394	1	720929286	1	DSM 30166	Brenneria salicis	eligible
+14_SPD	BBM_444_P110_31_MIA_019	Pragia fontium	5563	0	GCF_004959795.1	1	700360154	1	761737704	1	DSM 5563	Pragia fontium	eligible
+14_SPD	BBM_444_P110_31_MIA_020	Leminorella grimontii	5078	0	GCF_000735425.1	1	584076482	1	677584973	1	DSM 5078	Leminorella grimontii	eligible
+14_SPD	BBM_444_P110_31_MIA_021	Rahnella aquatilis	4594	0	GCF_000241955.1	1	758826377	1	802617444	1	DSM 4594	Rahnella aquatilis	eligible
+14_SPD	BBM_444_P110_31_MIA_022	Serratia ficaria	4569	0	GCF_001590885.1	1	584698836	1	670323926	1	DSM 4569	Serratia ficaria	eligible
+14_SPD	BBM_444_P110_31_MIA_023	Serratia plymuthica	4540	0	GCF_003634415.1	1	744732609	1	796802777	1	DSM 4540	Serratia plymuthica	eligible
+14_SPD	BBM_444_P110_31_MIA_024	Erwinia rhapontici	4484	0	GCF_017875455.1	1	747376806	1	796085424	1	DSM 4484	Erwinia rhapontici	abele_no_ref_genome
+14_SPD	BBM_444_P110_31_MIA_025	Serratia odorifera	4582	0	GCF_000163595.1	1	704082631	1	765739039	1	DSM 4582	Serratia odorifera	eligible
+14_SPD	BBM_444_P110_31_MIA_026	Kluyvera georgiana	9409	0	GCF_001654985.1	1	626376368	1	708981754	1	DSM 9409	Kluyvera georgiana	eligible
+14_SPD	BBM_444_P110_31_MIA_027	Plesiomonas shigelloides	8224	0	GCF_900087055.1	1	740651861	1	792405491	1	DSM 8224	Plesiomonas shigelloides	eligible
+14_SPD	BBM_444_P110_31_MIA_029	Paenibacillus larvae	3615	0	GCF_002007765.1	1	771143827	1	815395564	1	DSM 3615	Paenibacillus larvae	eligible
+14_SPD	BBM_444_P110_31_MIA_030	Bacillus atrophaeus	7264	0	GCF_001591925.1	1	748007280	1	793864481	1	DSM 7264	Bacillus atrophaeus	eligible
+14_SPD	BBM_444_P110_31_MIA_032	Brevibacillus centrosporus	8445	0	GCF_006540045.1	1	632986642	1	716009648	1	DSM 8445	Brevibacillus centrosporus	eligible
+14_SPD	BBM_444_P110_31_MIA_034	Enterococcus avium	20679	0	GCF_000406965.1	1	627692336	1	711829842	1	DSM 20679	Enterococcus avium	eligible
+14_SPD	BBM_444_P110_31_MIA_036	Enterococcus faecium	20477	0	GCF_900447735.1	1	614608731	1	704540563	1	DSM 20477	Enterococcus faecium	eligible
+14_SPD	BBM_444_P110_31_MIA_037	Salipaludibacillus agaradhaerens	8721	0	GCF_002019735.1	1	565474953	1	662273041	1	DSM 8721	Salipaludibacillus agaradhaerens	eligible
+14_SPD	BBM_444_P110_31_MIA_039	Alkalihalobacillus clausii	8716	0	GCF_002250115.1	1	792778059	1	826819654	1	DSM 8716	Alkalihalobacillus clausii	eligible
+14_SPD	BBM_444_P110_31_MIA_040	Sutcliffiella cohnii	6307	0	GCF_001591425.1	1	762618318	1	803628904	1	DSM 6307	Sutcliffiella cohnii	eligible
+14_SPD	BBM_444_P110_31_MIA_041	Paenibacillus macquariensis	2	0	GCF_001637165.1	1	677128047	1	743108643	1	DSM 2	Paenibacillus macquariensis	eligible
+14_SPD	BBM_444_P110_31_MIA_043	Enterococcus mundtii	4838	0	GCF_002813755.1	1	555069448	1	658958236	1	DSM 4838	Enterococcus mundtii	eligible
+14_SPD	BBM_444_P110_31_MIA_045	Enterococcus casseliflavus	20680	0	GCF_001544095.1	1	576137074	1	674855940	1	DSM 20680	Enterococcus casseliflavus	eligible
+14_SPD	BBM_444_P110_31_MIA_046	Lactococcus cremoris	20069	0	GCF_002441765.1	1	716937405	1	772326355	1	DSM 20069	Lactococcus cremoris	eligible
+14_SPD	BBM_444_P110_31_MIA_048	Enterococcus saccharolyticus	20726	0	GCF_000407285.1	1	625535595	1	609237803	1	DSM 20726	Enterococcus saccharolyticus	eligible
+14_SPD	BBM_444_P110_31_MIA_051	Mammaliicoccus sciuri	20345	0	GCF_900474615.1	1	657790231	1	584653920	1	DSM 20345	Mammaliicoccus sciuri	eligible
+14_SPD	BBM_444_P110_31_MIA_053	Morganella morganii	30164	0	GCF_001598895.1	1	651603382	1	728083713	1	DSM 30164	Morganella morganii	eligible
+14_SPD	BBM_444_P110_31_MIA_055	Staphylococcus equorum	20674	0	GCF_003970515.1	1	552818534	1	616888657	1	DSM 20674	Staphylococcus equorum	eligible
+14_SPD	BBM_444_P110_31_MIA_056	Serratia marcescens	30121	0	GCF_002899365.1	1	740613983	1	789457643	1	DSM 30121	Serratia marcescens	eligible
+14_SPD	BBM_444_P110_31_MIA_057	Pectobacterium carotovorum	30168	0	GCF_900129615.1	1	657035947	1	729740349	1	DSM 30168	Pectobacterium carotovorum	eligible
+14_SPD	BBM_444_P110_31_MIA_059	Enterococcus cecorum	20682	0	GCF_000379745.1	1	563875579	1	665000690	1	DSM 20682	Enterococcus cecorum	eligible
+14_SPD	BBM_444_P110_31_MIA_060	Klebsiella aerogenes	30053	0	GCF_000215745.1	1	690849838	1	754899165	1	DSM 30053	Klebsiella aerogenes	eligible
+14_SPD	BBM_444_P110_31_MIA_061	Enterococcus malodoratus	20681	0	GCF_000407185.1	1	579226382	1	663138422	1	DSM 20681	Enterococcus malodoratus	eligible
+14_SPD	BBM_444_P110_31_MIA_062	Serratia grimesii	30063	0	GCF_001590905.1	1	632077909	1	710065606	1	DSM 30063	Serratia grimesii	eligible
+14_SPD	BBM_444_P110_31_MIA_064	Providencia alcalifaciens	30120	0	GCF_000173415.1	1	619733920	1	703602196	1	DSM 30120	Providencia alcalifaciens	eligible
+14_SPD	BBM_444_P110_31_MIA_066	Leclercia adecarboxylata	5077	0	GCF_001515505.1	1	686701878	1	730376680	1	DSM 5077	Leclercia adecarboxylata	eligible
+14_SPD	BBM_446_P110_31_MIA_001	Aggregatibacter actinomycetemcomitans	8324	0	GCF_000372365.1	1	694501668	1	761910602	1	DSM 8324	Aggregatibacter actinomycetemcomitans	eligible
+14_SPD	BBM_446_P110_31_MIA_002	Sphingobacterium thalpophilum	11723	0	GCF_000686625.1	1	745401554	1	792287531	1	DSM 11723	Sphingobacterium thalpophilum	eligible
+14_SPD	BBM_446_P110_31_MIA_003	Streptococcus sanguinis	20567	0	GCF_000194945.1	1	614642353	1	703906635	1	DSM 20567	Streptococcus sanguinis	eligible
+14_SPD	BBM_446_P110_31_MIA_005	Sphingobacterium spiritivorum	11722	0	GCF_900457435.1	1	778204972	1	805965764	1	DSM 11722	Sphingobacterium spiritivorum	eligible
+14_SPD	BBM_446_P110_31_MIA_006	Neobacillus bataviensis	15601	0	GCF_000307875.1	1	722737641	1	775515263	1	DSM 15601	Neobacillus bataviensis	eligible
+14_SPD	BBM_446_P110_31_MIA_007	Neobacillus niacini	2923	0	GCF_001591505.1	1	839266582	1	855709764	1	DSM 2923	Neobacillus niacini	eligible
+14_SPD	BBM_446_P110_31_MIA_008	Sphingobacterium faecium	11690	0	GCF_003054045.1	1	653467613	1	728844001	1	DSM 11690	Sphingobacterium faecium	eligible
+14_SPD	BBM_446_P110_31_MIA_011	Terribacillus goriensis	18252	0	GCF_002884435.1	1	757253278	1	806759806	1	DSM 18252	Terribacillus goriensis	eligible
+14_SPD	BBM_446_P110_31_MIA_014	Sphingobacterium composti	18850	0	GCF_008124885.1	1	655276340	1	725841966	1	DSM 18850	Sphingobacterium composti	eligible
+14_SPD	BBM_446_P110_31_MIA_019	Naumannella halotolerans	24323	0	GCF_004364645.1	1	539195428	1	636129833	1	DSM 24323	Naumannella halotolerans	eligible
+14_SPD	BBM_446_P110_31_MIA_024	Paenibacillus jilunlii	23019	0	GCF_900102965.1	1	742561914	1	793362401	1	DSM 23019	Paenibacillus jilunlii	eligible
+14_SPD	BBM_446_P110_31_MIA_025	Oceanobacillus profundus	18246	0	GCF_003515705.1	1	617050966	1	702960974	1	DSM 18246	Oceanobacillus profundus	eligible
+14_SPD	BBM_446_P110_31_MIA_026	Planococcus citreus	20549	0	GCF_003664125.1	1	672088041	0	0	1	DSM 20549	Planococcus citreus	missing_ccms_peak_mzml
+14_SPD	BBM_446_P110_31_MIA_027	Paraliobacillus ryukyuensis	15140	0	GCF_003315295.1	1	636544840	1	714720877	1	DSM 15140	Paraliobacillus ryukyuensis	eligible
+14_SPD	BBM_446_P110_31_MIA_028	Planococcus koreensis	15895	0	GCF_014202615.1	1	791144399	1	814932245	1	DSM 15895	Planococcus koreensis	eligible
+14_SPD	BBM_446_P110_31_MIA_032	Pseudomonas rhodesiae	14020	0	GCF_900105575.1	1	919552431	1	906867232	1	DSM 14020	Pseudomonas rhodesiae	eligible
+14_SPD	BBM_446_P110_31_MIA_033	Pseudomonas marginalis	18529	0	GCF_007858175.1	1	723359477	1	775440761	1	DSM 18529	Pseudomonas marginalis	eligible
+14_SPD	BBM_446_P110_31_MIA_034	Stutzerimonas stutzeri	5190	0	GCF_000219605.1	1	852172011	1	867547260	1	DSM 5190	Stutzerimonas stutzeri	eligible
+14_SPD	BBM_446_P110_31_MIA_035	Pseudomonas proteolytica	15321	0	GCF_007858275.1	1	701395605	1	760880565	1	DSM 15321	Pseudomonas proteolytica	eligible
+14_SPD	BBM_446_P110_31_MIA_036	Pseudomonas gessardii	17152	0	GCF_001983165.1	1	795272051	1	826326504	1	DSM 17152	Pseudomonas gessardii	eligible
+14_SPD	BBM_446_P110_31_MIA_037	Pseudomonas brenneri	15294	0	GCF_007858285.1	1	737407435	1	786153250	1	DSM 15294	Pseudomonas brenneri	eligible
+14_SPD	BBM_446_P110_31_MIA_041	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	764600805	1	797714043	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_446_P110_31_MIA_042	Salmonella enterica	9386	0	GCF_008692845.1	1	718736130	1	773432854	1	DSM 9386	Salmonella enterica	eligible
+14_SPD	BBM_446_P110_31_MIA_043	Acinetobacter johnsonii	6963	0	GCF_000949655.1	1	733047822	1	786957666	1	DSM 6963	Acinetobacter johnsonii	eligible
+14_SPD	BBM_446_P110_31_MIA_044	Yersinia pseudotuberculosis	8992	0	GCF_000511675.1	1	739900103	1	786978678	1	DSM 8992	Yersinia pseudotuberculosis	eligible
+14_SPD	BBM_446_P110_31_MIA_045	Edwardsiella hoshinae	13771	0	GCF_000474215.1	1	728043040	1	781104646	1	DSM 13771	Edwardsiella hoshinae	eligible
+14_SPD	BBM_446_P110_31_MIA_047	Xenorhabdus nematophila	3370	0	GCF_000252955.1	1	868641027	0	0	1	DSM 3370	Xenorhabdus nematophila	missing_ccms_peak_mzml
+14_SPD	BBM_446_P110_31_MIA_048	Cedecea davisae	4568	0	GCF_000412335.2	1	670310681	1	738923817	1	DSM 4568	Cedecea davisae	eligible
+14_SPD	BBM_446_P110_31_MIA_052	Micrococcus lylae	20315	0	GCF_004563975.1	1	722844345	1	775989735	1	DSM 20315	Micrococcus lylae	eligible
+14_SPD	BBM_446_P110_31_MIA_055	Lacticaseibacillus manihotivorans	13343	0	GCF_001435035.1	1	637548124	1	613197252	1	DSM 13343	Lacticaseibacillus manihotivorans	eligible
+14_SPD	BBM_446_P110_31_MIA_056	Ligilactobacillus agilis	20509	0	GCF_001436215.1	1	695209412	1	754519344	1	DSM 20509	Ligilactobacillus agilis	eligible
+14_SPD	BBM_446_P110_31_MIA_057	Listeria seeligeri	20751	0	GCF_000027145.1	1	673665553	1	739552228	1	DSM 20751	Listeria seeligeri	eligible
+14_SPD	BBM_446_P110_31_MIA_058	Paenibacillus lautus	3035	0	GCF_004000945.1	1	752236682	1	793640505	1	DSM 3035	Paenibacillus lautus	eligible
+14_SPD	BBM_446_P110_31_MIA_059	Listeria welshimeri	20650	0	GCF_900187315.1	1	648881304	1	729389847	1	DSM 20650	Listeria welshimeri	eligible
+14_SPD	BBM_446_P110_31_MIA_060	Listeria ivanovii	20750	0	GCF_900187025.1	1	622230340	1	711221554	1	DSM 20750	Listeria ivanovii	eligible
+14_SPD	BBM_446_P110_31_MIA_061	Companilactobacillus kimchii	13961	0	GCF_001435445.1	1	609807311	1	683919688	1	DSM 13961	Companilactobacillus kimchii	eligible
+14_SPD	BBM_452_P110_31_006	Ligilactobacillus ruminis	20403	0	GCF_001436475.1	1	685418713	1	754830076	1	DSM 20403	Ligilactobacillus ruminis	eligible
+14_SPD	BBM_452_P110_31_008	Bifidobacterium animalis	20104	0	GCF_000260715.1	1	776505751	1	817916602	1	DSM 20104	Bifidobacterium animalis	eligible
+14_SPD	BBM_452_P110_31_009	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	750543251	1	794940664	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_452_P110_31_015	Lactococcus piscium	6634	0	GCF_002441695.1	1	667118612	0	0	1	DSM 6634	Lactococcus piscium	missing_ccms_peak_mzml
+14_SPD	BBM_452_P110_31_017	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	768961087	1	810079113	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_452_P110_31_018	Bifidobacterium subtile	20096	0	GCF_000426405.1	1	738871046	1	797072762	1	DSM 20096	Bifidobacterium subtile	eligible
+14_SPD	BBM_452_P110_31_021	Levilactobacillus brevis	20556	0	GCF_002933755.1	1	679857834	1	752290606	1	DSM 20556	Levilactobacillus brevis	eligible
+14_SPD	BBM_452_P110_31_023	Levilactobacillus brevis	20054	0	GCF_001433855.1	1	599208780	1	697741274	1	DSM 20054	Levilactobacillus brevis	eligible
+14_SPD	BBM_452_P110_31_033	Amylolactobacillus amylophilus	20533	0	GCF_001936335.1	1	617582619	1	709742975	1	DSM 20533	Amylolactobacillus amylophilus	eligible
+14_SPD	BBM_452_P110_31_039	Lacticaseibacillus paracasei	20207	0	GCF_000949485.1	1	712951048	1	777734432	1	DSM 20207	Lacticaseibacillus paracasei	eligible
+14_SPD	BBM_452_P110_31_041	Enterococcus faecalis	20478	0	GCF_000392875.1	1	570485672	1	673686530	1	DSM 20478	Enterococcus faecalis	eligible
+14_SPD	BBM_452_P110_31_043	Bifidobacterium pseudolongum	20092	0	GCF_000687595.1	1	695147992	1	763396216	1	DSM 20092	Bifidobacterium pseudolongum	eligible
+14_SPD	BBM_452_P110_31_054	Enterococcus durans	20633	0	GCF_001544215.1	1	638394356	1	715663242	1	DSM 20633	Enterococcus durans	eligible
+14_SPD	BBM_452_P110_31_MIA_004	Lacticaseibacillus sharpeae	20505	0	GCF_001436225.1	1	588797899	1	627979203	1	DSM 20505	Lacticaseibacillus sharpeae	eligible
+14_SPD	BBM_452_P110_31_MIA_005	Brooklawnia cerclae	19609	0	GCF_011758645.1	1	616580875	1	704031774	1	DSM 19609	Brooklawnia cerclae	eligible
+14_SPD	BBM_452_P110_31_MIA_027	Trichococcus palustris	9172	0	GCF_900114465.1	1	594615049	1	687423225	1	DSM 9172	Trichococcus palustris	eligible
+14_SPD	BBM_452_P110_31_MIA_048	Bifidobacterium animalis	10140	0	GCF_000022965.1	1	794756333	1	825361670	1	DSM 10140	Bifidobacterium animalis	eligible
+14_SPD	BBM_452_P110_31_MIA_049	Bifidobacterium longum	20088	0	GCF_000020425.1	1	783547048	1	813806826	1	DSM 20088	Bifidobacterium longum	eligible
+14_SPD	BBM_459_P110_31_MIA_010	Aeromonas caviae	30188	0	GCF_000820265.1	1	857887897	1	868126552	1	DSM 30188	Aeromonas caviae	eligible
+14_SPD	BBM_459_P110_31_MIA_015	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	717858013	1	767632613	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_459_P110_31_MIA_020	Staphylococcus pettenkoferi	19554	0	GCF_002902685.1	1	750091374	1	547092305	1	DSM 19554	Staphylococcus pettenkoferi	eligible
+14_SPD	BBM_459_P110_31_MIA_021	Pseudomonas paralactis	29164	0	GCF_001439735.1	1	703046721	1	765250673	1	DSM 29164	Pseudomonas paralactis	eligible
+14_SPD	BBM_459_P110_31_MIA_022	Pseudomonas helleri	29165	0	GCF_001043025.1	1	798756672	1	825182202	1	DSM 29165	Pseudomonas helleri	eligible
+14_SPD	BBM_459_P110_31_MIA_023	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	650223925	1	722111327	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_459_P110_31_MIA_025	Pseudomonas azotoformans	18862	0	GCF_001983205.1	1	800230398	1	821887872	1	DSM 18862	Pseudomonas azotoformans	eligible
+14_SPD	BBM_459_P110_31_MIA_026	Micrococcus flavus	19079	0	GCF_014644875.1	1	805770968	1	830392258	1	DSM 19079	Micrococcus flavus	eligible
+14_SPD	BBM_459_P110_31_MIA_027	Pseudomonas chengduensis	26382	0	GCF_900102635.1	1	821531651	1	837734708	1	DSM 26382	Pseudomonas chengduensis	eligible
+14_SPD	BBM_459_P110_31_MIA_035	Pseudomonas oryzihabitans	6835	0	GCF_000730625.1	1	695000421	1	752565401	1	DSM 6835	Pseudomonas oryzihabitans	eligible
+14_SPD	BBM_459_P110_31_MIA_037	Listeria grayi	20596	0	GCF_900638015.1	1	622748331	1	706788173	1	DSM 20596	Listeria grayi	eligible
+14_SPD	BBM_459_P110_31_MIA_041	Shinella zoogloeoides	287	0	GCF_020883495.1	1	819060330	1	838935070	1	DSM 287	Shinella zoogloeoides	eligible
+14_SPD	BBM_459_P110_31_MIA_045	Ligilactobacillus salivarius	20492	0	GCF_002079595.1	1	567330314	1	663749914	1	DSM 20492	Ligilactobacillus salivarius	eligible
+14_SPD	BBM_459_P110_31_MIA_048	Streptococcus porcinus	20725	0	GCF_900475415.1	1	620713726	1	706248088	1	DSM 20725	Streptococcus porcinus	eligible
+14_SPD	BBM_459_P110_31_MIA_050	Pseudomonas veronii	16272	0	GCF_012985365.1	1	737360739	1	787606536	1	DSM 16272	Pseudomonas veronii	eligible
+14_SPD	BBM_459_P110_31_MIA_055	Pseudomonas weihenstephanensis	29166	0	GCF_001043055.1	1	743401708	1	800075982	1	DSM 29166	Pseudomonas weihenstephanensis	eligible
+14_SPD	BBM_459_P110_31_MIA_059	Pseudomonas mendocina	ATCC 25412	0	GCF_900455585.1	1	860862515	1	866253839	1	ATCC 25412	Pseudomonas mendocina	eligible
+14_SPD	BBM_459_P110_31_MIA_062	Micrococcus endophyticus	17945	0	GCF_014205115.1	1	908371001	1	899757541	1	DSM 17945	Micrococcus endophyticus	eligible
+14_SPD	BBM_459_P110_31_MIA_063	Lactiplantibacillus plantarum	20205	0	GCF_002631775.1	1	557041181	1	618751758	1	DSM 20205	Lactiplantibacillus plantarum	eligible
+14_SPD	BBM_459_P110_31_MIA_064	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	731466854	1	777352246	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_459_P110_31_MIA_068	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	755238411	1	795300336	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_459_P110_31_MIA_069	Acinetobacter johnsonii	ATCC 17909	0	GCF_000949655.1	1	696714940	1	760668199	1	ATCC 17909	Acinetobacter johnsonii	eligible
+14_SPD	BBM_459_P110_31_MIA_075	Staphylococcus epidermidis	1798	0	GCF_008868245.1	1	638260443	1	582217339	1	DSM 1798	Staphylococcus epidermidis	eligible
+14_SPD	BBM_459_P110_31_MIA_076	Mammaliicoccus sciuri	15613	0	GCF_002902225.1	1	670887392	1	575873625	1	DSM 15613	Mammaliicoccus sciuri	eligible
+14_SPD	BBM_459_P110_31_MIA_079	Pseudomonas luteola	6975	0	GCF_002091675.1	1	722086863	1	771318118	1	DSM 6975	Pseudomonas luteola	eligible
+14_SPD	BBM_459_P110_31_MIA_080	Mammaliicoccus fleurettii	13212	0	GCF_003970575.1	1	766469256	1	547716114	1	DSM 13212	Mammaliicoccus fleurettii	eligible
+14_SPD	BBM_459_P110_31_MIA_083	Micrococcus yunnanensis	21948	0	GCF_014138885.1	1	882849492	1	887194499	1	DSM 21948	Micrococcus yunnanensis	eligible
+14_SPD	BBM_459_P110_31_MIA_084	Salmonella enterica	14847	0	GCF_008692785.1	1	687519322	1	749838016	1	DSM 14847	Salmonella enterica	eligible
+14_SPD	BBM_459_P110_31_MIA_085	Bacillus atrophaeus	675	0	GCF_000204705.1	1	587922887	1	682697433	1	DSM 675	Bacillus atrophaeus	eligible
+14_SPD	BBM_507_P110_31_MIA_002	Ligilactobacillus murinus	20452	0	GCF_001436015.1	1	653608480	0	0	1	DSM 20452	Ligilactobacillus murinus	missing_ccms_peak_mzml
+14_SPD	BBM_507_P110_31_MIA_004	Pseudomonas psychrotolerans	15758	0	GCF_900102665.1	1	677607517	1	754524695	1	DSM 15758	Pseudomonas psychrotolerans	eligible
+14_SPD	BBM_507_P110_31_MIA_009	Bacillus smithii	4216	0	GCF_001050115.1	1	648530377	1	729953070	1	DSM 4216	Bacillus smithii	eligible
+14_SPD	BBM_507_P110_31_MIA_010	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	690236852	1	754490141	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_507_P110_31_MIA_012	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	720704648	1	778605096	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_507_P110_31_MIA_014	Leuconostoc lactis	20202	0	GCF_014651235.1	1	616356919	1	696637717	1	DSM 20202	Leuconostoc lactis	eligible
+14_SPD	BBM_507_P110_31_MIA_019	Deinococcus radiodurans	20539	0	GCF_020546685.1	1	762570765	1	814188417	1	DSM 20539	Deinococcus radiodurans	eligible
+14_SPD	BBM_507_P110_31_MIA_020	Secundilactobacillus malefermentans	5705	0	GCF_001436395.1	1	748328203	1	798598816	1	DSM 5705	Secundilactobacillus malefermentans	eligible
+14_SPD	BBM_507_P110_31_MIA_026	Citrobacter braakii	30040	0	GCF_900449345.1	1	679493256	1	754098218	1	DSM 30040	Citrobacter braakii	eligible
+14_SPD	BBM_507_P110_31_MIA_028	Ralstonia pickettii	6297	0	GCF_900455835.1	1	590022723	1	681881461	1	DSM 6297	Ralstonia pickettii	eligible
+14_SPD	BBM_507_P110_31_MIA_029	Lentilactobacillus hilgardii	20176	0	GCF_001434655.1	1	678926908	1	750305303	1	DSM 20176	Lentilactobacillus hilgardii	eligible
+14_SPD	BBM_507_P110_31_MIA_031	Edwardsiella tarda	30052	0	GCF_003113495.2	1	690542953	1	760121390	1	DSM 30052	Edwardsiella tarda	eligible
+14_SPD	BBM_507_P110_31_MIA_032	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	708825706	1	769340396	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_507_P110_31_MIA_033	Dermacoccus nishinomiyaensis	20448	0	GCF_900447535.1	1	645537279	1	709103998	1	DSM 20448	Dermacoccus nishinomiyaensis	eligible
+14_SPD	BBM_507_P110_31_MIA_034	Staphylococcus muscae	7068	0	GCF_003019275.1	1	679126888	1	751230724	1	DSM 7068	Staphylococcus muscae	eligible
+14_SPD	BBM_507_P110_31_MIA_035	Lactobacillus delbrueckii	20081	0	GCF_000056065.1	1	724479938	1	782269971	1	DSM 20081	Lactobacillus delbrueckii	eligible
+14_SPD	BBM_507_P110_31_MIA_038	Latilactobacillus graminis	20719	0	GCF_001436415.1	1	672578513	1	743913166	1	DSM 20719	Latilactobacillus graminis	eligible
+14_SPD	BBM_507_P110_31_MIA_040	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	714565640	1	772767973	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_507_P110_31_MIA_043	Loigolactobacillus coryniformis	20004	0	GCF_002706705.1	1	577792297	1	678958289	1	DSM 20004	Loigolactobacillus coryniformis	eligible
+14_SPD	BBM_507_P110_31_MIA_046	Sphingomonas paucimobilis	1098	0	GCF_000739895.2	1	633255530	1	718074784	1	DSM 1098	Sphingomonas paucimobilis	eligible
+14_SPD	BBM_507_P110_31_MIA_047	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	688829050	1	757433997	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_507_P110_31_MIA_048	Streptomyces albus	40313	0	GCF_000813365.1	1	720566031	1	777528233	1	DSM 40313	Streptomyces albus	eligible
+14_SPD	BBM_507_P110_31_MIA_049	Lentilactobacillus parabuchneri	5707	0	GCF_001591885.1	1	650364011	1	729899255	1	DSM 5707	Lentilactobacillus parabuchneri	eligible
+14_SPD	BBM_507_P110_31_MIA_051	Lactobacillus delbrueckii	20074	0	GCF_001908495.1	1	668306430	1	737060563	1	DSM 20074	Lactobacillus delbrueckii	eligible
+14_SPD	BBM_507_P110_31_MIA_052	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	708905473	1	766309256	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_507_P110_31_MIA_057	Fructilactobacillus fructivorans	20203	0	GCF_003368395.1	1	699702957	1	535436249	1	DSM 20203	Fructilactobacillus fructivorans	eligible
+14_SPD	BBM_507_P110_31_MIA_058	Bacillus sonorensis	13779	0	GCF_001592005.1	1	670462483	1	748495888	1	DSM 13779	Bacillus sonorensis	eligible
+14_SPD	BBM_507_P110_31_MIA_059	Gardnerella vaginalis	4944	0	GCF_003397685.1	1	666751026	1	743593021	1	DSM 4944	Gardnerella vaginalis	eligible
+14_SPD	BBM_507_P110_31_MIA_060	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	677123924	1	747938857	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_507_P110_31_MIA_061	Pseudomonas koreensis	16610	0	GCF_900101415.1	1	622889295	1	703624185	1	DSM 16610	Pseudomonas koreensis	eligible
+14_SPD	BBM_507_P110_31_MIA_063	Lactobacillus amylovorus	20531	0	GCF_002706375.1	1	652969616	1	734144418	1	DSM 20531	Lactobacillus amylovorus	eligible
+14_SPD	BBM_507_P110_31_MIA_064	Shewanella putrefaciens	1818	0	GCF_900457065.1	1	919684043	1	911593478	1	DSM 1818	Shewanella putrefaciens	eligible
+14_SPD	BBM_507_P110_31_MIA_066	Streptococcus uberis	20569	0	GCF_900475595.1	1	607908651	1	703185513	1	DSM 20569	Streptococcus uberis	eligible
+14_SPD	BBM_507_P110_31_MIA_067	Bifidobacterium angulatum	20098	0	GCF_000771205.1	1	665302848	1	740905207	1	DSM 20098	Bifidobacterium angulatum	eligible
+14_SPD	BBM_507_P110_31_MIA_071	Liquorilactobacillus mali	20444	0	GCF_001436535.1	1	588345107	1	691483313	1	DSM 20444	Liquorilactobacillus mali	eligible
+14_SPD	BBM_507_P110_31_MIA_073	Weissella viridescens	20410	0	GCF_001437355.1	1	682497314	1	726116606	1	DSM 20410	Weissella viridescens	eligible
+14_SPD	BBM_507_P110_31_MIA_074	Sphingobacterium mizutaii	11724	0	GCF_007990895.1	1	675846627	1	749025588	1	DSM 11724	Sphingobacterium mizutaii	eligible
+14_SPD	BBM_507_P110_31_MIA_076	Gemella morbillorum	20572	0	GCF_900476045.1	1	628582241	1	717345599	1	DSM 20572	Gemella morbillorum	eligible
+14_SPD	BBM_507_P110_31_MIA_077	Bacillus mojavensis	9205	0	GCF_000507105.1	1	684595431	1	759950015	1	DSM 9205	Bacillus mojavensis	eligible
+14_SPD	BBM_507_P110_31_MIA_078	Pseudomonas mandelii	17967	0	GCF_007858265.1	1	755301780	1	804770766	1	DSM 17967	Pseudomonas mandelii	eligible
+14_SPD	BBM_507_P110_31_MIA_080	Leuconostoc mesenteroides	20346	0	GCF_007992255.1	1	616681662	1	702203452	1	DSM 20346	Leuconostoc mesenteroides	eligible
+14_SPD	BBM_507_P110_31_MIA_082	Tatumella ptyseos	5000	0	GCF_000439895.1	1	666221619	1	742695628	1	DSM 5000	Tatumella ptyseos	eligible
+14_SPD	BBM_507_P110_31_MIA_084	Pseudomonas aeruginosa	QC	1	GCF_008801675.1	1	649892574	1	729168998	1	QC	Pseudomonas aeruginosa	qc_control
+14_SPD	BBM_507_P110_31_MIA_085	Geobacillus stearothermophilus	22	0	GCF_001277805.1	1	675942029	1	749565509	1	DSM 22	Geobacillus stearothermophilus	eligible
+14_SPD	BBM_507_P110_31_MIA_086	Streptococcus agalactiae	2134	0	GCF_000186445.1	1	568166347	1	597013876	1	DSM 2134	Streptococcus agalactiae	eligible
+38_SPD	BBM_428_P110_31_MIA_007_30	Bacillus cereus	31	0		1	244709292	1	279335258	1	DSM 31	Bacillus cereus	abele_no_ref_genome
+38_SPD	BBM_428_P110_31_MIA_008_30	Citrobacter freundii	30039	0		1	303125993	1	311019290	1	DSM 30039	Citrobacter freundii	eligible
+38_SPD	BBM_428_P110_31_MIA_009_30	Enterobacter cloacae	30054	0		1	310212874	1	316243450	1	DSM 30054	Enterobacter cloacae	eligible
+38_SPD	BBM_428_P110_31_MIA_010_30	Pseudomonas aeruginosa	QC	1		1	308760854	1	314536885	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_428_P110_31_MIA_011_30	Bacillus mycoides	2048	0		1	259842614	1	287262297	1	DSM 2048	Bacillus mycoides	eligible
+38_SPD	BBM_428_P110_31_MIA_012_30	Limosilactobacillus fermentum	20052	0		1	230205205	1	254418253	1	DSM 20052	Limosilactobacillus fermentum	eligible
+38_SPD	BBM_428_P110_31_MIA_013_30	Weizmannia coagulans	1	0		1	286097566	0	0	1	DSM 1	Weizmannia coagulans	missing_ccms_peak_mzml
+38_SPD	BBM_428_P110_31_MIA_015_30	Lactococcus lactis	20481	0		1	236614999	1	270421093	1	DSM 20481	Lactococcus lactis	eligible
+38_SPD	BBM_428_P110_31_MIA_020_30	Peribacillus simplex	1321	0		1	295279550	1	306214053	1	DSM 1321	Peribacillus simplex	eligible
+38_SPD	BBM_428_P110_31_MIA_022_30	Lacticaseibacillus paracasei	5622	0		1	272320361	1	293043883	1	DSM 5622	Lacticaseibacillus paracasei	eligible
+38_SPD	BBM_428_P110_31_MIA_023_30	Bacillus pumilus	27	0		1	306084928	1	311347981	1	DSM 27	Bacillus pumilus	eligible
+38_SPD	BBM_428_P110_31_MIA_024_30	Bacillus subtilis	10	0		1	276051762	1	296876862	1	DSM 10	Bacillus subtilis	eligible
+38_SPD	BBM_428_P110_31_MIA_026_30	Lactococcus raffinolactis	20443	0		1	240497616	1	242791073	1	DSM 20443	Lactococcus raffinolactis	eligible
+38_SPD	BBM_428_P110_31_MIA_027_30	Lactococcus plantarum	20686	0		1	263665421	1	292429886	1	DSM 20686	Lactococcus plantarum	eligible
+38_SPD	BBM_428_P110_31_MIA_028_30	Weissella paramesenteroides	20288	0		1	272924619	1	299000972	1	DSM 20288	Weissella paramesenteroides	eligible
+38_SPD	BBM_428_P110_31_MIA_029_30	Leuconostoc pseudomesenteroides	20193	0		1	249926564	1	275061032	1	DSM 20193	Leuconostoc pseudomesenteroides	eligible
+38_SPD	BBM_428_P110_31_MIA_030_30	Lactococcus lactis	20450	0		1	272681594	1	298192547	1	DSM 20450	Lactococcus lactis	eligible
+38_SPD	BBM_428_P110_31_MIA_031_30	Weissella kandleri	20593	0		1	254063301	1	275283699	1	DSM 20593	Weissella kandleri	eligible
+38_SPD	BBM_428_P110_31_MIA_032_30	Leuconostoc carnosum	5576	0		1	283866438	1	305599109	1	DSM 5576	Leuconostoc carnosum	eligible
+38_SPD	BBM_428_P110_31_MIA_033_30	Leuconostoc mesenteroides	20343	0		1	288461951	1	307808099	1	DSM 20343	Leuconostoc mesenteroides	eligible
+38_SPD	BBM_428_P110_31_MIA_034_30	Leuconostoc citreum	5577	0		1	254112280	1	282750466	1	DSM 5577	Leuconostoc citreum	eligible
+38_SPD	BBM_428_P110_31_MIA_035_30	Lactiplantibacillus paraplantarum	10667	0		1	236829245	1	263589989	1	DSM 10667	Lactiplantibacillus paraplantarum	eligible
+38_SPD	BBM_428_P110_31_MIA_036_30	Pseudomonas aeruginosa	QC	1		1	303070142	1	311014330	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_428_P110_31_MIA_037_30	Lysinibacillus fusiformis	2898	0		1	303101458	1	316035225	1	DSM 2898	Lysinibacillus fusiformis	eligible
+38_SPD	BBM_428_P110_31_MIA_039_30	Lactococcus garvieae	20684	0		1	249935597	1	284656118	1	DSM 20684	Lactococcus garvieae	eligible
+38_SPD	BBM_428_P110_31_MIA_042_30	Weissella hellenica	7378	0		1	247506681	1	279386395	1	DSM 7378	Weissella hellenica	eligible
+38_SPD	BBM_428_P110_31_MIA_043_30	Lactiplantibacillus pentosus	20314	0		1	292896074	1	306350072	1	DSM 20314	Lactiplantibacillus pentosus	eligible
+38_SPD	BBM_428_P110_31_MIA_048_30	Bacillus thuringiensis	2046	0		1	230012212	1	262378723	1	DSM 2046	Bacillus thuringiensis	eligible
+38_SPD	BBM_428_P110_31_MIA_049_30	Pseudomonas aeruginosa	QC	1		1	297006782	1	307130418	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_428_P110_31_MIA_050_30	Niallia circulans	11	0		1	278281078	1	298489814	1	DSM 11	Niallia circulans	eligible
+38_SPD	BBM_428_P110_31_MIA_054_30	Aneurinibacillus migulanus	2895	0		1	300606719	1	310941746	1	DSM 2895	Aneurinibacillus migulanus	eligible
+38_SPD	BBM_428_P110_31_MIA_055_30	Erwinia amylovora	30165	0		1	288902083	1	305117992	1	DSM 30165	Erwinia amylovora	eligible
+38_SPD	BBM_428_P110_31_MIA_057_30	Enterobacter cloacae	16657	0		1	302346713	1	312877671	1	DSM 16657	Enterobacter cloacae	eligible
+38_SPD	BBM_428_P110_31_MIA_059_30	Edwardsiella tarda	30052	0		1	276672391	1	296229527	1	DSM 30052	Edwardsiella tarda	eligible
+38_SPD	BBM_428_P110_31_MIA_060_30	Obesumbacterium proteus	2777	0		1	293737685	1	306692942	1	DSM 2777	Obesumbacterium proteus	eligible
+38_SPD	BBM_428_P110_31_MIA_061_30	Providencia heimbachae	3591	0		1	278059583	0	0	1	DSM 3591	Providencia heimbachae	missing_ccms_peak_mzml
+38_SPD	BBM_431_P110_31_MIA_004_30	Tatumella citrea	13699	0		1	286182691	1	301221502	1	DSM 13699	Tatumella citrea	eligible
+38_SPD	BBM_431_P110_31_MIA_005_30	Staphylococcus simiae	17636	0		1	230958128	1	258024432	1	DSM 17636	Staphylococcus simiae	eligible
+38_SPD	BBM_431_P110_31_MIA_006_30	Citrobacter rodentium	16636	0		1	294020556	1	307259992	1	DSM 16636	Citrobacter rodentium	eligible
+38_SPD	BBM_431_P110_31_MIA_007_30	Klebsiella variicola	15968	0		1	291369844	1	304193923	1	DSM 15968	Klebsiella variicola	eligible
+38_SPD	BBM_431_P110_31_MIA_008_30	Carnobacterium maltaromaticum	20342	0		1	248891594	1	281850541	1	DSM 20342	Carnobacterium maltaromaticum	eligible
+38_SPD	BBM_431_P110_31_MIA_009_30	Kosakonia radicincitans	16656	0		1	287527492	1	300697744	1	DSM 16656	Kosakonia radicincitans	abele_no_ref_genome
+38_SPD	BBM_431_P110_31_MIA_011_30	Vagococcus lutrae	15741	0		1	260957997	1	291800746	1	DSM 15741	Vagococcus lutrae	eligible
+38_SPD	BBM_431_P110_31_MIA_012_30	Kosakonia cowanii	18146	0		1	281908735	1	298466385	1	DSM 18146	Kosakonia cowanii	eligible
+38_SPD	BBM_431_P110_31_MIA_013_30_R2	Carnobacterium divergens	20623	0		1	252148346	1	285564461	1	DSM 20623	Carnobacterium divergens	eligible
+38_SPD	BBM_431_P110_31_MIA_016_30	Trichococcus collinsii	14526	0		1	279905885	1	296874179	1	DSM 14526	Trichococcus collinsii	eligible
+38_SPD	BBM_431_P110_31_MIA_017_30	Trichococcus flocculiformis	2094	0		1	285280937	1	302833097	1	DSM 2094	Trichococcus flocculiformis	eligible
+38_SPD	BBM_431_P110_31_MIA_018_30	Vagococcus carniphilus	17031	0		1	236735582	1	271736387	1	DSM 17031	Vagococcus carniphilus	eligible
+38_SPD	BBM_431_P110_31_MIA_020_30	Enterobacter kobei	13645	0		1	302001311	1	309887752	1	DSM 13645	Enterobacter kobei	eligible
+38_SPD	BBM_431_P110_31_MIA_023_30	Pseudomonas cichorii	50259	0		1	309123990	1	313800068	1	DSM 50259	Pseudomonas cichorii	eligible
+38_SPD	BBM_431_P110_31_MIA_024_30	Sphingobacterium lactis	22361	0		1	295459623	1	305099977	1	DSM 22361	Sphingobacterium lactis	eligible
+38_SPD	BBM_431_P110_31_MIA_025_30	Lysinibacillus boronitolerans	17140	0		1	312907393	1	323967034	1	DSM 17140	Lysinibacillus boronitolerans	eligible
+38_SPD	BBM_431_P110_31_MIA_029_30	Solibacillus isronensis	21046	0		1	291969093	1	307686040	1	DSM 21046	Solibacillus isronensis	eligible
+38_SPD	BBM_431_P110_31_MIA_030_30	Lysinibacillus xylanilyticus	23493	0		1	329814933	1	332901297	1	DSM 23493	Lysinibacillus xylanilyticus	eligible
+38_SPD	BBM_431_P110_31_MIA_031_30	Lysinibacillus odysseyi	18869	0		1	332076270	1	334653016	1	DSM 18869	Lysinibacillus odysseyi	eligible
+38_SPD	BBM_431_P110_31_MIA_033_30	Jeotgalibacillus alimentarius	18867	0		1	280949097	1	299751498	1	DSM 18867	Jeotgalibacillus alimentarius	eligible
+38_SPD	BBM_431_P110_31_MIA_034_30	Niallia nealsonii	15077	0		1	292346589	1	307748066	1	DSM 15077	Niallia nealsonii	eligible
+38_SPD	BBM_431_P110_31_MIA_035_30	Metabacillus indicus	15820	0		1	257610913	1	285257666	1	DSM 15820	Metabacillus indicus	eligible
+38_SPD	BBM_431_P110_31_MIA_037_30	Pseudomonas deceptionensis	26521	0		1	313862912	1	319518708	1	DSM 26521	Pseudomonas deceptionensis	eligible
+38_SPD	BBM_431_P110_31_MIA_038_30	Pseudomonas libanensis	17149	0		1	324655351	1	323660480	1	DSM 17149	Pseudomonas libanensis	eligible
+38_SPD	BBM_431_P110_31_MIA_039_30	Pseudomonas lundensis	6252	0		1	334642068	1	331538748	1	DSM 6252	Pseudomonas lundensis	eligible
+38_SPD	BBM_431_P110_31_MIA_041_30	Pseudomonas aeruginosa	QC	1		1	321170484	1	319826240	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_431_P110_31_MIA_042_30	Auraticoccus monumenti	23257	0		1	281802387	1	300291541	1	DSM 23257	Auraticoccus monumenti	eligible
+38_SPD	BBM_431_P110_31_MIA_043_30	Pseudomonas marginalis	13124	0		1	324712360	1	323907067	1	DSM 13124	Pseudomonas marginalis	eligible
+38_SPD	BBM_431_P110_31_MIA_044_30	Pseudomonas trivialis	14937	0		1	323077910	1	322625200	1	DSM 14937	Pseudomonas trivialis	eligible
+38_SPD	BBM_431_P110_31_MIA_045_30	Pseudomonas lini	16768	0		1	316640592	1	320498350	1	DSM 16768	Pseudomonas lini	eligible
+38_SPD	BBM_431_P110_31_MIA_046_30	Pseudomonas psychrophila	17535	0		1	325155546	1	324574053	1	DSM 17535	Pseudomonas psychrophila	eligible
+38_SPD	BBM_431_P110_31_MIA_047_30	Pseudomonas synxantha	18928	0		1	304582085	1	309864804	1	DSM 18928	Pseudomonas synxantha	eligible
+38_SPD	BBM_431_P110_31_MIA_048_30	Pseudomonas taetrolens	21104	0		1	313906041	1	318728922	1	DSM 21104	Pseudomonas taetrolens	eligible
+38_SPD	BBM_431_P110_31_MIA_049_30	Bacillus cytotoxicus	22905	0		1	247743335	1	279711916	1	DSM 22905	Bacillus cytotoxicus	eligible
+38_SPD	BBM_431_P110_31_MIA_051_30	Pseudomonas orientalis	17489	0		1	292872130	1	305988582	1	DSM 17489	Pseudomonas orientalis	eligible
+38_SPD	BBM_431_P110_31_MIA_054_30	Pseudomonas cedrina	17516	0		1	309829254	1	312363350	1	DSM 17516	Pseudomonas cedrina	eligible
+38_SPD	BBM_431_P110_31_MIA_055_30	Granulicoccus phenolivorans	17626	0		1	239495062	1	265740408	1	DSM 17626	Granulicoccus phenolivorans	eligible
+38_SPD	BBM_431_P110_31_MIA_056_30	Pseudomonas extremaustralis	17835	0		1	339825283	1	334203681	1	DSM 17835	Pseudomonas extremaustralis	eligible
+38_SPD	BBM_431_P110_31_MIA_058_30	Aestuariimicrobium kwangyangense	21549	0		1	262262776	1	283454494	1	DSM 21549	Aestuariimicrobium kwangyangense	eligible
+38_SPD	BBM_436_P110_31_MIA_001_30	Enterococcus sulfureus	6905	0		1	240931206	1	274860240	1	DSM 6905	Enterococcus sulfureus	eligible
+38_SPD	BBM_436_P110_31_MIA_002_30	Buttiauxella gaviniae	9393	0		1	292359548	1	304655839	1	DSM 9393	Buttiauxella gaviniae	eligible
+38_SPD	BBM_436_P110_31_MIA_003_30	Serratia rubidaea	4480	0		1	291070789	1	302644423	1	DSM 4480	Serratia rubidaea	eligible
+38_SPD	BBM_436_P110_31_MIA_004_30	Shigella boydii	7532	0		1	288765135	0	0	1	DSM 7532	Shigella boydii	missing_ccms_peak_mzml
+38_SPD	BBM_436_P110_31_MIA_005_30	Enterococcus columbae	7374	0		1	267459665	1	293501516	1	DSM 7374	Enterococcus columbae	eligible
+38_SPD	BBM_436_P110_31_MIA_006_30	Pluralibacter gergoviae	9245	0		1	290722530	1	301821644	1	DSM 9245	Pluralibacter gergoviae	eligible
+38_SPD	BBM_436_P110_31_MIA_007_30	Budvicia aquatica	5075	0		1	288994102	1	301271212	1	DSM 5075	Budvicia aquatica	eligible
+38_SPD	BBM_436_P110_31_MIA_008_30	Buttiauxella izardii	9397	0		1	300882663	1	308169441	1	DSM 9397	Buttiauxella izardii	eligible
+38_SPD	BBM_436_P110_31_MIA_009_30	Buttiauxella brennerae	9396	0		1	300145379	1	308190022	1	DSM 9396	Buttiauxella brennerae	eligible
+38_SPD	BBM_436_P110_31_MIA_010_30	Buttiauxella noackiae	9401	0		1	296712634	1	304869732	1	DSM 9401	Buttiauxella noackiae	eligible
+38_SPD	BBM_436_P110_31_MIA_011_30	Buttiauxella warmboldiae	9404	0		1	288936259	1	299912287	1	DSM 9404	Buttiauxella warmboldiae	eligible
+38_SPD	BBM_436_P110_31_MIA_012_30	Citrobacter amalonaticus	4593	0		1	294106967	1	304357411	1	DSM 4593	Citrobacter amalonaticus	eligible
+38_SPD	BBM_436_P110_31_MIA_013_30	Buttiauxella ferragutiae	9390	0		1	296820945	1	306481471	1	DSM 9390	Buttiauxella ferragutiae	eligible
+38_SPD	BBM_436_P110_31_MIA_014_30	Pseudomonas aeruginosa	QC	1		1	311354650	1	304855506	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_436_P110_31_MIA_015_30	Dickeya chrysanthemi	4610	0		1	288878306	1	301998103	1	DSM 4610	Dickeya chrysanthemi	eligible
+38_SPD	BBM_436_P110_31_MIA_017_30	Buttiauxella agrestis	4586	0		1	306163812	1	313310029	1	DSM 4586	Buttiauxella agrestis	eligible
+38_SPD	BBM_436_P110_31_MIA_019_30	Lonsdalea quercina	4561	0		1	294608977	1	303775665	1	DSM 4561	Lonsdalea quercina	eligible
+38_SPD	BBM_436_P110_31_MIA_020_30	Lelliottia amnigena	4486	0		1	298318047	1	306743175	1	DSM 4486	Lelliottia amnigena	eligible
+38_SPD	BBM_436_P110_31_MIA_021_30	Cronobacter sakazakii	4485	0		1	294583371	1	304431829	1	DSM 4485	Cronobacter sakazakii	eligible
+38_SPD	BBM_436_P110_31_MIA_022_30	Shigella flexneri	4782	0		1	313576069	1	318791477	1	DSM 4782	Shigella flexneri	eligible
+38_SPD	BBM_436_P110_31_MIA_023_30	Companilactobacillus farciminis	20184	0		1	292489832	1	312194686	1	DSM 20184	Companilactobacillus farciminis	eligible
+38_SPD	BBM_436_P110_31_MIA_024_30	Enterococcus dispar	6630	0		1	233540333	1	261683336	1	DSM 6630	Enterococcus dispar	eligible
+38_SPD	BBM_436_P110_31_MIA_025_30	Tetragenococcus solitarius	5634	0		1	232687892	1	261516228	1	DSM 5634	Tetragenococcus solitarius	eligible
+38_SPD	BBM_436_P110_31_MIA_026_30	Shigella sonnei	5570	0		1	294846096	1	305464690	1	DSM 5570	Shigella sonnei	eligible
+38_SPD	BBM_436_P110_31_MIA_028_30	Pantoea cypripedii	3873	0		1	299236191	1	305882642	1	DSM 3873	Pantoea cypripedii	eligible
+38_SPD	BBM_436_P110_31_MIA_029_30	Hafnia alvei	30163	0		1	295785289	1	304719391	1	DSM 30163	Hafnia alvei	eligible
+38_SPD	BBM_436_P110_31_MIA_031_30	Raoultella ornithinolytica	7464	0		1	301889280	1	311685083	1	DSM 7464	Raoultella ornithinolytica	eligible
+38_SPD	BBM_436_P110_31_MIA_032_30	Kluyvera ascorbata	4611	0		1	329610839	1	329332887	1	DSM 4611	Kluyvera ascorbata	eligible
+38_SPD	BBM_436_P110_31_MIA_033_30	Ewingella americana	4580	0		1	297400603	0	0	1	DSM 4580	Ewingella americana	missing_ccms_peak_mzml
+38_SPD	BBM_436_P110_31_MIA_034_30	Pseudescherichia vulneris	4564	0		1	296824568	1	304325604	1	DSM 4564	Pseudescherichia vulneris	eligible
+38_SPD	BBM_436_P110_31_MIA_035_30	Providencia rustigianii	4541	0		1	293896325	1	303659155	1	DSM 4541	Providencia rustigianii	eligible
+38_SPD	BBM_436_P110_31_MIA_037_30	Proteus penneri	4544	0		1	309939539	1	318277321	1	DSM 4544	Proteus penneri	eligible
+38_SPD	BBM_436_P110_31_MIA_040_30	Serratia fonticola	4576	0		1	298051296	1	307670535	1	DSM 4576	Serratia fonticola	eligible
+38_SPD	BBM_436_P110_31_MIA_041_30	Atlantibacter hermannii	4560	0		1	301527972	1	309013499	1	DSM 4560	Atlantibacter hermannii	eligible
+38_SPD	BBM_436_P110_31_MIA_042_30	Klebsiella oxytoca	5175	0		1	312080855	1	317117332	1	DSM 5175	Klebsiella oxytoca	eligible
+38_SPD	BBM_436_P110_31_MIA_043_30	Kluyvera cryocrescens	4588	0		1	293382235	1	303339446	1	DSM 4588	Kluyvera cryocrescens	eligible
+38_SPD	BBM_440_P110_31_MIA_002_30	Acinetobacter haemolyticus	6962	0		1	289901266	1	305932160	1	DSM 6962	Acinetobacter haemolyticus	eligible
+38_SPD	BBM_440_P110_31_MIA_003_30	Staphylococcus xylosus	20266	0		1	236135486	1	271477476	1	DSM 20266	Staphylococcus xylosus	eligible
+38_SPD	BBM_440_P110_31_MIA_004_30	Klebsiella pneumoniae	30104	0		1	313943965	1	318254856	1	DSM 30104	Klebsiella pneumoniae	eligible
+38_SPD	BBM_440_P110_31_MIA_005_30	Acinetobacter junii	6964	0		1	301250533	1	310563558	1	DSM 6964	Acinetobacter junii	eligible
+38_SPD	BBM_440_P110_31_MIA_006_30	Acinetobacter lwoffii	2403	0		1	298198569	1	312793281	1	DSM 2403	Acinetobacter lwoffii	eligible
+38_SPD	BBM_440_P110_31_MIA_007_30	Staphylococcus warneri	20316	0		1	236201098	1	251791692	1	DSM 20316	Staphylococcus warneri	eligible
+38_SPD	BBM_440_P110_31_MIA_008_30	Staphylococcus haemolyticus	20263	0		1	244574684	1	261848603	1	DSM 20263	Staphylococcus haemolyticus	eligible
+38_SPD	BBM_440_P110_31_MIA_010_30	Serratia liquefaciens	4487	0		1	314903211	1	318253071	1	DSM 4487	Serratia liquefaciens	eligible
+38_SPD	BBM_440_P110_31_MIA_014_30	Staphylococcus carnosus	11676	0		1	247755896	1	248873147	1	DSM 11676	Staphylococcus carnosus	eligible
+38_SPD	BBM_440_P110_31_MIA_015_30	Pseudomonas fluorescens	50090	0		1	310368896	1	313785029	1	DSM 50090	Pseudomonas fluorescens	eligible
+38_SPD	BBM_440_P110_31_MIA_016_30	Staphylococcus aureus	20231	0		1	237213723	1	272686534	1	DSM 20231	Staphylococcus aureus	eligible
+38_SPD	BBM_440_P110_31_MIA_017_30	Comamonas terrigena	7099	0		1	343393052	1	338489501	1	DSM 7099	Comamonas terrigena	eligible
+38_SPD	BBM_440_P110_31_MIA_018_30	Hydrogenophaga palleronii	63	0		1	298128918	1	306836159	1	DSM 63	Hydrogenophaga palleronii	eligible
+38_SPD	BBM_440_P110_31_MIA_020_30	Staphylococcus condimenti	11674	0		1	235975160	1	262496219	1	DSM 11674	Staphylococcus condimenti	eligible
+38_SPD	BBM_440_P110_31_MIA_021_30	Pseudomonas aeruginosa	50071	0		1	311007366	1	312928508	1	DSM 50071	Pseudomonas aeruginosa	eligible
+38_SPD	BBM_440_P110_31_MIA_022_30	Aeromonas hydrophila	30187	0		1	330529725	1	323457470	1	DSM 30187	Aeromonas hydrophila	eligible
+38_SPD	BBM_440_P110_31_MIA_024_30	Acinetobacter calcoaceticus	30006	0		1	293181419	1	304226168	1	DSM 30006	Acinetobacter calcoaceticus	eligible
+38_SPD	BBM_440_P110_31_MIA_025_30	Pseudomonas aeruginosa	QC	1		1	314990139	1	315629972	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_440_P110_31_MIA_026_30	Cedecea lapagei	4587	0		1	301430927	0	0	1	DSM 4587	Cedecea lapagei	missing_ccms_peak_mzml
+38_SPD	BBM_440_P110_31_MIA_028_30	Moraxella osloensis	6998	0		1	298320631	1	310053315	1	DSM 6998	Moraxella osloensis	eligible
+38_SPD	BBM_440_P110_31_MIA_029_30	Acinetobacter radioresistens	6976	0		1	305361553	1	315843159	1	DSM 6976	Acinetobacter radioresistens	eligible
+38_SPD	BBM_440_P110_31_MIA_031_30	Burkholderia cepacia	7288	0		1	311267298	1	317809227	1	DSM 7288	Burkholderia cepacia	eligible
+38_SPD	BBM_440_P110_31_MIA_032_30	Micrococcus cohnii	23974	0		1	269480803	1	299467015	1	DSM 23974	Micrococcus cohnii	eligible
+38_SPD	BBM_440_P110_31_MIA_034_30	Staphylococcus succinus	14617	0		1	241951545	1	249610990	1	DSM 14617	Staphylococcus succinus	eligible
+38_SPD	BBM_440_P110_31_MIA_035_30	Acinetobacter baumannii	30007	0		1	289524565	1	301878345	1	DSM 30007	Acinetobacter baumannii	eligible
+38_SPD	BBM_440_P110_31_MIA_038_30	Chromobacterium violaceum	30191	0		1	294505223	1	305580190	1	DSM 30191	Chromobacterium violaceum	eligible
+38_SPD	BBM_440_P110_31_MIA_042_30	Alcaligenes faecalis	30030	0		1	365163399	1	353303698	1	DSM 30030	Alcaligenes faecalis	eligible
+38_SPD	BBM_440_P110_31_MIA_043_30	Pseudomonas aeruginosa	QC	1		1	308898472	1	313607800	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_440_P110_31_MIA_044_30	Pseudomonas oleovorans	50188	0		1	306255559	1	314523738	1	DSM 50188	Pseudomonas oleovorans	eligible
+38_SPD	BBM_440_P110_31_MIA_047_30	Pseudomonas chlororaphis	50083	0		1	306558797	1	310055783	1	DSM 50083	Pseudomonas chlororaphis	eligible
+38_SPD	BBM_440_P110_31_MIA_048_30	Achromobacter denitrificans	30026	0		1	307465645	1	312169421	1	DSM 30026	Achromobacter denitrificans	eligible
+38_SPD	BBM_440_P110_31_MIA_050_30	Stenotrophomonas maltophilia	50170	0		1	312467027	1	318125401	1	DSM 50170	Stenotrophomonas maltophilia	eligible
+38_SPD	BBM_440_P110_31_MIA_051_30	Achromobacter ruhlandii	653	0		1	320397038	1	323020184	1	DSM 653	Achromobacter ruhlandii	eligible
+38_SPD	BBM_440_P110_31_MIA_053_30	Cupriavidus necator	531	0		1	315015684	1	320622917	1	DSM 531	Cupriavidus necator	eligible
+38_SPD	BBM_440_P110_31_MIA_054_30	Variovorax paradoxus	30034	0		1	312271625	1	318906325	1	DSM 30034	Variovorax paradoxus	eligible
+38_SPD	BBM_440_P110_31_MIA_055_30	Staphylococcus auricularis	20609	0		1	249520186	1	273858251	1	DSM 20609	Staphylococcus auricularis	eligible
+38_SPD	BBM_440_P110_31_MIA_058_30	Staphylococcus chromogenes	20454	0		1	260096580	1	242271969	1	DSM 20454	Staphylococcus chromogenes	eligible
+38_SPD	BBM_440_P110_31_MIA_059_30	Staphylococcus kloosii	20676	0		1	264026813	1	230517460	1	DSM 20676	Staphylococcus kloosii	eligible
+38_SPD	BBM_440_P110_31_MIA_061_30	Staphylococcus piscifermentans	7373	0		1	263429502	1	234352153	1	DSM 7373	Staphylococcus piscifermentans	eligible
+38_SPD	BBM_440_P110_31_MIA_062_30	Staphylococcus lutrae	10244	0		1	266605810	1	231484761	1	DSM 10244	Staphylococcus lutrae	eligible
+38_SPD	BBM_440_P110_31_MIA_064_30	Staphylococcus hyicus	20459	0		1	239655626	1	253197039	1	DSM 20459	Staphylococcus hyicus	eligible
+38_SPD	BBM_440_P110_31_MIA_065_30	Staphylococcus intermedius	20373	0		1	232834535	1	250434722	1	DSM 20373	Staphylococcus intermedius	eligible
+38_SPD	BBM_440_P110_31_MIA_066_30	Staphylococcus saprophyticus	20229	0		1	244065950	1	245460821	1	DSM 20229	Staphylococcus saprophyticus	eligible
+38_SPD	BBM_440_P110_31_MIA_067_30	Staphylococcus epidermidis	20044	0		1	243190056	1	270688445	1	DSM 20044	Staphylococcus epidermidis	eligible
+38_SPD	BBM_440_P110_31_MIA_069_30	Staphylococcus cohnii	20260	0		1	290161212	1	219310245	1	DSM 20260	Staphylococcus cohnii	eligible
+38_SPD	BBM_440_P110_31_MIA_070_30	Staphylococcus pasteuri	10656	0		1	244053592	1	244284528	1	DSM 10656	Staphylococcus pasteuri	eligible
+38_SPD	BBM_440_P110_31_MIA_071_30	Staphylococcus coagulans	6628	0		1	246540809	1	243651490	1	DSM 6628	Staphylococcus coagulans	eligible
+38_SPD	BBM_440_P110_31_MIA_072_30	Staphylococcus schleiferi	4807	0		1	245398832	1	242763246	1	DSM 4807	Staphylococcus schleiferi	eligible
+38_SPD	BBM_442_P110_31_MIA_001_30	Brenneria nigrifluens	30175	0		1	286860675	1	300737917	1	DSM 30175	Brenneria nigrifluens	eligible
+38_SPD	BBM_442_P110_31_MIA_002_30	Lacticaseibacillus rhamnosus	20021	0		1	291817331	1	308919080	1	DSM 20021	Lacticaseibacillus rhamnosus	eligible
+38_SPD	BBM_442_P110_31_MIA_003_30	Enterococcus hirae	20160	0		1	255246863	1	284661286	1	DSM 20160	Enterococcus hirae	eligible
+38_SPD	BBM_442_P110_31_MIA_004_30	Pantoea dispersa	30073	0		1	306269776	1	312291741	1	DSM 30073	Pantoea dispersa	eligible
+38_SPD	BBM_442_P110_31_MIA_005_30	Serratia proteamaculans	4543	0		1	303298061	1	309380403	1	DSM 4543	Serratia proteamaculans	eligible
+38_SPD	BBM_442_P110_31_MIA_006_30	Raoultella terrigena	2687	0		1	309043492	1	315995214	1	DSM 2687	Raoultella terrigena	eligible
+38_SPD	BBM_442_P110_31_MIA_007_30	Raoultella planticola	3069	0		1	305670088	1	313248625	1	DSM 3069	Raoultella planticola	eligible
+38_SPD	BBM_442_P110_31_MIA_009_30	Staphylococcus capitis	6717	0		1	239545305	1	253065878	1	DSM 6717	Staphylococcus capitis	eligible
+38_SPD	BBM_442_P110_31_MIA_010_30	Proteus myxofaciens	4482	0		1	285053023	1	297744092	1	DSM 4482	Proteus myxofaciens	eligible
+38_SPD	BBM_442_P110_31_MIA_012_30	Proteus mirabilis	4479	0		1	284712237	1	298081535	1	DSM 4479	Proteus mirabilis	eligible
+38_SPD	BBM_442_P110_31_MIA_014_30	Ligilactobacillus animalis	20602	0		1	252624981	1	279763823	1	DSM 20602	Ligilactobacillus animalis	eligible
+38_SPD	BBM_442_P110_31_MIA_015_30	Enterococcus raffinosus	5633	0		1	244286266	1	276383057	1	DSM 5633	Enterococcus raffinosus	eligible
+38_SPD	BBM_442_P110_31_MIA_018_30	Brenneria salicis	30166	0		1	287527273	1	302253540	1	DSM 30166	Brenneria salicis	eligible
+38_SPD	BBM_442_P110_31_MIA_019_30	Pragia fontium	5563	0		1	282983899	1	298834112	1	DSM 5563	Pragia fontium	eligible
+38_SPD	BBM_442_P110_31_MIA_020_30	Leminorella grimontii	5078	0		1	294785508	1	304699723	1	DSM 5078	Leminorella grimontii	eligible
+38_SPD	BBM_442_P110_31_MIA_021_30	Rahnella aquatilis	4594	0		1	306967564	1	311974982	1	DSM 4594	Rahnella aquatilis	eligible
+38_SPD	BBM_442_P110_31_MIA_022_30	Serratia ficaria	4569	0		1	299764394	1	307650084	1	DSM 4569	Serratia ficaria	eligible
+38_SPD	BBM_442_P110_31_MIA_023_30	Serratia plymuthica	4540	0		1	297505615	1	306564977	1	DSM 4540	Serratia plymuthica	eligible
+38_SPD	BBM_442_P110_31_MIA_024_30	Erwinia rhapontici	4484	0		1	294972599	1	306167781	1	DSM 4484	Erwinia rhapontici	abele_no_ref_genome
+38_SPD	BBM_442_P110_31_MIA_025_30	Serratia odorifera	4582	0		1	279296341	1	294873073	1	DSM 4582	Serratia odorifera	eligible
+38_SPD	BBM_442_P110_31_MIA_026_30	Kluyvera georgiana	9409	0		1	295252025	1	304001332	1	DSM 9409	Kluyvera georgiana	eligible
+38_SPD	BBM_442_P110_31_MIA_027_30	Plesiomonas shigelloides	8224	0		1	290299656	1	303791170	1	DSM 8224	Plesiomonas shigelloides	eligible
+38_SPD	BBM_442_P110_31_MIA_029_30	Paenibacillus larvae	3615	0		1	296284080	1	311646452	1	DSM 3615	Paenibacillus larvae	eligible
+38_SPD	BBM_442_P110_31_MIA_030_30	Bacillus atrophaeus	7264	0		1	289643423	1	306726762	1	DSM 7264	Bacillus atrophaeus	eligible
+38_SPD	BBM_442_P110_31_MIA_032_30	Brevibacillus centrosporus	8445	0		1	303231787	1	311264296	1	DSM 8445	Brevibacillus centrosporus	eligible
+38_SPD	BBM_442_P110_31_MIA_034_30	Enterococcus avium	20679	0		1	260703342	1	286533687	1	DSM 20679	Enterococcus avium	eligible
+38_SPD	BBM_442_P110_31_MIA_036_30	Enterococcus faecium	20477	0		1	246584316	1	278336643	1	DSM 20477	Enterococcus faecium	eligible
+38_SPD	BBM_442_P110_31_MIA_037_30	Salipaludibacillus agaradhaerens	8721	0		1	270541507	1	292531446	1	DSM 8721	Salipaludibacillus agaradhaerens	eligible
+38_SPD	BBM_442_P110_31_MIA_039_30	Alkalihalobacillus clausii	8716	0		1	308899680	1	315831470	1	DSM 8716	Alkalihalobacillus clausii	eligible
+38_SPD	BBM_442_P110_31_MIA_040_30	Sutcliffiella cohnii	6307	0		1	302484856	1	311279551	1	DSM 6307	Sutcliffiella cohnii	eligible
+38_SPD	BBM_442_P110_31_MIA_041_30	Paenibacillus macquariensis	2	0		1	284997010	1	303516910	1	DSM 2	Paenibacillus macquariensis	eligible
+38_SPD	BBM_442_P110_31_MIA_043_30	Enterococcus mundtii	4838	0		1	243380629	1	276238630	1	DSM 4838	Enterococcus mundtii	eligible
+38_SPD	BBM_442_P110_31_MIA_045_30	Enterococcus casseliflavus	20680	0		1	247793258	1	277422071	1	DSM 20680	Enterococcus casseliflavus	eligible
+38_SPD	BBM_442_P110_31_MIA_046_30	Lactococcus cremoris	20069	0		1	272642796	1	297170889	1	DSM 20069	Lactococcus cremoris	eligible
+38_SPD	BBM_442_P110_31_MIA_048_30	Enterococcus saccharolyticus	20726	0		1	235743944	1	252115310	1	DSM 20726	Enterococcus saccharolyticus	eligible
+38_SPD	BBM_442_P110_31_MIA_051_30	Mammaliicoccus sciuri	20345	0		1	246835703	1	246817964	1	DSM 20345	Mammaliicoccus sciuri	eligible
+38_SPD	BBM_442_P110_31_MIA_053_30	Morganella morganii	30164	0		1	279738678	1	298409120	1	DSM 30164	Morganella morganii	eligible
+38_SPD	BBM_442_P110_31_MIA_055_30	Staphylococcus equorum	20674	0		1	230499532	1	266688799	1	DSM 20674	Staphylococcus equorum	eligible
+38_SPD	BBM_442_P110_31_MIA_056_30	Serratia marcescens	30121	0		1	313264677	1	313320789	1	DSM 30121	Serratia marcescens	eligible
+38_SPD	BBM_442_P110_31_MIA_057_30	Pectobacterium carotovorum	30168	0		1	290004311	1	300305731	1	DSM 30168	Pectobacterium carotovorum	eligible
+38_SPD	BBM_442_P110_31_MIA_059_30	Enterococcus cecorum	20682	0		1	249058520	1	275545097	1	DSM 20682	Enterococcus cecorum	eligible
+38_SPD	BBM_442_P110_31_MIA_060_30	Klebsiella aerogenes	30053	0		1	291019340	1	300773098	1	DSM 30053	Klebsiella aerogenes	eligible
+38_SPD	BBM_442_P110_31_MIA_061_30	Enterococcus malodoratus	20681	0		1	246324382	1	276818739	1	DSM 20681	Enterococcus malodoratus	eligible
+38_SPD	BBM_442_P110_31_MIA_062_30	Serratia grimesii	30063	0		1	281267259	1	293936012	1	DSM 30063	Serratia grimesii	eligible
+38_SPD	BBM_442_P110_31_MIA_064_30	Providencia alcalifaciens	30120	0		1	277630886	1	292683699	1	DSM 30120	Providencia alcalifaciens	eligible
+38_SPD	BBM_442_P110_31_MIA_067_30	Leclercia adecarboxylata	5077	0		1	300553658	1	306829123	1	DSM 5077	Leclercia adecarboxylata	eligible
+38_SPD	BBM_445_P110_31_MIA_001_30	Aggregatibacter actinomycetemcomitans	8324	0		1	283809615	1	297006401	1	DSM 8324	Aggregatibacter actinomycetemcomitans	eligible
+38_SPD	BBM_445_P110_31_MIA_002_30	Sphingobacterium thalpophilum	11723	0		1	297441767	1	306514579	1	DSM 11723	Sphingobacterium thalpophilum	eligible
+38_SPD	BBM_445_P110_31_MIA_003_30	Streptococcus sanguinis	20567	0		1	254137315	1	280784461	1	DSM 20567	Streptococcus sanguinis	eligible
+38_SPD	BBM_445_P110_31_MIA_005_30	Sphingobacterium spiritivorum	11722	0		1	299243662	1	303411780	1	DSM 11722	Sphingobacterium spiritivorum	eligible
+38_SPD	BBM_445_P110_31_MIA_006_30	Neobacillus bataviensis	15601	0		1	289451606	1	300382814	1	DSM 15601	Neobacillus bataviensis	eligible
+38_SPD	BBM_445_P110_31_MIA_007_30	Neobacillus niacini	2923	0		1	307550056	1	313734773	1	DSM 2923	Neobacillus niacini	eligible
+38_SPD	BBM_445_P110_31_MIA_008_30	Sphingobacterium faecium	11690	0		1	286883822	1	299978645	1	DSM 11690	Sphingobacterium faecium	eligible
+38_SPD	BBM_445_P110_31_MIA_011_30	Terribacillus goriensis	18252	0		1	293284636	1	305212145	1	DSM 18252	Terribacillus goriensis	eligible
+38_SPD	BBM_445_P110_31_MIA_014_30	Sphingobacterium composti	18850	0		1	287399443	1	300182814	1	DSM 18850	Sphingobacterium composti	eligible
+38_SPD	BBM_445_P110_31_MIA_019_30	Naumannella halotolerans	24323	0		1	257394766	1	283473046	1	DSM 24323	Naumannella halotolerans	eligible
+38_SPD	BBM_445_P110_31_MIA_024_30	Paenibacillus jilunlii	23019	0		1	288161460	1	302813681	1	DSM 23019	Paenibacillus jilunlii	eligible
+38_SPD	BBM_445_P110_31_MIA_025_30	Oceanobacillus profundus	18246	0		1	282790156	1	296241094	1	DSM 18246	Oceanobacillus profundus	eligible
+38_SPD	BBM_445_P110_31_MIA_026_30	Planococcus citreus	20549	0		1	294489182	1	307766872	1	DSM 20549	Planococcus citreus	eligible
+38_SPD	BBM_445_P110_31_MIA_027_30	Paraliobacillus ryukyuensis	15140	0		1	288337981	1	303466324	1	DSM 15140	Paraliobacillus ryukyuensis	eligible
+38_SPD	BBM_445_P110_31_MIA_028_30	Planococcus koreensis	15895	0		1	293929210	1	305926566	1	DSM 15895	Planococcus koreensis	eligible
+38_SPD	BBM_445_P110_31_MIA_032_30	Pseudomonas rhodesiae	14020	0		1	341553625	1	333775407	1	DSM 14020	Pseudomonas rhodesiae	eligible
+38_SPD	BBM_445_P110_31_MIA_033_30	Pseudomonas marginalis	18529	0		1	313571434	1	315822237	1	DSM 18529	Pseudomonas marginalis	eligible
+38_SPD	BBM_445_P110_31_MIA_034_30	Stutzerimonas stutzeri	5190	0		1	328018410	1	325749561	1	DSM 5190	Stutzerimonas stutzeri	eligible
+38_SPD	BBM_445_P110_31_MIA_035_30	Pseudomonas proteolytica	15321	0		1	307468354	1	308475796	1	DSM 15321	Pseudomonas proteolytica	eligible
+38_SPD	BBM_445_P110_31_MIA_036_30	Pseudomonas gessardii	17152	0		1	312439968	1	316478576	1	DSM 17152	Pseudomonas gessardii	eligible
+38_SPD	BBM_445_P110_31_MIA_037_30	Pseudomonas brenneri	15294	0		1	310084213	1	311971667	1	DSM 15294	Pseudomonas brenneri	eligible
+38_SPD	BBM_445_P110_31_MIA_041_30	Pseudomonas aeruginosa	QC	1		1	310052358	1	311082050	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_445_P110_31_MIA_042_30	Salmonella enterica	9386	0		1	293118578	1	304299672	1	DSM 9386	Salmonella enterica	eligible
+38_SPD	BBM_445_P110_31_MIA_043_30	Acinetobacter johnsonii	6963	0		1	287902418	1	299477424	1	DSM 6963	Acinetobacter johnsonii	eligible
+38_SPD	BBM_445_P110_31_MIA_044_30	Yersinia pseudotuberculosis	8992	0		1	280688062	1	293908112	1	DSM 8992	Yersinia pseudotuberculosis	eligible
+38_SPD	BBM_445_P110_31_MIA_045_30	Edwardsiella hoshinae	13771	0		1	292351798	1	301778654	1	DSM 13771	Edwardsiella hoshinae	eligible
+38_SPD	BBM_445_P110_31_MIA_047_30	Xenorhabdus nematophila	3370	0		1	291573746	1	306166836	1	DSM 3370	Xenorhabdus nematophila	eligible
+38_SPD	BBM_445_P110_31_MIA_048_30	Cedecea davisae	4568	0		1	288202134	1	298471851	1	DSM 4568	Cedecea davisae	eligible
+38_SPD	BBM_445_P110_31_MIA_052_30	Micrococcus lylae	20315	0		1	306147057	1	313910262	1	DSM 20315	Micrococcus lylae	eligible
+38_SPD	BBM_445_P110_31_MIA_055_30	Lacticaseibacillus manihotivorans	13343	0		1	246778081	1	269206154	1	DSM 13343	Lacticaseibacillus manihotivorans	eligible
+38_SPD	BBM_445_P110_31_MIA_056_30	Ligilactobacillus agilis	20509	0		1	269996886	1	293699265	1	DSM 20509	Ligilactobacillus agilis	eligible
+38_SPD	BBM_445_P110_31_MIA_057_30	Listeria seeligeri	20751	0		1	275377795	1	292468452	1	DSM 20751	Listeria seeligeri	eligible
+38_SPD	BBM_445_P110_31_MIA_058_30	Paenibacillus lautus	3035	0		1	296181223	1	302959497	1	DSM 3035	Paenibacillus lautus	eligible
+38_SPD	BBM_445_P110_31_MIA_059_30	Listeria welshimeri	20650	0		1	260962048	1	286296591	1	DSM 20650	Listeria welshimeri	eligible
+38_SPD	BBM_445_P110_31_MIA_060_30	Listeria ivanovii	20750	0		1	248899005	1	278433485	1	DSM 20750	Listeria ivanovii	eligible
+38_SPD	BBM_445_P110_31_MIA_061_30_R2	Companilactobacillus kimchii	13961	0		1	255886216	1	281101420	1	DSM 13961	Companilactobacillus kimchii	eligible
+38_SPD	BBM_445_P110_31_MIA_064_30_R2	Staphylococcus capitis	20326	0		1	245305759	1	243006335	1	DSM 20326	Staphylococcus capitis	eligible
+38_SPD	BBM_445_P110_31_MIA_066_30_R2	Vibrio proteolyticus	30189	0		1	344498548	1	336715314	1	DSM 30189	Vibrio proteolyticus	eligible
+38_SPD	BBM_445_P110_31_MIA_067_30_R2	Staphylococcus hominis	20328	0		1	240064223	1	273420862	1	DSM 20328	Staphylococcus hominis	eligible
+38_SPD	BBM_445_P110_31_MIA_070_30	Staphylococcus nepalensis	15150	0		1	247473562	1	241945185	1	DSM 15150	Staphylococcus nepalensis	eligible
+38_SPD	BBM_445_P110_31_MIA_071_30	Macrococcus caseolyticus	20597	0		1	245027796	1	276795413	1	DSM 20597	Macrococcus caseolyticus	eligible
+38_SPD	BBM_445_P110_31_MIA_072_30	Listeria grayi	20601	0		1	265553558	1	289149211	1	DSM 20601	Listeria grayi	eligible
+38_SPD	BBM_445_P110_31_MIA_073_30	Escherichia fergusonii	13698	0		1	277936802	1	292217293	1	DSM 13698	Escherichia fergusonii	eligible
+38_SPD	BBM_451_P110_31_MIA_004_30	Lacticaseibacillus sharpeae	20505	0		1	249364749	1	279961438	1	DSM 20505	Lacticaseibacillus sharpeae	eligible
+38_SPD	BBM_451_P110_31_MIA_005_30	Brooklawnia cerclae	19609	0		1	315150986	1	319622911	1	DSM 19609	Brooklawnia cerclae	eligible
+38_SPD	BBM_451_P110_31_MIA_006_30	Ligilactobacillus ruminis	20403	0		1	290357400	1	310179970	1	DSM 20403	Ligilactobacillus ruminis	eligible
+38_SPD	BBM_451_P110_31_MIA_008_30	Bifidobacterium animalis	20104	0		1	286707182	1	309100356	1	DSM 20104	Bifidobacterium animalis	eligible
+38_SPD	BBM_451_P110_31_MIA_009_30	Pseudomonas aeruginosa	QC	1		1	323960645	1	320718800	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_451_P110_31_MIA_015_30	Lactococcus piscium	6634	0		1	271057775	1	295322994	1	DSM 6634	Lactococcus piscium	eligible
+38_SPD	BBM_451_P110_31_MIA_017_30	Pseudomonas aeruginosa	QC	1		1	322511692	1	320702408	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_451_P110_31_MIA_018_30	Bifidobacterium subtile	20096	0		1	287324316	1	306472953	1	DSM 20096	Bifidobacterium subtile	eligible
+38_SPD	BBM_451_P110_31_MIA_021_30	Levilactobacillus brevis	20556	0		1	256672400	1	286859476	1	DSM 20556	Levilactobacillus brevis	eligible
+38_SPD	BBM_451_P110_31_MIA_023_30	Levilactobacillus brevis	20054	0		1	255145664	1	282427917	1	DSM 20054	Levilactobacillus brevis	eligible
+38_SPD	BBM_451_P110_31_MIA_027_30	Trichococcus palustris	9172	0		1	284094235	1	302272769	1	DSM 9172	Trichococcus palustris	eligible
+38_SPD	BBM_451_P110_31_MIA_033_30	Amylolactobacillus amylophilus	20533	0		1	265103346	1	290665667	1	DSM 20533	Amylolactobacillus amylophilus	eligible
+38_SPD	BBM_451_P110_31_MIA_037_30	Pseudomonas aeruginosa	QC	1		1	307558858	1	310945095	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_451_P110_31_MIA_039_30	Lacticaseibacillus paracasei	20207	0		1	288289262	1	305274643	1	DSM 20207	Lacticaseibacillus paracasei	eligible
+38_SPD	BBM_451_P110_31_MIA_041_30	Enterococcus faecalis	20478	0		1	234609046	1	264129766	1	DSM 20478	Enterococcus faecalis	eligible
+38_SPD	BBM_451_P110_31_MIA_043_30	Bifidobacterium pseudolongum	20092	0		1	276255041	1	298869338	1	DSM 20092	Bifidobacterium pseudolongum	eligible
+38_SPD	BBM_451_P110_31_MIA_048_30	Bifidobacterium animalis	10140	0		1	255455491	1	285443750	1	DSM 10140	Bifidobacterium animalis	eligible
+38_SPD	BBM_451_P110_31_MIA_049_30	Bifidobacterium longum	20088	0		1	252650047	1	280293935	1	DSM 20088	Bifidobacterium longum	eligible
+38_SPD	BBM_451_P110_31_MIA_054_30	Enterococcus durans	20633	0		1	250669097	1	282243054	1	DSM 20633	Enterococcus durans	eligible
+38_SPD	BBM_458_P110_31_MIA_010_30	Aeromonas caviae	30188	0		1	314903964	1	316312316	1	DSM 30188	Aeromonas caviae	eligible
+38_SPD	BBM_458_P110_31_MIA_015_30	Pseudomonas aeruginosa	QC	1		1	291674624	1	301690720	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_458_P110_31_MIA_020_30	Staphylococcus pettenkoferi	19554	0		1	251748604	1	237483400	1	DSM 19554	Staphylococcus pettenkoferi	eligible
+38_SPD	BBM_458_P110_31_MIA_021_30	Pseudomonas paralactis	29164	0		1	274927170	1	291293469	1	DSM 29164	Pseudomonas paralactis	eligible
+38_SPD	BBM_458_P110_31_MIA_022_30	Pseudomonas helleri	29165	0		1	287549196	1	298365742	1	DSM 29165	Pseudomonas helleri	eligible
+38_SPD	BBM_458_P110_31_MIA_023_30	Pseudomonas aeruginosa	QC	1		1	278357139	1	290238788	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_458_P110_31_MIA_025_30	Pseudomonas azotoformans	18862	0		1	275590175	1	284339790	1	DSM 18862	Pseudomonas azotoformans	eligible
+38_SPD	BBM_458_P110_31_MIA_026_30	Micrococcus flavus	19079	0		1	284242730	1	298756462	1	DSM 19079	Micrococcus flavus	eligible
+38_SPD	BBM_458_P110_31_MIA_027_30	Pseudomonas chengduensis	26382	0		1	283778350	1	294659044	1	DSM 26382	Pseudomonas chengduensis	eligible
+38_SPD	BBM_458_P110_31_MIA_035_30	Pseudomonas oryzihabitans	6835	0		1	283539919	1	294604190	1	DSM 6835	Pseudomonas oryzihabitans	eligible
+38_SPD	BBM_458_P110_31_MIA_037_30	Listeria grayi	20596	0		1	253535659	1	277701070	1	DSM 20596	Listeria grayi	eligible
+38_SPD	BBM_458_P110_31_MIA_041_30	Shinella zoogloeoides	287	0		1	292594796	1	302371770	1	DSM 287	Shinella zoogloeoides	eligible
+38_SPD	BBM_458_P110_31_MIA_045_30	Ligilactobacillus salivarius	20492	0		1	244227698	1	276961522	1	DSM 20492	Ligilactobacillus salivarius	eligible
+38_SPD	BBM_458_P110_31_MIA_048_30	Streptococcus porcinus	20725	0		1	241846460	1	272133108	1	DSM 20725	Streptococcus porcinus	eligible
+38_SPD	BBM_458_P110_31_MIA_050_30	Pseudomonas veronii	16272	0		1	280181717	1	296647046	1	DSM 16272	Pseudomonas veronii	eligible
+38_SPD	BBM_458_P110_31_MIA_055_30	Pseudomonas weihenstephanensis	29166	0		1	285928733	1	299246348	1	DSM 29166	Pseudomonas weihenstephanensis	eligible
+38_SPD	BBM_458_P110_31_MIA_059_30	Pseudomonas mendocina	ATCC 25412	0		1	288160342	1	299198707	1	ATCC 25412	Pseudomonas mendocina	eligible
+38_SPD	BBM_458_P110_31_MIA_062_30	Micrococcus endophyticus	17945	0		1	285580274	1	300536620	1	DSM 17945	Micrococcus endophyticus	eligible
+38_SPD	BBM_458_P110_31_MIA_063_30	Lactiplantibacillus plantarum	20205	0		1	234796850	1	264148610	1	DSM 20205	Lactiplantibacillus plantarum	eligible
+38_SPD	BBM_458_P110_31_MIA_064_30	Pseudomonas aeruginosa	QC	1		1	300714499	1	306669051	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_458_P110_31_MIA_068_30	Pseudomonas aeruginosa	QC	1		1	297861425	1	305041771	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_458_P110_31_MIA_069_30	Acinetobacter johnsonii	ATCC 17909	0		1	281897731	1	295057088	1	ATCC 17909	Acinetobacter johnsonii	eligible
+38_SPD	BBM_458_P110_31_MIA_075_30	Staphylococcus epidermidis	1798	0		1	231492176	1	254894701	1	DSM 1798	Staphylococcus epidermidis	eligible
+38_SPD	BBM_458_P110_31_MIA_076_30	Mammaliicoccus sciuri	15613	0		1	244055538	1	254074650	1	DSM 15613	Mammaliicoccus sciuri	eligible
+38_SPD	BBM_458_P110_31_MIA_079_30	Pseudomonas luteola	6975	0		1	297243443	1	302350188	1	DSM 6975	Pseudomonas luteola	eligible
+38_SPD	BBM_458_P110_31_MIA_080_30	Mammaliicoccus fleurettii	13212	0		1	266222972	1	233509186	1	DSM 13212	Mammaliicoccus fleurettii	eligible
+38_SPD	BBM_458_P110_31_MIA_083_30	Micrococcus yunnanensis	21948	0		1	296165726	1	310850023	1	DSM 21948	Micrococcus yunnanensis	eligible
+38_SPD	BBM_458_P110_31_MIA_084_30	Salmonella enterica	14847	0		1	275493855	1	291962061	1	DSM 14847	Salmonella enterica	eligible
+38_SPD	BBM_458_P110_31_MIA_085_30	Bacillus atrophaeus	675	0		1	258387566	1	281317996	1	DSM 675	Bacillus atrophaeus	eligible
+38_SPD	BBM_506_P110_31_MIA_002_30	Ligilactobacillus murinus	20452	0		1	280590198	1	283271812	1	DSM 20452	Ligilactobacillus murinus	eligible
+38_SPD	BBM_506_P110_31_MIA_004_30	Pseudomonas psychrotolerans	15758	0		1	275621692	1	282104186	1	DSM 15758	Pseudomonas psychrotolerans	abele_wrong_well_38spd
+38_SPD	BBM_506_P110_31_MIA_009_30	Bacillus smithii	4216	0		1	291839082	1	284807862	1	DSM 4216	Bacillus smithii	eligible
+38_SPD	BBM_506_P110_31_MIA_010_30	Pseudomonas aeruginosa	QC	1		1	313425160	1	295122236	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_506_P110_31_MIA_012_30	Pseudomonas aeruginosa	QC	1		1	318473452	1	300767039	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_506_P110_31_MIA_014_30	Leuconostoc lactis	20202	0		1	283236006	1	286491818	1	DSM 20202	Leuconostoc lactis	eligible
+38_SPD	BBM_506_P110_31_MIA_019_30	Deinococcus radiodurans	20539	0		1	334452415	1	314198866	1	DSM 20539	Deinococcus radiodurans	eligible
+38_SPD	BBM_506_P110_31_MIA_020_30	Secundilactobacillus malefermentans	5705	0		1	316016641	1	307878321	1	DSM 5705	Secundilactobacillus malefermentans	eligible
+38_SPD	BBM_506_P110_31_MIA_026_30	Citrobacter braakii	30040	0		1	317086861	1	300904437	1	DSM 30040	Citrobacter braakii	eligible
+38_SPD	BBM_506_P110_31_MIA_028_30	Ralstonia pickettii	6297	0		1	321192120	1	305507364	1	DSM 6297	Ralstonia pickettii	eligible
+38_SPD	BBM_506_P110_31_MIA_029_30	Lentilactobacillus hilgardii	20176	0		1	299539873	1	297047796	1	DSM 20176	Lentilactobacillus hilgardii	eligible
+38_SPD	BBM_506_P110_31_MIA_032_30	Pseudomonas aeruginosa	QC	1		1	337699676	1	310925849	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_506_P110_31_MIA_033_30	Dermacoccus nishinomiyaensis	20448	0		1	298293291	1	284951285	1	DSM 20448	Dermacoccus nishinomiyaensis	eligible
+38_SPD	BBM_506_P110_31_MIA_034_30	Staphylococcus muscae	7068	0		1	299547578	0	0	1	DSM 7068	Staphylococcus muscae	missing_ccms_peak_mzml
+38_SPD	BBM_506_P110_31_MIA_035_30	Lactobacillus delbrueckii	20081	0		1	306299736	1	301400820	1	DSM 20081	Lactobacillus delbrueckii	eligible
+38_SPD	BBM_506_P110_31_MIA_038_30	Latilactobacillus graminis	20719	0		1	296377061	1	293822683	1	DSM 20719	Latilactobacillus graminis	eligible
+38_SPD	BBM_506_P110_31_MIA_040_30	Pseudomonas aeruginosa	QC	1		1	321174354	1	300567613	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_506_P110_31_MIA_043_30	Loigolactobacillus coryniformis	20004	0		1	268363024	1	275395434	1	DSM 20004	Loigolactobacillus coryniformis	eligible
+38_SPD	BBM_506_P110_31_MIA_046_30	Sphingomonas paucimobilis	1098	0		1	312063715	0	0	1	DSM 1098	Sphingomonas paucimobilis	missing_ccms_peak_mzml
+38_SPD	BBM_506_P110_31_MIA_047_30	Pseudomonas aeruginosa	QC	1		1	317439490	1	299916978	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_506_P110_31_MIA_048_30	Streptomyces albus	40313	0		1	326168779	1	306745063	1	DSM 40313	Streptomyces albus	eligible
+38_SPD	BBM_506_P110_31_MIA_049_30	Lentilactobacillus parabuchneri	5707	0		1	291292456	1	290632209	1	DSM 5707	Lentilactobacillus parabuchneri	eligible
+38_SPD	BBM_506_P110_31_MIA_051_30	Lactobacillus delbrueckii	20074	0		1	286405880	1	287431696	1	DSM 20074	Lactobacillus delbrueckii	eligible
+38_SPD	BBM_506_P110_31_MIA_052_30	Pseudomonas aeruginosa	QC	1		1	334335060	1	311808935	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_506_P110_31_MIA_057_30	Fructilactobacillus fructivorans	20203	0		1	276008512	1	234707724	1	DSM 20203	Fructilactobacillus fructivorans	eligible
+38_SPD	BBM_506_P110_31_MIA_058_30	Bacillus sonorensis	13779	0		1	308033535	1	295773461	1	DSM 13779	Bacillus sonorensis	eligible
+38_SPD	BBM_506_P110_31_MIA_059_30	Gardnerella vaginalis	4944	0		1	311124946	1	296769672	1	DSM 4944	Gardnerella vaginalis	eligible
+38_SPD	BBM_506_P110_31_MIA_060_30	Pseudomonas aeruginosa	QC	1		1	316167394	1	298962464	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_506_P110_31_MIA_061_30	Pseudomonas koreensis	16610	0		1	314725215	1	298254147	1	DSM 16610	Pseudomonas koreensis	eligible
+38_SPD	BBM_506_P110_31_MIA_063_30	Lactobacillus amylovorus	20531	0		1	300359263	1	299348048	1	DSM 20531	Lactobacillus amylovorus	eligible
+38_SPD	BBM_506_P110_31_MIA_064_30	Shewanella putrefaciens	1818	0		1	424258030	1	202279715	1	DSM 1818	Shewanella putrefaciens	eligible
+38_SPD	BBM_506_P110_31_MIA_066_30	Streptococcus uberis	20569	0		1	278269133	1	279993776	1	DSM 20569	Streptococcus uberis	eligible
+38_SPD	BBM_506_P110_31_MIA_067_30	Bifidobacterium angulatum	20098	0		1	301471403	1	296556715	1	DSM 20098	Bifidobacterium angulatum	eligible
+38_SPD	BBM_506_P110_31_MIA_071_30	Liquorilactobacillus mali	20444	0		1	294360358	1	290345365	1	DSM 20444	Liquorilactobacillus mali	eligible
+38_SPD	BBM_506_P110_31_MIA_073_30	Weissella viridescens	20410	0		1	273303807	1	279849483	1	DSM 20410	Weissella viridescens	eligible
+38_SPD	BBM_506_P110_31_MIA_074_30	Sphingobacterium mizutaii	11724	0		1	313579864	1	298389980	1	DSM 11724	Sphingobacterium mizutaii	eligible
+38_SPD	BBM_506_P110_31_MIA_076_30	Gemella morbillorum	20572	0		1	297840243	1	292561541	1	DSM 20572	Gemella morbillorum	eligible
+38_SPD	BBM_506_P110_31_MIA_077_30	Bacillus mojavensis	9205	0		1	321502495	1	304217762	1	DSM 9205	Bacillus mojavensis	eligible
+38_SPD	BBM_506_P110_31_MIA_078_30	Pseudomonas mandelii	17967	0		1	313197239	1	287861480	1	DSM 17967	Pseudomonas mandelii	abele_wrong_well_38spd
+38_SPD	BBM_506_P110_31_MIA_080_30	Leuconostoc mesenteroides	20346	0		1	284556903	1	287827651	1	DSM 20346	Leuconostoc mesenteroides	eligible
+38_SPD	BBM_506_P110_31_MIA_082_30	Tatumella ptyseos	5000	0		1	313494061	0	0	1	DSM 5000	Tatumella ptyseos	missing_ccms_peak_mzml
+38_SPD	BBM_506_P110_31_MIA_084_30	Pseudomonas aeruginosa	QC	1		1	324888330	1	304611300	1	QC	Pseudomonas aeruginosa	qc_control
+38_SPD	BBM_506_P110_31_MIA_085_30	Geobacillus stearothermophilus	22	0		1	317913051	1	301697227	1	DSM 22	Geobacillus stearothermophilus	eligible
+38_SPD	BBM_506_P110_31_MIA_086_30	Streptococcus agalactiae	2134	0		1	262134907	1	263454284	1	DSM 2134	Streptococcus agalactiae	eligible
+80_SPD	BBM_428_P110_31_MIA_007_10	Bacillus cereus	31	0		1	117855257	1	111200168	1	DSM 31	Bacillus cereus	abele_no_ref_genome
+80_SPD	BBM_428_P110_31_MIA_008_10	Citrobacter freundii	30039	0		1	137938005	1	122070487	1	DSM 30039	Citrobacter freundii	eligible
+80_SPD	BBM_428_P110_31_MIA_009_10	Enterobacter cloacae	30054	0		1	133769382	1	123717383	1	DSM 30054	Enterobacter cloacae	eligible
+80_SPD	BBM_428_P110_31_MIA_010_10	Pseudomonas aeruginosa	QC	1		1	136678454	1	123320664	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_428_P110_31_MIA_011_10	Bacillus mycoides	2048	0		1	122158296	1	114471478	1	DSM 2048	Bacillus mycoides	eligible
+80_SPD	BBM_428_P110_31_MIA_012_10	Limosilactobacillus fermentum	20052	0		1	109348770	1	100506092	1	DSM 20052	Limosilactobacillus fermentum	eligible
+80_SPD	BBM_428_P110_31_MIA_013_10	Weizmannia coagulans	1	0		1	132354333	1	115082129	1	DSM 1	Weizmannia coagulans	eligible
+80_SPD	BBM_428_P110_31_MIA_015_10	Lactococcus lactis	20481	0		1	113060834	1	107585531	1	DSM 20481	Lactococcus lactis	eligible
+80_SPD	BBM_428_P110_31_MIA_020_10	Peribacillus simplex	1321	0		1	135818269	1	120708330	1	DSM 1321	Peribacillus simplex	eligible
+80_SPD	BBM_428_P110_31_MIA_022_10	Lacticaseibacillus paracasei	5622	0		1	127495943	1	117649454	1	DSM 5622	Lacticaseibacillus paracasei	eligible
+80_SPD	BBM_428_P110_31_MIA_023_10	Bacillus pumilus	27	0		1	140026410	1	123026094	1	DSM 27	Bacillus pumilus	eligible
+80_SPD	BBM_428_P110_31_MIA_024_10	Bacillus subtilis	10	0		1	132358320	1	119182313	1	DSM 10	Bacillus subtilis	eligible
+80_SPD	BBM_428_P110_31_MIA_026_10	Lactococcus raffinolactis	20443	0		1	100553131	1	97702647	1	DSM 20443	Lactococcus raffinolactis	eligible
+80_SPD	BBM_428_P110_31_MIA_027_10	Lactococcus plantarum	20686	0		1	123873689	1	115917270	1	DSM 20686	Lactococcus plantarum	eligible
+80_SPD	BBM_428_P110_31_MIA_028_10	Weissella paramesenteroides	20288	0		1	126959550	1	118384259	1	DSM 20288	Weissella paramesenteroides	eligible
+80_SPD	BBM_428_P110_31_MIA_029_10	Leuconostoc pseudomesenteroides	20193	0		1	116402283	1	109352783	1	DSM 20193	Leuconostoc pseudomesenteroides	eligible
+80_SPD	BBM_428_P110_31_MIA_030_10	Lactococcus lactis	20450	0		1	126028733	1	117745476	1	DSM 20450	Lactococcus lactis	eligible
+80_SPD	BBM_428_P110_31_MIA_031_10	Weissella kandleri	20593	0		1	120065402	1	109810505	1	DSM 20593	Weissella kandleri	eligible
+80_SPD	BBM_428_P110_31_MIA_032_10	Leuconostoc carnosum	5576	0		1	129723766	1	119864764	1	DSM 5576	Leuconostoc carnosum	eligible
+80_SPD	BBM_428_P110_31_MIA_033_10	Leuconostoc mesenteroides	20343	0		1	135042841	1	121568883	1	DSM 20343	Leuconostoc mesenteroides	eligible
+80_SPD	BBM_428_P110_31_MIA_034_10	Leuconostoc citreum	5577	0		1	121435677	1	112253027	1	DSM 5577	Leuconostoc citreum	eligible
+80_SPD	BBM_428_P110_31_MIA_035_10	Lactiplantibacillus paraplantarum	10667	0		1	108033094	1	105357109	1	DSM 10667	Lactiplantibacillus paraplantarum	eligible
+80_SPD	BBM_428_P110_31_MIA_036_10	Pseudomonas aeruginosa	QC	1		1	135769420	1	122042016	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_428_P110_31_MIA_037_10	Lysinibacillus fusiformis	2898	0		1	132767615	1	122688758	1	DSM 2898	Lysinibacillus fusiformis	eligible
+80_SPD	BBM_428_P110_31_MIA_039_10	Lactococcus garvieae	20684	0		1	119660974	1	113749249	1	DSM 20684	Lactococcus garvieae	eligible
+80_SPD	BBM_428_P110_31_MIA_042_10	Weissella hellenica	7378	0		1	120035105	1	111426669	1	DSM 7378	Weissella hellenica	eligible
+80_SPD	BBM_428_P110_31_MIA_043_10	Lactiplantibacillus pentosus	20314	0		1	132422956	1	121411274	1	DSM 20314	Lactiplantibacillus pentosus	eligible
+80_SPD	BBM_428_P110_31_MIA_048_10	Bacillus thuringiensis	2046	0		1	107576019	1	104196126	1	DSM 2046	Bacillus thuringiensis	eligible
+80_SPD	BBM_428_P110_31_MIA_049_10	Pseudomonas aeruginosa	QC	1		1	131335674	1	120859225	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_428_P110_31_MIA_050_10	Niallia circulans	11	0		1	128425901	1	118055724	1	DSM 11	Niallia circulans	eligible
+80_SPD	BBM_428_P110_31_MIA_054_10	Aneurinibacillus migulanus	2895	0		1	134617716	1	121772203	1	DSM 2895	Aneurinibacillus migulanus	eligible
+80_SPD	BBM_428_P110_31_MIA_055_10	Erwinia amylovora	30165	0		1	133324209	1	121245975	1	DSM 30165	Erwinia amylovora	eligible
+80_SPD	BBM_428_P110_31_MIA_057_10	Enterobacter cloacae	16657	0		1	135150510	1	122549218	1	DSM 16657	Enterobacter cloacae	eligible
+80_SPD	BBM_428_P110_31_MIA_059_10	Edwardsiella tarda	30052	0		1	129346807	1	117479054	1	DSM 30052	Edwardsiella tarda	eligible
+80_SPD	BBM_428_P110_31_MIA_060_10	Obesumbacterium proteus	2777	0		1	131101796	1	120496702	1	DSM 2777	Obesumbacterium proteus	eligible
+80_SPD	BBM_428_P110_31_MIA_061_10	Providencia heimbachae	3591	0		1	130038609	1	116305523	1	DSM 3591	Providencia heimbachae	eligible
+80_SPD	BBM_431_P110_31_MIA_004_10	Tatumella citrea	13699	0		1	131575357	1	118018872	1	DSM 13699	Tatumella citrea	eligible
+80_SPD	BBM_431_P110_31_MIA_005_10	Staphylococcus simiae	17636	0		1	105075428	1	102854543	1	DSM 17636	Staphylococcus simiae	eligible
+80_SPD	BBM_431_P110_31_MIA_006_10	Citrobacter rodentium	16636	0		1	133631560	1	120058205	1	DSM 16636	Citrobacter rodentium	eligible
+80_SPD	BBM_431_P110_31_MIA_007_10	Klebsiella variicola	15968	0		1	135128284	1	120235323	1	DSM 15968	Klebsiella variicola	eligible
+80_SPD	BBM_431_P110_31_MIA_008_10	Carnobacterium maltaromaticum	20342	0		1	114840422	1	111446995	1	DSM 20342	Carnobacterium maltaromaticum	eligible
+80_SPD	BBM_431_P110_31_MIA_009_10	Kosakonia radicincitans	16656	0		1	133288137	1	118060735	1	DSM 16656	Kosakonia radicincitans	abele_no_ref_genome
+80_SPD	BBM_431_P110_31_MIA_011_10	Vagococcus lutrae	15741	0		1	122504427	1	116373363	1	DSM 15741	Vagococcus lutrae	eligible
+80_SPD	BBM_431_P110_31_MIA_012_10	Kosakonia cowanii	18146	0		1	130500348	1	117258225	1	DSM 18146	Kosakonia cowanii	eligible
+80_SPD	BBM_431_P110_31_MIA_013_10_R2	Carnobacterium divergens	20623	0		1	118827021	1	112880761	1	DSM 20623	Carnobacterium divergens	eligible
+80_SPD	BBM_431_P110_31_MIA_016_10	Trichococcus collinsii	14526	0		1	134367064	1	120536045	1	DSM 14526	Trichococcus collinsii	abele_wrong_well_80spd
+80_SPD	BBM_431_P110_31_MIA_017_10	Trichococcus flocculiformis	2094	0		1	133530319	1	119027767	1	DSM 2094	Trichococcus flocculiformis	eligible
+80_SPD	BBM_431_P110_31_MIA_018_10	Vagococcus carniphilus	17031	0		1	111217040	1	107600650	1	DSM 17031	Vagococcus carniphilus	eligible
+80_SPD	BBM_431_P110_31_MIA_020_10	Enterobacter kobei	13645	0		1	135330597	1	120203321	1	DSM 13645	Enterobacter kobei	eligible
+80_SPD	BBM_431_P110_31_MIA_023_10	Pseudomonas cichorii	50259	0		1	137918662	1	122198118	1	DSM 50259	Pseudomonas cichorii	eligible
+80_SPD	BBM_431_P110_31_MIA_024_10	Sphingobacterium lactis	22361	0		1	136386510	1	120199309	1	DSM 22361	Sphingobacterium lactis	eligible
+80_SPD	BBM_431_P110_31_MIA_025_10	Lysinibacillus boronitolerans	17140	0		1	136079239	1	124603945	1	DSM 17140	Lysinibacillus boronitolerans	eligible
+80_SPD	BBM_431_P110_31_MIA_029_10	Solibacillus isronensis	21046	0		1	137982359	1	122374489	1	DSM 21046	Solibacillus isronensis	eligible
+80_SPD	BBM_431_P110_31_MIA_030_10	Lysinibacillus xylanilyticus	23493	0		1	139571482	1	126541827	1	DSM 23493	Lysinibacillus xylanilyticus	eligible
+80_SPD	BBM_431_P110_31_MIA_031_10	Lysinibacillus odysseyi	18869	0		1	144173349	1	128306434	1	DSM 18869	Lysinibacillus odysseyi	eligible
+80_SPD	BBM_431_P110_31_MIA_033_10	Jeotgalibacillus alimentarius	18867	0		1	128312695	1	118382985	1	DSM 18867	Jeotgalibacillus alimentarius	eligible
+80_SPD	BBM_431_P110_31_MIA_034_10	Niallia nealsonii	15077	0		1	132447289	1	121911448	1	DSM 15077	Niallia nealsonii	eligible
+80_SPD	BBM_431_P110_31_MIA_035_10	Metabacillus indicus	15820	0		1	125467780	1	113653997	1	DSM 15820	Metabacillus indicus	eligible
+80_SPD	BBM_431_P110_31_MIA_037_10	Pseudomonas deceptionensis	26521	0		1	138409942	1	123625403	1	DSM 26521	Pseudomonas deceptionensis	eligible
+80_SPD	BBM_431_P110_31_MIA_038_10	Pseudomonas libanensis	17149	0		1	141070406	1	125715777	1	DSM 17149	Pseudomonas libanensis	eligible
+80_SPD	BBM_431_P110_31_MIA_039_10	Pseudomonas lundensis	6252	0		1	139127461	1	125811519	1	DSM 6252	Pseudomonas lundensis	eligible
+80_SPD	BBM_431_P110_31_MIA_041_10	Pseudomonas aeruginosa	QC	1		1	139656598	1	123327399	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_431_P110_31_MIA_042_10	Auraticoccus monumenti	23257	0		1	128334871	1	118562744	1	DSM 23257	Auraticoccus monumenti	eligible
+80_SPD	BBM_431_P110_31_MIA_043_10	Pseudomonas marginalis	13124	0		1	140601976	1	124477828	1	DSM 13124	Pseudomonas marginalis	eligible
+80_SPD	BBM_431_P110_31_MIA_044_10	Pseudomonas trivialis	14937	0		1	140880037	1	123760948	1	DSM 14937	Pseudomonas trivialis	eligible
+80_SPD	BBM_431_P110_31_MIA_045_10	Pseudomonas lini	16768	0		1	137866804	1	123406076	1	DSM 16768	Pseudomonas lini	eligible
+80_SPD	BBM_431_P110_31_MIA_046_10	Pseudomonas psychrophila	17535	0		1	141043909	1	124560702	1	DSM 17535	Pseudomonas psychrophila	eligible
+80_SPD	BBM_431_P110_31_MIA_047_10	Pseudomonas synxantha	18928	0		1	136552258	1	120160770	1	DSM 18928	Pseudomonas synxantha	eligible
+80_SPD	BBM_431_P110_31_MIA_048_10	Pseudomonas taetrolens	21104	0		1	137130904	1	122579193	1	DSM 21104	Pseudomonas taetrolens	eligible
+80_SPD	BBM_431_P110_31_MIA_049_10	Bacillus cytotoxicus	22905	0		1	116057819	1	110708997	1	DSM 22905	Bacillus cytotoxicus	eligible
+80_SPD	BBM_431_P110_31_MIA_051_10	Pseudomonas orientalis	17489	0		1	134456187	1	119515396	1	DSM 17489	Pseudomonas orientalis	eligible
+80_SPD	BBM_431_P110_31_MIA_054_10	Pseudomonas cedrina	17516	0		1	141055103	1	122046121	1	DSM 17516	Pseudomonas cedrina	eligible
+80_SPD	BBM_431_P110_31_MIA_055_10	Granulicoccus phenolivorans	17626	0		1	116656669	1	103599405	1	DSM 17626	Granulicoccus phenolivorans	eligible
+80_SPD	BBM_431_P110_31_MIA_056_10	Pseudomonas extremaustralis	17835	0		1	143028862	1	127107534	1	DSM 17835	Pseudomonas extremaustralis	eligible
+80_SPD	BBM_431_P110_31_MIA_058_10	Aestuariimicrobium kwangyangense	21549	0		1	127889132	1	113108494	1	DSM 21549	Aestuariimicrobium kwangyangense	eligible
+80_SPD	BBM_436_P110_31_MIA_001_10	Enterococcus sulfureus	6905	0		1	115502858	1	108514163	1	DSM 6905	Enterococcus sulfureus	eligible
+80_SPD	BBM_436_P110_31_MIA_002_10	Buttiauxella gaviniae	9393	0		1	133997882	1	118949812	1	DSM 9393	Buttiauxella gaviniae	eligible
+80_SPD	BBM_436_P110_31_MIA_003_10	Serratia rubidaea	4480	0		1	135849520	1	119155460	1	DSM 4480	Serratia rubidaea	eligible
+80_SPD	BBM_436_P110_31_MIA_004_10	Shigella boydii	7532	0		1	135739303	1	119052514	1	DSM 7532	Shigella boydii	eligible
+80_SPD	BBM_436_P110_31_MIA_005_10	Enterococcus columbae	7374	0		1	130199187	1	116517611	1	DSM 7374	Enterococcus columbae	eligible
+80_SPD	BBM_436_P110_31_MIA_006_10	Pluralibacter gergoviae	9245	0		1	137991821	1	119089124	1	DSM 9245	Pluralibacter gergoviae	eligible
+80_SPD	BBM_436_P110_31_MIA_007_10	Budvicia aquatica	5075	0		1	136252250	1	118679961	1	DSM 5075	Budvicia aquatica	eligible
+80_SPD	BBM_436_P110_31_MIA_008_10	Buttiauxella izardii	9397	0		1	139782288	1	121733167	1	DSM 9397	Buttiauxella izardii	eligible
+80_SPD	BBM_436_P110_31_MIA_009_10	Buttiauxella brennerae	9396	0		1	140871387	1	121276435	1	DSM 9396	Buttiauxella brennerae	eligible
+80_SPD	BBM_436_P110_31_MIA_010_10	Buttiauxella noackiae	9401	0		1	138641852	1	120238257	1	DSM 9401	Buttiauxella noackiae	eligible
+80_SPD	BBM_436_P110_31_MIA_011_10	Buttiauxella warmboldiae	9404	0		1	134806962	1	117759904	1	DSM 9404	Buttiauxella warmboldiae	eligible
+80_SPD	BBM_436_P110_31_MIA_012_10	Citrobacter amalonaticus	4593	0		1	136245372	1	119831245	1	DSM 4593	Citrobacter amalonaticus	eligible
+80_SPD	BBM_436_P110_31_MIA_013_10	Buttiauxella ferragutiae	9390	0		1	137424661	1	119984914	1	DSM 9390	Buttiauxella ferragutiae	eligible
+80_SPD	BBM_436_P110_31_MIA_014_10	Pseudomonas aeruginosa	QC	1		1	139805506	1	115356204	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_436_P110_31_MIA_015_10	Dickeya chrysanthemi	4610	0		1	135483810	1	118430360	1	DSM 4610	Dickeya chrysanthemi	eligible
+80_SPD	BBM_436_P110_31_MIA_017_10	Buttiauxella agrestis	4586	0		1	139744508	1	122772697	1	DSM 4586	Buttiauxella agrestis	eligible
+80_SPD	BBM_436_P110_31_MIA_019_10	Lonsdalea quercina	4561	0		1	136478083	1	119735314	1	DSM 4561	Lonsdalea quercina	eligible
+80_SPD	BBM_436_P110_31_MIA_020_10	Lelliottia amnigena	4486	0		1	137330892	1	120126532	1	DSM 4486	Lelliottia amnigena	eligible
+80_SPD	BBM_436_P110_31_MIA_021_10	Cronobacter sakazakii	4485	0		1	135287105	1	119169314	1	DSM 4485	Cronobacter sakazakii	eligible
+80_SPD	BBM_436_P110_31_MIA_022_10	Shigella flexneri	4782	0		1	140715804	1	123691756	1	DSM 4782	Shigella flexneri	eligible
+80_SPD	BBM_436_P110_31_MIA_023_10	Companilactobacillus farciminis	20184	0		1	133758239	1	123670123	1	DSM 20184	Companilactobacillus farciminis	eligible
+80_SPD	BBM_436_P110_31_MIA_024_10	Enterococcus dispar	6630	0		1	110353610	1	103852740	1	DSM 6630	Enterococcus dispar	eligible
+80_SPD	BBM_436_P110_31_MIA_025_10	Tetragenococcus solitarius	5634	0		1	111089221	1	103092651	1	DSM 5634	Tetragenococcus solitarius	eligible
+80_SPD	BBM_436_P110_31_MIA_026_10	Shigella sonnei	5570	0		1	136853190	1	119213491	1	DSM 5570	Shigella sonnei	eligible
+80_SPD	BBM_436_P110_31_MIA_028_10	Pantoea cypripedii	3873	0		1	136749979	1	119457773	1	DSM 3873	Pantoea cypripedii	eligible
+80_SPD	BBM_436_P110_31_MIA_029_10	Hafnia alvei	30163	0		1	137740002	1	119506290	1	DSM 30163	Hafnia alvei	eligible
+80_SPD	BBM_436_P110_31_MIA_031_10	Raoultella ornithinolytica	7464	0		1	136082857	1	121184923	1	DSM 7464	Raoultella ornithinolytica	eligible
+80_SPD	BBM_436_P110_31_MIA_032_10	Kluyvera ascorbata	4611	0		1	143340480	1	126493438	1	DSM 4611	Kluyvera ascorbata	eligible
+80_SPD	BBM_436_P110_31_MIA_033_10	Ewingella americana	4580	0		1	140518009	1	121458705	1	DSM 4580	Ewingella americana	eligible
+80_SPD	BBM_436_P110_31_MIA_034_10	Pseudescherichia vulneris	4564	0		1	133208271	1	118571268	1	DSM 4564	Pseudescherichia vulneris	eligible
+80_SPD	BBM_436_P110_31_MIA_035_10	Providencia rustigianii	4541	0		1	137156178	1	118984005	1	DSM 4541	Providencia rustigianii	eligible
+80_SPD	BBM_436_P110_31_MIA_037_10	Proteus penneri	4544	0		1	137529572	1	123992329	1	DSM 4544	Proteus penneri	eligible
+80_SPD	BBM_436_P110_31_MIA_040_10	Serratia fonticola	4576	0		1	138012503	1	121074835	1	DSM 4576	Serratia fonticola	eligible
+80_SPD	BBM_436_P110_31_MIA_041_10	Atlantibacter hermannii	4560	0		1	136582162	1	120677637	1	DSM 4560	Atlantibacter hermannii	eligible
+80_SPD	BBM_436_P110_31_MIA_042_10	Klebsiella oxytoca	5175	0		1	137271159	1	122893855	1	DSM 5175	Klebsiella oxytoca	eligible
+80_SPD	BBM_436_P110_31_MIA_043_10	Kluyvera cryocrescens	4588	0		1	136868720	1	120391478	1	DSM 4588	Kluyvera cryocrescens	eligible
+80_SPD	BBM_440_P110_31_MIA_002_10	Acinetobacter haemolyticus	6962	0		1	132708302	1	120368239	1	DSM 6962	Acinetobacter haemolyticus	eligible
+80_SPD	BBM_440_P110_31_MIA_003_10	Staphylococcus xylosus	20266	0		1	108673698	1	109510130	1	DSM 20266	Staphylococcus xylosus	eligible
+80_SPD	BBM_440_P110_31_MIA_004_10	Klebsiella pneumoniae	30104	0		1	141253123	1	123954736	1	DSM 30104	Klebsiella pneumoniae	eligible
+80_SPD	BBM_440_P110_31_MIA_005_10	Acinetobacter junii	6964	0		1	137365535	1	121007294	1	DSM 6964	Acinetobacter junii	eligible
+80_SPD	BBM_440_P110_31_MIA_006_10	Acinetobacter lwoffii	2403	0		1	134335407	1	121615534	1	DSM 2403	Acinetobacter lwoffii	eligible
+80_SPD	BBM_440_P110_31_MIA_007_10	Staphylococcus warneri	20316	0		1	102951629	1	100708731	1	DSM 20316	Staphylococcus warneri	eligible
+80_SPD	BBM_440_P110_31_MIA_008_10	Staphylococcus haemolyticus	20263	0		1	112274942	1	105116425	1	DSM 20263	Staphylococcus haemolyticus	eligible
+80_SPD	BBM_440_P110_31_MIA_010_10	Serratia liquefaciens	4487	0		1	141252478	1	123270012	1	DSM 4487	Serratia liquefaciens	eligible
+80_SPD	BBM_440_P110_31_MIA_014_10	Staphylococcus carnosus	11676	0		1	109708104	1	98386607	1	DSM 11676	Staphylococcus carnosus	eligible
+80_SPD	BBM_440_P110_31_MIA_015_10	Pseudomonas fluorescens	50090	0		1	140676686	1	122427995	1	DSM 50090	Pseudomonas fluorescens	eligible
+80_SPD	BBM_440_P110_31_MIA_016_10	Staphylococcus aureus	20231	0		1	113012676	1	109507627	1	DSM 20231	Staphylococcus aureus	eligible
+80_SPD	BBM_440_P110_31_MIA_017_10	Comamonas terrigena	7099	0		1	142236327	1	129172751	1	DSM 7099	Comamonas terrigena	eligible
+80_SPD	BBM_440_P110_31_MIA_018_10	Hydrogenophaga palleronii	63	0		1	135955682	1	122539533	1	DSM 63	Hydrogenophaga palleronii	eligible
+80_SPD	BBM_440_P110_31_MIA_020_10	Staphylococcus condimenti	11674	0		1	104252914	1	105444695	1	DSM 11674	Staphylococcus condimenti	eligible
+80_SPD	BBM_440_P110_31_MIA_021_10	Pseudomonas aeruginosa	50071	0		1	138776145	1	121610602	1	DSM 50071	Pseudomonas aeruginosa	eligible
+80_SPD	BBM_440_P110_31_MIA_022_10	Aeromonas hydrophila	30187	0		1	146274080	1	124727494	1	DSM 30187	Aeromonas hydrophila	eligible
+80_SPD	BBM_440_P110_31_MIA_024_10	Acinetobacter calcoaceticus	30006	0		1	136294036	1	120367844	1	DSM 30006	Acinetobacter calcoaceticus	eligible
+80_SPD	BBM_440_P110_31_MIA_026_10	Cedecea lapagei	4587	0		1	136724511	1	121180368	1	DSM 4587	Cedecea lapagei	eligible
+80_SPD	BBM_440_P110_31_MIA_028_10	Moraxella osloensis	6998	0		1	136950763	1	120808707	1	DSM 6998	Moraxella osloensis	eligible
+80_SPD	BBM_440_P110_31_MIA_029_10	Acinetobacter radioresistens	6976	0		1	137551133	1	123893925	1	DSM 6976	Acinetobacter radioresistens	eligible
+80_SPD	BBM_440_P110_31_MIA_031_10	Burkholderia cepacia	7288	0		1	135665332	1	124878622	1	DSM 7288	Burkholderia cepacia	eligible
+80_SPD	BBM_440_P110_31_MIA_032_10	Micrococcus cohnii	23974	0		1	119207708	1	118457733	1	DSM 23974	Micrococcus cohnii	eligible
+80_SPD	BBM_440_P110_31_MIA_034_10	Staphylococcus succinus	14617	0		1	102390447	1	100353733	1	DSM 14617	Staphylococcus succinus	eligible
+80_SPD	BBM_440_P110_31_MIA_035_10	Acinetobacter baumannii	30007	0		1	136089174	1	119355111	1	DSM 30007	Acinetobacter baumannii	eligible
+80_SPD	BBM_440_P110_31_MIA_038_10	Chromobacterium violaceum	30191	0		1	132133206	1	120316797	1	DSM 30191	Chromobacterium violaceum	eligible
+80_SPD	BBM_440_P110_31_MIA_042_10	Alcaligenes faecalis	30030	0		1	143132801	1	131605249	1	DSM 30030	Alcaligenes faecalis	eligible
+80_SPD	BBM_440_P110_31_MIA_043_10	Pseudomonas aeruginosa	QC	1		1	136611236	1	122729685	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_440_P110_31_MIA_044_10	Pseudomonas oleovorans	50188	0		1	130954001	1	121557217	1	DSM 50188	Pseudomonas oleovorans	eligible
+80_SPD	BBM_440_P110_31_MIA_047_10	Pseudomonas chlororaphis	50083	0		1	142548570	1	121683711	1	DSM 50083	Pseudomonas chlororaphis	eligible
+80_SPD	BBM_440_P110_31_MIA_048_10	Achromobacter denitrificans	30026	0		1	136689316	1	122786129	1	DSM 30026	Achromobacter denitrificans	eligible
+80_SPD	BBM_440_P110_31_MIA_050_10	Stenotrophomonas maltophilia	50170	0		1	137930485	1	125001539	1	DSM 50170	Stenotrophomonas maltophilia	eligible
+80_SPD	BBM_440_P110_31_MIA_051_10	Achromobacter ruhlandii	653	0		1	138016775	1	126693832	1	DSM 653	Achromobacter ruhlandii	eligible
+80_SPD	BBM_440_P110_31_MIA_053_10	Cupriavidus necator	531	0		1	137808169	1	126532785	1	DSM 531	Cupriavidus necator	eligible
+80_SPD	BBM_440_P110_31_MIA_054_10	Variovorax paradoxus	30034	0		1	135594830	1	126024366	1	DSM 30034	Variovorax paradoxus	eligible
+80_SPD	BBM_440_P110_31_MIA_055_10	Staphylococcus auricularis	20609	0		1	113048153	1	107913571	1	DSM 20609	Staphylococcus auricularis	eligible
+80_SPD	BBM_440_P110_31_MIA_058_10	Staphylococcus chromogenes	20454	0		1	103209569	1	98602993	1	DSM 20454	Staphylococcus chromogenes	eligible
+80_SPD	BBM_440_P110_31_MIA_059_10	Staphylococcus kloosii	20676	0		1	101851592	1	93063085	1	DSM 20676	Staphylococcus kloosii	eligible
+80_SPD	BBM_440_P110_31_MIA_061_10	Staphylococcus piscifermentans	7373	0		1	102615352	1	94884905	1	DSM 7373	Staphylococcus piscifermentans	eligible
+80_SPD	BBM_440_P110_31_MIA_062_10	Staphylococcus lutrae	10244	0		1	98608402	1	94084836	1	DSM 10244	Staphylococcus lutrae	eligible
+80_SPD	BBM_440_P110_31_MIA_064_10	Staphylococcus hyicus	20459	0		1	104071358	1	101551524	1	DSM 20459	Staphylococcus hyicus	eligible
+80_SPD	BBM_440_P110_31_MIA_065_10	Staphylococcus intermedius	20373	0		1	101246648	1	101595252	1	DSM 20373	Staphylococcus intermedius	eligible
+80_SPD	BBM_440_P110_31_MIA_066_10	Staphylococcus saprophyticus	20229	0		1	102300025	1	98641805	1	DSM 20229	Staphylococcus saprophyticus	eligible
+80_SPD	BBM_440_P110_31_MIA_067_10	Staphylococcus epidermidis	20044	0		1	113593698	1	107353639	1	DSM 20044	Staphylococcus epidermidis	eligible
+80_SPD	BBM_440_P110_31_MIA_069_10	Staphylococcus cohnii	20260	0		1	111325946	1	89090828	1	DSM 20260	Staphylococcus cohnii	eligible
+80_SPD	BBM_440_P110_31_MIA_070_10	Staphylococcus pasteuri	10656	0		1	108256047	1	98868884	1	DSM 10656	Staphylococcus pasteuri	eligible
+80_SPD	BBM_440_P110_31_MIA_071_10	Staphylococcus coagulans	6628	0		1	104566746	1	99716582	1	DSM 6628	Staphylococcus coagulans	eligible
+80_SPD	BBM_440_P110_31_MIA_072_10	Staphylococcus schleiferi	4807	0		1	104475069	1	97665664	1	DSM 4807	Staphylococcus schleiferi	eligible
+80_SPD	BBM_442_P110_31_MIA_001_10	Brenneria nigrifluens	30175	0		1	132778817	1	118101904	1	DSM 30175	Brenneria nigrifluens	eligible
+80_SPD	BBM_442_P110_31_MIA_002_10	Lacticaseibacillus rhamnosus	20021	0		1	135807935	1	122690096	1	DSM 20021	Lacticaseibacillus rhamnosus	eligible
+80_SPD	BBM_442_P110_31_MIA_003_10	Enterococcus hirae	20160	0		1	126266052	1	113558269	1	DSM 20160	Enterococcus hirae	eligible
+80_SPD	BBM_442_P110_31_MIA_004_10	Pantoea dispersa	30073	0		1	140413205	1	122178229	1	DSM 30073	Pantoea dispersa	eligible
+80_SPD	BBM_442_P110_31_MIA_005_10	Serratia proteamaculans	4543	0		1	141296899	1	121360291	1	DSM 4543	Serratia proteamaculans	eligible
+80_SPD	BBM_442_P110_31_MIA_006_10	Raoultella terrigena	2687	0		1	139163498	1	123173345	1	DSM 2687	Raoultella terrigena	eligible
+80_SPD	BBM_442_P110_31_MIA_007_10	Raoultella planticola	3069	0		1	140376568	1	122537451	1	DSM 3069	Raoultella planticola	eligible
+80_SPD	BBM_442_P110_31_MIA_009_10	Staphylococcus capitis	6717	0		1	103963001	1	101394857	1	DSM 6717	Staphylococcus capitis	eligible
+80_SPD	BBM_442_P110_31_MIA_010_10	Proteus myxofaciens	4482	0		1	139196870	1	117674097	1	DSM 4482	Proteus myxofaciens	eligible
+80_SPD	BBM_442_P110_31_MIA_012_10	Proteus mirabilis	4479	0		1	140171984	1	118028781	1	DSM 4479	Proteus mirabilis	eligible
+80_SPD	BBM_442_P110_31_MIA_014_10	Ligilactobacillus animalis	20602	0		1	126379423	1	111779858	1	DSM 20602	Ligilactobacillus animalis	eligible
+80_SPD	BBM_442_P110_31_MIA_015_10	Enterococcus raffinosus	5633	0		1	117585847	1	109636063	1	DSM 5633	Enterococcus raffinosus	eligible
+80_SPD	BBM_442_P110_31_MIA_018_10	Brenneria salicis	30166	0		1	132826089	1	118667895	1	DSM 30166	Brenneria salicis	eligible
+80_SPD	BBM_442_P110_31_MIA_019_10	Pragia fontium	5563	0		1	133742987	1	118420365	1	DSM 5563	Pragia fontium	eligible
+80_SPD	BBM_442_P110_31_MIA_020_10	Leminorella grimontii	5078	0		1	138385084	1	119390263	1	DSM 5078	Leminorella grimontii	eligible
+80_SPD	BBM_442_P110_31_MIA_021_10	Rahnella aquatilis	4594	0		1	141747873	1	122006182	1	DSM 4594	Rahnella aquatilis	eligible
+80_SPD	BBM_442_P110_31_MIA_022_10	Serratia ficaria	4569	0		1	139002891	1	121393043	1	DSM 4569	Serratia ficaria	eligible
+80_SPD	BBM_442_P110_31_MIA_023_10	Serratia plymuthica	4540	0		1	141128094	1	121366441	1	DSM 4540	Serratia plymuthica	eligible
+80_SPD	BBM_442_P110_31_MIA_024_10	Erwinia rhapontici	4484	0		1	136834676	1	120275421	1	DSM 4484	Erwinia rhapontici	abele_no_ref_genome
+80_SPD	BBM_442_P110_31_MIA_025_10	Serratia odorifera	4582	0		1	130814899	1	116804887	1	DSM 4582	Serratia odorifera	eligible
+80_SPD	BBM_442_P110_31_MIA_026_10	Kluyvera georgiana	9409	0		1	138484992	1	119360252	1	DSM 9409	Kluyvera georgiana	eligible
+80_SPD	BBM_442_P110_31_MIA_027_10	Plesiomonas shigelloides	8224	0		1	136107220	1	120202827	1	DSM 8224	Plesiomonas shigelloides	eligible
+80_SPD	BBM_442_P110_31_MIA_029_10	Paenibacillus larvae	3615	0		1	133136172	1	123537187	1	DSM 3615	Paenibacillus larvae	eligible
+80_SPD	BBM_442_P110_31_MIA_030_10	Bacillus atrophaeus	7264	0		1	134485241	1	124445549	1	DSM 7264	Bacillus atrophaeus	eligible
+80_SPD	BBM_442_P110_31_MIA_032_10	Brevibacillus centrosporus	8445	0		1	137796231	1	122604756	1	DSM 8445	Brevibacillus centrosporus	eligible
+80_SPD	BBM_442_P110_31_MIA_034_10	Enterococcus avium	20679	0		1	126703720	1	114060613	1	DSM 20679	Enterococcus avium	eligible
+80_SPD	BBM_442_P110_31_MIA_036_10	Enterococcus faecium	20477	0		1	120035294	1	110965827	1	DSM 20477	Enterococcus faecium	eligible
+80_SPD	BBM_442_P110_31_MIA_037_10	Salipaludibacillus agaradhaerens	8721	0		1	126516105	1	117994580	1	DSM 8721	Salipaludibacillus agaradhaerens	eligible
+80_SPD	BBM_442_P110_31_MIA_039_10	Alkalihalobacillus clausii	8716	0		1	139100995	1	123663944	1	DSM 8716	Alkalihalobacillus clausii	eligible
+80_SPD	BBM_442_P110_31_MIA_040_10	Sutcliffiella cohnii	6307	0		1	139724971	1	123083928	1	DSM 6307	Sutcliffiella cohnii	eligible
+80_SPD	BBM_442_P110_31_MIA_041_10	Paenibacillus macquariensis	2	0		1	131330592	1	120189149	1	DSM 2	Paenibacillus macquariensis	eligible
+80_SPD	BBM_442_P110_31_MIA_043_10	Enterococcus mundtii	4838	0		1	121982059	1	111747349	1	DSM 4838	Enterococcus mundtii	eligible
+80_SPD	BBM_442_P110_31_MIA_045_10	Enterococcus casseliflavus	20680	0		1	120753428	1	110788771	1	DSM 20680	Enterococcus casseliflavus	eligible
+80_SPD	BBM_442_P110_31_MIA_046_10	Lactococcus cremoris	20069	0		1	129659052	1	118099098	1	DSM 20069	Lactococcus cremoris	eligible
+80_SPD	BBM_442_P110_31_MIA_048_10	Enterococcus saccharolyticus	20726	0		1	106758625	1	100579944	1	DSM 20726	Enterococcus saccharolyticus	eligible
+80_SPD	BBM_442_P110_31_MIA_051_10	Mammaliicoccus sciuri	20345	0		1	106034924	1	99586483	1	DSM 20345	Mammaliicoccus sciuri	eligible
+80_SPD	BBM_442_P110_31_MIA_053_10	Morganella morganii	30164	0		1	132445604	1	119191606	1	DSM 30164	Morganella morganii	eligible
+80_SPD	BBM_442_P110_31_MIA_055_10	Staphylococcus equorum	20674	0		1	109532345	1	107846922	1	DSM 20674	Staphylococcus equorum	eligible
+80_SPD	BBM_442_P110_31_MIA_056_10	Serratia marcescens	30121	0		1	143903779	1	122441288	1	DSM 30121	Serratia marcescens	eligible
+80_SPD	BBM_442_P110_31_MIA_057_10	Pectobacterium carotovorum	30168	0		1	135332313	1	118330452	1	DSM 30168	Pectobacterium carotovorum	eligible
+80_SPD	BBM_442_P110_31_MIA_059_10	Enterococcus cecorum	20682	0		1	120672561	1	109362043	1	DSM 20682	Enterococcus cecorum	eligible
+80_SPD	BBM_442_P110_31_MIA_060_10	Klebsiella aerogenes	30053	0		1	136262023	1	118786042	1	DSM 30053	Klebsiella aerogenes	eligible
+80_SPD	BBM_442_P110_31_MIA_061_10	Enterococcus malodoratus	20681	0		1	118295299	1	110056262	1	DSM 20681	Enterococcus malodoratus	eligible
+80_SPD	BBM_442_P110_31_MIA_062_10	Serratia grimesii	30063	0		1	135418882	1	116368551	1	DSM 30063	Serratia grimesii	eligible
+80_SPD	BBM_442_P110_31_MIA_064_10	Providencia alcalifaciens	30120	0		1	132063437	1	115602740	1	DSM 30120	Providencia alcalifaciens	eligible
+80_SPD	BBM_442_P110_31_MIA_067_10	Leclercia adecarboxylata	5077	0		1	140196838	1	120536037	1	DSM 5077	Leclercia adecarboxylata	eligible
+80_SPD	BBM_445_P110_31_MIA_001_10	Aggregatibacter actinomycetemcomitans	8324	0		1	134373594	1	118638698	1	DSM 8324	Aggregatibacter actinomycetemcomitans	eligible
+80_SPD	BBM_445_P110_31_MIA_002_10	Sphingobacterium thalpophilum	11723	0		1	138717998	1	122028382	1	DSM 11723	Sphingobacterium thalpophilum	eligible
+80_SPD	BBM_445_P110_31_MIA_003_10	Streptococcus sanguinis	20567	0		1	124316621	1	112602671	1	DSM 20567	Streptococcus sanguinis	eligible
+80_SPD	BBM_445_P110_31_MIA_005_10	Sphingobacterium spiritivorum	11722	0		1	138431994	1	120420335	1	DSM 11722	Sphingobacterium spiritivorum	eligible
+80_SPD	BBM_445_P110_31_MIA_006_10	Neobacillus bataviensis	15601	0		1	137892251	1	120053917	1	DSM 15601	Neobacillus bataviensis	eligible
+80_SPD	BBM_445_P110_31_MIA_007_10	Neobacillus niacini	2923	0		1	142417335	1	124372331	1	DSM 2923	Neobacillus niacini	eligible
+80_SPD	BBM_445_P110_31_MIA_008_10	Sphingobacterium faecium	11690	0		1	136137805	1	120207928	1	DSM 11690	Sphingobacterium faecium	eligible
+80_SPD	BBM_445_P110_31_MIA_011_10	Terribacillus goriensis	18252	0		1	143361639	1	122682421	1	DSM 18252	Terribacillus goriensis	eligible
+80_SPD	BBM_445_P110_31_MIA_014_10	Sphingobacterium composti	18850	0		1	133831445	1	119508853	1	DSM 18850	Sphingobacterium composti	eligible
+80_SPD	BBM_445_P110_31_MIA_019_10	Naumannella halotolerans	24323	0		1	122836858	1	114048620	1	DSM 24323	Naumannella halotolerans	eligible
+80_SPD	BBM_445_P110_31_MIA_024_10	Paenibacillus jilunlii	23019	0		1	136870856	1	120764791	1	DSM 23019	Paenibacillus jilunlii	eligible
+80_SPD	BBM_445_P110_31_MIA_025_10	Oceanobacillus profundus	18246	0		1	134722799	1	117834323	1	DSM 18246	Oceanobacillus profundus	eligible
+80_SPD	BBM_445_P110_31_MIA_026_10	Planococcus citreus	20549	0		1	137375946	1	122590988	1	DSM 20549	Planococcus citreus	eligible
+80_SPD	BBM_445_P110_31_MIA_027_10	Paraliobacillus ryukyuensis	15140	0		1	137224395	1	120644345	1	DSM 15140	Paraliobacillus ryukyuensis	eligible
+80_SPD	BBM_445_P110_31_MIA_028_10	Planococcus koreensis	15895	0		1	137874083	1	122155382	1	DSM 15895	Planococcus koreensis	eligible
+80_SPD	BBM_445_P110_31_MIA_032_10	Pseudomonas rhodesiae	14020	0		1	146979751	1	128557740	1	DSM 14020	Pseudomonas rhodesiae	eligible
+80_SPD	BBM_445_P110_31_MIA_033_10	Pseudomonas marginalis	18529	0		1	141385220	1	124637392	1	DSM 18529	Pseudomonas marginalis	eligible
+80_SPD	BBM_445_P110_31_MIA_034_10	Stutzerimonas stutzeri	5190	0		1	142624371	1	125818232	1	DSM 5190	Stutzerimonas stutzeri	eligible
+80_SPD	BBM_445_P110_31_MIA_035_10	Pseudomonas proteolytica	15321	0		1	143638458	1	121479625	1	DSM 15321	Pseudomonas proteolytica	eligible
+80_SPD	BBM_445_P110_31_MIA_036_10	Pseudomonas gessardii	17152	0		1	140733885	1	124744410	1	DSM 17152	Pseudomonas gessardii	eligible
+80_SPD	BBM_445_P110_31_MIA_037_10	Pseudomonas brenneri	15294	0		1	141458850	1	122014831	1	DSM 15294	Pseudomonas brenneri	eligible
+80_SPD	BBM_445_P110_31_MIA_041_10	Pseudomonas aeruginosa	QC	1		1	140345166	1	122478746	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_445_P110_31_MIA_042_10	Salmonella enterica	9386	0		1	136240169	1	120215769	1	DSM 9386	Salmonella enterica	eligible
+80_SPD	BBM_445_P110_31_MIA_043_10	Acinetobacter johnsonii	6963	0		1	137936197	1	118081590	1	DSM 6963	Acinetobacter johnsonii	eligible
+80_SPD	BBM_445_P110_31_MIA_044_10	Yersinia pseudotuberculosis	8992	0		1	137081728	1	116547882	1	DSM 8992	Yersinia pseudotuberculosis	eligible
+80_SPD	BBM_445_P110_31_MIA_045_10	Edwardsiella hoshinae	13771	0		1	140672674	1	119065282	1	DSM 13771	Edwardsiella hoshinae	eligible
+80_SPD	BBM_445_P110_31_MIA_047_10	Xenorhabdus nematophila	3370	0		1	136532891	1	120520324	1	DSM 3370	Xenorhabdus nematophila	eligible
+80_SPD	BBM_445_P110_31_MIA_048_10	Cedecea davisae	4568	0		1	135319494	1	117866010	1	DSM 4568	Cedecea davisae	eligible
+80_SPD	BBM_445_P110_31_MIA_052_10	Micrococcus lylae	20315	0		1	142247773	1	124469229	1	DSM 20315	Micrococcus lylae	eligible
+80_SPD	BBM_445_P110_31_MIA_055_10	Lacticaseibacillus manihotivorans	13343	0		1	122253411	1	106835693	1	DSM 13343	Lacticaseibacillus manihotivorans	eligible
+80_SPD	BBM_445_P110_31_MIA_056_10	Ligilactobacillus agilis	20509	0		1	130500396	1	117051708	1	DSM 20509	Ligilactobacillus agilis	eligible
+80_SPD	BBM_445_P110_31_MIA_057_10	Listeria seeligeri	20751	0		1	134103325	1	116232293	1	DSM 20751	Listeria seeligeri	eligible
+80_SPD	BBM_445_P110_31_MIA_058_10	Paenibacillus lautus	3035	0		1	140135965	1	119308437	1	DSM 3035	Paenibacillus lautus	eligible
+80_SPD	BBM_445_P110_31_MIA_059_10	Listeria welshimeri	20650	0		1	125514354	1	114962628	1	DSM 20650	Listeria welshimeri	eligible
+80_SPD	BBM_445_P110_31_MIA_060_10	Listeria ivanovii	20750	0		1	120295942	1	111890405	1	DSM 20750	Listeria ivanovii	eligible
+80_SPD	BBM_445_P110_31_MIA_061_10_R2	Companilactobacillus kimchii	13961	0		1	125539391	1	112238949	1	DSM 13961	Companilactobacillus kimchii	eligible
+80_SPD	BBM_445_P110_31_MIA_064_10_R2	Staphylococcus capitis	20326	0		1	105335109	1	97406646	1	DSM 20326	Staphylococcus capitis	eligible
+80_SPD	BBM_445_P110_31_MIA_066_10_R2	Vibrio proteolyticus	30189	0		1	149734769	1	128998278	1	DSM 30189	Vibrio proteolyticus	eligible
+80_SPD	BBM_445_P110_31_MIA_067_10_R2	Staphylococcus hominis	20328	0		1	119984761	1	110775305	1	DSM 20328	Staphylococcus hominis	eligible
+80_SPD	BBM_445_P110_31_MIA_070_10	Staphylococcus nepalensis	15150	0		1	104330522	1	97591313	1	DSM 15150	Staphylococcus nepalensis	eligible
+80_SPD	BBM_445_P110_31_MIA_071_10	Macrococcus caseolyticus	20597	0		1	118778827	1	110931423	1	DSM 20597	Macrococcus caseolyticus	eligible
+80_SPD	BBM_445_P110_31_MIA_072_10	Listeria grayi	20601	0		1	129364462	1	115486417	1	DSM 20601	Listeria grayi	eligible
+80_SPD	BBM_445_P110_31_MIA_073_10	Escherichia fergusonii	13698	0		1	134197435	1	115868738	1	DSM 13698	Escherichia fergusonii	eligible
+80_SPD	BBM_451_P110_31_MIA_004_10	Lacticaseibacillus sharpeae	20505	0		1	122978939	1	112229636	1	DSM 20505	Lacticaseibacillus sharpeae	eligible
+80_SPD	BBM_451_P110_31_MIA_005_10	Brooklawnia cerclae	19609	0		1	142609846	1	124574265	1	DSM 19609	Brooklawnia cerclae	eligible
+80_SPD	BBM_451_P110_31_MIA_006_10	Ligilactobacillus ruminis	20403	0		1	135471872	1	123231694	1	DSM 20403	Ligilactobacillus ruminis	eligible
+80_SPD	BBM_451_P110_31_MIA_008_10	Bifidobacterium animalis	20104	0		1	134414925	1	124035839	1	DSM 20104	Bifidobacterium animalis	eligible
+80_SPD	BBM_451_P110_31_MIA_009_10	Pseudomonas aeruginosa	QC	1		1	145295835	1	125633062	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_451_P110_31_MIA_015_10	Lactococcus piscium	6634	0		1	131702245	1	117943134	1	DSM 6634	Lactococcus piscium	eligible
+80_SPD	BBM_451_P110_31_MIA_017_10	Pseudomonas aeruginosa	QC	1		1	142018880	1	125591686	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_451_P110_31_MIA_018_10	Bifidobacterium subtile	20096	0		1	135338117	1	121910534	1	DSM 20096	Bifidobacterium subtile	eligible
+80_SPD	BBM_451_P110_31_MIA_021_10	Levilactobacillus brevis	20556	0		1	127903899	1	115341246	1	DSM 20556	Levilactobacillus brevis	eligible
+80_SPD	BBM_451_P110_31_MIA_023_10	Levilactobacillus brevis	20054	0		1	129436961	1	112778572	1	DSM 20054	Levilactobacillus brevis	eligible
+80_SPD	BBM_451_P110_31_MIA_027_10	Trichococcus palustris	9172	0		1	137072791	1	120551960	1	DSM 9172	Trichococcus palustris	eligible
+80_SPD	BBM_451_P110_31_MIA_033_10	Amylolactobacillus amylophilus	20533	0		1	131817321	1	117610874	1	DSM 20533	Amylolactobacillus amylophilus	eligible
+80_SPD	BBM_451_P110_31_MIA_037_10	Pseudomonas aeruginosa	QC	1		1	137402568	1	122220439	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_451_P110_31_MIA_039_10	Lacticaseibacillus paracasei	20207	0		1	136241557	1	121439975	1	DSM 20207	Lacticaseibacillus paracasei	eligible
+80_SPD	BBM_451_P110_31_MIA_041_10	Enterococcus faecalis	20478	0		1	110874412	1	105384598	1	DSM 20478	Enterococcus faecalis	eligible
+80_SPD	BBM_451_P110_31_MIA_043_10	Bifidobacterium pseudolongum	20092	0		1	133272669	1	119385991	1	DSM 20092	Bifidobacterium pseudolongum	eligible
+80_SPD	BBM_451_P110_31_MIA_048_10	Bifidobacterium animalis	10140	0		1	127473019	1	115170736	1	DSM 10140	Bifidobacterium animalis	eligible
+80_SPD	BBM_451_P110_31_MIA_049_10	Bifidobacterium longum	20088	0		1	121255954	1	112362190	1	DSM 20088	Bifidobacterium longum	eligible
+80_SPD	BBM_451_P110_31_MIA_054_10	Enterococcus durans	20633	0		1	123040778	1	112815749	1	DSM 20633	Enterococcus durans	eligible
+80_SPD	BBM_458_P110_31_MIA_010_10	Aeromonas caviae	30188	0		1	146483399	1	125242072	1	DSM 30188	Aeromonas caviae	eligible
+80_SPD	BBM_458_P110_31_MIA_015_10	Pseudomonas aeruginosa	QC	1		1	135375797	1	120795728	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_458_P110_31_MIA_020_10	Staphylococcus pettenkoferi	19554	0		1	107712496	1	96725058	1	DSM 19554	Staphylococcus pettenkoferi	eligible
+80_SPD	BBM_458_P110_31_MIA_021_10	Pseudomonas paralactis	29164	0		1	131971789	1	116461347	1	DSM 29164	Pseudomonas paralactis	eligible
+80_SPD	BBM_458_P110_31_MIA_022_10	Pseudomonas helleri	29165	0		1	137288317	1	119826588	1	DSM 29165	Pseudomonas helleri	eligible
+80_SPD	BBM_458_P110_31_MIA_023_10	Pseudomonas aeruginosa	QC	1		1	132295468	1	116332346	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_458_P110_31_MIA_025_10	Pseudomonas azotoformans	18862	0		1	133299162	1	112411536	1	DSM 18862	Pseudomonas azotoformans	eligible
+80_SPD	BBM_458_P110_31_MIA_026_10	Micrococcus flavus	19079	0		1	135287602	1	120951599	1	DSM 19079	Micrococcus flavus	eligible
+80_SPD	BBM_458_P110_31_MIA_027_10	Pseudomonas chengduensis	26382	0		1	132018949	1	117289614	1	DSM 26382	Pseudomonas chengduensis	eligible
+80_SPD	BBM_458_P110_31_MIA_035_10	Pseudomonas oryzihabitans	6835	0		1	136837454	1	118181585	1	DSM 6835	Pseudomonas oryzihabitans	eligible
+80_SPD	BBM_458_P110_31_MIA_037_10	Listeria grayi	20596	0		1	128346493	1	111752267	1	DSM 20596	Listeria grayi	eligible
+80_SPD	BBM_458_P110_31_MIA_041_10	Shinella zoogloeoides	287	0		1	135842103	1	121383359	1	DSM 287	Shinella zoogloeoides	eligible
+80_SPD	BBM_458_P110_31_MIA_045_10	Ligilactobacillus salivarius	20492	0		1	118371181	1	111630853	1	DSM 20492	Ligilactobacillus salivarius	eligible
+80_SPD	BBM_458_P110_31_MIA_048_10	Streptococcus porcinus	20725	0		1	119318218	1	109898835	1	DSM 20725	Streptococcus porcinus	eligible
+80_SPD	BBM_458_P110_31_MIA_050_10	Pseudomonas veronii	16272	0		1	131488450	1	119055433	1	DSM 16272	Pseudomonas veronii	eligible
+80_SPD	BBM_458_P110_31_MIA_055_10	Pseudomonas weihenstephanensis	29166	0		1	135970553	1	120886606	1	DSM 29166	Pseudomonas weihenstephanensis	eligible
+80_SPD	BBM_458_P110_31_MIA_059_10	Pseudomonas mendocina	ATCC 25412	0		1	135647056	1	119933090	1	ATCC 25412	Pseudomonas mendocina	eligible
+80_SPD	BBM_458_P110_31_MIA_062_10	Micrococcus endophyticus	17945	0		1	134595598	1	122224824	1	DSM 17945	Micrococcus endophyticus	eligible
+80_SPD	BBM_458_P110_31_MIA_063_10	Lactiplantibacillus plantarum	20205	0		1	111926658	1	105832616	1	DSM 20205	Lactiplantibacillus plantarum	eligible
+80_SPD	BBM_458_P110_31_MIA_064_10	Pseudomonas aeruginosa	QC	1		1	138060674	1	122171968	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_458_P110_31_MIA_068_10	Pseudomonas aeruginosa	QC	1		1	135577585	1	121725334	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_458_P110_31_MIA_069_10	Acinetobacter johnsonii	ATCC 17909	0		1	137719260	1	117645767	1	ATCC 17909	Acinetobacter johnsonii	eligible
+80_SPD	BBM_458_P110_31_MIA_075_10	Staphylococcus epidermidis	1798	0		1	105814259	1	103362289	1	DSM 1798	Staphylococcus epidermidis	eligible
+80_SPD	BBM_458_P110_31_MIA_076_10	Mammaliicoccus sciuri	15613	0		1	106607590	1	103652899	1	DSM 15613	Mammaliicoccus sciuri	eligible
+80_SPD	BBM_458_P110_31_MIA_079_10	Pseudomonas luteola	6975	0		1	140292202	1	120645753	1	DSM 6975	Pseudomonas luteola	eligible
+80_SPD	BBM_458_P110_31_MIA_080_10	Mammaliicoccus fleurettii	13212	0		1	110426781	1	96507743	1	DSM 13212	Mammaliicoccus fleurettii	eligible
+80_SPD	BBM_458_P110_31_MIA_083_10	Micrococcus yunnanensis	21948	0		1	138010518	1	125286611	1	DSM 21948	Micrococcus yunnanensis	eligible
+80_SPD	BBM_458_P110_31_MIA_084_10	Salmonella enterica	14847	0		1	131409283	1	117419050	1	DSM 14847	Salmonella enterica	eligible
+80_SPD	BBM_458_P110_31_MIA_085_10	Bacillus atrophaeus	675	0		1	126508049	1	113311756	1	DSM 675	Bacillus atrophaeus	eligible
+80_SPD	BBM_506_P110_31_MIA_002_10	Ligilactobacillus murinus	20452	0		1	115887878	1	113418951	1	DSM 20452	Ligilactobacillus murinus	eligible
+80_SPD	BBM_506_P110_31_MIA_004_10	Pseudomonas psychrotolerans	15758	0		1	131981294	1	115933070	1	DSM 15758	Pseudomonas psychrotolerans	eligible
+80_SPD	BBM_506_P110_31_MIA_009_10	Bacillus smithii	4216	0		1	125619267	1	112492027	1	DSM 4216	Bacillus smithii	eligible
+80_SPD	BBM_506_P110_31_MIA_010_10	Pseudomonas aeruginosa	QC	1		1	130150492	1	116515864	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_506_P110_31_MIA_012_10	Pseudomonas aeruginosa	QC	1		1	128742576	1	118938947	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_506_P110_31_MIA_014_10	Leuconostoc lactis	20202	0		1	119475386	1	114029436	1	DSM 20202	Leuconostoc lactis	eligible
+80_SPD	BBM_506_P110_31_MIA_019_10	Deinococcus radiodurans	20539	0		1	134959947	1	122591795	1	DSM 20539	Deinococcus radiodurans	eligible
+80_SPD	BBM_506_P110_31_MIA_020_10	Secundilactobacillus malefermentans	5705	0		1	130375051	1	121874663	1	DSM 5705	Secundilactobacillus malefermentans	eligible
+80_SPD	BBM_506_P110_31_MIA_026_10	Citrobacter braakii	30040	0		1	132360579	1	118627703	1	DSM 30040	Citrobacter braakii	eligible
+80_SPD	BBM_506_P110_31_MIA_028_10	Ralstonia pickettii	6297	0		1	128135172	1	121417203	1	DSM 6297	Ralstonia pickettii	eligible
+80_SPD	BBM_506_P110_31_MIA_029_10	Lentilactobacillus hilgardii	20176	0		1	124919636	1	119564146	1	DSM 20176	Lentilactobacillus hilgardii	eligible
+80_SPD	BBM_506_P110_31_MIA_032_10	Pseudomonas aeruginosa	QC	1		1	135807400	1	121823855	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_506_P110_31_MIA_033_10	Dermacoccus nishinomiyaensis	20448	0		1	120552864	1	109697266	1	DSM 20448	Dermacoccus nishinomiyaensis	eligible
+80_SPD	BBM_506_P110_31_MIA_034_10	Staphylococcus muscae	7068	0		1	125076221	1	118093417	1	DSM 7068	Staphylococcus muscae	eligible
+80_SPD	BBM_506_P110_31_MIA_035_10	Lactobacillus delbrueckii	20081	0		1	128718016	1	119392085	1	DSM 20081	Lactobacillus delbrueckii	eligible
+80_SPD	BBM_506_P110_31_MIA_038_10	Latilactobacillus graminis	20719	0		1	122933368	1	117435945	1	DSM 20719	Latilactobacillus graminis	eligible
+80_SPD	BBM_506_P110_31_MIA_040_10	Pseudomonas aeruginosa	QC	1		1	131811614	1	118550213	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_506_P110_31_MIA_043_10	Loigolactobacillus coryniformis	20004	0		1	113923060	1	110198998	1	DSM 20004	Loigolactobacillus coryniformis	eligible
+80_SPD	BBM_506_P110_31_MIA_046_10	Sphingomonas paucimobilis	1098	0		1	128763378	1	116756681	1	DSM 1098	Sphingomonas paucimobilis	eligible
+80_SPD	BBM_506_P110_31_MIA_047_10	Pseudomonas aeruginosa	QC	1		1	128125227	1	118712340	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_506_P110_31_MIA_048_10	Streptomyces albus	40313	0		1	131709123	1	120942017	1	DSM 40313	Streptomyces albus	eligible
+80_SPD	BBM_506_P110_31_MIA_049_10	Lentilactobacillus parabuchneri	5707	0		1	121509230	1	116006853	1	DSM 5707	Lentilactobacillus parabuchneri	eligible
+80_SPD	BBM_506_P110_31_MIA_051_10	Lactobacillus delbrueckii	20074	0		1	121494621	1	115282147	1	DSM 20074	Lactobacillus delbrueckii	eligible
+80_SPD	BBM_506_P110_31_MIA_052_10	Pseudomonas aeruginosa	QC	1		1	132196659	1	122170324	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_506_P110_31_MIA_057_10	Fructilactobacillus fructivorans	20203	0		1	97275412	1	97758032	1	DSM 20203	Fructilactobacillus fructivorans	eligible
+80_SPD	BBM_506_P110_31_MIA_058_10	Bacillus sonorensis	13779	0		1	128979002	1	117112778	1	DSM 13779	Bacillus sonorensis	eligible
+80_SPD	BBM_506_P110_31_MIA_059_10	Gardnerella vaginalis	4944	0		1	130201621	1	117389203	1	DSM 4944	Gardnerella vaginalis	eligible
+80_SPD	BBM_506_P110_31_MIA_060_10	Pseudomonas aeruginosa	QC	1		1	128972119	1	118790117	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_506_P110_31_MIA_061_10	Pseudomonas koreensis	16610	0		1	129628342	1	117408502	1	DSM 16610	Pseudomonas koreensis	eligible
+80_SPD	BBM_506_P110_31_MIA_063_10	Lactobacillus amylovorus	20531	0		1	122887676	1	119126271	1	DSM 20531	Lactobacillus amylovorus	eligible
+80_SPD	BBM_506_P110_31_MIA_064_10	Shewanella putrefaciens	1818	0		1	134266911	1	122075559	1	DSM 1818	Shewanella putrefaciens	eligible
+80_SPD	BBM_506_P110_31_MIA_066_10	Streptococcus uberis	20569	0		1	116813512	1	111643866	1	DSM 20569	Streptococcus uberis	eligible
+80_SPD	BBM_506_P110_31_MIA_067_10	Bifidobacterium angulatum	20098	0		1	128345988	1	118140587	1	DSM 20098	Bifidobacterium angulatum	eligible
+80_SPD	BBM_506_P110_31_MIA_071_10	Liquorilactobacillus mali	20444	0		1	123336581	1	116196912	1	DSM 20444	Liquorilactobacillus mali	eligible
+80_SPD	BBM_506_P110_31_MIA_073_10	Weissella viridescens	20410	0		1	116981099	1	112437643	1	DSM 20410	Weissella viridescens	eligible
+80_SPD	BBM_506_P110_31_MIA_074_10	Sphingobacterium mizutaii	11724	0		1	128607094	1	117963984	1	DSM 11724	Sphingobacterium mizutaii	eligible
+80_SPD	BBM_506_P110_31_MIA_076_10	Gemella morbillorum	20572	0		1	123399941	1	116271597	1	DSM 20572	Gemella morbillorum	eligible
+80_SPD	BBM_506_P110_31_MIA_077_10	Bacillus mojavensis	9205	0		1	135306286	1	119463667	1	DSM 9205	Bacillus mojavensis	eligible
+80_SPD	BBM_506_P110_31_MIA_078_10	Pseudomonas mandelii	17967	0		1	131298710	1	120639582	1	DSM 17967	Pseudomonas mandelii	eligible
+80_SPD	BBM_506_P110_31_MIA_080_10	Leuconostoc mesenteroides	20346	0		1	120395989	1	115612443	1	DSM 20346	Leuconostoc mesenteroides	eligible
+80_SPD	BBM_506_P110_31_MIA_082_10	Tatumella ptyseos	5000	0		1	131010315	1	119642397	1	DSM 5000	Tatumella ptyseos	eligible
+80_SPD	BBM_506_P110_31_MIA_084_10	Pseudomonas aeruginosa	QC	1		1	129808750	1	119439850	1	QC	Pseudomonas aeruginosa	qc_control
+80_SPD	BBM_506_P110_31_MIA_085_10	Geobacillus stearothermophilus	22	0		1	132165927	1	118771838	1	DSM 22	Geobacillus stearothermophilus	eligible
+80_SPD	BBM_506_P110_31_MIA_086_10	Streptococcus agalactiae	2134	0		1	107054331	1	106092084	1	DSM 2134	Streptococcus agalactiae	eligible

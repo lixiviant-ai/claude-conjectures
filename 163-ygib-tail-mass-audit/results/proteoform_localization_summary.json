@@ -1,0 +1,1627 @@
+{
+  "workflow_id": "proteomics.proteoform-localization.v1",
+  "workflow_version": "1.0.0",
+  "analysis_mode": "topdown_peaks",
+  "public_docs_url": "https://lixiviant.ai/docs/modules/proteomics/proteoform-localization/",
+  "total_invocations": 43,
+  "kit_conditional_drafts": [
+    {
+      "case_id": "kit_request_720_y4_y2",
+      "request_file": "inputs/localization_requests/kit_request_720_y4_y2.json",
+      "sequence_length": 38,
+      "candidate_sites_tested": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "verified": true,
+      "status": "ambiguous_localization",
+      "compatible_sites": [
+        37,
+        38
+      ],
+      "check_result_py_passed": true,
+      "case_group": "kit_6site_control",
+      "intact_compatible_coords": [
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "kit_request_716_y4",
+      "request_file": "inputs/localization_requests/kit_request_716_y4.json",
+      "sequence_length": 38,
+      "candidate_sites_tested": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "verified": true,
+      "status": "ambiguous_localization",
+      "compatible_sites": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "check_result_py_passed": true,
+      "case_group": "kit_6site_control",
+      "intact_compatible_coords": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "kit_request_synthetic_y1",
+      "request_file": "inputs/localization_requests/kit_request_synthetic_y1.json",
+      "sequence_length": 38,
+      "candidate_sites_tested": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "verified": true,
+      "status": "uniquely_localized",
+      "compatible_sites": [
+        38
+      ],
+      "check_result_py_passed": true,
+      "case_group": "kit_6site_control",
+      "intact_compatible_coords": [
+        223
+      ]
+    }
+  ],
+  "native_full_length_partitioned_runs": [
+    {
+      "case_id": "scan720_38mer_all_6ppm",
+      "description": "bio1_tech1 scan 720 all +-6ppm native b/y ions (includes marginal y2 3+ rank 708/795)",
+      "sequence_length": 38,
+      "n_fragment_constraints": 35,
+      "n_b_constraints": 9,
+      "n_y_constraints": 26,
+      "max_b_pos": 32,
+      "min_y_len": 2,
+      "compatible_sites": [
+        37,
+        38
+      ],
+      "compatible_count": 2,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan720_38mer_all_6ppm_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/scan720_38mer_all_6ppm_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            37,
+            38
+          ],
+          "compatible_count": 2
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan720_38mer_iso_with_y2",
+      "description": "bio1_tech1 scan 720 +1-isotope-paired native ions (includes marginal y2 3+ M+1 at -4.73ppm rank 756/795)",
+      "sequence_length": 38,
+      "n_fragment_constraints": 22,
+      "n_b_constraints": 4,
+      "n_y_constraints": 18,
+      "max_b_pos": 19,
+      "min_y_len": 2,
+      "compatible_sites": [
+        37,
+        38
+      ],
+      "compatible_count": 2,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan720_38mer_iso_with_y2_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/scan720_38mer_iso_with_y2_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            37,
+            38
+          ],
+          "compatible_count": 2
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan720_38mer_iso_clean_no_y2",
+      "description": "bio1_tech1 scan 720 +1-isotope-validated clean ions excluding near-noise-floor y2 3+ (anchored by clean y4 3+)",
+      "sequence_length": 38,
+      "n_fragment_constraints": 21,
+      "n_b_constraints": 4,
+      "n_y_constraints": 17,
+      "max_b_pos": 19,
+      "min_y_len": 4,
+      "compatible_sites": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 4,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan720_38mer_iso_clean_no_y2_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/scan720_38mer_iso_clean_no_y2_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 4
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan716_38mer_all_6ppm",
+      "description": "bio2_tech1 scan 716 all +-6ppm native ions (includes unvalidated below-median singlet y4 2+ rank 225/393)",
+      "sequence_length": 38,
+      "n_fragment_constraints": 13,
+      "n_b_constraints": 1,
+      "n_y_constraints": 12,
+      "max_b_pos": 5,
+      "min_y_len": 4,
+      "compatible_sites": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 4,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan716_38mer_all_6ppm_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/scan716_38mer_all_6ppm_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 4
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan716_38mer_strict_iso",
+      "description": "bio2_tech1 scan 716 strictly +1-isotope-validated native ions (shortest shifted y is y17 5+ -> 17 sites 22..38!)",
+      "sequence_length": 38,
+      "n_fragment_constraints": 10,
+      "n_b_constraints": 0,
+      "n_y_constraints": 10,
+      "max_b_pos": null,
+      "min_y_len": 17,
+      "compatible_sites": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 17,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan716_38mer_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "compatible_count": 11
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/scan716_38mer_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 17
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan715_38mer_all_6ppm",
+      "description": "bio3_tech1 scan 715 all +-6ppm native ions (clean y4 3+ with M+1, y2 absent)",
+      "sequence_length": 38,
+      "n_fragment_constraints": 32,
+      "n_b_constraints": 8,
+      "n_y_constraints": 24,
+      "max_b_pos": 19,
+      "min_y_len": 4,
+      "compatible_sites": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 4,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan715_38mer_all_6ppm_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/scan715_38mer_all_6ppm_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 4
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan715_38mer_strict_iso",
+      "description": "bio3_tech1 scan 715 strictly +1-isotope-validated native ions (anchored by clean y4 3+)",
+      "sequence_length": 38,
+      "n_fragment_constraints": 24,
+      "n_b_constraints": 5,
+      "n_y_constraints": 19,
+      "max_b_pos": 19,
+      "min_y_len": 4,
+      "compatible_sites": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 4,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan715_38mer_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/scan715_38mer_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 4
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan727_38mer_all_6ppm",
+      "description": "bio4_tech1 scan 727 all +-6ppm native ions (includes noise-floor unvalidated singlets y2 3+ rank 787 & y3 3+ rank 810)",
+      "sequence_length": 38,
+      "n_fragment_constraints": 36,
+      "n_b_constraints": 8,
+      "n_y_constraints": 28,
+      "max_b_pos": 18,
+      "min_y_len": 2,
+      "compatible_sites": [
+        37,
+        38
+      ],
+      "compatible_count": 2,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan727_38mer_all_6ppm_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/scan727_38mer_all_6ppm_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            37,
+            38
+          ],
+          "compatible_count": 2
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan727_38mer_strict_iso",
+      "description": "bio4_tech1 scan 727 strictly +1-isotope-validated native ions (anchored by clean y4 3+, excludes noise-floor y2/y3)",
+      "sequence_length": 38,
+      "n_fragment_constraints": 28,
+      "n_b_constraints": 5,
+      "n_y_constraints": 23,
+      "max_b_pos": 18,
+      "min_y_len": 4,
+      "compatible_sites": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 4,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan727_38mer_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/scan727_38mer_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 4
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan1376_44mer_all_6ppm",
+      "description": "bio2_tech1 scan 1376 (5529.99 Da LKTAMA 44-mer) all +-6ppm native ions (unvalidated b43 8+ noise singlet, max_b_pos=43, collapses set to [44]; shortest shifted y is y6 4+)",
+      "sequence_length": 44,
+      "n_fragment_constraints": 31,
+      "n_b_constraints": 9,
+      "n_y_constraints": 22,
+      "max_b_pos": 43,
+      "min_y_len": 6,
+      "compatible_sites": [
+        44
+      ],
+      "compatible_count": 1,
+      "status": "uniquely_localized",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan1376_44mer_all_6ppm_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_13_44",
+          "request_file": "inputs/localization_requests/scan1376_44mer_all_6ppm_partB_13_44.json",
+          "site_range": [
+            13,
+            44
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "uniquely_localized",
+          "compatible_sites": [
+            44
+          ],
+          "compatible_count": 1
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        223
+      ]
+    },
+    {
+      "case_id": "scan1376_44mer_strict_iso",
+      "description": "bio2_tech1 scan 1376 (5529.99 Da LKTAMA 44-mer) strictly +1-isotope-validated ions (shortest y7 4+)",
+      "sequence_length": 44,
+      "n_fragment_constraints": 15,
+      "n_b_constraints": 1,
+      "n_y_constraints": 14,
+      "max_b_pos": 22,
+      "min_y_len": 7,
+      "compatible_sites": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "compatible_count": 7,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan1376_44mer_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_13_44",
+          "request_file": "inputs/localization_requests/scan1376_44mer_strict_iso_partB_13_44.json",
+          "site_range": [
+            13,
+            44
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "compatible_count": 7
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "scan1389_44mer_strict_iso",
+      "description": "bio3_tech1 scan 1389 (5529.99 Da LKTAMA 44-mer) strictly +1-isotope-validated ions (shortest y7 4+)",
+      "sequence_length": 44,
+      "n_fragment_constraints": 14,
+      "n_b_constraints": 1,
+      "n_y_constraints": 13,
+      "max_b_pos": 6,
+      "min_y_len": 7,
+      "compatible_sites": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "compatible_count": 7,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/scan1389_44mer_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_13_44",
+          "request_file": "inputs/localization_requests/scan1389_44mer_strict_iso_partB_13_44.json",
+          "site_range": [
+            13,
+            44
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "compatible_count": 7
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "bio2_tech2_scan709_38mer_4rep_strict_iso",
+      "description": "Ecoli_FAIMS_AC_bio2_tech2 scan 709 (38mer_4rep) strictly +1-isotope-validated ions",
+      "sequence_length": 38,
+      "n_fragment_constraints": 20,
+      "n_b_constraints": 4,
+      "n_y_constraints": 16,
+      "max_b_pos": 19,
+      "min_y_len": 2,
+      "compatible_sites": [
+        37,
+        38
+      ],
+      "compatible_count": 2,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/bio2_tech2_scan709_38mer_4rep_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/bio2_tech2_scan709_38mer_4rep_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            37,
+            38
+          ],
+          "compatible_count": 2
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "bio2_tech2_scan710_38mer_4rep_strict_iso",
+      "description": "Ecoli_FAIMS_AC_bio2_tech2 scan 710 (38mer_4rep) strictly +1-isotope-validated ions",
+      "sequence_length": 38,
+      "n_fragment_constraints": 8,
+      "n_b_constraints": 0,
+      "n_y_constraints": 8,
+      "max_b_pos": null,
+      "min_y_len": 18,
+      "compatible_sites": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 18,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/bio2_tech2_scan710_38mer_4rep_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "compatible_count": 12
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/bio2_tech2_scan710_38mer_4rep_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 18
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "bio2_tech3_scan708_38mer_4rep_strict_iso",
+      "description": "Ecoli_FAIMS_AC_bio2_tech3 scan 708 (38mer_4rep) strictly +1-isotope-validated ions",
+      "sequence_length": 38,
+      "n_fragment_constraints": 25,
+      "n_b_constraints": 6,
+      "n_y_constraints": 19,
+      "max_b_pos": 19,
+      "min_y_len": 2,
+      "compatible_sites": [
+        37,
+        38
+      ],
+      "compatible_count": 2,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/bio2_tech3_scan708_38mer_4rep_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/bio2_tech3_scan708_38mer_4rep_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            37,
+            38
+          ],
+          "compatible_count": 2
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "bio3_tech2_scan724_38mer_4rep_strict_iso",
+      "description": "Ecoli_FAIMS_AC_bio3_tech2 scan 724 (38mer_4rep) strictly +1-isotope-validated ions",
+      "sequence_length": 38,
+      "n_fragment_constraints": 12,
+      "n_b_constraints": 0,
+      "n_y_constraints": 12,
+      "max_b_pos": null,
+      "min_y_len": 17,
+      "compatible_sites": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 17,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/bio3_tech2_scan724_38mer_4rep_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "compatible_count": 11
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/bio3_tech2_scan724_38mer_4rep_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 17
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "bio3_tech3_scan710_38mer_4rep_strict_iso",
+      "description": "Ecoli_FAIMS_AC_bio3_tech3 scan 710 (38mer_4rep) strictly +1-isotope-validated ions",
+      "sequence_length": 38,
+      "n_fragment_constraints": 23,
+      "n_b_constraints": 4,
+      "n_y_constraints": 19,
+      "max_b_pos": 19,
+      "min_y_len": 8,
+      "compatible_sites": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 8,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/bio3_tech3_scan710_38mer_4rep_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            31,
+            32
+          ],
+          "compatible_count": 2
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/bio3_tech3_scan710_38mer_4rep_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 8
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "bio4_tech2_scan716_38mer_4rep_strict_iso",
+      "description": "Ecoli_FAIMS_AC_bio4_tech2 scan 716 (38mer_4rep) strictly +1-isotope-validated ions",
+      "sequence_length": 38,
+      "n_fragment_constraints": 19,
+      "n_b_constraints": 4,
+      "n_y_constraints": 15,
+      "max_b_pos": 17,
+      "min_y_len": 4,
+      "compatible_sites": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 4,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/bio4_tech2_scan716_38mer_4rep_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/bio4_tech2_scan716_38mer_4rep_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 4
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "bio4_tech3_scan700_38mer_4rep_strict_iso",
+      "description": "Ecoli_FAIMS_AC_bio4_tech3 scan 700 (38mer_4rep) strictly +1-isotope-validated ions",
+      "sequence_length": 38,
+      "n_fragment_constraints": 14,
+      "n_b_constraints": 1,
+      "n_y_constraints": 13,
+      "max_b_pos": 6,
+      "min_y_len": 17,
+      "compatible_sites": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "compatible_count": 17,
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/bio4_tech3_scan700_38mer_4rep_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "compatible_count": 11
+        },
+        {
+          "partition": "partB_7_38",
+          "request_file": "inputs/localization_requests/bio4_tech3_scan700_38mer_4rep_strict_iso_partB_7_38.json",
+          "site_range": [
+            7,
+            38
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "compatible_count": 17
+        }
+      ],
+      "case_group": "full_length_union",
+      "intact_compatible_coords": [
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "case_id": "bio2_tech1_scan1377_44mer_strict_iso",
+      "description": "Ecoli_FAIMS_AC_bio2_tech1 scan 1377 (5529.99 Da LKTAMA 44-mer) strictly +1-isotope-validated ions generated from localization_label_provenance.tsv (b6, y7..y32; shortest shifted y is y7 4+)",
+      "sequence_length": 44,
+      "n_fragment_constraints": 9,
+      "n_b_constraints": 1,
+      "n_y_constraints": 8,
+      "max_b_pos": 6,
+      "min_y_len": 7,
+      "compatible_sites": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "compatible_count": 7,
+      "intact_compatible_coords": [
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "status": "ambiguous_localization",
+      "local_bruteforce_exact_match": true,
+      "all_partitions_verified": true,
+      "partitions": [
+        {
+          "partition": "partA_1_32",
+          "request_file": "inputs/localization_requests/bio2_tech1_scan1377_44mer_strict_iso_partA_1_32.json",
+          "site_range": [
+            1,
+            32
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "inconsistent_fragments",
+          "compatible_sites": [],
+          "compatible_count": 0
+        },
+        {
+          "partition": "partB_13_44",
+          "request_file": "inputs/localization_requests/bio2_tech1_scan1377_44mer_strict_iso_partB_13_44.json",
+          "site_range": [
+            13,
+            44
+          ],
+          "n_sites_tested": 32,
+          "rc": 0,
+          "verified": true,
+          "workflow_id": "proteomics.proteoform-localization.v1",
+          "workflow_version": "1.0.0",
+          "status": "ambiguous_localization",
+          "compatible_sites": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "compatible_count": 7
+        }
+      ],
+      "case_group": "full_length_union"
+    }
+  ],
+  "omitted_workflows_rationale": {
+    "proteomics.microprotein-evidence.v1": "Omitted because its single-assignment-unit and closed-candidate-registry assumptions are empirically violated here: native MS1/MS2 show a bright co-isolated 548.664 (3+) species inside the 3 m/z isolation window of scans 720, 716, and 700, and the +1,099.78 Da modified-proteoform search space is open rather than closed.",
+    "proteomics.logical-fdr.v1": "Omitted because it operates on calibrated peptide-level search-engine FDR score lists rather than top-down single-proteoform fragment localization."
+  },
+  "distinct_kline_scans_covered": 14,
+  "execution_route": "local_compiled_runner_cli_replay",
+  "label_provenance_table": "results/localization_label_provenance.tsv",
+  "intact_coordinate_formula": "223 - sequence_length + local_site"
+}
